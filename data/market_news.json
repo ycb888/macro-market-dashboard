@@ -1,68 +1,108 @@
 {
-  "collected_at": "2026-11-29T01:40:18Z",
+  "collected_at": "2026-11-29T09:27:49Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
-      "latest_published_at": "2026-11-29T01:00:00Z"
+      "last_success_at": "2026-11-29T09:27:49Z",
+      "latest_published_at": "2026-11-29T06:41:13Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
+      "last_success_at": "2026-11-29T09:27:49Z",
       "latest_published_at": "2026-11-28T21:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
-      "latest_published_at": "2026-11-28T20:38:25Z"
+      "last_success_at": "2026-11-29T09:27:49Z",
+      "latest_published_at": "2026-11-29T07:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
-      "latest_published_at": "2026-11-28T15:05:00Z"
+      "last_success_at": "2026-11-29T09:27:49Z",
+      "latest_published_at": "2026-11-29T08:54:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
-      "latest_published_at": "2026-11-28T18:01:05Z"
+      "last_success_at": "2026-11-29T09:27:49Z",
+      "latest_published_at": "2026-11-29T09:15:55Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
+      "last_success_at": "2026-11-29T09:27:49Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
+      "last_success_at": "2026-11-29T09:27:49Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
+      "last_success_at": "2026-11-29T09:27:49Z",
       "latest_published_at": "2026-11-06T12:50:31Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
+      "last_success_at": "2026-11-29T09:27:49Z",
       "latest_published_at": "2026-11-25T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-11-29T01:40:18Z",
+      "last_success_at": "2026-11-29T09:27:49Z",
       "latest_published_at": "2026-11-27T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "published_at": "2026-11-29T06:41:13Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "据当地媒体报道,韩国股票救援基金可能将大约翻倍至20万亿韩元 ($15亿).",
+      "translation_checked": true
+    },
+    {
+      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+      "published_at": "2026-11-29T04:10:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "讯计划在香港上市的股票和交易所交易的基金中进行交易, 进一步深入推进传统金融,",
+      "translation_checked": true
+    },
     {
       "title": "Options Show Skepticism in World’s Best Stock Market This Month",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
