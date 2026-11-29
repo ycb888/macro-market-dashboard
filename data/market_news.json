@@ -1,68 +1,107 @@
 {
-  "collected_at": "2026-11-29T09:27:49Z",
+  "collected_at": "2026-11-29T18:18:59Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
-      "latest_published_at": "2026-11-29T06:41:13Z"
+      "last_success_at": "2026-11-29T18:18:59Z",
+      "latest_published_at": "2026-11-29T17:36:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
-      "latest_published_at": "2026-11-28T21:00:00Z"
+      "last_success_at": "2026-11-29T18:18:59Z",
+      "latest_published_at": "2026-11-29T11:33:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
-      "latest_published_at": "2026-11-29T07:00:00Z"
+      "last_success_at": "2026-11-29T18:18:59Z",
+      "latest_published_at": "2026-11-29T15:14:50Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
-      "latest_published_at": "2026-11-29T08:54:20Z"
+      "last_success_at": "2026-11-29T18:18:59Z",
+      "latest_published_at": "2026-11-29T14:37:52Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
-      "latest_published_at": "2026-11-29T09:15:55Z"
+      "last_success_at": "2026-11-29T18:18:59Z",
+      "latest_published_at": "2026-11-29T17:36:28Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
+      "last_success_at": "2026-11-29T18:18:59Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
+      "last_success_at": "2026-11-29T18:18:59Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
+      "last_success_at": "2026-11-29T18:18:59Z",
       "latest_published_at": "2026-11-06T12:50:31Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
+      "last_success_at": "2026-11-29T18:18:59Z",
       "latest_published_at": "2026-11-25T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-11-29T09:27:49Z",
+      "last_success_at": "2026-11-29T18:18:59Z",
       "latest_published_at": "2026-11-27T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
+      "published_at": "2026-11-29T10:53:53Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Niger said it will penalize Chinese oil companies and shift the cost of maintaining and financing its crude export pipeline onto them, escalating a disagreement over the terms of the country’s oil partnership.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "尼日尔表示将惩罚中国石油公司,并将维持和资助原油出口管道的成本转移到它们身上, 导致有关该国石油合作条款的不一致升级. Niger表示 Niger将惩罚中国的石油公司, El Níger将惩罚中国油公司,并转移动将将将将对其原油公司惩罚中国石油石油公司惩罚,并将将将把维持和资金钱转移动其原油出资资费用原油出产运输输",
+      "translation_checked": true
+    },
+    {
+      "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "published_at": "2026-11-29T09:43:48Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "OPEC+ has an agreement in principle to keep oil production quotas unchanged in the first quarter, according to two delegates, while the group continues to wrangle a long-term review that is testing its unity.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
     {
       "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
