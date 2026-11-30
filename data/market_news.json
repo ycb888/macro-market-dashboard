@@ -1,68 +1,244 @@
 {
-  "collected_at": "2026-11-29T18:18:59Z",
+  "collected_at": "2026-11-30T00:49:10Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
-      "latest_published_at": "2026-11-29T17:36:43Z"
+      "last_success_at": "2026-11-30T00:49:10Z",
+      "latest_published_at": "2026-11-30T00:09:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
+      "last_success_at": "2026-11-30T00:49:10Z",
       "latest_published_at": "2026-11-29T11:33:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
-      "latest_published_at": "2026-11-29T15:14:50Z"
+      "last_success_at": "2026-11-30T00:49:10Z",
+      "latest_published_at": "2026-11-30T00:21:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
-      "latest_published_at": "2026-11-29T14:37:52Z"
+      "last_success_at": "2026-11-30T00:49:10Z",
+      "latest_published_at": "2026-11-30T00:02:13Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
-      "latest_published_at": "2026-11-29T17:36:28Z"
+      "last_success_at": "2026-11-30T00:49:10Z",
+      "latest_published_at": "2026-11-29T21:25:49Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
+      "last_success_at": "2026-11-30T00:49:10Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
+      "last_success_at": "2026-11-30T00:49:10Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
+      "last_success_at": "2026-11-30T00:49:10Z",
       "latest_published_at": "2026-11-06T12:50:31Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
+      "last_success_at": "2026-11-30T00:49:10Z",
       "latest_published_at": "2026-11-25T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-11-29T18:18:59Z",
+      "last_success_at": "2026-11-30T00:49:10Z",
       "latest_published_at": "2026-11-27T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/pakistan-deploys-troops-to-saudi-arabia-as-houthi-attacks-mount",
+      "published_at": "2026-11-30T00:21:23Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Pakistan has sent an undisclosed number of troops to Saudi Arabia, deepening ties with the kingdom as escalating regional tensions and attacks by the Houthi rebel group in Yemen put pressure on Riyadh’s security arrangements.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "facts_zh": "巴基斯坦已向沙特阿拉伯派遣大量未公开的部队, 拉萨德拉巴加拉巴加勒斯与沙特拉巴关系深化, ரியாத்的安全安排受到哈蒂叛军在也门的袭击. 塔利班的地区紧张局势加剧, யேமனில்胡塞叛分子集团的袭击压力加剧了利雅门的安全安排. 沙特阿拉伯的安全安排 哈里亚德. இந்தத்",
+      "translation_checked": true
+    },
+    {
+      "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
+      "published_at": "2026-11-30T00:09:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "South Korean stocks advanced after reports of the possible doubling of a market stabilization fund to around $15 billion, after months of wild volatility.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bullish",
+        "market": "韩国股市",
+        "summary": "报道所涉股市出现上涨。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
+      },
+      "facts_zh": "韩国股票在几个月的狂动波动后, 报告称市场稳定基金可能翻倍到15亿美元左右. Οι χρηματιτιότητες της Νότιας Κορέας της Νότιαν Κορέας ανέπτυσθου Κορέας αναπτυχώς, Οι μετοχές της Νότιαης Κορέας, Αντισταθμιστών ΗΠΑ, ΗΠΑ, αναπτυχθηκαν μετά από αναπτυχες αναπτυσσόμενες",
+      "translation_checked": true
+    },
+    {
+      "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+      "published_at": "2026-11-29T23:58:25Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Gold extended gains as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Nov. 30",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+      "published_at": "2026-11-29T23:08:36Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
+      "published_at": "2026-11-29T23:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Philippine peso may weaken beyond its all-time low in coming months as a slowing economy limits the central bank’s scope to raise interest rates, according to analysts.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+      "published_at": "2026-11-29T23:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "泰国央行计划明年降低一些贷款产品的利率上限, 作为家庭债务解决和加强非银行贷款人的监督的更广泛推动的一部分, வங்கி州长Vitai Ratanakorn说. 泰国中央银行表示. தாய்லாந்து央行表示. 泰国政府长Vitai 拉塔伊塔伊塔泰国政府政府长塔伊拉塔伊拉坦卡尔塔纳科尔纳科尔尔说.",
+      "translation_checked": true
+    },
+    {
+      "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-11-29T22:03:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks climbed along with US equity-index futures as the nascent rebound in the artificial intelligence trade gathered pace.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "随着人工智能贸易的复苏,亚洲股票与美国股票指数期货一起升.",
+      "translation_checked": true
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+      "published_at": "2026-11-29T21:25:49Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "facts_zh": "沙特领导的联盟部队称他们准了由胡塞控制的也门的拉斯伊萨港口.",
+      "translation_checked": true
+    },
+    {
+      "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+      "published_at": "2026-11-29T20:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
     {
       "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
