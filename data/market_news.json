@@ -1,68 +1,301 @@
 {
-  "collected_at": "2026-11-30T00:49:10Z",
+  "collected_at": "2026-11-30T09:51:05Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
-      "latest_published_at": "2026-11-30T00:09:43Z"
+      "last_success_at": "2026-11-30T09:51:05Z",
+      "latest_published_at": "2026-11-30T09:13:22Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
-      "latest_published_at": "2026-11-29T11:33:10Z"
+      "last_success_at": "2026-11-30T09:51:05Z",
+      "latest_published_at": "2026-11-30T08:36:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
-      "latest_published_at": "2026-11-30T00:21:23Z"
+      "last_success_at": "2026-11-30T09:51:05Z",
+      "latest_published_at": "2026-11-30T09:40:48Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
-      "latest_published_at": "2026-11-30T00:02:13Z"
+      "last_success_at": "2026-11-30T09:51:05Z",
+      "latest_published_at": "2026-11-30T09:38:19Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
-      "latest_published_at": "2026-11-29T21:25:49Z"
+      "last_success_at": "2026-11-30T09:51:05Z",
+      "latest_published_at": "2026-11-30T09:38:19Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
+      "last_success_at": "2026-11-30T09:51:05Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
+      "last_success_at": "2026-11-30T09:51:05Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
+      "last_success_at": "2026-11-30T09:51:05Z",
       "latest_published_at": "2026-11-06T12:50:31Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
+      "last_success_at": "2026-11-30T09:51:05Z",
       "latest_published_at": "2026-11-25T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-11-30T00:49:10Z",
+      "last_success_at": "2026-11-30T09:51:05Z",
       "latest_published_at": "2026-11-27T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Singapore PM Wong Vows to Contest ‘Misguided’ US Tariff Claims",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/singapore-pm-wong-vows-to-contest-misguided-us-tariff-claims",
+      "published_at": "2026-11-30T09:32:42Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Singapore Prime Minister Lawrence Wong said his government will challenge the US’ “misguided and wrong” findings for proposing higher tariffs on the city-state, and pledged to support businesses and workers that could take a hit.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "facts_zh": "据新加坡总理劳伦斯·表示,他的政府将挑战美国提出对城市国家征收更高关税的错误和错误发现, 承诺支持可能受到打击的企业和工人.",
+      "translation_checked": true
+    },
+    {
+      "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
+      "published_at": "2026-11-30T09:13:22Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s 10-year bond yield climbed to a two-week high on growing expectations for the central bank to deliver a bigger-than-expected interest rate increase to tame inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "印度10年债券收益率升至两周的高点, மத்திய银行将向印度央行提供比预期更大的利率上,以制通货膨胀.",
+      "translation_checked": true
+    },
+    {
+      "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks",
+      "published_at": "2026-11-30T08:56:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Shares of Indian gold lenders fell after the country’s central bank stepped up scrutiny of the sector as a sharp decline in bullion prices erodes the value of collateral backing their loans.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "印度央行加紧对该行业的监视,因为黄金价格急剧下跌, 证券的价值缩了其贷款的担保. இந்திய黄金贷款机构的股票下跌.",
+      "translation_checked": true
+    },
+    {
+      "title": "Polish Inflation Slows on Price Cap, Easing Rate Hike Chance",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/polish-inflation-slows-on-price-cap-easing-rate-hike-chance",
+      "published_at": "2026-11-30T08:36:10Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Poland’s inflation eased for the second straight month as the government capped gasoline prices, likely easing the pressure on the central bank to raise interest rates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "US Trade Team in India For Negotiations After New Trump Tariffs",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-trade-team-in-india-for-negotiations-after-new-trump-tariffs",
+      "published_at": "2026-11-30T08:27:01Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "US trade negotiators arrived in New Delhi this week to advance talks toward a trade deal, days after Washington outlined a new tariff regime for several countries.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "UK Shares Climb as Global Risk Appetite Returns",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns",
+      "published_at": "2026-11-30T07:51:40Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Plus, Vistry says housing market has `weakened considerably’",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bullish",
+        "market": "英国股市",
+        "summary": "报道所涉股市出现上涨。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
+      },
+      "facts_zh": "另外,Vistry表示,房地产市场已大幅削弱",
+      "translation_checked": true
+    },
+    {
+      "title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support",
+      "published_at": "2026-11-30T07:51:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Chinese stocks have likely hit bottom and are set for a near-term rebound as Beijing moves more forcefully to prop up the market, according to Morgan Stanley.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "FTSE 100 Live Updates: UK Stocks Join Global Rally",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-11-30/ftse-100-live-updates-pound-gilts-oil-prices-ai-stocks-gbp-what-s-moving-uk-markets-right-now-markets-today",
+      "published_at": "2026-11-30T06:50:41Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "FTSE 100 Live Updates: UK Stocks Join Global Rally",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "London Bourse Chief Calls on Government to Bolster UK Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/london-bourse-chief-calls-on-government-to-bolster-uk-stocks",
+      "published_at": "2026-11-30T06:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The need for meaningful government action to encourage investment into UK equities is “becoming pressing,” a senior stock exchange official said, as the country’s centuries-old bourse contends with a wave of de-listings.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "One Interest Rate, Two Economies Test Thai Central Bank’s Monetary Policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/one-interest-rate-two-economies-test-thai-central-bank-s-monetary-policy",
+      "published_at": "2026-11-30T05:16:17Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Thailand increasingly looks like a tale of two economies, complicating the central bank’s task of setting one interest rate for both.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "BOJ’s Ueda Speech Reinforces December Rate Hike Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next",
+      "published_at": "2026-11-30T01:20:02Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bank of Japan Governor Kazuo Ueda said the central bank will decide on interest rates at every policy meeting, including the next one, effectively reinforcing expectations of another rate hike next month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
+      "published_at": "2026-11-30T01:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "印度经济将增长近8%,持续持续增长, 利率上和持续通货膨胀的考验. இந்தியாவின் இந்தியாவின்经济将实现下半年增长增长增速增长增幅近8%. இந்தியாவின் பொருளாதார வளர்ச்சி, இந்தியாவின் வளர்ச்சி, 8%, வட்டி விகிதம் 8%,  வங்கிகளின் வளர்ச்சி, வட்டி வின்  - வலுவான",
+      "translation_checked": true
+    },
     {
       "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/pakistan-deploys-troops-to-saudi-arabia-as-houthi-attacks-mount",
@@ -104,14 +337,14 @@
       "translation_checked": true
     },
     {
-      "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+      "title": "Gold Steadies as Risk Appetite Recovers Before US Jobs Data",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
       "published_at": "2026-11-29T23:58:25Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold extended gains as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+      "facts": "Gold steadied as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -120,6 +353,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
+      "facts_zh": "黄金稳定,风险情绪复苏缓解了流动性压力,",
       "translation_checked": true
     },
     {
@@ -142,6 +376,26 @@
       "translation_checked": true
     },
     {
+      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+      "published_at": "2026-11-29T23:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "泰国央行计划明年降低一些贷款产品的利率上限, 作为家庭债务解决和加强非银行贷款人的监督的更广泛推动的一部分, வங்கி州长Vitai Ratanakorn说. 泰国中央银行表示. தாய்லாந்து央行表示. 泰国政府长Vitai 拉塔伊塔伊塔泰国政府政府长塔伊拉塔伊拉坦卡尔塔纳科尔纳科尔尔说.",
+      "translation_checked": true
+    },
+    {
       "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
       "published_at": "2026-11-29T23:00:00Z",
@@ -161,43 +415,22 @@
       "translation_checked": true
     },
     {
-      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
-      "published_at": "2026-11-29T23:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "泰国央行计划明年降低一些贷款产品的利率上限, 作为家庭债务解决和加强非银行贷款人的监督的更广泛推动的一部分, வங்கி州长Vitai Ratanakorn说. 泰国中央银行表示. தாய்லாந்து央行表示. 泰国政府长Vitai 拉塔伊塔伊塔泰国政府政府长塔伊拉塔伊拉坦卡尔塔纳科尔纳科尔尔说.",
-      "translation_checked": true
-    },
-    {
-      "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap",
+      "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-11-29T22:03:00Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks climbed along with US equity-index futures as the nascent rebound in the artificial intelligence trade gathered pace.",
+      "facts": "Stocks rose as the artificial intelligence trade clawed back more of November’s losses, with a slate of US labor-market data due this week to help determine whether the rebound can hold.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "direction": "bullish",
+        "market": "全球股市",
+        "summary": "报道所涉股市出现上涨。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
       },
-      "facts_zh": "随着人工智能贸易的复苏,亚洲股票与美国股票指数期货一起升.",
       "translation_checked": true
     },
     {
