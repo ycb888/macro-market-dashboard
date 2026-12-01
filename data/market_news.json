@@ -1,68 +1,339 @@
 {
-  "collected_at": "2026-11-30T23:24:25Z",
+  "collected_at": "2026-12-01T12:14:02Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
-      "latest_published_at": "2026-11-30T23:01:29Z"
+      "last_success_at": "2026-12-01T12:14:02Z",
+      "latest_published_at": "2026-12-01T12:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
-      "latest_published_at": "2026-11-30T17:50:12Z"
+      "last_success_at": "2026-12-01T12:14:02Z",
+      "latest_published_at": "2026-12-01T12:00:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
-      "latest_published_at": "2026-11-30T23:10:54Z"
+      "last_success_at": "2026-12-01T12:14:02Z",
+      "latest_published_at": "2026-12-01T11:21:38Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
-      "latest_published_at": "2026-11-30T18:40:42Z"
+      "last_success_at": "2026-12-01T12:14:02Z",
+      "latest_published_at": "2026-12-01T12:13:15Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
-      "latest_published_at": "2026-11-30T22:11:04Z"
+      "last_success_at": "2026-12-01T12:14:02Z",
+      "latest_published_at": "2026-12-01T12:13:15Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
+      "last_success_at": "2026-12-01T12:14:02Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
+      "last_success_at": "2026-12-01T12:14:02Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
+      "last_success_at": "2026-12-01T12:14:02Z",
       "latest_published_at": "2026-11-06T12:50:31Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
+      "last_success_at": "2026-12-01T12:14:02Z",
       "latest_published_at": "2026-11-25T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:24:25Z",
+      "last_success_at": "2026-12-01T12:14:02Z",
       "latest_published_at": "2026-11-30T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses",
+      "published_at": "2026-12-01T12:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "US government bond yields are finally high enough to adequately compensate investors for the risk they’ll rise further in 2027, according to BlackRock Inc., the world’s largest asset manager.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "South Africa Central Bank Chief Flags Potential Upgrade Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains",
+      "published_at": "2026-12-01T11:57:41Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "South African Reserve Bank Governor Lesetja Kganyago said a lower inflation target and tighter fiscal policy have helped bring down government borrowing costs, as he flagged the potential for further gains from credit-rating upgrades.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Insiders Are Loading Up on Their Companies’ Shares",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/insiders-are-loading-up-on-their-companies-shares",
+      "published_at": "2026-12-01T11:24:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Ratio of insider buys to sells sits at highest since May 2025.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Euro-Zone Inflation Slows for the First Time in Five Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/euro-zone-inflation-slows-for-the-first-time-in-five-months",
+      "published_at": "2026-12-01T10:04:13Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Euro-area inflation cooled for the first time in five months but probably remained too high to deter the European Central Bank from raising interest rates further.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+      "published_at": "2026-12-01T09:57:48Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Africa’s richest man kicked off the block-buster listing of his $48 billion refinery by announcing a special dividend of about $1.5 billion upon the continent’s biggest initial public offering to date.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+      "published_at": "2026-12-01T09:43:07Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout",
+      "published_at": "2026-12-01T09:30:37Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Chinese officials warned quants, insurers and other asset managers to avoid heavy selling of stocks in recent weeks as part of an attempt to prop up the battered market, people familiar with the matter said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "据了解,中国官员警告了数量公司,保险公司和其他资产管理者, 避免在过去几周内大量的股票销售, 作为一项试图支持市场的一部分, இந்த问题熟悉的人说. இந்த விவகாரத்தை அறிந்த人士称. இந்த நிலையில், சீன அதிகாரிகள், சீன அதிகாரி 们警告了. சீனம், சீனம்,. கடந்த சில வாரங்களில்,.. சீ",
+      "translation_checked": true
+    },
+    {
+      "title": "Bullock Says RBA Must be ‘Agile’ on Inflation, Housing Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bullock-says-rba-must-be-agile-as-inflation-uncomfortably-high",
+      "published_at": "2026-12-01T08:50:32Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Reserve Bank of Australia must remain agile as inflation is still “uncomfortably” high, the country’s housing slump accelerates and unemployment rises, Governor Michele Bullock said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "澳大利亚储备银行必须保持敏捷,因为通胀仍高,住房衰退加速,失业率上升, 州长米切尔·布洛克说. 尔克.  尔克说. 尔克 罗克.  尔克, 尔克 () 勒克.  克. 尔克. ஆஸ்திரேலிய",
+      "translation_checked": true
+    },
+    {
+      "title": "Lagarde Is Set to Be Named WEF Chief After Leaving the ECB",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting",
+      "published_at": "2026-12-01T08:45:45Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Christine Lagarde is set to be appointed this week as chair of the World Economic Forum, putting the central banker in charge of the organization behind the annual gathering of the global elite in Davos.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "克里斯蒂娜·拉加德将本周担任世界经济论坛主席, 让中央银行负责组织, 负责组织的组织, La. Η κεντρική τραπεζίτης负责该组织, L'organisation, Η. Ο κεντρικός τραπεζίνας, Οργανισμός, Κριστίν Λαγκάρντ, Θα διορισθεί αυτή την εβδομάδα, Αυτή την εβδομάδα. Θα είναι ο πρόεδρος της Διεθνική οικονομ",
+      "translation_checked": true
+    },
+    {
+      "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
+      "published_at": "2026-12-01T07:53:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "India relaxed its currency restrictions on state-owned oil refiners as the rupee rebounded, letting them get half of their dollar needs from the market.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "印度随着卢比的反弹, 放宽了对国有炼油厂的货币限制, 卢比回升, இதனால், டாலர்需求的半个美元从市场上得到了它们的资金. இந்தியா, இந்தியர்கள், இந்தியா இந்தியா. இந்தியர்களின் இந்தியா தனது அந்நிய செலாவணிச் சந்தையில், அந்நியச் சந்தையில் இருந்து, ரூபாய் மதிப்பு உயர்ந்துள்ளதால், இந்த",
+      "translation_checked": true
+    },
+    {
+      "title": "BOJ Officials Are Said to See High Chance of December Hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/boj-officials-are-said-to-see-high-chance-of-december-rate-hike",
+      "published_at": "2026-12-01T07:45:15Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bank of Japan officials see a high probability of the board increasing the benchmark rate when it gathers later this month, as authorities aim to keep inflation from overshooting the central bank’s 2% price target, according to people familiar with the matter.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
+      "published_at": "2026-12-01T05:59:14Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s stronger-than-expected economic growth is adding momentum to calls for the central bank to deliver an outsized interest-rate increase this week, as policymakers confront broadening inflation pressures.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "印度经济增长比预期强, 推动了本周中央银行要求提高利率, 政策制定者面临不断扩大通胀压力. 政策制定人 இந்த வாரம், இந்த வாரத்தில், மத்திய வட்டி விகிதம் அதிகரித்ததால், இந்தியாவின் பொருளாதார வளர்ச்சி, மேலும் அதிகரித்து வரும். மத்திய. இந்த வட்டி வின் வட்டி விபாதையின் வட்டி விதிக்கான வட்டி விளி விகித உய",
+      "translation_checked": true
+    },
+    {
+      "title": "What to Expect From Nvidia CEO Jensen Huang’s Congressional Hearings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/what-to-expect-from-nvidia-ceo-jensen-huang-s-congressional-hearings",
+      "published_at": "2026-12-01T05:01:00Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Nvidia Corp.’s Jensen Huang heads before Congress on Tuesday, kicking off a new phase of intense scrutiny from lawmakers examining conduct by the chipmaker and its billionaire chief executive officer just over a week after he returned to the top job.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Gold Rises as Traders Weigh Fed Rate Hike Bets, Equities Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+      "published_at": "2026-12-01T00:02:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold edged higher as traders weighed a rebound in equities ahead of US jobs data that will help determine the Federal Reserve’s interest-rate path beyond December.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 1",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
@@ -121,21 +392,21 @@
       "translation_checked": true
     },
     {
-      "title": "Asian Stocks Set to Advance, Treasuries Decline: Markets Wrap",
+      "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-11-30T22:06:09Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Asian stocks were set to advance Tuesday as a rally in technology shares gathered momentum on Wall Street, extending a rebound in the artificial intelligence trade. Treasuries declined.",
+      "category": "markets",
+      "facts": "US stock futures extended their rebound for a third day as Nvidia Corp. rallied after President Donald Trump reportedly floated the idea of the US government taking a stake in the chipmaker.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "direction": "bullish",
+        "market": "报道所涉股市",
+        "summary": "报道所涉股市出现上涨。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
       },
       "translation_checked": true
     },
@@ -3402,25 +3673,6 @@
         "basis": "待确认"
       },
       "facts_zh": "英国酒吧运营商 Marston’s 称，世界杯期间的消费带动销售表现，公司年度利润增长 18%。"
-    },
-    {
-      "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o",
-      "published_at": "2026-11-24T10:53:37Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "BBC 报道，英伟达在特朗普施压后重新任命黄仁勋为 CEO。其回归带动公司市值增加约 1 万亿美元，特朗普关于介入过程的说法引发批评。"
     }
   ]
 }
