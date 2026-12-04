@@ -1,68 +1,393 @@
 {
-  "collected_at": "2026-12-04T08:24:15Z",
+  "collected_at": "2026-12-04T17:26:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
-      "latest_published_at": "2026-12-04T08:11:02Z"
+      "last_success_at": "2026-12-04T17:26:20Z",
+      "latest_published_at": "2026-12-04T16:34:01Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
-      "latest_published_at": "2026-12-04T07:47:00Z"
+      "last_success_at": "2026-12-04T17:26:20Z",
+      "latest_published_at": "2026-12-04T16:26:02Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
-      "latest_published_at": "2026-12-04T08:17:58Z"
+      "last_success_at": "2026-12-04T17:26:20Z",
+      "latest_published_at": "2026-12-04T16:43:27Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
-      "latest_published_at": "2026-12-04T07:59:34Z"
+      "last_success_at": "2026-12-04T17:26:20Z",
+      "latest_published_at": "2026-12-04T17:01:21Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
-      "latest_published_at": "2026-12-04T07:16:32Z"
+      "last_success_at": "2026-12-04T17:26:20Z",
+      "latest_published_at": "2026-12-04T16:52:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
+      "last_success_at": "2026-12-04T17:26:20Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
+      "last_success_at": "2026-12-04T17:26:20Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
-      "latest_published_at": "2026-11-06T12:50:31Z"
+      "last_success_at": "2026-12-04T17:26:20Z",
+      "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
+      "last_success_at": "2026-12-04T17:26:20Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-04T08:24:15Z",
+      "last_success_at": "2026-12-04T17:26:20Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+      "published_at": "2026-12-04T17:01:21Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "markets",
+      "facts": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bearish",
+        "market": "报道所涉股市",
+        "summary": "报道所涉股市出现下跌。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
+      },
+      "facts_zh": "许多技术和人工智能领域的关键问题对投资者产生了影响,   关键AI 股和更广泛的美国市场.  它们  们  关键 AI 关键问题  关键的AI 关键的问题  关",
+      "translation_checked": true
+    },
+    {
+      "title": "EU Lawmakers Pitch Plan to Overhaul Regional Stocks Clearing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-lawmakers-pitch-plan-to-overhaul-regional-stocks-clearing",
+      "published_at": "2026-12-04T16:43:27Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The European Parliament is making a last-minute pitch to tackle clearinghouse competition within the European Union’s larger revamp of markets, as negotiations on the broader package enter their final phase.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
+      "published_at": "2026-12-04T16:24:57Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "White House National Economic Council Director Kevin Hassett called attention to an unorthodox argument that lower short-term interest rates could dampen inflation, and provide a basis for reducing the budget deficit.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+      "published_at": "2026-12-04T16:09:39Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nasdaq-ignored-pump-and-dump-risks-on-microcap-ipos-sec-says",
+      "published_at": "2026-12-04T15:46:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Nasdaq ignored red flags about potential pump-and-dump trading when deciding whether to let more than 50 tiny companies debut on the stock exchange, the Securities and Exchange Commission said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Dutch Reject US Concessions on ASML Export Curbs in Match Act",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act",
+      "published_at": "2026-12-04T15:11:35Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The Dutch government rejected an attempt by US lawmakers to soften a bill that would curb sales of ASML Holding NV’s chipmaking equipment to China because the new restrictions are unacceptable, according to trade minister Sjoerd Sjoerdsma.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+      "published_at": "2026-12-04T14:59:42Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "Economists had expected the economy to add 90,000 in the month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says",
+      "published_at": "2026-12-04T14:33:27Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank may have to raise borrowing costs to levels that start to constrain the economy, Governing Council member Joachim Nagel said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud",
+      "published_at": "2026-12-04T14:07:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "The Kazakhstan-based brokerage Freedom Holding Corp. and its billionaire founder ran an “extensive and ongoing” fraud over the company’s business and hid $4 billion in liabilities from investors, the Securities and Exchange Commission said in a lawsuit Friday.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
+      "published_at": "2026-12-04T13:40:04Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Treasuries gained after a surprisingly weak US jobs report prompted traders to trim wagers on how aggressively the Federal Reserve will tighten monetary policy heading into next year to curb inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
+      "published_at": "2026-12-04T13:30:01Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Canadian employment rose more than expected last month while the jobless rate dropped sharply, clearing the path for the Bank of Canada to raise interest rates next week.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "published_at": "2026-12-04T12:57:35Z",
+      "feed": "bls-jobs",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "published_at": "2026-12-04T12:26:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US stocks fell on Friday as tech megacaps slid on deepening concerns about the artificial intelligence trade.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bearish",
+        "market": "美股",
+        "summary": "报道所涉股市出现下跌。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
+      },
+      "facts_zh": "美国股票周五下跌, 科技大盘升,人工智能交易的担忧日益深化.  لقد அமெரிக்கா அமெரிக்காவின் பங்குகள் வெள்ளிக்கி   ெடங்கள். அமெரிக்காவில் பங்குகள் வெள்ளிக் கிழமை வீழ்ச்்்். தொழில்நுட்ப மேகா கேப்ஸ் ெகா கேப்ஸ்கள்  லா",
+      "translation_checked": true
+    },
+    {
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+      "published_at": "2026-12-04T12:17:21Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
+      "published_at": "2026-12-04T11:49:54Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s booming economy is giving its central bank room to tackle inflation more forcefully, as rising prices threaten to become a political headache for Prime Minister Narendra Modi’s government.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Economists See Fed Hiking Twice Over Coming Months: Survey",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
+      "published_at": "2026-12-04T11:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Economists expect the Federal Reserve to raise interest rates at least two more times over the next four months, according to a Bloomberg survey, as persistent inflation pushes policymakers to try and curb some of the demand in the economy that’s helping to drive prices higher.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "ECB’s Radev Says Another Rate Hike Is a Real Possibility",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility",
+      "published_at": "2026-12-04T10:44:52Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "There’s a meaningful chance that the European Central Bank will raise interest rates further, according to Governing Council member Dimitar Radev.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
     {
       "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
@@ -199,14 +524,33 @@
       "translation_checked": true
     },
     {
-      "title": "Gold Drops Along With Stocks After Crypto-Driven Haven Rally",
+      "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
       "published_at": "2026-12-03T23:49:51Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 4",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+      "published_at": "2026-12-03T23:02:34Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold fell in tandem with technology stocks, following a brief rally driven by a rout in Bitcoin and other cryptocurrencies.",
+      "facts": "Oil fell as scant trading volume and a broader market slump prompted investors to peel back risk ahead of the weekend.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -218,14 +562,14 @@
       "translation_checked": true
     },
     {
-      "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+      "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-03T22:25:57Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Stocks dropped along with US equity-index futures and precious metals after a report that OpenAI was falling short of internal revenue targets revived doubts about the durability of the AI trade. Bitcoin extended its losses following Thursday’s plunge.",
+      "facts": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "bearish",
@@ -234,7 +578,7 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "已报道走势"
       },
-      "facts_zh": "美国股票指数期货和贵金属股票跌幅随着报告显示OpenAI未达到内部收入目标,引发了对人工智能交易的持久性的怀疑. 日下跌后,比特币延长了其亏损. 币安公司的股票跌势,比特幣的跌幅,比特币的跌幅. இந்த 股的跌,比特工业股票跌,比较低. புதன்கிழமை,比特金币股票股票",
+      "facts_zh": "由于就业数据比预期更弱,美国股票下跌,人工智能交易的紧张局势加剧了人们对股票在几周的动荡之后的期望.",
       "translation_checked": true
     },
     {
@@ -2235,255 +2579,6 @@
         "basis": "待确认"
       },
       "facts_zh": "担心伊比萨海岸将发生重大石油泄漏, Αλλά船只的燃料箱目前还完整. Existes. Υπάρχουν φόβοι ότι υπάρχει ανησυχίες για μια μεγάλης πετρελαιορυσίς πετρελαϊς διαρροή πετρελαίου. Υπάρχει φόβος μεγάλο πετρελικής βιζας βιζά χηρυσίνας. Αιμπιζά, αλλά τα δεξίς ερ",
-      "translation_checked": true
-    },
-    {
-      "title": "France Joins the Dutch in Opposing Proposed US Export Curbs",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/france-joins-the-dutch-in-opposing-proposed-us-export-curbs",
-      "published_at": "2026-11-27T17:06:00Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "France said it’s backing the Dutch over concerns that a proposed US law will force European companies such as ASML Holding NV to comply with restrictions on technology exports to China, and is considering possible measures if the law is adopted.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
-      "published_at": "2026-11-27T16:49:08Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Anthropic PBC shares climbed above their $83 initial public offering price as the artificial intelligence lab finished its first calendar week on the Nasdaq after its record-setting debut on a positive note.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "bullish",
-        "market": "报道所涉股市",
-        "summary": "报道所涉股市出现上涨。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Euro-Zone Inflation Is Seen Weaker for First Time in Five Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/euro-zone-inflation-is-seen-weaker-for-first-time-in-five-months",
-      "published_at": "2026-11-27T16:18:45Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Euro-zone inflation is likely to have slowed for the first time in five months, but not enough to derail another interest-rate increase.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "ECB’s Nagel Signals Need for Another Rate Hike in December",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/ecb-s-nagel-signals-need-for-another-rate-hike-in-december",
-      "published_at": "2026-11-27T13:31:56Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Stubborn inflation means the European Central Bank will probably have to raise interest rates again next month, according to Governing Council member Joachim Nagel.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Bank Indonesia Says 2027 Focus to Be on Stability, Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/bank-indonesia-says-policy-focus-on-stability-inflation-in-2027",
-      "published_at": "2026-11-27T13:31:11Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Bank Indonesia will stay focused on stability next year as it pursues monetary policy that keeps inflation within its target range, while confronting sustained pressure on the rupiah.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "印尼银行将继续关注稳定,",
-      "translation_checked": true
-    },
-    {
-      "title": "ECB’s Two Rate Hikes to Date Aren’t Enough, Dolenc Tells Delo",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/ecb-s-two-rate-hikes-to-date-aren-t-enough-dolenc-tells-delo",
-      "published_at": "2026-11-27T12:38:06Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank’s interest-rate increases this year probably aren’t sufficient to bring inflation back to the 2% target, Governing Council member Primoz Dolenc said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Polish President Blocks Pre-Election Tax Cut in New Blow to Tusk",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/polish-president-blocks-pre-election-tax-cut-in-new-blow-to-tusk",
-      "published_at": "2026-11-27T12:00:28Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Polish President Karol Nawrocki blocked legislation that would’ve cut personal income taxes, in a fresh blow to Donald Tusk’s efforts to deliver financial relief for some voters before next year’s general ballot.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Stock Bulls Stir Again After Weeks of AI Anxiety",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-27/stock-bulls-stir-again-after-weeks-of-ai-anxiety",
-      "published_at": "2026-11-27T11:16:37Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Traders are making the case for a short-term rebound.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "交易者正在提出短期回升的要求. - I. Οι διαχειριστές, Οι εμπόροι υποστηρίζουν. I'Traders, Die Handelss, Ταίn's prοvοuvenen. Τα εμπόροι διαπραγματελvοvοv",
-      "translation_checked": true
-    },
-    {
-      "title": "JSE Courts Dangote Refinery Secondary Listing in Expansion Push",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/jse-courts-dangote-refinery-secondary-listing-in-expansion-push",
-      "published_at": "2026-11-27T10:21:56Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Africa’s biggest stock exchange is working with Dangote Group to pave the way for a potential secondary listing of its giant oil refinery in Johannesburg, an outcome the bourse’s chief said would be the ideal next step after its landmark Nigerian initial public offering.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "European Workers’ AI Use on Par With That of US Peers, ECB Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
-      "published_at": "2026-11-27T10:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Euro-area workers are turning to artificial intelligence at a similar rate as their peers in the US, though obstacles remain to reaping more of the technology’s benefits, according to European Central Bank research.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Russia Extends Jet Fuel Export Ban to March on Refinery Attacks",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/russia-extends-jet-fuel-export-ban-to-march-on-refinery-attacks",
-      "published_at": "2026-11-27T09:54:59Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Russia extended a ban on most jet fuel exports by four months through March to keep its domestic market supplied as Ukraine continues to attack the country’s refineries.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Kospi Rout Wipes $151 Billion From Korea Pension Fund’s Assets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/kospi-rout-wipes-151-billion-from-korea-pension-fund-s-assets",
-      "published_at": "2026-11-27T09:53:15Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "South Korea’s National Pension Service saw its assets shrink by about 202 trillion won ($151.4 billion) in the third quarter as a stock-market retreat eroded some of the out-sized gains accumulated earlier this year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Zambia Pauses Rate Cuts as Kwacha Slide Threatens Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/zambia-s-central-bank-holds-key-rate-as-inflation-risk-grow",
-      "published_at": "2026-11-27T09:25:36Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Zambia’s central bank kept interest rates unchanged as new inflation pressures emerge from a slump in the currency and a super El Niño.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_checked": true
     }
   ]
