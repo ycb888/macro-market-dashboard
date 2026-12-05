@@ -1,72 +1,129 @@
 {
-  "collected_at": "2026-12-04T17:26:20Z",
+  "collected_at": "2026-12-05T00:12:26Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
-      "latest_published_at": "2026-12-04T16:34:01Z"
+      "last_success_at": "2026-12-05T00:12:26Z",
+      "latest_published_at": "2026-12-05T00:03:34Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
-      "latest_published_at": "2026-12-04T16:26:02Z"
+      "last_success_at": "2026-12-05T00:12:26Z",
+      "latest_published_at": "2026-12-04T22:46:44Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
-      "latest_published_at": "2026-12-04T16:43:27Z"
+      "last_success_at": "2026-12-05T00:12:26Z",
+      "latest_published_at": "2026-12-05T00:01:40Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
-      "latest_published_at": "2026-12-04T17:01:21Z"
+      "last_success_at": "2026-12-05T00:12:26Z",
+      "latest_published_at": "2026-12-04T21:14:42Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
-      "latest_published_at": "2026-12-04T16:52:39Z"
+      "last_success_at": "2026-12-05T00:12:26Z",
+      "latest_published_at": "2026-12-04T22:26:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
+      "last_success_at": "2026-12-05T00:12:26Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
+      "last_success_at": "2026-12-05T00:12:26Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
+      "last_success_at": "2026-12-05T00:12:26Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
+      "last_success_at": "2026-12-05T00:12:26Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-04T17:26:20Z",
+      "last_success_at": "2026-12-05T00:12:26Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
     {
+      "title": "Trump Says US Pilot OK After F-16 Crashes Near Strait of Hormuz",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
+      "published_at": "2026-12-04T23:44:29Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "President Donald Trump told Fox News that a US F-16 fighter jet crashed near the Strait of Hormuz and the pilot is in great shape.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+      "published_at": "2026-12-04T21:42:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and selling vessels as part of its sanctions enforcement.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
+      "published_at": "2026-12-04T21:36:32Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-      "published_at": "2026-12-04T17:01:21Z",
+      "published_at": "2026-12-04T21:14:42Z",
       "feed": "bbc-business",
       "source": "BBC News",
       "group": "bbc",
@@ -81,6 +138,25 @@
         "basis": "已报道走势"
       },
       "facts_zh": "许多技术和人工智能领域的关键问题对投资者产生了影响,   关键AI 股和更广泛的美国市场.  它们  们  关键 AI 关键问题  关键的AI 关键的问题  关",
+      "translation_checked": true
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+      "published_at": "2026-12-04T21:13:36Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
       "translation_checked": true
     },
     {
@@ -118,25 +194,6 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-      "published_at": "2026-12-04T16:09:39Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
       },
       "translation_checked": true
     },
@@ -293,14 +350,14 @@
       "translation_checked": true
     },
     {
-      "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
+      "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
       "published_at": "2026-12-04T12:26:06Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks fell on Friday as tech megacaps slid on deepening concerns about the artificial intelligence trade.",
+      "facts": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "bearish",
@@ -309,7 +366,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "已报道走势"
       },
-      "facts_zh": "美国股票周五下跌, 科技大盘升,人工智能交易的担忧日益深化.  لقد அமெரிக்கா அமெரிக்காவின் பங்குகள் வெள்ளிக்கி   ெடங்கள். அமெரிக்காவில் பங்குகள் வெள்ளிக் கிழமை வீழ்ச்்்். தொழில்நுட்ப மேகா கேப்ஸ் ெகா கேப்ஸ்கள்  லா",
       "translation_checked": true
     },
     {
@@ -2540,45 +2596,6 @@
         "basis": "待确认"
       },
       "facts_zh": "据了解,印度银行监管机构正在加大对该国247亿美元的黄金贷款部门的审查, 金价格急剧下跌, 债权人对贷款人要求的抵押金的侵蚀. 贷款人对贷方对贷款者对贷款人的担保证券的要求有所削弱. 贷者对贷者对债权益的要求有何? 证券价格大幅下跌, 债券价大幅下跌幅,",
-      "translation_checked": true
-    },
-    {
-      "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/vujcic-and-kocher-hint-at-more-ecb-rate-hiking-kurier-reports",
-      "published_at": "2026-11-27T22:49:15Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "European Central Bank Vice President Boris Vujcic and Governing Council member Martin Kocher suggested monetary policy will need to be tightened further, according to a joint interview in Kurier.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo",
-      "published_at": "2026-11-27T20:34:45Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "担心伊比萨海岸将发生重大石油泄漏, Αλλά船只的燃料箱目前还完整. Existes. Υπάρχουν φόβοι ότι υπάρχει ανησυχίες για μια μεγάλης πετρελαιορυσίς πετρελαϊς διαρροή πετρελαίου. Υπάρχει φόβος μεγάλο πετρελικής βιζας βιζά χηρυσίνας. Αιμπιζά, αλλά τα δεξίς ερ",
       "translation_checked": true
     }
   ]
