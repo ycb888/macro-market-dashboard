@@ -1,72 +1,92 @@
 {
-  "collected_at": "2026-12-05T16:37:05Z",
+  "collected_at": "2026-12-05T22:50:57Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
-      "latest_published_at": "2026-12-05T16:26:55Z"
+      "last_success_at": "2026-12-05T22:50:57Z",
+      "latest_published_at": "2026-12-05T20:22:24Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
-      "latest_published_at": "2026-12-05T11:45:02Z"
+      "last_success_at": "2026-12-05T22:50:57Z",
+      "latest_published_at": "2026-12-05T21:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-12-05T14:24:59Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-12-05T12:20:06Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
-      "latest_published_at": "2026-12-05T15:55:50Z"
+      "last_success_at": "2026-12-05T22:50:57Z",
+      "latest_published_at": "2026-12-05T22:02:07Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-05T16:37:05Z",
+      "last_success_at": "2026-12-05T22:50:57Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
     {
+      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+      "published_at": "2026-12-05T21:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "美国联邦储备局和加拿大央行预计本周将在全球最大的央行开始年底的利率上,",
+      "translation_checked": true
+    },
+    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-      "published_at": "2026-12-05T12:28:39Z",
+      "published_at": "2026-12-05T19:04:15Z",
       "feed": "bbc-world",
       "source": "BBC News",
       "group": "bbc",
@@ -2570,44 +2590,6 @@
       "group": "bloomberg",
       "category": "markets",
       "facts": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
-      "published_at": "2026-11-28T21:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-      "published_at": "2026-11-28T18:01:05Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
