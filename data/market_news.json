@@ -1,68 +1,184 @@
 {
-  "collected_at": "2026-12-05T07:42:55Z",
+  "collected_at": "2026-12-05T16:37:05Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
-      "latest_published_at": "2026-12-05T06:00:00Z"
+      "last_success_at": "2026-12-05T16:37:05Z",
+      "latest_published_at": "2026-12-05T16:26:55Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
-      "latest_published_at": "2026-12-04T22:46:44Z"
+      "last_success_at": "2026-12-05T16:37:05Z",
+      "latest_published_at": "2026-12-05T11:45:02Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
-      "latest_published_at": "2026-12-05T06:00:00Z"
+      "last_success_at": "2026-12-05T16:37:05Z",
+      "latest_published_at": "2026-12-05T14:24:59Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
-      "latest_published_at": "2026-12-05T07:16:33Z"
+      "last_success_at": "2026-12-05T16:37:05Z",
+      "latest_published_at": "2026-12-05T12:20:06Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
-      "latest_published_at": "2026-12-05T06:57:02Z"
+      "last_success_at": "2026-12-05T16:37:05Z",
+      "latest_published_at": "2026-12-05T15:55:50Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
+      "last_success_at": "2026-12-05T16:37:05Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
+      "last_success_at": "2026-12-05T16:37:05Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
+      "last_success_at": "2026-12-05T16:37:05Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
+      "last_success_at": "2026-12-05T16:37:05Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-05T07:42:55Z",
+      "last_success_at": "2026-12-05T16:37:05Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "published_at": "2026-12-05T12:28:39Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
+      "published_at": "2026-12-05T11:45:02Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "At 100, Michael Blumenthal explains how to address Washington’s missteps in dealing with Beijing.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+      "published_at": "2026-12-05T10:35:45Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "印度旗下的油轮载原油,在阿联的福贾伊拉港附近被未知的弹头击中,该地区商业运输安全问题引起了新的担忧.   福贾伊拉克拉伊拉港 (Fujairah) 港附近的 附近的印度旗旗的印度旗的油运输送原油油油船, 运载原油的原油油运输油油船只,",
+      "translation_checked": true
+    },
+    {
+      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+      "published_at": "2026-12-05T09:45:02Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "published_at": "2026-12-05T09:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "到了2026年,全球货币管理者准备好迎来欧洲股票的大反弹. Entonces,伊朗战争爆发, Οι τιμές του πετρελαίου升, כמעט peste τη νύχτα, רגשות החושב. המון. ואז, ואז W 2026 A. אז, אז 2026 Después, המלחמה באיר",
+      "translation_checked": true
+    },
+    {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "published_at": "2026-12-05T08:22:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
     {
       "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
@@ -78,25 +194,6 @@
         "market": "相关市场",
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-      "published_at": "2026-12-05T03:57:42Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
       "translation_checked": true
@@ -147,7 +244,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "President Donald Trump said that a US F-16 fighter jet had crashed near the Strait of Hormuz and that the pilot had been rescued.",
+      "facts": "President Donald Trump said a US F-16 fighter jet crashed near the Strait of Hormuz and that the pilot had been rescued.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -2519,140 +2616,6 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_checked": true
-    },
-    {
-      "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
-      "published_at": "2026-11-28T16:18:32Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Kyiv’s forces attacked the independent Novoshakhtinsk oil refinery in Russia’s southern Rostov region, triggering a fire at the facility, Ukraine’s General Staff said on Telegram.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-      "published_at": "2026-11-28T14:39:36Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Argentina Loses Bid to Halt UK Oil Activity Off Falklands",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
-      "published_at": "2026-11-28T12:25:02Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A United Nations-backed court rejected a request by Argentina to halt a UK oil project near the Falkland Islands, dealing a setback to President Javier Milei in an escalated dispute over the drilling plans.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-      "published_at": "2026-11-28T11:56:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-      "published_at": "2026-11-28T11:35:34Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "苹果 (AAPL)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
-      "published_at": "2026-11-28T11:17:38Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Thailand expects to conclude talks on a free trade agreement with the European Union by the end of 2027, Prime Minister Anutin Charnvirakul said, adding that the recent conclusion of trade talks with the US has encouraged other partners to pursue deals with his country.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-      "published_at": "2026-11-28T10:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "在短短几周内,全球燃料市场至少在此时已经从危机中脱离了. De Σε λίγες εβδομάδες, Σε μερικές λίγες εβδομάδες εβδομάδες, τουλάχιστον, Οι παγκόσων αγορές αγορές καυσίμων καυσίμου καυσίβλυσίμων, V. Σε μια μικρή εβδομάδες, οι παγκόσμι­νο",
       "translation_checked": true
     }
   ]
