@@ -1,77 +1,153 @@
 {
-  "collected_at": "2026-12-05T00:12:26Z",
+  "collected_at": "2026-12-05T07:42:55Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
-      "latest_published_at": "2026-12-05T00:03:34Z"
+      "last_success_at": "2026-12-05T07:42:55Z",
+      "latest_published_at": "2026-12-05T06:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
+      "last_success_at": "2026-12-05T07:42:55Z",
       "latest_published_at": "2026-12-04T22:46:44Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
-      "latest_published_at": "2026-12-05T00:01:40Z"
+      "last_success_at": "2026-12-05T07:42:55Z",
+      "latest_published_at": "2026-12-05T06:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
-      "latest_published_at": "2026-12-04T21:14:42Z"
+      "last_success_at": "2026-12-05T07:42:55Z",
+      "latest_published_at": "2026-12-05T07:16:33Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
-      "latest_published_at": "2026-12-04T22:26:29Z"
+      "last_success_at": "2026-12-05T07:42:55Z",
+      "latest_published_at": "2026-12-05T06:57:02Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
+      "last_success_at": "2026-12-05T07:42:55Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
+      "last_success_at": "2026-12-05T07:42:55Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
+      "last_success_at": "2026-12-05T07:42:55Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
+      "last_success_at": "2026-12-05T07:42:55Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-05T00:12:26Z",
+      "last_success_at": "2026-12-05T07:42:55Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Trump Says US Pilot OK After F-16 Crashes Near Strait of Hormuz",
+      "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+      "published_at": "2026-12-05T06:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "published_at": "2026-12-05T03:57:42Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+      "published_at": "2026-12-05T02:34:15Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts",
+      "published_at": "2026-12-05T01:48:28Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president, an admission that may add pressure on Lutnick to explain whether he knowingly aided the sale of microchips to China.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
       "published_at": "2026-12-04T23:44:29Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "President Donald Trump told Fox News that a US F-16 fighter jet crashed near the Strait of Hormuz and the pilot is in great shape.",
+      "facts": "President Donald Trump said that a US F-16 fighter jet had crashed near the Strait of Hormuz and that the pilot had been rescued.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -141,22 +217,23 @@
       "translation_checked": true
     },
     {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-      "published_at": "2026-12-04T21:13:36Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
+      "title": "Trump Touts TSMC Investment in US Chip Plant to Support AI Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+      "published_at": "2026-12-04T18:06:10Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
       "category": "corporate",
-      "facts": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "facts": "President Donald Trump underscored his support for the US artificial intelligence boom at a groundbreaking ceremony for a new chipmaking plant in Arizona on Friday, heralding — and falsely inflating — an investment by Taiwan Semiconductor Manufacturing Co. while pledging to win the race for…",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "英伟达 (NVDA)",
+        "market": "台积电 (TSM)",
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
+      "facts_zh": "唐纳德特朗普总统周五在亚利桑那州新芯片制造厂开工仪式上强调他支持美国人工智能繁荣, 宣告,并虚假地夸大, 台湾半导体制造公司的投资, তিনি承诺赢得竞赛...  美国 台灣半导体导体制品制造公司 投资 澳门新华人人人人智能技术技术技术技术有限公司",
       "translation_checked": true
     },
     {
@@ -2576,26 +2653,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "在短短几周内,全球燃料市场至少在此时已经从危机中脱离了. De Σε λίγες εβδομάδες, Σε μερικές λίγες εβδομάδες εβδομάδες, τουλάχιστον, Οι παγκόσων αγορές αγορές καυσίμων καυσίμου καυσίβλυσίμων, V. Σε μια μικρή εβδομάδες, οι παγκόσμι­νο",
-      "translation_checked": true
-    },
-    {
-      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "published_at": "2026-11-28T06:39:08Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to people familiar with the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "据了解,印度银行监管机构正在加大对该国247亿美元的黄金贷款部门的审查, 金价格急剧下跌, 债权人对贷款人要求的抵押金的侵蚀. 贷款人对贷方对贷款者对贷款人的担保证券的要求有所削弱. 贷者对贷者对债权益的要求有何? 证券价格大幅下跌, 债券价大幅下跌幅,",
       "translation_checked": true
     }
   ]
