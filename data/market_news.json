@@ -1,68 +1,145 @@
 {
-  "collected_at": "2026-12-06T13:27:57Z",
+  "collected_at": "2026-12-06T21:29:44Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
-      "latest_published_at": "2026-12-06T13:00:37Z"
+      "last_success_at": "2026-12-06T21:29:44Z",
+      "latest_published_at": "2026-12-06T20:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
-      "latest_published_at": "2026-12-05T22:36:08Z"
+      "last_success_at": "2026-12-06T21:29:44Z",
+      "latest_published_at": "2026-12-06T19:53:07Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
-      "latest_published_at": "2026-12-06T10:18:47Z"
+      "last_success_at": "2026-12-06T21:29:44Z",
+      "latest_published_at": "2026-12-06T21:03:52Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
-      "latest_published_at": "2026-12-06T11:56:35Z"
+      "last_success_at": "2026-12-06T21:29:44Z",
+      "latest_published_at": "2026-12-06T14:43:37Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
-      "latest_published_at": "2026-12-06T13:24:41Z"
+      "last_success_at": "2026-12-06T21:29:44Z",
+      "latest_published_at": "2026-12-06T19:42:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
+      "last_success_at": "2026-12-06T21:29:44Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
+      "last_success_at": "2026-12-06T21:29:44Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
+      "last_success_at": "2026-12-06T21:29:44Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
+      "last_success_at": "2026-12-06T21:29:44Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-06T13:27:57Z",
+      "last_success_at": "2026-12-06T21:29:44Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+      "published_at": "2026-12-06T19:53:07Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bond investors are the most divided over the the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
+      "published_at": "2026-12-06T19:09:48Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank will probably need to raise the policy rate at its December meeting but will continue to take a measured response to inflation that could decline quickly, Governing Council member Emmanuel Moulin said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-backed-houthis-hit-another-tower-in-saudi-arabia-s-capital",
+      "published_at": "2026-12-06T18:17:50Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Houthi rebels struck a tower in Saudi Arabia’s capital Sunday, adding to a cycle of tit-for-tat attacks between the kingdom and the Iran-backed militant group.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "facts_zh": "胡塞叛乱分子星期天袭击了沙特首都的一座塔, 增加了沙特和伊朗支持的武装组织之间的一轮一对一的袭击. 塔. சவுதி அரேபியா சவூதி அரேбия首都的塔塔塔塔. 塔塔塔里反叛分子在沙特沙特沙迪沙特沙巴沙特阿拉伯首都沙特沙土塔塔塔的塔塔上塔塔塔上塔上塔.",
+      "translation_checked": true
+    },
+    {
+      "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike",
+      "published_at": "2026-12-06T16:14:51Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "translation_checked": true
+    },
     {
       "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
@@ -2500,45 +2577,6 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-      "published_at": "2026-11-29T21:25:49Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
-        "basis": "待确认"
-      },
-      "facts_zh": "沙特领导的联盟部队称他们准了由胡塞控制的也门的拉斯伊萨港口.",
-      "translation_checked": true
-    },
-    {
-      "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
-      "published_at": "2026-11-29T20:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
       },
       "translation_checked": true
     }
