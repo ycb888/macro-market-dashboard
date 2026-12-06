@@ -1,64 +1,64 @@
 {
-  "collected_at": "2026-12-06T03:55:37Z",
+  "collected_at": "2026-12-06T13:27:57Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
-      "latest_published_at": "2026-12-06T01:00:00Z"
+      "last_success_at": "2026-12-06T13:27:57Z",
+      "latest_published_at": "2026-12-06T13:00:37Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
+      "last_success_at": "2026-12-06T13:27:57Z",
       "latest_published_at": "2026-12-05T22:36:08Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
-      "latest_published_at": "2026-12-06T01:00:09Z"
+      "last_success_at": "2026-12-06T13:27:57Z",
+      "latest_published_at": "2026-12-06T10:18:47Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
-      "latest_published_at": "2026-12-06T00:57:49Z"
+      "last_success_at": "2026-12-06T13:27:57Z",
+      "latest_published_at": "2026-12-06T11:56:35Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
-      "latest_published_at": "2026-12-06T03:21:21Z"
+      "last_success_at": "2026-12-06T13:27:57Z",
+      "latest_published_at": "2026-12-06T13:24:41Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
+      "last_success_at": "2026-12-06T13:27:57Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
+      "last_success_at": "2026-12-06T13:27:57Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
+      "last_success_at": "2026-12-06T13:27:57Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
+      "last_success_at": "2026-12-06T13:27:57Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-06T03:55:37Z",
+      "last_success_at": "2026-12-06T13:27:57Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
@@ -2540,85 +2540,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_checked": true
-    },
-    {
-      "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
-      "published_at": "2026-11-29T10:53:53Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Niger said it will penalize Chinese oil companies and shift the cost of maintaining and financing its crude export pipeline onto them, escalating a disagreement over the terms of the country’s oil partnership.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "尼日尔表示将惩罚中国石油公司,并将维持和资助原油出口管道的成本转移到它们身上, 导致有关该国石油合作条款的不一致升级. Niger表示 Niger将惩罚中国的石油公司, El Níger将惩罚中国油公司,并转移动将将将将对其原油公司惩罚中国石油石油公司惩罚,并将将将把维持和资金钱转移动其原油出资资费用原油出产运输输",
-      "translation_checked": true
-    },
-    {
-      "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-      "published_at": "2026-11-29T09:43:48Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "OPEC+ has an agreement in principle to keep oil production quotas unchanged in the first quarter, according to two delegates, while the group continues to wrangle a long-term review that is testing its unity.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
-      "published_at": "2026-11-29T06:41:13Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "据当地媒体报道,韩国股票救援基金可能将大约翻倍至20万亿韩元 ($15亿).",
-      "translation_checked": true
-    },
-    {
-      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-      "published_at": "2026-11-29T04:10:17Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "讯计划在香港上市的股票和交易所交易的基金中进行交易, 进一步深入推进传统金融,",
       "translation_checked": true
     }
   ]
