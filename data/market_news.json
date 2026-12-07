@@ -1,77 +1,97 @@
 {
-  "collected_at": "2026-12-06T21:29:44Z",
+  "collected_at": "2026-12-07T02:53:53Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
-      "latest_published_at": "2026-12-06T20:00:00Z"
+      "last_success_at": "2026-12-07T02:53:53Z",
+      "latest_published_at": "2026-12-07T02:44:28Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
-      "latest_published_at": "2026-12-06T19:53:07Z"
+      "last_success_at": "2026-12-07T02:53:53Z",
+      "latest_published_at": "2026-12-07T00:01:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
-      "latest_published_at": "2026-12-06T21:03:52Z"
+      "last_success_at": "2026-12-07T02:53:53Z",
+      "latest_published_at": "2026-12-07T00:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
-      "latest_published_at": "2026-12-06T14:43:37Z"
+      "last_success_at": "2026-12-07T02:53:53Z",
+      "latest_published_at": "2026-12-07T02:50:03Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
-      "latest_published_at": "2026-12-06T19:42:03Z"
+      "last_success_at": "2026-12-07T02:53:53Z",
+      "latest_published_at": "2026-12-07T01:32:32Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "latest_published_at": "2026-12-02T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-06T21:29:44Z",
+      "last_success_at": "2026-12-07T02:53:53Z",
       "latest_published_at": "2026-12-03T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-      "published_at": "2026-12-06T19:53:07Z",
-      "feed": "bloomberg-economics",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+      "published_at": "2026-12-07T01:31:08Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bearish",
+        "market": "报道所涉股市",
+        "summary": "报道所涉股市出现下跌。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "已报道走势"
+      },
+      "facts_zh": "据报道, 泰克索引在Nvidia公司宣布正在重新评估台湾的一些产品运输, 为了遵守美国法律. 泰克指数上指数下跌.. திங்கள். அமெரிக்காவின்.... தி. Taiex 索引下跌. . Taiex.?? 索引..塔克索引数下跌下跌. Nvidia",
+      "translation_checked": true
+    },
+    {
+      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "published_at": "2026-12-06T23:32:20Z",
+      "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Bond investors are the most divided over the the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
+      "facts": "Gold declined after three days of gains, as stocks lost momentum and investors weighed the prospects for interest-rate hikes ahead of the Federal Reserve’s last meeting of the year.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -80,6 +100,104 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
+      "translation_checked": true
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+      "published_at": "2026-12-06T23:03:02Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil rose after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "facts_zh": "石油在两天的下降后升, 随着中东持续的敌对活动, Ανησυχία引发了人们对可能破坏供应的升级的担忧. Το πετρέλαιο αυξήθηκε. Το Πετρέλαιολινο πετρέλιος αυξήθηκε μετά από μια δυόημερη πτώση ύψους. Η ετήσιας πτώση του πετρελαίου ύψος του πετρελαιο, καθώς οι εχθμιστής εχθ",
+      "translation_checked": true
+    },
+    {
+      "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+      "published_at": "2026-12-06T23:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "facts_zh": "战略家们表示,由于美国关税威胁,加紧芯片限制和美联储加息投注, 马来西亚的吉可能会延长跌幅超过一年的低点. 战略家说 们说 战略家 据美国的战略家们说, 美国关税收税威胁, 美国关关税威胁和美国关税限制加紧的美国关税率限制, அமெரிக்க关税限制,以及美联储备储",
+      "translation_checked": true
+    },
+    {
+      "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+      "published_at": "2026-12-06T22:46:08Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Stocks Fluctuate With Nvidia in Focus, Bonds Dip: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "published_at": "2026-12-06T22:12:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Stocks fluctuated as traders weighed the outlook for the artificial intelligence trade amid a deepening scandal at Nvidia Corp. Treasuries pared some of some Friday’s gains, while Bitcoin steadied following its recent plunge.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_checked": true
+    },
+    {
+      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+      "published_at": "2026-12-06T19:53:07Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "facts_zh": "美国债券投资者最为分歧的是,美国利率从2023年开始进入新的一年,",
       "translation_checked": true
     },
     {
@@ -2402,181 +2520,6 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "BOJ’s Ueda Speech Reinforces December Rate Hike Bets",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next",
-      "published_at": "2026-11-30T01:20:02Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Bank of Japan Governor Kazuo Ueda said the central bank will decide on interest rates at every policy meeting, including the next one, effectively reinforcing expectations of another rate hike next month.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
-      "published_at": "2026-11-30T01:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "India’s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "印度经济将增长近8%,持续持续增长, 利率上和持续通货膨胀的考验. இந்தியாவின் இந்தியாவின்经济将实现下半年增长增长增速增长增幅近8%. இந்தியாவின் பொருளாதார வளர்ச்சி, இந்தியாவின் வளர்ச்சி, 8%, வட்டி விகிதம் 8%,  வங்கிகளின் வளர்ச்சி, வட்டி வின்  - வலுவான",
-      "translation_checked": true
-    },
-    {
-      "title": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/pakistan-deploys-troops-to-saudi-arabia-as-houthi-attacks-mount",
-      "published_at": "2026-11-30T00:21:23Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Pakistan has sent an undisclosed number of troops to Saudi Arabia, deepening ties with the kingdom as escalating regional tensions and attacks by the Houthi rebel group in Yemen put pressure on Riyadh’s security arrangements.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
-        "basis": "待确认"
-      },
-      "facts_zh": "巴基斯坦已向沙特阿拉伯派遣大量未公开的部队, 拉萨德拉巴加拉巴加勒斯与沙特拉巴关系深化, ரியாத்的安全安排受到哈蒂叛军在也门的袭击. 塔利班的地区紧张局势加剧, யேமனில்胡塞叛分子集团的袭击压力加剧了利雅门的安全安排. 沙特阿拉伯的安全安排 哈里亚德. இந்தத்",
-      "translation_checked": true
-    },
-    {
-      "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
-      "published_at": "2026-11-30T00:09:43Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "South Korean stocks advanced after reports of the possible doubling of a market stabilization fund to around $15 billion, after months of wild volatility.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "bullish",
-        "market": "韩国股市",
-        "summary": "报道所涉股市出现上涨。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
-      },
-      "facts_zh": "韩国股票在几个月的狂动波动后, 报告称市场稳定基金可能翻倍到15亿美元左右. Οι χρηματιτιότητες της Νότιας Κορέας της Νότιαν Κορέας ανέπτυσθου Κορέας αναπτυχώς, Οι μετοχές της Νότιαης Κορέας, Αντισταθμιστών ΗΠΑ, ΗΠΑ, αναπτυχθηκαν μετά από αναπτυχες αναπτυσσόμενες",
-      "translation_checked": true
-    },
-    {
-      "title": "Gold Notches Another Monthly Loss Ahead of Expected Rate Hike",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
-      "published_at": "2026-11-29T23:58:25Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold ended the final day of the month lower, capping its biggest November decline since 2016 ahead of an expected US interest-rate hike next week.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Nov. 30",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
-      "published_at": "2026-11-29T23:08:36Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil posted its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut despite ongoing tanker attacks.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
-      "published_at": "2026-11-29T23:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "泰国央行计划明年降低一些贷款产品的利率上限, 作为家庭债务解决和加强非银行贷款人的监督的更广泛推动的一部分, வங்கி州长Vitai Ratanakorn说. 泰国中央银行表示. தாய்லாந்து央行表示. 泰国政府长Vitai 拉塔伊塔伊塔泰国政府政府长塔伊拉塔伊拉坦卡尔塔纳科尔纳科尔尔说.",
-      "translation_checked": true
-    },
-    {
-      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
-      "published_at": "2026-11-29T23:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Philippine peso may weaken beyond its all-time low in coming months as a slowing economy limits the central bank’s scope to raise interest rates, according to analysts.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Stocks Get Tech Lift as AI Rally Picks Up Steam: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-11-29T22:03:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A rally in technology stocks gathered momentum at the start of a busy week that will test investors’ confidence in the artificial-intelligence trade and the economy.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
       },
       "translation_checked": true
     }
