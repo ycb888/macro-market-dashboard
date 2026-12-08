@@ -6,14 +6,22 @@ from hashlib import sha256
 import io
 import json
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 from news_quality import TRANSLATION_VERSION, acceptable_translation, clean_translation
 
 
-MODEL_URL = "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel"
-MODEL_SHA256 = "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab"
+MODEL_ARCHIVES = (
+    (
+        "https://raw.githubusercontent.com/ycb888/macro-market-dashboard/9da10691d386b746e01195114171df092b24338b/argos-en-zh-1.9-core.zip",
+        "eac4cf8a4711ff3b517ec726a67f8e46203e6ac996869d6533bc36106f58d491",
+    ),
+    (
+        "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel",
+        "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab",
+    ),
+)
 MODEL_ROOT = "translate-en_zh-1_9"
 MODEL_FILES = ("sentencepiece.model", "model/model.bin", "model/config.json", "model/shared_vocabulary.json")
 
@@ -23,10 +31,19 @@ def model_directory(cache):
     if all((directory / name).is_file() for name in MODEL_FILES):
         return directory
 
-    with urlopen(MODEL_URL, timeout=45) as response:
-        payload = response.read(80_000_001)
-    if len(payload) > 80_000_000 or sha256(payload).hexdigest() != MODEL_SHA256:
-        raise ValueError("unexpected translation model archive")
+    for url, digest in MODEL_ARCHIVES:
+        try:
+            request = Request(url, headers={"User-Agent": "MacroMarketDashboard/1.0"})
+            with urlopen(request, timeout=45) as response:
+                payload = response.read(80_000_001)
+        except OSError as exc:
+            print(f"Translation model source unavailable: {exc}")
+            continue
+        if len(payload) <= 80_000_000 and sha256(payload).hexdigest() == digest:
+            break
+        print("Translation model archive failed integrity validation.")
+    else:
+        raise RuntimeError("No verified translation model archive was available")
     with ZipFile(io.BytesIO(payload)) as archive:
         for name in MODEL_FILES:
             path = directory / name

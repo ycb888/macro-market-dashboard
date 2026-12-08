@@ -15,7 +15,7 @@ from time import sleep
 from urllib.error import HTTPError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
-from zipfile import ZipFile
+from zipfile import BadZipFile, ZipFile
 from zoneinfo import ZoneInfo
 
 
@@ -74,8 +74,9 @@ def download(url, *, attempts=1, timeout=12):
     raise AssertionError("attempts must be positive")
 
 
-def read_fred(series, start, *, attempts=1):
-    url = "https://fred.stlouisfed.org/graph/fredgraph.csv?" + urlencode({
+def read_fred(series, start, *, attempts=1, archive=False):
+    service = "alfred" if archive else "fred"
+    url = f"https://{service}.stlouisfed.org/graph/{service}graph.csv?" + urlencode({
         "id": ",".join(series), "cosd": start.isoformat(),
     })
     payload = download(url, attempts=attempts, timeout=16 if len(series) == 1 else 9)
@@ -88,13 +89,18 @@ def read_fred(series, start, *, attempts=1):
 
     histories = {key: {} for key in series}
     for file in files:
-        for row in csv.DictReader(io.StringIO(file.decode("utf-8-sig"))):
+        reader = csv.DictReader(io.StringIO(file.decode("utf-8-sig")))
+        columns = {
+            key: max((name for name in reader.fieldnames or [] if name.startswith(f"{key}_")), default=key)
+            if archive else key for key in series
+        }
+        for row in reader:
             day = row.get("observation_date") or row.get("DATE")
             if not day:
                 continue
             for key in series:
                 try:
-                    value = float(row.get(key, ""))
+                    value = float(row.get(columns[key], ""))
                 except (ValueError, TypeError):
                     continue
                 if math.isfinite(value):
@@ -174,7 +180,7 @@ def record(key, label, kind, frequency, source, url, history):
 def safe_get(future, label):
     try:
         return future.result()
-    except (OSError, ValueError, KeyError, TypeError, IndexError) as exc:
+    except (OSError, ValueError, KeyError, TypeError, IndexError, EOFError, BadZipFile) as exc:
         print(f"{label}: {exc}", file=sys.stderr)
         return {}
 
@@ -246,6 +252,17 @@ def collect_series(keys, previous, now):
                                for key in failed if key in QUOTE_FALLBACKS}
         treasury = pool.submit(read_treasury, now) if any(key in failed for key in ("ust2y", "yield_curve")) else None
         treasury_real = pool.submit(read_treasury, now, True) if "real10y" in failed else None
+        archived = {key: pool.submit(read_fred, [FRED[key][0]], now.date() - timedelta(days=820), archive=True)
+                    for key in failed if key not in QUOTE_FALLBACKS}
+
+        for key, future in archived.items():
+            code, label, kind, frequency = FRED[key]
+            history = safe_get(future, f"ALFRED fallback {code}").get(code, {})
+            if key in ("cpi", "core_pce"):
+                history = yoy(history)
+            if history and max(history) > result.get(key, {}).get("history", [["", 0]])[-1][0]:
+                result[key] = record(key, label, kind, frequency, "ALFRED · St. Louis Fed",
+                                     f"https://alfred.stlouisfed.org/series?seid={code}", history)
 
         for key, future in fallback_quote_jobs.items():
             history = safe_get(future, f"Yahoo Finance fallback {key}")

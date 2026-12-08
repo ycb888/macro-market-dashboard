@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from fetch_dashboard import due, fetch_fred, record, update_series
+from fetch_dashboard import due, fetch_fred, read_fred, record, update_series
 from fetch_market_news import build_snapshot, updated_item
 from market_news_rules import classify, reported_move
 from news_quality import acceptable_translation
@@ -47,6 +47,13 @@ class MarketDataTests(unittest.TestCase):
         self.assertEqual(snapshots["sp500"]["fetch_status"], "retained")
         self.assertEqual(snapshots["sp500"]["last_success_at"], old["last_success_at"])
         self.assertEqual(snapshots["sp500"]["history"], old["history"])
+
+    def test_alfred_uses_the_latest_vintage_column(self):
+        csv = b"observation_date,DGS2_20261201,DGS2_20261208\n2026-12-04,4.65,4.79\n"
+        with patch("fetch_dashboard.download", return_value=csv) as download:
+            result = read_fred(["DGS2"], NOW.date(), archive=True)
+        self.assertEqual(result, {"DGS2": {"2026-12-04": 4.79}})
+        self.assertIn("https://alfred.stlouisfed.org", download.call_args.args[0])
 
 
 class NewsTests(unittest.TestCase):
