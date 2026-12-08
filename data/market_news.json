@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日本首府的财富 可能要靠她的能力让物价涨价",
+      "translation_version": 2
     },
     {
       "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于Nvidia公司推迟季度财务申报和美联储的利率决定之前，技术股份再度波动，市场面临不稳定的威胁，亚洲股票随时会下跌。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
