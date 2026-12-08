@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-08T20:29:02Z",
-  "collected_at": "2026-12-08T20:29:02Z",
+  "checked_at": "2026-12-08T21:42:40Z",
+  "collected_at": "2026-12-08T21:42:40Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
-      "latest_published_at": "2026-12-08T20:20:58Z"
+      "last_success_at": "2026-12-08T21:42:40Z",
+      "latest_published_at": "2026-12-08T21:33:44Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-12-08T20:10:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
-      "latest_published_at": "2026-12-08T19:48:46Z"
+      "last_success_at": "2026-12-08T21:42:40Z",
+      "latest_published_at": "2026-12-08T21:09:43Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-12-08T18:58:15Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
-      "latest_published_at": "2026-12-08T19:31:06Z"
+      "last_success_at": "2026-12-08T21:42:40Z",
+      "latest_published_at": "2026-12-08T21:42:10Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:29:02Z",
+      "last_success_at": "2026-12-08T21:42:40Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/fed-faces-trump-s-wrath-with-another-interest-rate-hike-on-tap",
+      "published_at": "2026-12-08T21:04:02Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Kevin Warsh owes his job as chair to the president, but he has vowed to steer the central bank clear of politics.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Wells Fargo Investment Institute Sees Earnings Driving 2027 Stock Market Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
+      "published_at": "2026-12-08T20:47:42Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Earnings growth will be the key driver of further equity market gains in 2027, according to Wells Fargo Investment Institute.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "ECB’s Measured Rate Increases Appropriate, Vujcic Tells Euronews",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-measured-rate-increases-appropriate-vujcic-tells-euronews",
@@ -85,14 +121,14 @@
       "translation_version": 2
     },
     {
-      "title": "US Invites Oil Traders to Discuss Boosting Mideast Energy Flows",
+      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
       "published_at": "2026-12-08T20:01:42Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East, which remain under pressure from the Iran war.",
+      "facts": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East even as shipping is under near-daily attack around the Strait of Hormuz.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -100,9 +136,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "美国正在邀请石油贸易商、波斯湾生产商和全球航运公司参加在伦敦举行的一次会议，讨论支持来自中东的能源流动的想法，而中东仍然受到伊朗战争的压力。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut",
@@ -370,7 +404,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks gained on Tuesday as the market awaits Nvidia Corp.’s delayed quarterly financing statement filing and Wednesday’s Federal Reserve meeting.",
+      "facts": "US stocks gained on Tuesday as traders await Nvidia Corp.’s delayed quarterly financing statement filing and Wednesday’s Federal Reserve meeting.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -379,7 +413,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股"
@@ -562,14 +595,14 @@
       "translation_version": 2
     },
     {
-      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates",
+      "title": "Gold Wavers as Focus Turns to Federal Reserve’s Path for Rates",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
       "published_at": "2026-12-07T23:30:12Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
+      "facts": "Gold fluctuated as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -577,8 +610,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Colombia Inflation Tops Forecasts, Adds Pressure for Rate Hikes",
@@ -2725,26 +2757,6 @@
         "direction": "down",
         "market": "美股"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Fed Expands Bank, Credit Union Use of Payment Network System",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system",
-      "published_at": "2026-12-01T21:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Federal Reserve unveiled a final rule Tuesday that will permit US banks and credit unions to use intermediaries to transfer funds through the agency’s real-time payments system.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美联储公布了最终规则星期二，允许美国银行和信用社利用中介机构通过该机构的实时支付系统转移资金。",
       "translation_version": 2
     }
   ]
