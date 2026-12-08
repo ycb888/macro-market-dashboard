@@ -1,68 +1,231 @@
 {
-  "collected_at": "2026-12-08T14:22:41Z",
+  "checked_at": "2026-12-08T20:16:06Z",
+  "collected_at": "2026-12-08T20:16:06Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
-      "latest_published_at": "2026-12-08T14:00:00Z"
+      "last_success_at": "2026-12-08T20:16:06Z",
+      "latest_published_at": "2026-12-08T20:01:42Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
-      "latest_published_at": "2026-12-08T13:58:22Z"
+      "last_success_at": "2026-12-08T20:16:06Z",
+      "latest_published_at": "2026-12-08T20:10:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
-      "latest_published_at": "2026-12-08T14:17:03Z"
+      "last_success_at": "2026-12-08T20:16:06Z",
+      "latest_published_at": "2026-12-08T19:48:46Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
-      "latest_published_at": "2026-12-08T13:56:50Z"
+      "last_success_at": "2026-12-08T20:16:06Z",
+      "latest_published_at": "2026-12-08T18:58:15Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
-      "latest_published_at": "2026-12-08T14:10:15Z"
+      "last_success_at": "2026-12-08T20:16:06Z",
+      "latest_published_at": "2026-12-08T19:31:06Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
+      "last_success_at": "2026-12-08T20:16:06Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
+      "last_success_at": "2026-12-08T20:16:06Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
+      "last_success_at": "2026-12-08T20:16:06Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
+      "last_success_at": "2026-12-08T20:16:06Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-08T14:22:41Z",
+      "last_success_at": "2026-12-08T20:16:06Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "ECB’s Measured Rate Increases Appropriate, Vujcic Tells Euronews",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-measured-rate-increases-appropriate-vujcic-tells-euronews",
+      "published_at": "2026-12-08T20:10:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank considers its current gradual interest-rate hikes sufficient to bring inflation back to 2%, Vice President Boris Vujcic told Euronews.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "US Invites Oil Traders to Discuss Boosting Mideast Energy Flows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
+      "published_at": "2026-12-08T20:01:42Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East, which remain under pressure from the Iran war.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
+      "published_at": "2026-12-08T19:42:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "David Rosenberg predicts the yield on the 10-year US Treasury will fall to 4% by the end of next year as the economy weakens “precipitously” and the Federal Reserve is forced to cut rates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+      "published_at": "2026-12-08T18:58:15Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "US Cuts 2027 Gasoline Price Forecast as Oil Supply Concerns Ease",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
+      "published_at": "2026-12-08T18:45:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The US lowered its projection for retail gasoline prices in 2027, walking back earlier expectations of higher costs for consumers as oil markets normalize after the supply shock of the Iran war.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers",
+      "published_at": "2026-12-08T17:37:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A US crackdown on illicit stock trading widened on Tuesday with regulators taking aim at an array of broker-dealers, public companies and more than a dozen individuals.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Investors Exit Defense Stock Funds on Blue Wave ‘Sell Signal’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/investors-exit-defense-stock-funds-on-blue-wave-sell-signal",
+      "published_at": "2026-12-08T17:17:05Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Investors are pulling money from funds targeting defense stocks at a historic pace as a political shift in Washington is threatening to upend Pentagon spending.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "JPMorgan Sees ‘No Evidence’ of Data Breach After Stock Drop",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
+      "published_at": "2026-12-08T16:07:35Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Shares of JPMorgan Chase & Co. pared earlier losses after the bank said it found no signs of a data breach that had been rumored on social media.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-us-seek-to-wrap-up-trade-talks-in-days-diplomat-says",
+      "published_at": "2026-12-08T15:21:19Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "India and the US are seeking to conclude trade negotiations in the next few days, although some issues linked to ongoing American investigations may remain unresolved, India’s top diplomat Vikram Misri said while speaking to reporters in New Delhi on Tuesday.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
@@ -79,8 +242,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
@@ -98,9 +260,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "沙特阿拉伯正在准备在未来几天恢复从地中海主要出口终端的原油运输,提供一些缓解给欧洲炼油厂 面临一系列供应中断. L'Arabia Saudita சவூதி அரேபியா சவுதி அரேбия. சௌதி அரேபி அரேபிய அரேபिया, சரபு அதிலியா, அடுத்த சில நாட்களில் மத்திய தரைக் கடல் கடல் கட கடல்",
-      "translation_checked": true
+      }
     },
     {
       "title": "Mauritius Urges Early Talks for Extended US-Africa Trade Deal",
@@ -118,8 +278,25 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
+    },
+    {
+      "title": "Retail Crowd Sold Stocks at Fastest Pace Since 2017 in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017",
+      "published_at": "2026-12-08T13:29:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Retail traders, once the most reliable buyers of dips, are showing signs of waning confidence in the stock market’s ability to rebound.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Europe Gasoline Margin Turns Negative, Squeezing Refiner Profits",
@@ -137,8 +314,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Bank of Canada’s Macklem Seen Hiking Rates to 2.75% With Inflation Above 3%",
@@ -156,27 +332,29 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
-      "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
+      "title": "US Stocks Gain as Investors Await Nvidia Filing, Fed Decision",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
       "published_at": "2026-12-08T12:57:29Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "corporate",
-      "facts": "US stock futures gained on Tuesday as Nvidia Corp. shares moved higher after four days of losses, with all eyes on the Federal Reserve meeting on Wednesday.",
+      "category": "markets",
+      "facts": "US stocks gained on Tuesday as the market awaits Nvidia Corp.’s delayed quarterly financing statement filing and Wednesday’s Federal Reserve meeting.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "up",
+        "market": "美股"
+      }
     },
     {
       "title": "Tories pledge to scrap stamp duty on shares for most companies",
@@ -194,8 +372,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Top Warsh Adviser Takes Helm of Fed’s Anti-Redlining Overhaul",
@@ -213,8 +390,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB Hike This Month Would Be Proportionate Response, Lane Says",
@@ -232,8 +408,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB’s Lane Says Mélenchon Debt Cancelation Would Be ‘Disaster’",
@@ -251,8 +426,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
@@ -270,8 +444,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
@@ -289,9 +462,7 @@
         "summary": "若供应或航运受扰推高油价，上游能源股可能受益，航空和运输企业则面临成本压力。",
         "watch": "布伦特油价、航运与产量公告",
         "basis": "情景研判"
-      },
-      "facts_zh": "卡塔尔一艘液化天然气油轮在周一晚间被击中后在荷尔摩兹海峡发生火灾, 卡塔里市场担心新一波袭击可能威胁到欧洲和亚洲的运输恢复. 卡塔的卡塔尔的天然气气气体油轮轮在荷尔木兹海峡中火灾. க火灾. 卡塔利的天然气运输油机在荷尔穆兹海峡海峡海",
-      "translation_checked": true
+      }
     },
     {
       "title": "China’s Oil Buildup Keeps Trade Surplus From Topping 2025 Record",
@@ -309,8 +480,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
@@ -328,8 +498,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
@@ -347,9 +516,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "由于市场波动,金属继续受到削, El cobre在周三的联邦储备银行利率决定前的两天下跌后升. El 铜的价格下跌. செவ்வாய்க்கிழமை, சென்னை செம்மண்புரி. பெட்புரன், பெடரல் ரிசர்வ் ரிசர்ப்   储备储备储  央储 (Federal Reserve) 利率决定之前, மத்திய",
-      "translation_checked": true
+      }
     },
     {
       "title": "Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates",
@@ -367,8 +534,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Colombia Inflation Tops Forecasts, Adds Pressure for Rate Hikes",
@@ -386,8 +552,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 8",
@@ -397,7 +562,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil edged higher in a choppy session as a wave of attacks on vessels around the Persian Gulf renewed concerns over supply disruptions.",
+      "facts": "Oil swung as scant market participation limited buying appetite despite a fresh wave of attacks on vessels around the Persian Gulf.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -405,29 +570,25 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油在一个乱的会议中升, 波斯湾地区的船舶袭击浪潮再次引起了供应中断的担忧. பெர்சிய வளைகுடா முழுவதும் உள்ள கப்பல்கள் மீது தாக்குதல்கள். பெர்குல்ஃபீன் வளை மீதான தாக்குதல்கள் பெரிசியா வளை கடல்ஸ் மீது தாக்குதல் பெர்திஸ் வளை கடன் வளைச் வளைச் சுற்றி தாக்குதல் பெட்ரோல்",
-      "translation_checked": true
+      }
     },
     {
-      "title": "Stocks Rise as Nvidia Bounces After Four-Day Slide: Markets Wrap",
+      "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
       "published_at": "2026-12-07T22:06:56Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks rose as a rebound in Nvidia Corp. offered relief to beaten-down artificial intelligence shares, with weaker demand for havens halting a rally in Treasuries.",
+      "category": "corporate",
+      "facts": "A renewed bout of tech volatility left traders unwilling to make big moves before the Federal Reserve decision, with stocks seeing mild gains.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bullish",
-        "market": "报道所涉股市",
-        "summary": "报道所涉股市出现上涨。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
-      },
-      "facts_zh": "美国股票随着Nvidia公司的反弹上, 提供了减轻给被击败的人工智能股票,",
-      "translation_checked": true
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -440,13 +601,16 @@
       "facts": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
-        "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "direction": "watch",
+        "market": "英伟达 (NVDA)股价",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "英伟达 (NVDA)股价"
+      }
     },
     {
       "title": "China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
@@ -464,8 +628,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "De Cos Backed by European Lawmakers to Become ECB President",
@@ -483,8 +646,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB Must Deliver ‘Worry-Free’ Inflation, Brunnermeier Says",
@@ -502,8 +664,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB Action Can’t Substitute Budgetary Discipline, Boone Says",
@@ -521,8 +682,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds",
@@ -540,8 +700,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "UK Trade Secretary Reynolds Hints at China Trade Talks Next Year",
@@ -559,8 +718,7 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "De Cos Says He’s Ready to Act Decisively on Inflation at ECB",
@@ -578,8 +736,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "What this remote location reveals about your energy bills",
@@ -597,8 +754,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Iran-Linked Gas Tankers Hit as US Steps Up Blockade Pressure",
@@ -616,9 +772,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "周末,美国批准的两艘与伊朗液化石油气运输有关的油轮在奥曼湾遭到袭击, 华盛顿试图加强对德黑兰的海上封锁.. ஈரானின் ஈரான்.... 伊朗. அமெரிக்கா ஒப்புதல் பெற்ற இரண்டு அமெரிக்க-. அமெரிக்கா-  ஈராக்.. ஈராந்தின். ஈரானின்",
-      "translation_checked": true
+      }
     },
     {
       "title": "Iranian Attacks on Ship-Transfer Hub Fujairah Are a New Hurdle for Oil Flows",
@@ -636,8 +790,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market",
@@ -655,8 +808,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
@@ -674,8 +826,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB Rate Hike Next Week Shouldn’t Come as a Surprise, Nagel Says",
@@ -693,8 +844,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
@@ -712,8 +862,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
@@ -726,13 +875,16 @@
       "facts": "Vestas Wind Systems A/S stock slumped to the lowest since March after a turbine blade broke at a recently completed offshore wind farm in the Netherlands, at least the second such incident involving the company’s turbines this year.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
-        "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "direction": "watch",
+        "market": "报道所涉个股",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉个股"
+      }
     },
     {
       "title": "Tech Rout Drags EM Stock Benchmark Lower, Masks Gains Elsewhere",
@@ -750,8 +902,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "China Vows Support for Stocks, Property as Xi Turns Cautious",
@@ -769,8 +920,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "BOK Member Kim Cites Varying Concerns From Rate-Hike Dissenters",
@@ -788,8 +938,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
@@ -802,14 +951,16 @@
       "facts": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
-        "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "direction": "watch",
+        "market": "台股",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "据报道, 泰克索引在Nvidia公司宣布正在重新评估台湾的一些产品运输, 为了遵守美国法律. 泰克指数上指数下跌.. திங்கள். அமெரிக்காவின்.... தி. Taiex 索引下跌. . Taiex.?? 索引..塔克索引数下跌下跌. Nvidia",
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "台股"
+      }
     },
     {
       "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
@@ -827,8 +978,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 7",
@@ -846,9 +996,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油交易在两天的下降后周一变化很少, 中东持续的敌对行动,供应中断的担忧加剧. மத்திய கிழக்கில், மத்திய东部的持续战斗 மத்திய மத்திய동东部的敌对供应断断断断裂的担忧. மத்திய. இந்த நிலையில், மத்திய- மத்திய, இந்தத் தொடர்ந்து நடைபெற்ற போர், சலுகைகள் இடையூறுதல் இடையூறுகள் காரணமாக, இரு",
-      "translation_checked": true
+      }
     },
     {
       "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
@@ -866,9 +1014,7 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      },
-      "facts_zh": "战略家们表示,由于美国关税威胁,加紧芯片限制和美联储加息投注, 马来西亚的吉可能会延长跌幅超过一年的低点. 战略家说 们说 战略家 据美国的战略家们说, 美国关税收税威胁, 美国关关税威胁和美国关税限制加紧的美国关税率限制, அமெரிக்க关税限制,以及美联储备储",
-      "translation_checked": true
+      }
     },
     {
       "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
@@ -877,17 +1023,20 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "corporate",
+      "category": "markets",
       "facts": "Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
+        "market": "报道所涉个股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉个股"
+      }
     },
     {
       "title": "Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap",
@@ -900,14 +1049,16 @@
       "facts": "US stocks started the week on a downbeat note as fears of further turmoil around Nvidia Corp. heaped fresh pressure on the artificial intelligence trade.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
+        "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "美国股票开始了本周的低迷,",
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
@@ -925,9 +1076,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "美国债券投资者最为分歧的是,美国利率从2023年开始进入新的一年,",
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
@@ -945,8 +1094,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
@@ -964,9 +1112,7 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      },
-      "facts_zh": "胡塞叛乱分子星期天袭击了沙特首都的一座塔, 增加了沙特和伊朗支持的武装组织之间的一轮一对一的袭击. 塔. சவுதி அரேபியா சவூதி அரேбия首都的塔塔塔塔. 塔塔塔里反叛分子在沙特沙特沙迪沙特沙巴沙特阿拉伯首都沙特沙土塔塔塔的塔塔上塔塔塔上塔上塔.",
-      "translation_checked": true
+      }
     },
     {
       "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
@@ -984,8 +1130,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
@@ -1003,9 +1148,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "几十年来,寻求对美国股票的接触的亚洲投资者不得不绕着华尔街的时间表工作,依赖其他交易场所,或者通过相关亚洲股票进行代理投注. هذا正在改变,因为美国主要交易所将交易延长到每天近24小时. و\"华尔街\" (Wall Street) 交易时间是24小时,而\"华尔士\"交易所则是24小時. فترة,而\"美国\"华尔斯特\" (Woll Street) 股",
-      "translation_checked": true
+      }
     },
     {
       "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
@@ -1023,9 +1166,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "伊朗将在今年年底之前,首次在47年内没有石油收入, 美国中央情报局局长约翰·拉特克利夫周六表示, 经济压力将增加. அமெரிக்கா的要求. அமெரிக்காவின்要求. Irán 领导人 அமெரிக்கா. இந்த ஆண்டு இறுதிக்குள், அமெரிக்கா, இந்த நாட்டின் தலைமை நிர்வாகிகள், அமெரிக்க கோரிக்கைகளை ஏற்றுக்கொள்ள, ஈரானின் பொருளாதார அழுத்தம் அதிகரிக்கும். ஐ. சன",
-      "translation_checked": true
+      }
     },
     {
       "title": "People going without heating due to 'diabolical' price of oil",
@@ -1043,8 +1184,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
@@ -1062,9 +1202,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "美国联邦储备局和加拿大央行预计本周将在全球最大的央行开始年底的利率上,",
-      "translation_checked": true
+      }
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -1082,8 +1220,7 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
@@ -1101,8 +1238,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
@@ -1120,9 +1256,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "印度旗下的油轮载原油,在阿联的福贾伊拉港附近被未知的弹头击中,该地区商业运输安全问题引起了新的担忧.   福贾伊拉克拉伊拉港 (Fujairah) 港附近的 附近的印度旗旗的印度旗的油运输送原油油油船, 运载原油的原油油运输油油船只,",
-      "translation_checked": true
+      }
     },
     {
       "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
@@ -1140,8 +1274,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
@@ -1159,9 +1292,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "到了2026年,全球货币管理者准备好迎来欧洲股票的大反弹. Entonces,伊朗战争爆发, Οι τιμές του πετρελαίου升, כמעט peste τη νύχτα, רגשות החושב. המון. ואז, ואז W 2026 A. אז, אז 2026 Después, המלחמה באיר",
-      "translation_checked": true
+      }
     },
     {
       "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
@@ -1179,8 +1310,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
@@ -1198,8 +1328,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -1217,8 +1346,7 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
@@ -1236,8 +1364,7 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
@@ -1255,8 +1382,7 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
@@ -1274,8 +1400,7 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
@@ -1293,8 +1418,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -1307,14 +1431,17 @@
       "facts": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
-        "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "direction": "watch",
+        "market": "英伟达 (NVDA)股价",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
       "facts_zh": "许多技术和人工智能领域的关键问题对投资者产生了影响,   关键AI 股和更广泛的美国市场.  它们  们  关键 AI 关键问题  关键的AI 关键的问题  关",
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "英伟达 (NVDA)股价"
+      }
     },
     {
       "title": "Trump Touts TSMC Investment in US Chip Plant to Support AI Boom",
@@ -1332,9 +1459,7 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      },
-      "facts_zh": "唐纳德特朗普总统周五在亚利桑那州新芯片制造厂开工仪式上强调他支持美国人工智能繁荣, 宣告,并虚假地夸大, 台湾半导体制造公司的投资, তিনি承诺赢得竞赛...  美国 台灣半导体导体制品制造公司 投资 澳门新华人人人人智能技术技术技术技术有限公司",
-      "translation_checked": true
+      }
     },
     {
       "title": "EU Lawmakers Pitch Plan to Overhaul Regional Stocks Clearing",
@@ -1352,8 +1477,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation",
@@ -1371,8 +1495,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
@@ -1390,8 +1513,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Dutch Reject US Concessions on ASML Export Curbs in Match Act",
@@ -1409,8 +1531,7 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -1428,8 +1549,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
@@ -1447,8 +1567,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
@@ -1466,8 +1585,7 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
@@ -1485,8 +1603,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
@@ -1504,8 +1621,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
@@ -1523,8 +1639,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
@@ -1537,13 +1652,16 @@
       "facts": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
+        "direction": "watch",
         "market": "美股",
-        "summary": "报道所涉股市出现下跌。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "美股"
+      }
     },
     {
       "title": "OECD upgrades UK growth outlook but says inflation risks remain",
@@ -1561,8 +1679,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
@@ -1580,8 +1697,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Economists See Fed Hiking Twice Over Coming Months: Survey",
@@ -1599,8 +1715,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB’s Radev Says Another Rate Hike Is a Real Possibility",
@@ -1618,8 +1733,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
@@ -1632,13 +1746,16 @@
       "facts": "European stocks traded lower after a report that OpenAI is trailing a revenue goal renewed concerns about the durability of the artificial intelligence trade.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
+        "direction": "watch",
         "market": "欧洲股市",
-        "summary": "报道所涉股市出现下跌。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "欧洲股市"
+      }
     },
     {
       "title": "Europe’s Autos Stocks Near Turning Point After €220 Billion Rout",
@@ -1656,8 +1773,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "FTSE 100 Live: UK Stocks Rise to Burnish Anti-AI Trade Credentials",
@@ -1670,13 +1786,16 @@
       "facts": "FTSE 100 Live: UK Stocks Rise to Burnish Anti-AI Trade Credentials",
       "facts_basis": "headline",
       "impact": {
-        "direction": "bullish",
+        "direction": "watch",
         "market": "英国股市",
-        "summary": "报道所涉股市出现上涨。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "up",
+        "market": "英国股市"
+      }
     },
     {
       "title": "Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists",
@@ -1694,8 +1813,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "RBI Surprises With Jumbo India Rate Hike, Signals More to Come",
@@ -1713,9 +1831,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "印度央行周五的利率上比预期更高, 预测通货膨胀率将进一步上..... 印度央行的..??...印度央行在印度央行上利率上升率上于周五上比預期较大. 升幅度上..该...本日,",
-      "translation_checked": true
+      }
     },
     {
       "title": "Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes",
@@ -1733,8 +1849,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "RBI Policy Live: India Hikes Rate by 50 Basis Points to 6% to Cool Inflation",
@@ -1752,9 +1867,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "印度将增长50个基点率至6% 降低通货膨胀 率 RBI政策直播: ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ ਭਾਰਤੀ ਰੁਪ政策直播 ਭਾਰਤ ਭਾਰਤੀਆਂ ਭਾਰਤੀ ਮਹਿੰਗਾਈ ਮੰਤਰਾਲੇ ਭਾਰਤੀ ਅਰਥ ਵਿੱਤੀ ਮੁੱਲ ਭਾਰਤੀ ਭਾਰਤੀ ਰਿਜ਼ਰਵੇਸ਼ਨ ਬੈਂਕ ਨੀਤੀ ਲਾਈਵ: ਭਾਰਤ ਨੇ ਮਹਿੰਗਾਈ ਨੂੰ ਠੰਢਾ ਕਰਨ ਲਈ ਮੁੱਲਾਂਕੂ ਮੁੱਲਾਂਚਾਈ ਦਰ ਨੂੰ 50 ਬੈਕਪੁਆਇੰਟ ਅੰਕ ਵਧਾ ਕੇ 6%. ਭਾਰਤੀ",
-      "translation_checked": true
+      }
     },
     {
       "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
@@ -1772,8 +1885,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 4",
@@ -1791,8 +1903,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
@@ -1805,14 +1916,17 @@
       "facts": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
+        "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
       "facts_zh": "由于就业数据比预期更弱,美国股票下跌,人工智能交易的紧张局势加剧了人们对股票在几周的动荡之后的期望.",
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
@@ -1830,8 +1944,7 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Poland’s Glapinski Sees Fuel Cap as Key for Potential Rate Hikes",
@@ -1849,8 +1962,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
@@ -1868,8 +1980,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
@@ -1887,8 +1998,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
@@ -1906,8 +2016,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Dangote’s Share Slump Pushes Ghana to Top Africa’s Stock Markets",
@@ -1925,8 +2034,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’",
@@ -1944,8 +2052,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
@@ -1963,8 +2070,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB’s Stournaras Says December Hike Likely, 2027 Path Unsure",
@@ -1982,8 +2088,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Modi Adviser Warns ‘Silent Killer’ Inflation May Hurt Growth",
@@ -2001,9 +2106,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "印度总理纳伦德拉莫迪的一位高级顾问周四警告说,印度的通货膨胀增长是威胁到家庭购买能力的杀手.  ₹ 👉 ✅ இந்தியாவின்   ₹  👉  ✅ ₹ ₹ 👉  ⇒ ⇒ 👉  ♂️  ⇒  🔴",
-      "translation_checked": true
+      }
     },
     {
       "title": "Incoming ECB Leaders Pledge to Tackle Gender Imbalance",
@@ -2021,8 +2124,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
@@ -2040,8 +2142,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Turkish Headline Inflation Quickens, Veiling Signs of Cooling",
@@ -2059,8 +2160,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "The risks of selling your gold in 'Wild West' market",
@@ -2078,8 +2178,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
@@ -2097,8 +2196,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Vietnam Trade Surplus Narrows as US Trade Talks Hang in Balance, Inflation Slows",
@@ -2116,8 +2214,7 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
@@ -2135,9 +2232,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "印度央行可能将在周五连续第二次会议上提高利率,以控制不断扩大的价格压力, 投资者看看看是否更大的增加可能会使其收紧周期尽快结束. இந்திய央行将会将会在周五日上将会上加息率率提高. மேலும் அதிகரிக்கும். இந்திய மத்திய வங்கி, மேலும் விரிவாங்கும். அதிகரிக்கும் விலை அழுத்தம், அதிகரித்து வரும்",
-      "translation_checked": true
+      }
     },
     {
       "title": "Decision on Rosebank oil field likely to be pushed into next year",
@@ -2155,8 +2250,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
@@ -2169,13 +2263,16 @@
       "facts": "Traders pulled back from risk after a plunge in Bitcoin, sending stocks lower and prompting a flight to the safety of bonds.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
+        "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "报道所涉股市出现下跌。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Why Nvidia CEO Jensen Huang’s Testimony Transcript Still Isn’t Public",
@@ -2193,8 +2290,7 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "GDP by County and Personal Income by County, 2025",
@@ -2213,8 +2309,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "facts_zh": "实际国内生产总值 (GDP) 在2131个县增加,在947个县减少,并在2025年在37个县保持不变.县级变化从埃斯梅拉尔达县 (NV) 增加127.2%,到哈斯凯尔县 (KS) 减少32.4%. 美国纳维加州纳维加斯州纳维格尔斯州纳威尔斯州 (NV),纳维加尔州纳维克州纳维基州纳维吉州纳维尔斯州. 克州",
-      "translation_checked": true
+      "facts_zh": "实际国内生产总值 (GDP) 在2131个县增加,在947个县减少,并在2025年在37个县保持不变.县级变化从埃斯梅拉尔达县 (NV) 增加127.2%,到哈斯凯尔县 (KS) 减少32.4%. 美国纳维加州纳维加斯州纳维格尔斯州纳威尔斯州 (NV),纳维加尔州纳维克州纳维基州纳维吉州纳维尔斯州. 克州"
     },
     {
       "title": "Ghana Inflation Unexpectedly Cools for First in Four Months",
@@ -2232,8 +2327,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
@@ -2251,8 +2345,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "EU Forces Boarded Russian Shadow Fleet Oil Tanker in Arabian Sea",
@@ -2270,8 +2363,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
@@ -2289,8 +2381,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Swiss Inflation Slows for the First Time in Four Months",
@@ -2308,8 +2399,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
@@ -2327,8 +2417,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Kyrgyzstan’s Economy Reaps Rewards as Russia Sanctions Spur Growth",
@@ -2346,8 +2435,7 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market",
@@ -2365,8 +2453,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 2",
@@ -2384,8 +2471,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "South Korea Inflation Still Sticky Even as BOK Stays Hawkish",
@@ -2403,8 +2489,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     },
     {
       "title": "US Stocks Drop as Nvidia Falls After Huang Hearing: Markets Wrap",
@@ -2417,13 +2502,16 @@
       "facts": "A dayslong rebound in artificial intelligence stocks is faltering, sending US futures lower after lawmakers criticized Nvidia Corp.’s Jensen Huang following his testimony before Congress.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bearish",
+        "direction": "watch",
         "market": "美股",
-        "summary": "报道所涉股市出现下跌。",
+        "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
-        "basis": "已报道走势"
+        "basis": "后续方向待确认"
       },
-      "translation_checked": true
+      "reported_move": {
+        "direction": "down",
+        "market": "美股"
+      }
     },
     {
       "title": "Fed Expands Bank, Credit Union Use of Payment Network System",
@@ -2441,65 +2529,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
-      "published_at": "2026-12-01T20:02:27Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "South Africa’s central bank plans to speed up repurchase agreement reforms to free up hundreds of billions of rand in assets, making it easier for financial institutions to access short-term funding.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
-      "published_at": "2026-12-01T16:46:54Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "The Treasury has warned government departments against offering more than they can afford next year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
-    },
-    {
-      "title": "Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike",
-      "published_at": "2026-12-01T15:31:10Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Federal Reserve should keep interest rates steady at its meeting next week to avoid a “big mistake” that could dent economic growth, according to Apollo Global Management Inc. Chief Economist Torsten Slok.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_checked": true
+      }
     }
   ]
 }
