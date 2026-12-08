@@ -15,7 +15,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-from market_news_rules import classify
+from market_news_rules import classify, reported_move
+from news_quality import TRANSLATION_VERSION, acceptable_translation
 
 
 @dataclass(frozen=True)
@@ -48,6 +49,7 @@ PUBLISHERS = {
 WINDOW = timedelta(days=7)
 MAX_BYTES = 2_000_000
 OUTPUT = Path(__file__).resolve().parents[1] / "data" / "market_news.json"
+FEED_CATEGORIES = {feed.id: feed.default_category for feed in FEEDS}
 
 
 def iso(date):
@@ -174,6 +176,23 @@ def fetch(feed, now):
         return None
 
 
+def updated_item(item):
+    item = dict(item)
+    facts = item.get("facts") or item["title"]
+    if not item.get("facts"):
+        item.update(facts=facts, facts_basis="headline")
+    if not acceptable_translation(facts, item.get("facts_zh")):
+        item.pop("facts_zh", None)
+    if item.get("translation_version") != TRANSLATION_VERSION:
+        item.pop("translation_checked", None)
+    move = reported_move(item["title"])
+    if move:
+        item["reported_move"] = move
+    else:
+        item.pop("reported_move", None)
+    return item
+
+
 def deduplicate(items):
     urls, titles = set(), set()
     for item in sorted(items, key=lambda item: item["published_at"], reverse=True):
@@ -188,7 +207,11 @@ def deduplicate(items):
 def build_snapshot(previous, now):
     old_feeds = previous.get("feeds", {})
     cutoff = iso(now - WINDOW)
-    recent = [item for item in previous.get("items", []) if item["published_at"] >= cutoff]
+    recent = [updated_item(item) for item in previous.get("items", []) if item["published_at"] >= cutoff]
+    for item in recent:
+        result = classify(item["title"], item["facts"], FEED_CATEGORIES.get(item.get("feed")))
+        if result:
+            item["category"], item["impact"] = result
     prior_by_url = {item["url"]: item for item in recent}
     statuses = {}
     current = []
@@ -208,8 +231,8 @@ def build_snapshot(previous, now):
                 if item["facts"] == old.get("facts"):
                     if old.get("facts_zh"):
                         item["facts_zh"] = old["facts_zh"]
-                    if old.get("translation_checked"):
-                        item["translation_checked"] = True
+                    if old.get("translation_version") == TRANSLATION_VERSION:
+                        item["translation_version"] = TRANSLATION_VERSION
                     if old.get("facts_basis") == "official":
                         item["facts_basis"] = "official"
             current.extend(items)
@@ -219,10 +242,12 @@ def build_snapshot(previous, now):
             }
             print(f"{feed.id}: {len(items)} relevant items, latest publication {latest or 'none'}")
 
+    working = any(feed["status"] == "ok" for feed in statuses.values())
     return {
-        "collected_at": iso(now),
+        "checked_at": iso(now),
+        "collected_at": iso(now) if working else previous.get("collected_at"),
         "feeds": statuses,
-        "items": list(deduplicate(current + recent))[:240],
+        "items": [updated_item(item) for item in list(deduplicate(current + recent))[:240]],
     }
 
 
@@ -232,8 +257,8 @@ def main():
     output = parser.parse_args().output
     previous = json.loads(output.read_text(encoding="utf-8")) if output.exists() else {}
     snapshot = build_snapshot(previous, datetime.now(UTC))
-    if not any(feed["status"] == "ok" for feed in snapshot["feeds"].values()):
-        print("All feeds failed. Keeping previous snapshot.", file=sys.stderr)
+    if snapshot["collected_at"] is None:
+        print("All feeds failed. No prior snapshot is available.", file=sys.stderr)
         return 1
 
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -241,7 +266,7 @@ def main():
     temporary.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(output)
     print(f"Wrote {len(snapshot['items'])} items to {output}")
-    return 0
+    return 0 if any(feed["status"] == "ok" for feed in snapshot["feeds"].values()) else 1
 
 
 if __name__ == "__main__":

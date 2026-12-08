@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#0a1628">
   <meta name="description" content="追踪海外市场新闻、宏观数据与地缘事件，查看短期股市影响及验证指标。">
   <title>市场新闻 | 宏观市场看板</title>
-  <link rel="stylesheet" href="css/market-news.css">
-  <script src="js/market-data.js" defer></script>
-  <script src="js/market-news.js" defer></script>
+  <link rel="stylesheet" href="css/market-news.css?v=20261208">
+  <script src="js/market-data.js?v=20261208" defer></script>
+  <script src="js/market-news.js?v=20261208" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -66,6 +66,7 @@
           <label>市场影响
             <select id="direction">
               <option value="">全部标注</option>
+              <option value="reported">已报道走势</option>
               <option value="bullish">利好</option>
               <option value="bearish">利空</option>
               <option value="mixed">分化</option>
@@ -146,7 +147,7 @@
 
         <details class="side-panel methodology">
           <summary>影响标签与更新说明</summary>
-          <p>内容摘要依据公开报道简介或机构公告。来源只提供标题时，卡片会注明摘要依据。</p>
+          <p>内容摘要依据公开报道简介或机构公告。中文译文核验数字、单位和常见实体，英文摘要保留来源原文。</p>
           <p>利好与利空针对卡片所列市场或板块，按短期传导研判。分化表示不同板块方向可能相反，或同一事件存在相反的作用渠道。待确认表示条件、预期差或方向仍待核实。</p>
           <p>「已报道走势」描述报道中的市场变化。「情景研判」是按公开标题推断的影响。日期时间统一为北京时间。公开订阅源计划每 30 分钟检查一次，实际到达时间取决于来源与任务运行。</p>
         </details>
@@ -167,6 +168,7 @@
           <strong class="event-facts-label">内容摘要</strong>
           <p class="event-facts-text"></p>
         </div>
+        <p class="event-observed" hidden><strong>已报道走势</strong> <span class="event-move"></span></p>
         <div class="event-impact">
           <span class="tag"></span>
           <span class="event-market"></span>

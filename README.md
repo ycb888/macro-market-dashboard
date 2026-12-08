@@ -2,14 +2,15 @@
 
 [打开看板](https://ycb888.github.io/macro-market-dashboard/) · [市场新闻](https://ycb888.github.io/macro-market-dashboard/market-news.html)
 
-看板覆盖全球股指、美债、信用利差、原油、美国通胀和就业，以及美国、中国和日本的 OECD 领先指标。每项显示原始观测日期。标普等权相对强弱按 RSP 与 SPY 复权收盘价之比计算 20 个交易日的变化。
+看板覆盖全球股指、美债、信用利差、原油、美国通胀和就业，以及美国、中国和日本的 OECD 领先指标。各指标显示原始观测日期。标普等权相对强弱按 RSP 与 SPY 复权收盘价之比计算 20 个交易日的变化。
 
-市场新闻保留出处和发布时间。内容摘要基于新闻源公开的简介或公告，市场影响另列并标注对象和依据。首批摘要已逐条复核。后续优先提供中文，自动翻译不可用或数字核对不通过时显示发布方提供的英文摘要。来源只提供标题时，卡片会注明摘要依据。
+市场新闻保留原文和发布时间。卡片分别显示内容摘要、报道中的价格走势和市场影响。中文摘要经数字、单位、常见实体及文本完整性校验。需要复核时显示来源的英文简介。
 
 ## 数据与部署
 
-- 指标来自 [FRED](https://fred.stlouisfed.org/) 与 [Yahoo Finance](https://finance.yahoo.com/)。新闻源和机构链接见市场新闻页。
-- GitHub Pages 使用 `main` 根目录。定时任务每半小时尝试采集新闻，每 12 小时尝试采集指标，并把快照更新到独立的 `market-news-data` 分支。来源短时故障时保留最近有效数据，页面继续显示相应观测日期。
-- 中文翻译在工作流中运行 [NLLB](https://huggingface.co/facebook/nllb-200-distilled-600M) 模型。无需付费 API 密钥。
+- 指标来自 [FRED](https://fred.stlouisfed.org/)、[美国财政部](https://home.treasury.gov/resource-center/data-chart-center/interest-rates)与 [Yahoo Finance](https://finance.yahoo.com/)。FRED 批量采集失败或返回较早的日期时，会单独补抓。美股指数和美债可使用相同口径的备用来源，页面会标明来源。
+- GitHub Pages 使用 `main` 根目录。GitHub Actions 每半小时尝试采集新闻，指标根据各自上次成功采集的时间更新。失败的指标保留最后的有效值，可在下一次任务中补采。手动运行选择 `metrics` 会立即尝试全部指标。
+- 新闻快照在采集后直接发布，中文译文随后补充。上线数据写入 `market-news-data` 分支。新闻超过 90 分钟未刷新时，页面显示延迟标记。
+- 中文翻译使用 [Argos Translate](https://github.com/argosopentech/argos-translate) 的英中模型，由 GitHub Actions 运行。模型和依赖固定版本，无需 API 密钥。
 
 在项目目录运行 `python3 -m http.server 8000` 可本地查看。

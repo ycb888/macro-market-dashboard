@@ -292,3 +292,28 @@ details p, .social-links, #x-timeline:not(:empty) { margin-top: .4rem; }
   margin-top: .2rem;
   color: var(--text);
 }
+
+.event-observed {
+  display: flex;
+  gap: .4rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  color: #d5e5fb;
+  margin: .55rem 0;
+  font-size: .875rem;
+}
+
+.event-observed strong {
+  color: var(--blue);
+  font-weight: 650;
+}
+
+.data-flag {
+  color: var(--blue);
+  font-size: .8125rem;
+  white-space: nowrap;
+}
+
+.data-flag[data-warning="true"], #feed-status[data-state="warning"], .news-delay {
+  color: #f6d591;
+}

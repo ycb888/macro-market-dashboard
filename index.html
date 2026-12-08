@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#0a1628">
   <meta name="description" content="跟踪全球股市、宏观指标、利率、信用与海外市场新闻。">
   <title>宏观市场看板</title>
-  <link rel="stylesheet" href="css/market-news.css">
-  <link rel="stylesheet" href="css/dashboard.css">
-  <script src="js/market-data.js" defer></script>
-  <script src="js/dashboard.js" defer></script>
+  <link rel="stylesheet" href="css/market-news.css?v=20261208">
+  <link rel="stylesheet" href="css/dashboard.css?v=20261208">
+  <script src="js/market-data.js?v=20261208" defer></script>
+  <script src="js/dashboard.js?v=20261208" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -98,11 +98,12 @@
           <h2 id="news-heading">最新新闻</h2>
           <a href="market-news.html">全部市场新闻</a>
         </div>
+        <p id="headline-status" class="news-delay" role="status" hidden></p>
         <div id="headline-list" class="headline-list"></div>
       </section>
     </div>
     <footer class="dashboard-footer">
-      <p>数据来自 FRED 与 Yahoo Finance。消息的发布时间使用北京时间，指标以原始观测日期为准。</p>
+      <p>指标来自 FRED、美国财政部与 Yahoo Finance。新闻时间使用北京时间，指标日期为数据源的观测日。</p>
       <a href="https://github.com/ycb888/macro-market-dashboard">GitHub 项目</a>
     </footer>
   </main>

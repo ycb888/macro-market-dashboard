@@ -50,7 +50,7 @@ COMPANIES = {
 
 def equity_market(text):
     for pattern, market in (
-        (r"\b(s&p 500|wall street|u\.?s\.? (?:stocks|shares|equities)|american stocks)\b", "美股"),
+        (r"\b(s&p 500|wall street|u\.?s\.? (?:stocks?|shares|equities)|american stocks?)\b", "美股"),
         (r"\bnasdaq\b", "纳斯达克"),
         (r"\b(dow jones|dow industrials)\b", "道琼斯指数"),
         (r"\b(indian (?:stocks|shares)|nifty|sensex)\b", "印度股市"),
@@ -58,6 +58,7 @@ def equity_market(text):
         (r"\b(kospi|korean (?:stocks|shares))\b", "韩国股市"),
         (r"\b(asian (?:stocks|shares|equities)|asia(?:'s)? (?:stocks|shares|equities))\b", "亚太股市"),
         (r"\b(hang seng|hong kong (?:stocks|shares))\b", "港股"),
+        (r"\b(taiwan(?:ese)? (?:stocks|shares|equities)|taiex)\b", "台股"),
         (r"\b(csi 300|a-shares|chinese (?:stocks|shares|equities))\b", "中国股市"),
         (r"\b(ftse|british (?:stocks|shares)|uk (?:stocks|shares))\b", "英国股市"),
         (r"\b(stoxx|european (?:stocks|shares|equities))\b", "欧洲股市"),
@@ -69,18 +70,32 @@ def equity_market(text):
     return "报道所涉股市"
 
 
-def market_move(title):
-    negative = has(title, rf"\b{EQUITIES}\s+{DOWN}\b|\b{EQUITIES}\s+(?:extend|pare)\s+losses\b")
-    positive = has(title, rf"\b{EQUITIES}\s+{UP}\b|\blifts?\s+(?:\w+\s+)?{EQUITIES}\b")
-    if has(title, rf"\b{EQUITIES}\s+(?:pare\s+gains|cut\s+losses|reverse|(?:to|could|may|might)\s+{DOWN})\b"):
+def reported_move(headline):
+    title = headline.casefold().replace("’", "'")
+    # The reason that follows an observed move may itself be tentative.
+    lead = re.split(r"\b(?:as|after|amid|because|while|with)\b", title, maxsplit=1)[0]
+    if lead.endswith("?") or has(lead, PROSPECTIVE):
         return None
-    if positive == negative:
+    futures = r"(?:stock(?: index)? futures|(?:s&p 500|nasdaq(?: 100)?|dow(?: jones)?) futures)"
+    asset = rf"(?:{futures}|{EQUITIES})"
+    negative = re.search(rf"\b({asset})\s+{DOWN}\b", lead)
+    positive = re.search(rf"\b({asset})\s+{UP}\b", lead)
+    lift = re.search(rf"\blifts?\s+(?:\w+\s+)?({EQUITIES})\b", lead)
+    if bool(negative) == bool(positive or lift):
         return None
-    return Impact(
-        "bullish" if positive else "bearish", equity_market(title),
-        "报道所涉股市出现上涨。" if positive else "报道所涉股市出现下跌。",
-        "对应指数、板块广度与收盘表现", "已报道走势",
-    )
+
+    movement = negative or positive or lift
+    market = equity_market(lead)
+    asset_name = movement.group(1)
+    if "futures" in asset_name:
+        if "nasdaq 100" in asset_name:
+            market = "纳斯达克 100 指数期货"
+        else:
+            market = "股指期货" if market == "报道所涉股市" else f"{market}股指期货"
+    elif market == "报道所涉股市" and asset_name == "shares":
+        company = re.search(COMPANY_TOKEN, lead[:movement.start()], re.I)
+        market = f"{COMPANIES[company.group().lower()]}股价" if company else "报道所涉个股"
+    return {"direction": "down" if negative else "up", "market": market}
 
 
 def classify(headline, description="", default=None):
@@ -109,9 +124,11 @@ def classify(headline, description="", default=None):
             impact = FALLBACK["geopolitics"]
         return "geopolitics", asdict(impact)
 
-    observed = market_move(title)
-    if observed and not tentative:
-        return "markets", asdict(observed)
+    observed = reported_move(headline)
+    if observed:
+        impact = Impact("watch", observed["market"], "关注报道中的走势能否延续。",
+                        "对应指数、板块广度与收盘表现", "后续方向待确认")
+        return "markets", asdict(impact)
 
     if company and has(title, COMPANY_EVENT):
         market = COMPANIES[company.group().lower()]

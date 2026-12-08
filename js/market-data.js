@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  const DAY = 86_400_000;
+  const NEWS_MAX_AGE = 90 * 60_000;
+
   function branchUrl(file) {
     const match = location.hostname.match(/^([\w-]+)\.github\.io$/);
     const repository = location.pathname.split("/")[1];
@@ -45,5 +48,23 @@
   const validDashboard = (data) => Number.isFinite(Date.parse(data?.collected_at))
     && data.series && typeof data.series === "object";
 
-  window.marketData = { load, validNews, validDashboard };
+  function indicatorHealth(series, day, now = Date.now()) {
+    const limit = series?.stale_after_days ?? ({ daily: 5, weekly: 16, monthly: 85 }[series?.frequency]);
+    const age = Math.floor(now / DAY) - Math.floor(Date.parse(day) / DAY);
+    const stale = age > limit;
+    const retained = series?.fetch_status === "retained";
+    const label = [stale ? "观测滞后" : "", retained ? "沿用上次" : series?.fetch_status === "fallback" ? "备用来源" : ""]
+      .filter(Boolean).join(" · ");
+    return { label, warning: stale || retained };
+  }
+
+  function reportedMove(item) {
+    const move = item.reported_move;
+    if (move && ["up", "down"].includes(move.direction) && move.market) {
+      return `${move.market}${move.direction === "up" ? "上涨" : "下跌"}`;
+    }
+    return "";
+  }
+
+  window.marketData = { load, validNews, validDashboard, indicatorHealth, reportedMove, NEWS_MAX_AGE };
 })();

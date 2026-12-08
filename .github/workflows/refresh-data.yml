@@ -6,10 +6,16 @@ on:
     paths:
       - '.github/workflows/refresh-data.yml'
       - 'scripts/**'
-      - 'package*.json'
+      - 'tests/**'
   schedule:
     - cron: '17,47 * * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'auto 更新到期数据，news 补采新闻，metrics 强制补采指标'
+        type: choice
+        default: auto
+        options: [auto, news, metrics]
 
 concurrency:
   group: market-news-data
@@ -18,6 +24,9 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  REFRESH_MODE: ${{ inputs.mode || 'auto' }}
+
 jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
@@ -25,14 +34,16 @@ jobs:
     timeout-minutes: 16
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare data branch and collect sources
+      - name: Check refresh and classification rules
+        if: github.event_name == 'push'
+        run: python3 -m unittest discover -s tests
+      - name: Open retained data branch
         id: data
         shell: bash
         run: |
           ref=refs/heads/market-news-data
           target="$RUNNER_TEMP/market-data"
-          existing="$(git ls-remote --heads origin "$ref")"
-          if [[ -n "$existing" ]]; then
+          if [[ -n "$(git ls-remote --heads origin "$ref")" ]]; then
             git fetch --depth=1 --no-tags origin "$ref"
             git worktree add --detach "$target" FETCH_HEAD
           else
@@ -41,53 +52,71 @@ jobs:
             mkdir -p "$target/data"
             cp data/market_{news,dashboard}.json "$target/data/"
           fi
-          python3 scripts/fetch_dashboard.py --output "$target/data/market_dashboard.json" --min-hours 12 ||
-            echo "::warning::Market indicators retained the previous snapshot."
-          python3 scripts/fetch_market_news.py --output "$target/data/market_news.json" ||
-            echo "::warning::Market news retained the previous snapshot."
           echo "directory=$target" >> "$GITHUB_OUTPUT"
-          python3 - "$target/data/market_news.json" <<'PY'
+
+      - name: Collect and publish news
+        if: env.REFRESH_MODE != 'metrics'
+        id: news
+        env:
+          SNAPSHOT_DIR: ${{ steps.data.outputs.directory }}
+        shell: bash
+        run: |
+          snapshot="$SNAPSHOT_DIR/data/market_news.json"
+          python3 scripts/fetch_market_news.py --output "$snapshot" ||
+            echo "::warning::All news feeds failed; the latest successful snapshot is retained."
+          bash scripts/publish_snapshot.sh "$SNAPSHOT_DIR" market_news.json
+          PYTHONPATH=scripts python3 - "$snapshot" <<'PY'
+          from datetime import UTC, datetime, timedelta
           import json
           import os
           import sys
 
+          from news_quality import TRANSLATION_VERSION
+
           with open(sys.argv[1], encoding="utf-8") as source:
-              items = json.load(source)["items"]
-          if any(item.get("facts") and not item.get("facts_zh") and not item.get("translation_checked") for item in items):
+              data = json.load(source)
+          if datetime.now(UTC) - datetime.fromisoformat(data["collected_at"]) > timedelta(minutes=90):
+              print("::warning::News has not been successfully collected for more than 90 minutes.")
+          if any(item.get("facts") and not item.get("facts_zh") and item.get("translation_version") != TRANSLATION_VERSION
+                 for item in data["items"]):
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
                   output.write("translate=true\n")
           PY
 
-      - if: steps.data.outputs.translate == 'true'
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-      - if: steps.data.outputs.translate == 'true'
-        uses: actions/cache@v4
-        with:
-          path: .model-cache
-          key: nllb-en-zh-261c31d-q8
-      - name: Generate Chinese news summaries
-        if: steps.data.outputs.translate == 'true'
-        continue-on-error: true
+      - name: Refresh market indicators
+        if: env.REFRESH_MODE != 'news'
         env:
-          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
-          NEWS_DIR: ${{ steps.data.outputs.directory }}
-        run: |
-          npm ci --no-audit --no-fund
-          node scripts/translate_news.mjs "$NEWS_DIR/data/market_news.json"
-
-      - name: Publish data snapshot
-        env:
-          NEWS_DIR: ${{ steps.data.outputs.directory }}
+          SNAPSHOT_DIR: ${{ steps.data.outputs.directory }}
         shell: bash
         run: |
-          git -C "$NEWS_DIR" add data/market_news.json data/market_dashboard.json
-          if git -C "$NEWS_DIR" diff --cached --quiet; then
-            exit 0
+          min_hours=12
+          if [[ "$REFRESH_MODE" == "metrics" ]]; then
+            min_hours=0
           fi
-          git -C "$NEWS_DIR" -c user.name="github-actions[bot]" \
-            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -m "Refresh market and news data"
-          git -C "$NEWS_DIR" push origin HEAD:refs/heads/market-news-data
+          python3 scripts/fetch_dashboard.py --output "$SNAPSHOT_DIR/data/market_dashboard.json" --min-hours "$min_hours" ||
+            echo "::warning::Market indicator sources failed; previous observations are retained."
+          bash scripts/publish_snapshot.sh "$SNAPSHOT_DIR" market_dashboard.json
+
+      - if: steps.news.outputs.translate == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements-translate.txt
+
+      - if: steps.news.outputs.translate == 'true'
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: .model-cache
+          key: argos-en-zh-433e7c4-v2
+
+      - name: Check and publish Chinese summaries
+        if: steps.news.outputs.translate == 'true'
+        continue-on-error: true
+        env:
+          SNAPSHOT_DIR: ${{ steps.data.outputs.directory }}
+        run: |
+          python3 -m pip install -r scripts/requirements-translate.txt
+          python3 scripts/translate_news.py "$SNAPSHOT_DIR/data/market_news.json"
+          bash scripts/publish_snapshot.sh "$SNAPSHOT_DIR" market_news.json

@@ -8,6 +8,7 @@
     markets: "股市与资金", macro: "宏观与央行", geopolitics: "政策与地缘", corporate: "公司与行业",
   };
   const directions = { bullish: "利好", bearish: "利空", mixed: "分化", watch: "待确认" };
+  const marketData = window.marketData;
   const dateTime = new Intl.DateTimeFormat("zh-CN", {
     timeZone: "Asia/Shanghai", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
     hourCycle: "h23",
@@ -55,7 +56,12 @@
     const facts = row.querySelector(".event-facts-text");
     facts.textContent = item.facts_zh || item.facts || item.title;
     facts.lang = item.facts_zh ? "zh-CN" : "en";
-    set(".event-facts-label", item.facts_basis && item.facts_basis !== "headline" ? "内容摘要" : "内容摘要 · 依据标题");
+    const basis = item.facts_basis === "headline" ? "依据标题" : item.facts_zh ? "" : "来源英文";
+    set(".event-facts-label", basis ? `内容摘要 · ${basis}` : "内容摘要");
+
+    const movement = marketData.reportedMove(item);
+    row.querySelector(".event-observed").hidden = !movement;
+    if (movement) set(".event-move", movement);
 
     const impact = item.impact;
     const tag = row.querySelector(".tag");
@@ -81,7 +87,7 @@
         : !publisher || item.group === publisher;
       return published >= cutoff && published <= now
         && (!category || item.category === category)
-        && (!direction || item.impact.direction === direction)
+        && (!direction || (direction === "reported" ? marketData.reportedMove(item) : item.impact.direction === direction))
         && groupMatches;
     }).sort((a, b) => b.published_at.localeCompare(a.published_at));
 
@@ -98,19 +104,21 @@
   function renderFeedStatus() {
     const age = Date.now() - Date.parse(snapshot.collected_at);
     const stamp = dateTime.format(new Date(snapshot.collected_at));
-    const qualifiers = [retainedFrom, age > 2 * hour ? "采集延迟" : ""].filter(Boolean);
-    feedStatus.textContent = `采集于 ${stamp} 北京时间${qualifiers.length ? ` · ${qualifiers.join(" · ")}` : ""}`;
+    const late = age > marketData.NEWS_MAX_AGE;
+    const qualifiers = [retainedFrom, late ? "超过 90 分钟未更新" : ""].filter(Boolean);
+    feedStatus.dataset.state = late ? "warning" : "ok";
+    feedStatus.textContent = `上次成功采集 ${stamp} 北京时间${qualifiers.length ? ` · ${qualifiers.join(" · ")}` : ""}`;
 
     const feeds = Object.values(snapshot.feeds);
     for (const label of document.querySelectorAll("[data-feed-state]")) {
       const group = feeds.filter((feed) => feed?.group === label.dataset.feedState);
       const working = group.filter((feed) => feed.status === "ok").length;
       const latest = group.map((feed) => feed.latest_published_at).filter(Boolean).sort().at(-1);
-      const warning = age > 2 * hour || working < group.length || !group.length;
+      const warning = late || working < group.length || !group.length;
       label.dataset.state = warning ? "warning" : "ok";
       if (!working) label.textContent = "暂不可用";
       else if (working < group.length) label.textContent = "部分可用";
-      else label.textContent = age > 2 * hour ? "采集延迟" : "已同步";
+      else label.textContent = late ? "采集延迟" : "已同步";
       label.title = latest ? `来源最新发布 ${dateTime.format(new Date(latest))} 北京时间` : "";
     }
   }
@@ -120,8 +128,8 @@
     loading = true;
     refresh.disabled = true;
     try {
-      const { data: candidate, bundled } = await window.marketData.load(
-        "market_news.json", 2 * hour, window.marketData.validNews
+      const { data: candidate, bundled } = await marketData.load(
+        "market_news.json", marketData.NEWS_MAX_AGE, marketData.validNews
       );
       if (!snapshot || Date.parse(candidate.collected_at) >= Date.parse(snapshot.collected_at)) {
         snapshot = candidate;
@@ -203,7 +211,18 @@
     date.className = "metric-date";
     if (current) date.dateTime = current.date;
     date.textContent = current ? current.date : "暂无数据";
+    if (series?.last_success_at) {
+      date.title = `上次成功采集 ${dateTime.format(new Date(series.last_success_at))} 北京时间 · ${series.source}`;
+    }
     article.append(title, row, date);
+    const status = marketData.indicatorHealth(series, current?.date);
+    if (status.label) {
+      const flag = document.createElement("div");
+      flag.className = "data-flag";
+      flag.dataset.warning = String(status.warning);
+      flag.textContent = status.label;
+      article.append(flag);
+    }
     return article;
   }
 

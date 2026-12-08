@@ -150,3 +150,14 @@ html { scroll-behavior: smooth; }
   .trend-panel .chart-options { justify-content: flex-end; }
   #trend-chart { height: 210px; }
 }
+
+.observation {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .45rem;
+}
+
+.macro-table .observation { justify-content: flex-end; }
+.headline-move { margin-top: .25rem; color: var(--blue); font-size: .875rem; }
+.news-delay { margin-bottom: .65rem; font-size: .875rem; }
