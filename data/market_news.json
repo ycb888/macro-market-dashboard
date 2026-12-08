@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-08T20:21:10Z",
-  "collected_at": "2026-12-08T20:21:10Z",
+  "checked_at": "2026-12-08T20:23:36Z",
+  "collected_at": "2026-12-08T20:23:36Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T20:01:42Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T20:10:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T19:48:46Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T18:58:15Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T19:31:06Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-08T20:21:10Z",
+      "last_success_at": "2026-12-08T20:23:36Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
@@ -379,11 +379,11 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Tories pledge to scrap stamp duty on shares for most companies",
@@ -656,12 +656,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "Nvidia说，它发现自己对与黄某某事件有关的财务报告的内部控制存在\"实质性弱点\".",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "英伟达 (NVDA)股价"
-      },
-      "facts_zh": "Nvidia说，它发现自己对与黄某某事件有关的财务报告的内部控制存在\"实质性弱点\".",
-      "translation_version": 2
+      }
     },
     {
       "title": "China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
