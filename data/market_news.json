@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "铜作为投资者在星期三晚些时候等待着美联储的利率决定，以及明年影响商品需求的货币政策线索。",
+      "translation_version": 2
     },
     {
       "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "集装箱航运公司明年面临大量新船，有可能损害利润，结束因战争造成的干扰和港口堵塞而引发的暴风雨年。",
+      "translation_version": 2
     },
     {
       "title": "China’s Producer Inflation Cools for First Time in Four Months",
@@ -180,7 +184,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
@@ -302,7 +307,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "由于投资者在美联储的利率决定之前就持之以恒，而Nvidia公司推迟季度财务申报的最后期限又增加了对人工智能交易的担忧，亚洲股票下降。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
