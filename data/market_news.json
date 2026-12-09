@@ -100,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴西央行在当年的最后决定中很可能保持利率不变，因为持续的通货膨胀压力和对路易斯·伊纳西奥·卢拉·达席尔瓦总统财政政策的担忧超过了越来越多的证据表明拉丁美洲最大经济体正在失去势头。",
+      "translation_version": 2
     },
     {
       "title": "B&M Shares Head for Record Year as Turnaround Takes Hold",
@@ -492,7 +494,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "铜在美联储的利率决定之前获得了收益，而投资者也寻求明年货币政策前景的线索。",
+      "translation_version": 2
     },
     {
       "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
@@ -691,7 +695,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "星期二上涨后，随着对中东油轮的袭击不断升级，石油变得稳定，这引起了人们对能源出口中断的关切。",
+      "translation_version": 2
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -733,7 +739,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "随着贸易商等待Nvidia Corp.的季度申报和Broadcom Inc.的收入来清除该部门的关键障碍，技术股票将股权市场拖低于星期三的美国利率决定。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
