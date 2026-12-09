@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-09T10:50:21Z",
-  "collected_at": "2026-12-09T10:50:21Z",
+  "checked_at": "2026-12-09T11:50:22Z",
+  "collected_at": "2026-12-09T11:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
-      "latest_published_at": "2026-12-09T10:41:57Z"
+      "last_success_at": "2026-12-09T11:50:22Z",
+      "latest_published_at": "2026-12-09T11:46:47Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
-      "latest_published_at": "2026-12-09T10:19:23Z"
+      "last_success_at": "2026-12-09T11:50:22Z",
+      "latest_published_at": "2026-12-09T10:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
-      "latest_published_at": "2026-12-09T10:26:23Z"
+      "last_success_at": "2026-12-09T11:50:22Z",
+      "latest_published_at": "2026-12-09T11:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
+      "last_success_at": "2026-12-09T11:50:22Z",
       "latest_published_at": "2026-12-09T09:57:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
-      "latest_published_at": "2026-12-09T10:33:42Z"
+      "last_success_at": "2026-12-09T11:50:22Z",
+      "latest_published_at": "2026-12-09T11:01:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
+      "last_success_at": "2026-12-09T11:50:22Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
+      "last_success_at": "2026-12-09T11:50:22Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
+      "last_success_at": "2026-12-09T11:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
+      "last_success_at": "2026-12-09T11:50:22Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T10:50:21Z",
+      "last_success_at": "2026-12-09T11:50:22Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot",
+      "published_at": "2026-12-09T10:56:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Options trades show bets on a rally in Treasuries.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
@@ -88,7 +106,7 @@
       "title": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide",
       "published_at": "2026-12-09T10:30:00Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -660,14 +678,14 @@
       "translation_version": 2
     },
     {
-      "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "title": "Gold Edges Higher Before Fed Decision and Warsh Press Conference",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
       "published_at": "2026-12-08T23:26:45Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Gold traded in a narrow range ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
+      "facts": "Gold edged higher ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -675,9 +693,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "黄金在美联储当年最后政策会议之前进行狭义交易，贸易商在未来几个月将注意力转向中央银行的利率路径。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
@@ -736,12 +752,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "随着贸易商等待Nvidia Corp.的季度申报和Broadcom Inc.的收入来清除该部门的关键障碍，技术股票将股权市场拖低于星期三的美国利率决定。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "随着贸易商等待Nvidia Corp.的季度申报和Broadcom Inc.的收入来清除该部门的关键障碍，技术股票将股权市场拖低于星期三的美国利率决定。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -804,14 +820,14 @@
       "translation_version": 2
     },
     {
-      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
+      "title": "US Invites Oil Traders to Talks About Boosting Mideast Flows",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
       "published_at": "2026-12-08T20:01:42Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East even as shipping is under near-daily attack around the Strait of Hormuz.",
+      "facts": "The US called oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East while shipping is under near-daily attack around the Strait of Hormuz.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -819,8 +835,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut",
