@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Qube Research& Technologies已经停止在一个方案下积极进行交易，这个方案向贡献者支付其股票采摘想法的费用，而是将使用模拟来监测今年战略交付低于预期回报后的想法.",
+      "translation_version": 2
     },
     {
       "title": "WHO Seeks Six-Month Congo Ceasefire to Curb Deadly Ebola Crisis",
@@ -98,7 +100,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "世界卫生组织要求联合国安理会推动刚果民主共和国东部六个月的停火，旨在遏制埃博拉疫情迅速爆发，成为世界上最糟糕的疫情。",
+      "translation_version": 2
     },
     {
       "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
@@ -116,7 +120,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "越来越多的油轮正在从阿拉伯联合酋长国的富贾伊拉港进行重要的船对船货物转运，这表明最近对那里船只的袭击可能给将中东用品运入全球市场的重要工作带来压力。",
+      "translation_version": 2
     },
     {
       "title": "Inflation a Big Factor in Fed Rate Decision Ahead of Warsh Speech: Live Updates",
@@ -1052,7 +1058,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于美国政府的数据表明国内库存不断增加，石油在薄薄贸易中稳定下来，从而缓解了对石油供应的一些担忧，因为对油轮的袭击不断升级，威胁到中东的能源出口。",
+      "translation_version": 2
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -1094,7 +1102,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "华尔街的商人为美联储的利率决定准备了股票，市场也在等待Nvidia公司的财务报表。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
