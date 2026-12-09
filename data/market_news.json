@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-09T09:51:34Z",
-  "collected_at": "2026-12-09T09:51:34Z",
+  "checked_at": "2026-12-09T10:50:21Z",
+  "collected_at": "2026-12-09T10:50:21Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
-      "latest_published_at": "2026-12-09T09:29:44Z"
+      "last_success_at": "2026-12-09T10:50:21Z",
+      "latest_published_at": "2026-12-09T10:41:57Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
-      "latest_published_at": "2026-12-09T09:26:31Z"
+      "last_success_at": "2026-12-09T10:50:21Z",
+      "latest_published_at": "2026-12-09T10:19:23Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
-      "latest_published_at": "2026-12-09T09:45:27Z"
+      "last_success_at": "2026-12-09T10:50:21Z",
+      "latest_published_at": "2026-12-09T10:26:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
-      "latest_published_at": "2026-12-09T09:49:37Z"
+      "last_success_at": "2026-12-09T10:50:21Z",
+      "latest_published_at": "2026-12-09T09:57:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
-      "latest_published_at": "2026-12-09T08:23:34Z"
+      "last_success_at": "2026-12-09T10:50:21Z",
+      "latest_published_at": "2026-12-09T10:33:42Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
+      "last_success_at": "2026-12-09T10:50:21Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
+      "last_success_at": "2026-12-09T10:50:21Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
+      "last_success_at": "2026-12-09T10:50:21Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
+      "last_success_at": "2026-12-09T10:50:21Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T09:51:34Z",
+      "last_success_at": "2026-12-09T10:50:21Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+      "published_at": "2026-12-09T10:33:42Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "facts_zh": "也门支持的胡塞叛军警告说，他们正准备在星期二晚上袭击前袭击王国塔.",
+      "translation_version": 2
+    },
+    {
+      "title": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide",
+      "published_at": "2026-12-09T10:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year, as persistent inflation pressures and concerns about President Luiz Inácio Lula da Silva’s fiscal policy outweigh mounting evidence that Latin America’s largest economy is losing momentum.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "B&M Shares Head for Record Year as Turnaround Takes Hold",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/b-m-shares-head-for-record-year-as-turnaround-takes-hold",
@@ -120,26 +158,6 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-      "published_at": "2026-12-09T08:23:34Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
-        "basis": "待确认"
-      },
-      "facts_zh": "也门支持的胡塞叛军警告说，他们正准备在星期二晚上袭击前袭击王国塔.",
       "translation_version": 2
     },
     {
@@ -399,7 +417,7 @@
       "translation_version": 2
     },
     {
-      "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
+      "title": "Treasuries Rally as Traders Eye AI Risks Before Fed Decision",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
       "published_at": "2026-12-09T03:43:18Z",
       "feed": "bloomberg-markets",
@@ -459,14 +477,14 @@
       "translation_version": 2
     },
     {
-      "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+      "title": "Copper Rises as Market Focuses on Final Fed Decision of Year",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting",
       "published_at": "2026-12-09T02:35:06Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Copper gained as investors awaited the Federal Reserve’s interest-rate decision later Wednesday, as well as clues on monetary policy for next year that will impact commodities demand.",
+      "facts": "Copper gained ahead of the Federal Reserve’s interest-rate decision later Wednesday, with investors also seeking clues on the outlook for monetary policy next year.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -474,9 +492,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "铜作为投资者在星期三晚些时候等待着美联储的利率决定，以及明年影响商品需求的货币政策线索。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
@@ -667,7 +683,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil steadied after its first gain in four sessions on Tuesday, as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
+      "facts": "Oil steadied after rising Tuesday as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -675,9 +691,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油在星期二举行的四次会议上首次获得石油，因为对中东油轮的袭击不断升级，引起人们对能源出口中断的关切。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -707,7 +721,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Fresh selling in technology stocks dragged equity markets lower ahead of the latest US interest rate decision as traders waited for Nvidia Corp.’s quarterly filing and Broadcom Inc. earnings to dispel some uncertainty.",
+      "facts": "Technology stocks dragged equity markets lower ahead of Wednesday’s US interest rate decision as traders waited for Nvidia Corp.’s quarterly filing and Broadcom Inc. earnings to clear key hurdles for the sector.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -716,8 +730,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "随着贸易商等待Nvidia公司季度申报和Broadcom公司的收入以消除一些不确定性，技术股票的新鲜销售将股市拖低了美国最新的利率决定。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
@@ -3267,65 +3279,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "实际国内生产总值 (GDP) 在2131个县增加,在947个县减少,并在2025年在37个县保持不变.县级变化从埃斯梅拉尔达县 (NV) 增加127.2%,到哈斯凯尔县 (KS) 减少32.4%. 美国纳维加州纳维加斯州纳维格尔斯州纳威尔斯州 (NV),纳维加尔州纳维克州纳维基州纳维吉州纳维尔斯州. 克州"
-    },
-    {
-      "title": "Ghana Inflation Unexpectedly Cools for First in Four Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/ghana-inflation-unexpectedly-cools-for-first-in-four-months",
-      "published_at": "2026-12-02T10:36:07Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Ghana’s annual inflation unexpectedly slowed in November for the first time in four months.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
-      "published_at": "2026-12-02T10:29:04Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Dangote Petroleum Refinery and Petrochemicals FZE fell on its second day of trading after a debut rally in shares of Africa’s biggest company with a primary local listing.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "丹戈特炼油厂和石油化工FZE在非洲最大公司的股票首次上市后，在交易的第二天下跌。",
-      "translation_version": 2
-    },
-    {
-      "title": "EU Forces Boarded Russian Shadow Fleet Oil Tanker in Arabian Sea",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/eu-forces-boarded-russian-shadow-fleet-oil-tanker-in-arabian-sea",
-      "published_at": "2026-12-02T09:59:17Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A Spanish military unit boarded an oil tanker in the Arabian Sea that the European Union suspects is linked to Russia’s shadow fleet, the first such interdiction by the bloc outside of European waters.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "一支西班牙军事部队在阿拉伯海登上一艘油轮，欧盟怀疑该油轮与俄罗斯的影子舰队有关联，这是该集团在欧洲水域外首次进行拦截。",
-      "translation_version": 2
     }
   ]
 }
