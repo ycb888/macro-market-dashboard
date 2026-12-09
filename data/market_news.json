@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-09T21:50:18Z",
-  "collected_at": "2026-12-09T21:50:18Z",
+  "checked_at": "2026-12-09T22:50:19Z",
+  "collected_at": "2026-12-09T22:50:19Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
-      "latest_published_at": "2026-12-09T21:44:32Z"
+      "last_success_at": "2026-12-09T22:50:19Z",
+      "latest_published_at": "2026-12-09T22:30:22Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
-      "latest_published_at": "2026-12-09T21:05:41Z"
+      "last_success_at": "2026-12-09T22:50:19Z",
+      "latest_published_at": "2026-12-09T22:39:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
-      "latest_published_at": "2026-12-09T21:29:07Z"
+      "last_success_at": "2026-12-09T22:50:19Z",
+      "latest_published_at": "2026-12-09T22:34:18Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-12-09T21:05:59Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-12-09T21:41:34Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T21:50:18Z",
+      "last_success_at": "2026-12-09T22:50:19Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "RBNZ Wary Sustained Low Currency May Fan Inflation, Silk Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/rbnz-wary-sustained-low-currency-may-fan-inflation-silk-says",
+      "published_at": "2026-12-09T22:39:06Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "New Zealand’s central bank is closely monitoring the low kiwi dollar over concerns sustained weakness may fan inflation, Assistant Governor Karen Silk said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Fed Dot Plot Explained: What It Signals for Interest Rates in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-dot-plot-explained-what-it-signals-for-interest-rates-in-2027",
+      "published_at": "2026-12-09T22:03:27Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "For more than a decade, officials at the US Federal Reserve have shared their predictions on future interest rates via a small scatter chart published four times a year. Nineteen central bank policymakers can offer their projections, reflected anonymously on the dot plot.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
+      "published_at": "2026-12-09T21:54:34Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Brazil’s central bank held borrowing costs steady as above-target inflation and uncertainty over President Luiz Inácio Lula da Silva’s fiscal policies stand in the way of interest rate cuts despite growing signs of economic weakness.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
+      "published_at": "2026-12-09T21:48:24Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The yen slumped to its lowest level since July after the Federal Reserve lifted interest rates as expected and signaled that further monetary-policy tightening is likely next year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "mixed",
+        "market": "美股",
+        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
+        "watch": "2 年期美债、利率期货、政策声明",
+        "basis": "情景研判"
+      }
+    },
     {
       "title": "Trump Accuses Fed of Trying to ‘Kill’ US Economy With Rate Hike",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-accuses-fed-of-trying-to-kill-us-economy-with-rate-hike",
@@ -225,14 +297,14 @@
       "translation_version": 2
     },
     {
-      "title": "US Treasuries Rally as Fed Tightening Stirs 2027 Growth Angst",
+      "title": "Treasuries Rally as Fed’s Inflation Focus Buoys Confidence",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
       "published_at": "2026-12-09T19:12:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Treasuries rose as the Federal Reserve’s latest interest-rate increase and signaling of further monetary tightening led to concern that the fight against inflation stands to come at the cost of economic growth.",
+      "facts": "US Treasuries rallied after the Federal Reserve raised its benchmark interest rate and signaled more increases to come, boosting traders’ confidence in the central bank’s determination to bring down inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -240,9 +312,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "随着美联储最新的利率增长和货币进一步收紧的信号，国库增加，导致人们担心与通货膨胀作斗争会以经济增长为代价。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
@@ -1408,7 +1478,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Stocks bounced and bond yields fell as the Federal Reserve reiterated a commitment to bring inflation to its target.",
+      "facts": "Stocks bounced and bond yields fell as the Federal Reserve reiterated a commitment to bring inflation to the target.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1416,9 +1486,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "由于美联储再次承诺实现通货膨胀目标，股票回升，债券收益率下降。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -3901,50 +3969,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "印度央行可能会提高利率，以便在星期五举行第二次直面会议，遏制价格压力的扩大，投资者会关注更大的增长是否会提前结束紧缩周期。",
-      "translation_version": 2
-    },
-    {
-      "title": "Decision on Rosebank oil field likely to be pushed into next year",
-      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
-      "published_at": "2026-12-02T22:37:03Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "关于是否批准油田的辩论证明在工党议员中存在很大分歧。",
-      "translation_version": 2
-    },
-    {
-      "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-02T22:03:46Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Traders pulled back from risk after a plunge in Bitcoin, sending stocks lower and prompting a flight to the safety of bonds.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
-      },
-      "facts_zh": "交易商在比特币跌落后从风险中撤回，将股票送低，并促使飞机飞往保证金的安全.",
       "translation_version": 2
     }
   ]
