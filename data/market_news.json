@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "对人工智能股票交易的担忧推动了对避风港和交易商的需求，这些交易商准备做出一项美联储利率决定。",
+      "translation_version": 2
     },
     {
       "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
@@ -217,7 +219,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "New Zealand Sees Further ‘Calibrated’ Tightening After Rate Hike",
@@ -235,7 +238,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "新西兰决策者预计,2027年将进一步“调整”紧缩政策，在此之前，今年第三次提高利率，以努力应对日益严重的通货膨胀压力。",
+      "translation_version": 2
     },
     {
       "title": "Luxury Villa Operator NOTA Shares Tumble 23% on Tokyo Debut",
@@ -380,7 +385,9 @@
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克股指期货"
-      }
+      },
+      "facts_zh": "Nasdaq期货随着亚洲股票的减少而下降，因为投资者在Nvidia公司提交延迟季度金融报告的最后期限之前对人工智能交易持谨慎态度，而美联储的利率决定则增加了不确定性。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
