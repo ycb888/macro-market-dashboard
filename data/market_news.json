@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-09T19:50:14Z",
-  "collected_at": "2026-12-09T19:50:14Z",
+  "checked_at": "2026-12-09T20:50:14Z",
+  "collected_at": "2026-12-09T20:50:14Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
-      "latest_published_at": "2026-12-09T19:32:57Z"
+      "last_success_at": "2026-12-09T20:50:14Z",
+      "latest_published_at": "2026-12-09T20:35:11Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
-      "latest_published_at": "2026-12-09T19:01:02Z"
+      "last_success_at": "2026-12-09T20:50:14Z",
+      "latest_published_at": "2026-12-09T19:48:49Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
-      "latest_published_at": "2026-12-09T19:39:32Z"
+      "last_success_at": "2026-12-09T20:50:14Z",
+      "latest_published_at": "2026-12-09T19:57:07Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
-      "latest_published_at": "2026-12-09T19:28:25Z"
+      "last_success_at": "2026-12-09T20:50:14Z",
+      "latest_published_at": "2026-12-09T20:30:14Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
+      "last_success_at": "2026-12-09T20:50:14Z",
       "latest_published_at": "2026-12-09T19:29:10Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
+      "last_success_at": "2026-12-09T20:50:14Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
+      "last_success_at": "2026-12-09T20:50:14Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
+      "last_success_at": "2026-12-09T20:50:14Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
+      "last_success_at": "2026-12-09T20:50:14Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T19:50:14Z",
+      "last_success_at": "2026-12-09T20:50:14Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Dollar Gains as Fed Hikes, Traders Bet on Further Tightening",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
+      "published_at": "2026-12-09T19:43:29Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The dollar climbed as the Federal Reserve delivered a widely expected interest-rate hike and signaled further policy tightening is ahead.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bob-michele-says-fed-s-dot-plot-reveals-how-wrong-we-all-were",
+      "published_at": "2026-12-09T19:40:21Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "JPMorgan Asset Management’s Bob Michele said Federal Reserve policymakers’ forecast exposed their concern over the need for more interest-rate increases and taught Wall Street “how wrong we all were” about the outlook for 2027.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
@@ -105,24 +141,22 @@
       "translation_version": 2
     },
     {
-      "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
+      "title": "US Treasuries Rally as Fed Tightening Stirs 2027 Growth Angst",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
       "published_at": "2026-12-09T19:12:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Short-dated US Treasuries fell and the dollar rose after the Federal Reserve lifted interest rates and signaled it will keep tightening monetary policy next year in a bid to tame inflation.",
+      "facts": "Treasuries rose as the Federal Reserve’s latest interest-rate increase and signaling of further monetary tightening led to concern that the fight against inflation stands to come at the cost of economic growth.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "mixed",
-        "market": "美股",
-        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
-        "watch": "2 年期美债、利率期货、政策声明",
-        "basis": "情景研判"
-      },
-      "facts_zh": "美联储取消利率后，美国短期国债下跌, 美元升值, 并暗示明年将继续收紧货币政策, 以遏制通货膨胀。",
-      "translation_version": 2
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
     },
     {
       "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
@@ -145,14 +179,14 @@
       "translation_version": 2
     },
     {
-      "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
+      "title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027",
       "published_at": "2026-12-09T19:00:01Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Federal Reserve officials unanimously raised interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald Trump to lower borrowing costs.",
+      "facts": "Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald Trump to lower borrowing costs.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "mixed",
@@ -160,9 +194,7 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      },
-      "facts_zh": "美联储官员一致将利率提高四分之一个百分点，并预示明年会有更多涨幅，以对抗持续通货膨胀，无视唐纳德·特朗普总统降低借贷成本的呼吁.",
-      "translation_version": 2
+      }
     },
     {
       "title": "Key Takeaways From Fed Decision to Raise Interest Rates",
@@ -486,14 +518,14 @@
       "translation_version": 2
     },
     {
-      "title": "US Stocks Drop as Traders Digest Fed’s Move, Brace for Warsh",
+      "title": "US Stocks Decline After Fed Rate Decision, Warsh’s Comments",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings",
       "published_at": "2026-12-09T12:47:31Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks fell after the Federal Reserve raised interest rates by a quarter percentage point, as widely expected.",
+      "facts": "US stocks fell after the Federal Reserve indicated it would continue to raise interest rates to tamp down on inflation following a widely anticipated quarter-point hike on Wednesday.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -505,9 +537,7 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      },
-      "facts_zh": "在美联储将利率提高四分之一后，美国股票下跌，这是人们普遍预期的。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
@@ -530,7 +560,7 @@
       "translation_version": 2
     },
     {
-      "title": "Mexico’s Inflation Ticks Up Before Expected Banxico Hold",
+      "title": "Mexico Inflation Rate Ticks Up Before Expected Banxico Hold",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/mexico-s-inflation-ticks-up-ahead-of-expected-banxico-rate-hold",
       "published_at": "2026-12-09T12:19:34Z",
       "feed": "bloomberg-economics",
@@ -1252,7 +1282,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil steadied in thin trading as US government data pointed to growing domestic stockpiles, easing some supply concerns as escalating attacks on tankers threaten Middle East energy exports.",
+      "facts": "Oil steadied in thin trading as US government data pointed to growing stockpiles, easing some supply concerns as escalating attacks on tankers threaten Middle East exports.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1260,9 +1290,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "由于美国政府的数据表明国内库存不断增加，石油在薄薄贸易中稳定下来，从而缓解了对石油供应的一些担忧，因为对油轮的袭击不断升级，威胁到中东的能源出口。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -1301,11 +1329,11 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
