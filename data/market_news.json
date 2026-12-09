@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-09T16:50:20Z",
-  "collected_at": "2026-12-09T16:50:20Z",
+  "checked_at": "2026-12-09T17:50:20Z",
+  "collected_at": "2026-12-09T17:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
-      "latest_published_at": "2026-12-09T16:29:17Z"
+      "last_success_at": "2026-12-09T17:50:20Z",
+      "latest_published_at": "2026-12-09T17:30:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
+      "last_success_at": "2026-12-09T17:50:20Z",
       "latest_published_at": "2026-12-09T16:16:44Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
-      "latest_published_at": "2026-12-09T16:27:04Z"
+      "last_success_at": "2026-12-09T17:50:20Z",
+      "latest_published_at": "2026-12-09T17:13:55Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
-      "latest_published_at": "2026-12-09T16:08:33Z"
+      "last_success_at": "2026-12-09T17:50:20Z",
+      "latest_published_at": "2026-12-09T17:45:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
-      "latest_published_at": "2026-12-09T16:15:16Z"
+      "last_success_at": "2026-12-09T17:50:20Z",
+      "latest_published_at": "2026-12-09T16:55:04Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
+      "last_success_at": "2026-12-09T17:50:20Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
+      "last_success_at": "2026-12-09T17:50:20Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
+      "last_success_at": "2026-12-09T17:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
+      "last_success_at": "2026-12-09T17:50:20Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T16:50:20Z",
+      "last_success_at": "2026-12-09T17:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/qrt-stops-payouts-on-external-stock-tips-as-strategy-disappoints",
+      "published_at": "2026-12-09T17:07:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Qube Research & Technologies has stopped actively trading under a program that pays contributors for their stock picking ideas and will instead use simulations to monitor ideas after the strategy delivered weaker than expected returns this year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "WHO Seeks Six-Month Congo Ceasefire to Curb Deadly Ebola Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/who-seeks-six-month-congo-ceasefire-to-curb-deadly-ebola-crisis",
+      "published_at": "2026-12-09T17:06:11Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The World Health Organization asked the United Nations Security Council to push for a six-month ceasefire in eastern Democratic Republic of Congo, aimed at containing an Ebola outbreak on pace to become the world’s worst ever.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount",
+      "published_at": "2026-12-09T16:43:14Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Inflation a Big Factor in Fed Rate Decision Ahead of Warsh Speech: Live Updates",
       "url": "https://www.bloomberg.com/news/live-blog/2026-12-09/fed-rate-decision-and-warsh-press-conference-live-updates",
@@ -161,11 +215,11 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
@@ -990,7 +1044,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil steadied after rising Tuesday as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
+      "facts": "Oil steadied in thin trading as US government data pointed to growing domestic stockpiles, easing some supply concerns as escalating attacks on tankers threaten Middle East energy exports.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -998,9 +1052,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "星期二上涨后，随着对中东油轮的袭击不断升级，石油变得稳定，这引起了人们对能源出口中断的关切。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -1023,24 +1075,26 @@
       "translation_version": 2
     },
     {
-      "title": "S&P 500 Churns Before Fed Decision as Nvidia Gains: Markets Wrap",
+      "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-08T22:08:46Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Wall Street traders gearing up for the Federal Reserve interest-rate decision left stocks wavering, with the market also awaiting Nvidia Corp.’s financial statement.",
+      "category": "markets",
+      "facts": "Wall Street traders gearing up for the Federal Reserve interest-rate decision sent stocks down, with the market also awaiting Nvidia Corp.’s financial statement.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "华尔街交易商为美联储的利率决定而准备的股票波动，市场也在等待Nvidia公司的财务报表。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "down",
+        "market": "美股"
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
