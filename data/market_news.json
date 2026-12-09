@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-09T13:50:18Z",
-  "collected_at": "2026-12-09T13:50:18Z",
+  "checked_at": "2026-12-09T14:50:17Z",
+  "collected_at": "2026-12-09T14:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
-      "latest_published_at": "2026-12-09T13:11:30Z"
+      "last_success_at": "2026-12-09T14:50:17Z",
+      "latest_published_at": "2026-12-09T14:45:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
-      "latest_published_at": "2026-12-09T13:01:00Z"
+      "last_success_at": "2026-12-09T14:50:17Z",
+      "latest_published_at": "2026-12-09T13:54:33Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
-      "latest_published_at": "2026-12-09T13:33:40Z"
+      "last_success_at": "2026-12-09T14:50:17Z",
+      "latest_published_at": "2026-12-09T14:18:39Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
-      "latest_published_at": "2026-12-09T13:08:04Z"
+      "last_success_at": "2026-12-09T14:50:17Z",
+      "latest_published_at": "2026-12-09T14:44:10Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
-      "latest_published_at": "2026-12-09T13:40:59Z"
+      "last_success_at": "2026-12-09T14:50:17Z",
+      "latest_published_at": "2026-12-09T14:14:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
+      "last_success_at": "2026-12-09T14:50:17Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
+      "last_success_at": "2026-12-09T14:50:17Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
+      "last_success_at": "2026-12-09T14:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
+      "last_success_at": "2026-12-09T14:50:17Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T13:50:18Z",
-      "latest_published_at": "2026-12-08T14:00:00Z"
+      "last_success_at": "2026-12-09T14:50:17Z",
+      "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bgn-snaps-up-senior-oil-and-metals-traders-in-fresh-hiring-spree",
+      "published_at": "2026-12-09T14:07:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Commodities merchant BGN has hired more senior oil and metals traders as it continues to expand its global operations.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Path to US-Mexico Trade Deal Outlined in Atlantic Council Report",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/path-to-us-mexico-trade-deal-outlined-in-atlantic-council-report",
+      "published_at": "2026-12-09T14:00:00Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "A new report from the Atlantic Council outlines what a potential trade agreement between the US and Mexico may look like, describing three narrow deals that would provide movement in talks amid the ongoing North American trade pact review.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "published_at": "2026-12-09T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry",
+      "published_at": "2026-12-09T13:54:33Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Traders surveying the market risks over the next two days see a greater chance of volatility in US stocks after pivotal inflation data than a widely expected Federal Reserve interest-rate hike.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/vitol-in-talks-with-sk-innovation-over-buying-oil-refinery-stake",
@@ -839,27 +911,21 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Fall as Tech Worries Linger Ahead of Fed: Markets Wrap",
+      "title": "Stocks Drift Before Fed Decision as Nvidia Climbs: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-08T22:08:46Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "Technology stocks dragged equity markets lower ahead of Wednesday’s US interest rate decision as traders waited for Nvidia Corp.’s quarterly filing and Broadcom Inc. earnings to clear key hurdles for the sector.",
+      "category": "corporate",
+      "facts": "Wall Street traders left stocks wavering before the Federal Reserve decision, with Nvidia Corp. rebounding as investors awaited its financial statement.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "随着贸易商等待Nvidia Corp.的季度申报和Broadcom Inc.的收入来清除该部门的关键障碍，技术股票将股权市场拖低于星期三的美国利率决定。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
       }
     },
     {
@@ -1102,7 +1168,7 @@
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "published_at": "2026-12-08T14:00:00Z",
       "feed": "eia-energy",
       "source": "U.S. Energy Information Administration",
@@ -1116,9 +1182,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "亚利桑那州是该国人口增长最快的州之一，导致对运输燃料的需求不断增长。它也是PADD 5中唯一一个没有运营石油精炼厂的州，通过管道接收来自南加利福尼亚州，新墨西哥州和德克萨斯州的精炼产品.",
-      "translation_version": 2
+      }
     },
     {
       "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
@@ -1698,6 +1762,24 @@
       },
       "facts_zh": "明年年初即将接管欧洲央行的巴勃罗·赫南德斯·德科斯(Pablo Hernandez de Cos)表示，他准备采取必要的果断行动，将通胀率恢复到2%。",
       "translation_version": 2
+    },
+    {
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "published_at": "2026-12-07T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "What this remote location reveals about your energy bills",
