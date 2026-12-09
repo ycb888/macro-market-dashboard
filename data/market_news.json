@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "总统唐纳德·特朗普指责美联储在央行一致提高利率后\"尽一切可能扼杀\"美国经济，无视他提出的降低借贷成本的要求.",
+      "translation_version": 2
     },
     {
       "title": "Colombia President Espriella Says He Was Target of Drone Attack",
@@ -98,7 +100,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Abelardo de la Espriella总统说，他是星期三哥伦比亚西南部无人机袭击的目标，因为不断上升的暴力席卷了安第斯国家。",
+      "translation_version": 2
     },
     {
       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
@@ -136,7 +140,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储的瓦尔什时代的肖像正在出现。 前进方向比许多人所希望的要少。",
+      "translation_version": 2
     },
     {
       "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -154,7 +160,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "特朗普称更高的利率\"非常不公平\"，并表示降低利率将有助于政府偿还债务.",
+      "translation_version": 2
     },
     {
       "title": "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
@@ -172,7 +180,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美元在达到一年多来的最高水平后，星期三贬值，因为美联储提高了利率，并表明进一步收紧政策，这很可能会遏制通货膨胀。",
+      "translation_version": 2
     },
     {
       "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
@@ -448,7 +458,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储德军特朗普加盟 暴风雪:全覆盖",
+      "translation_version": 2
     },
     {
       "title": "Iran’s Economy Under Pressure From Trump’s War, Sanctions, Hormuz Blockade",
@@ -609,7 +621,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于美联储表示将继续提高利率，以抑制通货膨胀，美国股票在最初下降之后逆转了走势。",
+      "translation_version": 2
     },
     {
       "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
@@ -1342,7 +1356,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储表示明年将进一步提高利率, 以抵挡凯文·沃什(Kevin Warsh)主席的评论比预期的要少。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
@@ -1400,7 +1416,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于美联储再次承诺实现通货膨胀目标，股票回升，债券收益率下降。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
