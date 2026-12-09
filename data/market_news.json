@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "中国生产商通胀在四个月中首次降温，消费物价增长再次放缓，这标志着能源成本的飙升可能会有所缓解。",
+      "translation_version": 2
     },
     {
       "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
@@ -98,7 +100,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "花旗集团股份有限公司为2027年的韩国股票设定了较低的目标，由于对人工智能交易的怀疑，与其他华尔街银行一起在市场上拨号回粗鲁.",
+      "translation_version": 2
     },
     {
       "title": "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike",
@@ -116,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "总统唐纳德·特朗普在预期提高利率的前一天尖锐地批评美联储，重申长期以来有人抱怨央行应该降低利率以加速增长，而不是增加利率以试图抑制通货膨胀.",
+      "translation_version": 2
     },
     {
       "title": "Hillhouse-Backed NOTA Shares Fall After $160 Million Tokyo IPO",
@@ -217,7 +223,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油在星期二举行的四次会议上首次获得石油，因为对中东油轮的袭击不断升级，引起人们对能源出口中断的关切。",
+      "translation_version": 2
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -496,7 +504,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "伊朗几乎每天都有导弹和无人驾驶飞机袭击霍尔木兹海峡附近的航运，这是波斯湾石油和天然气流动恢复的最严峻考验。",
+      "translation_version": 2
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
@@ -933,7 +943,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Gold Fields Ltd在本周早些时候第二次被拒绝后，撤回了对Northern Star Resources Ltd的改良现金和股权收购提议，将澳大利亚最大金矿商的股权下调了近12%。",
+      "translation_version": 2
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
