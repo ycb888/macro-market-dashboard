@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "本月的一次关键经济会议可能为中国股票提供新的支持，投资者预计北京公司会继续致力于股票，同时缓和全面刺激的希望。",
+      "translation_version": 2
     },
     {
       "title": "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储预计今年星期三将第二次提高利率，因为中央银行的压力越来越大，要表明如何需要高利率来控制持续通货膨胀。",
+      "translation_version": 2
     },
     {
       "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
@@ -116,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "黄金在美联储当年最后政策会议之前是稳定的，在未来几个月中，贸易商将注意力转向中央银行的利率路径。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
@@ -134,7 +140,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "在星期二的四次会议上，由于对中东油轮的袭击不断升级，石油在推进之后首次稳定下来，这引起了人们对能源出口中断的关切。",
+      "translation_version": 2
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
@@ -172,7 +180,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于投资者在美联储的利率决定之前就持之以恒，而Nvidia Corp.推迟的季度财务申报使得对人工智能贸易的担忧依然存续，亚洲的股票也随之下降。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -630,7 +640,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "日本控制的几艘前往富贾伊拉的石油超级油罐船在阿拉伯海停了下来，在最近几天的多次袭击之后，船主们可能越来越警惕在转运区捡到原油。",
+      "translation_version": 2
     },
     {
       "title": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
@@ -824,7 +836,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Gold Fields Ltd.在澳大利亚最大的金矿商拒绝这一做法后，撤回了Northern Star Resources Ltd的第二次收购提议，称甜化后的现金部分不够有说服力.",
+      "translation_version": 2
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
