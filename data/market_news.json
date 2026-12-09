@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-09T04:50:22Z",
-  "collected_at": "2026-12-09T04:50:22Z",
+  "checked_at": "2026-12-09T05:50:22Z",
+  "collected_at": "2026-12-09T05:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
-      "latest_published_at": "2026-12-09T04:24:38Z"
+      "last_success_at": "2026-12-09T05:50:22Z",
+      "latest_published_at": "2026-12-09T05:27:47Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
-      "latest_published_at": "2026-12-09T02:00:00Z"
+      "last_success_at": "2026-12-09T05:50:22Z",
+      "latest_published_at": "2026-12-09T05:28:25Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
-      "latest_published_at": "2026-12-09T02:56:13Z"
+      "last_success_at": "2026-12-09T05:50:22Z",
+      "latest_published_at": "2026-12-09T05:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-12-09T04:23:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-12-09T02:54:35Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T04:50:22Z",
+      "last_success_at": "2026-12-09T05:50:22Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
+      "published_at": "2026-12-09T05:28:25Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Vietnam said Wednesday that it has concluded trade deal talks with the US, days after the capital city Hanoi unveiled plans to build a proposed nearly $1 billion Trump Tower complex.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
+      "published_at": "2026-12-09T05:26:20Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Iran-backed Houthi militants struck Riyadh’s landmark Kingdom Tower in an attack that injured 13 people and marked the latest in a series of tit-for-tat strikes between the militant group and Saudi Arabia.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Air France-KLM, Ryanair Show Split in European Airline Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/air-france-klm-ryanair-show-split-in-european-airline-stocks",
+      "published_at": "2026-12-09T05:15:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Elevated fuel costs are driving a widening divide between Europe’s premium and low-cost airlines, leaving stock investors contending with an uneven outlook for the sector.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
@@ -313,7 +367,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Gold was steady ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
+      "facts": "Gold traded in a narrow range ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -321,9 +375,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "黄金在美联储当年最后政策会议之前是稳定的，在未来几个月中，贸易商将注意力转向中央银行的利率路径。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
@@ -382,12 +434,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "Nasdaq期货随着亚洲股票的减少而下降，因为投资者在Nvidia公司提交延迟季度金融报告的最后期限之前对人工智能交易持谨慎态度，而美联储的利率决定则增加了不确定性。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克股指期货"
-      },
-      "facts_zh": "Nasdaq期货随着亚洲股票的减少而下降，因为投资者在Nvidia公司提交延迟季度金融报告的最后期限之前对人工智能交易持谨慎态度，而美联储的利率决定则增加了不确定性。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -3050,26 +3102,6 @@
         "basis": "待确认"
       },
       "facts_zh": "Gold Fields Ltd.对澳大利亚最大的金矿公司Northern Star Resources Ltd的收购投标进行了甜化，取消了早先被目标公司拒绝的报价中的现金部分。",
-      "translation_version": 2
-    },
-    {
-      "title": "Kyrgyzstan’s Economy Reaps Rewards as Russia Sanctions Spur Growth",
-      "url": "https://www.bloomberg.com/news/features/2026-12-02/kyrgyzstan-s-economy-reaps-rewards-as-russia-sanctions-spur-growth",
-      "published_at": "2026-12-02T05:00:23Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Kyrgyzstan has been a conduit for goods going in and out of Russia. Now it’s trying to become a permanent Silk Road transit hub.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "吉尔吉斯斯坦一直是进出俄罗斯的货物的渠道。现在，它正试图成为一个永久性的丝绸之路中转枢纽。",
       "translation_version": 2
     }
   ]
