@@ -100,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日元在美联储政策决定前对美元贬值，接近使贸易商对日本当局可能干预的警惕水平。",
+      "translation_version": 2
     },
     {
       "title": "UK’s Consumer Stocks Lose Their Defensive Appeal",
@@ -157,7 +159,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "法国财政部长罗兰·莱斯库尔(Roland Lescure)表示，增长将低于今年和明年的预测，并且需要更多的储蓄来实现政府的赤字削减目标.",
+      "translation_version": 2
     },
     {
       "title": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
@@ -657,7 +661,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "随着贸易商等待Nvidia公司季度申报和Broadcom公司的收入以消除一些不确定性，技术股票的新鲜销售将股市拖低了美国最新的利率决定。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
