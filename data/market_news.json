@@ -80,7 +80,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "PT Bumi Atsiri Prima的股票在该公司完成印度尼西亚第一个首次公开出价之后，其交易首发量猛增，因为MSCI公司警告说，将降级为独立地位。",
+      "translation_version": 2
     },
     {
       "title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "摩根斯坦利在第一季度将布伦特原油的价格前景每桶减少5美元，以明年可能恢复全球盈余为例。",
+      "translation_version": 2
     },
     {
       "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
@@ -156,7 +160,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
@@ -341,7 +346,9 @@
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克股指期货"
-      }
+      },
+      "facts_zh": "随着投资者在Nvidia公司推迟季度财务申报的最后期限之前对人工智能贸易持谨慎态度，而美联储的利率决定又增加了不确定性，因此股票与Nasdaq期货相比有所下降。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -556,7 +563,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "印度和美国正在寻求在未来几天内完成贸易谈判，尽管与美国正在进行的调查有关的一些问题可能仍未解决，印度最高外交官维克拉姆·米斯里星期二说。",
+      "translation_version": 2
     },
     {
       "title": "Rising Attacks Outside Hormuz Pressure Gulf Oil and Gas",
