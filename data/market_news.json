@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Vitol Group与韩国SK创新公司正在晚期会谈，讨论收购该公司炼油厂的一半，这是商品交易公司在整个石油供应链购买有形资产的最新例子。",
+      "translation_version": 2
     },
     {
       "title": "Mexico’s Inflation Ticks Up Ahead of Expected Banxico Rate Hold",
@@ -98,7 +100,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Corruption Fears Fuel Bipartisan DC Stock Ban Push",
@@ -116,7 +119,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "两党的努力面临着一条不确定的道路。",
+      "translation_version": 2
     },
     {
       "title": "US export controls on advanced chips",
@@ -134,7 +139,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "出口管制的使用已经受到欧洲的批评",
+      "translation_version": 2
     },
     {
       "title": "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike?",
@@ -152,7 +159,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "Kevin Warsh需要以AI的焦虑和政治压力为背景来设定基调.",
+      "translation_version": 2
     },
     {
       "title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
