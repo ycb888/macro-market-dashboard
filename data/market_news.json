@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "通货膨胀是美联储利率决定的一个大因素 沃什演讲的前期:现场更新",
+      "translation_version": 2
     },
     {
       "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
@@ -162,7 +164,8 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
@@ -975,7 +978,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "黄金在美联储当年的最后政策会议之前就提前了，在未来几个月中，贸易商将注意力转向央行的利率之路.",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
@@ -1033,7 +1038,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "华尔街交易商为美联储的利率决定而准备的股票波动，市场也在等待Nvidia公司的财务报表。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
