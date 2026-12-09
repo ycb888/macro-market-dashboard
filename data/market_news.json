@@ -80,7 +80,8 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
@@ -98,7 +99,9 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "伊朗支持的胡塞激进分子袭击了具有里程碑意义的利雅得王国塔，袭击造成13人受伤，并标志着该军事团体与沙特阿拉伯之间一系列攻击的最新事件。",
+      "translation_version": 2
     },
     {
       "title": "Air France-KLM, Ryanair Show Split in European Airline Stocks",
@@ -116,7 +119,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "高涨的燃料成本正在导致欧洲的溢价和低价航空公司之间的鸿沟日益扩大，使股票投资者面临该部门前景不平衡的问题。",
+      "translation_version": 2
     },
     {
       "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
@@ -375,7 +380,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "黄金在美联储当年最后政策会议之前进行狭义交易，贸易商在未来几个月将注意力转向中央银行的利率路径。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
