@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-08T23:04:43Z",
-  "collected_at": "2026-12-08T23:04:43Z",
+  "checked_at": "2026-12-09T00:45:33Z",
+  "collected_at": "2026-12-09T00:45:33Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
-      "latest_published_at": "2026-12-08T22:49:48Z"
+      "last_success_at": "2026-12-09T00:45:33Z",
+      "latest_published_at": "2026-12-09T00:07:08Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
-      "latest_published_at": "2026-12-08T22:31:27Z"
+      "last_success_at": "2026-12-09T00:45:33Z",
+      "latest_published_at": "2026-12-09T00:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
-      "latest_published_at": "2026-12-08T22:38:00Z"
+      "last_success_at": "2026-12-09T00:45:33Z",
+      "latest_published_at": "2026-12-09T00:13:43Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
-      "latest_published_at": "2026-12-08T18:58:15Z"
+      "last_success_at": "2026-12-09T00:45:33Z",
+      "latest_published_at": "2026-12-09T00:00:11Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
-      "latest_published_at": "2026-12-08T21:42:10Z"
+      "last_success_at": "2026-12-09T00:45:33Z",
+      "latest_published_at": "2026-12-08T23:10:52Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
+      "last_success_at": "2026-12-09T00:45:33Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
+      "last_success_at": "2026-12-09T00:45:33Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
+      "last_success_at": "2026-12-09T00:45:33Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
+      "last_success_at": "2026-12-09T00:45:33Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-08T23:04:43Z",
+      "last_success_at": "2026-12-09T00:45:33Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
+      "published_at": "2026-12-09T00:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A key economic meeting this month may offer fresh support for Chinese stocks, with investors anticipating Beijing’s continued commitment to equities while tempering hopes for sweeping stimulus.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide",
+      "published_at": "2026-12-09T00:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Federal Reserve is expected to raise interest rates for the second time this year on Wednesday as pressure builds on the central bank to signal how high rates may need to go to tame persistent inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
+      "published_at": "2026-12-08T23:26:45Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold was steady ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 9",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+      "published_at": "2026-12-08T23:05:14Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied after advancing for the first time in four sessions on Tuesday as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
       "url": "https://www.bloomberg.com/news/features/2026-12-08/takaichi-needs-inflation-to-beat-debt-even-if-voters-hate-it",
@@ -85,14 +157,14 @@
       "translation_version": 2
     },
     {
-      "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+      "title": "Asian Stocks, Treasury Futures Dip in Runup to Fed: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-08T22:08:46Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Asian stocks were poised to fall as renewed volatility in technology shares threatened to unsettle markets ahead of Nvidia Corp.’s delayed quarterly financial filing and the Federal Reserve’s interest-rate decision.",
+      "facts": "Asian stocks declined as investors held back ahead of the Federal Reserve’s interest-rate decision, while Nvidia Corp.’s delayed quarterly financial filing kept concerns over the artificial intelligence trade alive.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -100,9 +172,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "由于Nvidia公司推迟季度财务申报和美联储的利率决定之前，技术股份再度波动，市场面临不稳定的威胁，亚洲股票随时会下跌。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -545,6 +615,24 @@
       "translation_version": 2
     },
     {
+      "title": "Oil Supertankers Bound for Fujairah U-Turn After Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+      "published_at": "2026-12-08T07:04:37Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A couple of Japanese-controlled oil supertankers heading to Fujairah have paused in the Arabian Sea, a possible sign shipowners are becoming wary of picking up crude in the trans-shipment area following multiple attacks in recent days.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
       "title": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
       "published_at": "2026-12-08T02:52:08Z",
@@ -719,6 +807,24 @@
       },
       "facts_zh": "在美联储决定前, 贸易商不愿做出大动作, 股票收益微薄。",
       "translation_version": 2
+    },
+    {
+      "title": "Gold Fields Pulls Northern Star Bid as New Offer Rejected",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+      "published_at": "2026-12-07T21:30:32Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Gold Fields Ltd. withdrew a second takeover offer for Northern Star Resources Ltd. after Australia’s biggest gold miner rejected the approach, saying the sweetened cash portion was not sufficiently compelling.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -2725,25 +2831,6 @@
         "basis": "待确认"
       },
       "facts_zh": "吉尔吉斯斯坦一直是进出俄罗斯的货物的渠道。现在，它正试图成为一个永久性的丝绸之路中转枢纽。",
-      "translation_version": 2
-    },
-    {
-      "title": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-      "published_at": "2026-12-02T00:06:09Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold edged higher ahead of further US jobs data that could offer clues on the Federal Reserve’s interest-rate path beyond December.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
