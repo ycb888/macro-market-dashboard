@@ -100,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "特朗普总统本周早些时候在美联储面前挥霍，要求\"强烈\"的削减，因为他继续索赔利率目前\"太高了\".",
+      "translation_version": 2
     },
     {
       "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
@@ -118,7 +120,9 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "美联储取消利率后，美国短期国债下跌, 美元升值, 并暗示明年将继续收紧货币政策, 以遏制通货膨胀。",
+      "translation_version": 2
     },
     {
       "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
@@ -136,7 +140,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国央行用美联储的所谓“点”图示利率路径，表明2027年年终联邦基金利率的中值预测为4.625% 。 星期三的决策者将基准利率提高了25个基点。",
+      "translation_version": 2
     },
     {
       "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
@@ -154,7 +160,9 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "美联储官员一致将利率提高四分之一个百分点，并预示明年会有更多涨幅，以对抗持续通货膨胀，无视唐纳德·特朗普总统降低借贷成本的呼吁.",
+      "translation_version": 2
     },
     {
       "title": "Key Takeaways From Fed Decision to Raise Interest Rates",
@@ -172,7 +180,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -190,7 +199,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储发布FOMC声明",
+      "translation_version": 2
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -208,7 +219,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Can Trump Influence the Federal Reserve and Interest Rates?",
@@ -246,7 +258,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Megaspy的老板说，一个声称代表公司行事的人\"从来没有授权\"这样做.",
+      "translation_version": 2
     },
     {
       "title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
@@ -491,7 +505,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "在美联储将利率提高四分之一后，美国股票下跌，这是人们普遍预期的。",
+      "translation_version": 2
     },
     {
       "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
@@ -1224,7 +1240,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "黄金在美联储提供预期利率涨幅后下跌，并预示明年可能会有更多的涨幅，这给贵金属带来了进一步头风。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 9",
@@ -1286,7 +1304,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
