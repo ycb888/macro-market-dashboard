@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-09T08:50:26Z",
-  "collected_at": "2026-12-09T08:50:26Z",
+  "checked_at": "2026-12-09T09:51:34Z",
+  "collected_at": "2026-12-09T09:51:34Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
-      "latest_published_at": "2026-12-09T08:38:48Z"
+      "last_success_at": "2026-12-09T09:51:34Z",
+      "latest_published_at": "2026-12-09T09:29:44Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
-      "latest_published_at": "2026-12-09T07:24:50Z"
+      "last_success_at": "2026-12-09T09:51:34Z",
+      "latest_published_at": "2026-12-09T09:26:31Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
-      "latest_published_at": "2026-12-09T08:31:20Z"
+      "last_success_at": "2026-12-09T09:51:34Z",
+      "latest_published_at": "2026-12-09T09:45:27Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
-      "latest_published_at": "2026-12-09T07:55:27Z"
+      "last_success_at": "2026-12-09T09:51:34Z",
+      "latest_published_at": "2026-12-09T09:49:37Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
+      "last_success_at": "2026-12-09T09:51:34Z",
       "latest_published_at": "2026-12-09T08:23:34Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
+      "last_success_at": "2026-12-09T09:51:34Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
+      "last_success_at": "2026-12-09T09:51:34Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
+      "last_success_at": "2026-12-09T09:51:34Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
+      "last_success_at": "2026-12-09T09:51:34Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T08:50:26Z",
+      "last_success_at": "2026-12-09T09:51:34Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "B&M Shares Head for Record Year as Turnaround Takes Hold",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/b-m-shares-head-for-record-year-as-turnaround-takes-hold",
+      "published_at": "2026-12-09T09:29:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A turnaround at UK discount retailer B&M is delivering a stock-market revival, putting the shares on track for their best year on record.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Lagarde Says Measured Response on Rates Has ECB Well Placed",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/lagarde-says-measured-response-on-rates-has-ecb-in-good-position",
+      "published_at": "2026-12-09T09:26:31Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank’s increases in interest rates since the Iran war began leave it well placed to return inflation to 2%, according to outgoing President Christine Lagarde.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Carlyle’s New Kuwait Office Deepens Ties With Wealthy OPEC State",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/carlyle-s-new-kuwait-office-deepens-ties-with-wealthy-opec-state",
+      "published_at": "2026-12-09T09:21:11Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Carlyle Group Inc. is set to become the latest Wall Street firm to expand into Kuwait, deepening its ties with one of the world’s wealthiest countries and bolstering the state’s attempts to position itself as a regional hub.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
@@ -247,7 +301,7 @@
       "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/australia-retirement-trust-pension-art-recession-risk-rba-rate-hikes-inflation-andrew-fisher",
       "published_at": "2026-12-09T06:07:44Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -658,12 +712,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "随着贸易商等待Nvidia公司季度申报和Broadcom公司的收入以消除一些不确定性，技术股票的新鲜销售将股市拖低了美国最新的利率决定。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "随着贸易商等待Nvidia公司季度申报和Broadcom公司的收入以消除一些不确定性，技术股票的新鲜销售将股市拖低了美国最新的利率决定。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -3267,26 +3321,6 @@
         "basis": "待确认"
       },
       "facts_zh": "一支西班牙军事部队在阿拉伯海登上一艘油轮，欧盟怀疑该油轮与俄罗斯的影子舰队有关联，这是该集团在欧洲水域外首次进行拦截。",
-      "translation_version": 2
-    },
-    {
-      "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer",
-      "published_at": "2026-12-02T09:42:35Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Northern Star Resources Ltd. is considering rejecting a sweetened takeover offer from Gold Fields Ltd., according to people familiar with the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "据熟悉此事的人说,Northern Star Resources Ltd.正在考虑拒绝Gold Fields Ltd的温馨收购提议。",
       "translation_version": 2
     }
   ]
