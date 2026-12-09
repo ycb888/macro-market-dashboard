@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-09T05:50:22Z",
-  "collected_at": "2026-12-09T05:50:22Z",
+  "checked_at": "2026-12-09T06:50:24Z",
+  "collected_at": "2026-12-09T06:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
-      "latest_published_at": "2026-12-09T05:27:47Z"
+      "last_success_at": "2026-12-09T06:50:24Z",
+      "latest_published_at": "2026-12-09T06:33:27Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
-      "latest_published_at": "2026-12-09T05:28:25Z"
+      "last_success_at": "2026-12-09T06:50:24Z",
+      "latest_published_at": "2026-12-09T06:32:57Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
-      "latest_published_at": "2026-12-09T05:00:00Z"
+      "last_success_at": "2026-12-09T06:50:24Z",
+      "latest_published_at": "2026-12-09T06:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
-      "latest_published_at": "2026-12-09T04:23:48Z"
+      "last_success_at": "2026-12-09T06:50:24Z",
+      "latest_published_at": "2026-12-09T06:38:04Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
+      "last_success_at": "2026-12-09T06:50:24Z",
       "latest_published_at": "2026-12-09T02:54:35Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
+      "last_success_at": "2026-12-09T06:50:24Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
+      "last_success_at": "2026-12-09T06:50:24Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
+      "last_success_at": "2026-12-09T06:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
+      "last_success_at": "2026-12-09T06:50:24Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T05:50:22Z",
+      "last_success_at": "2026-12-09T06:50:24Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
+      "published_at": "2026-12-09T06:38:04Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "markets",
+      "facts": "With oil prices high, resident and businesses are having to find new ways to save money.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/australia-retirement-trust-pension-art-recession-risk-rba-rate-hikes-inflation-andrew-fisher",
+      "published_at": "2026-12-09T06:07:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Australian Retirement Trust is grappling with the risk of the country entering into a recession even as it holds out optimism that improving productivity from the AI boom can stave one off.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Mauritius Central Bank Sees Little Room for Rate Cut on Prices",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/mauritius-central-bank-rate-cut-inflation",
+      "published_at": "2026-12-09T06:06:06Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Mauritius’s central bank sees limited scope for cutting rates as inflationary pressures, a vulnerable local currency and rising external costs complicate the case for monetary easing.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
@@ -432,7 +486,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Nasdaq futures declined along with Asian shares as investors turned cautious on the artificial intelligence trade ahead of Nvidia Corp.’s deadline to file its delayed quarterly financials, while the Federal Reserve’s interest-rate decision added to uncertainty.",
+      "facts": "Nasdaq futures declined along with Asian shares as investors turned cautious on the artificial intelligence trade ahead of Nvidia Corp.’s deadline to file its delayed quarterly financials. Treasuries rose on haven demand before the Federal Reserve’s interest-rate decision.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -441,8 +495,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "Nasdaq期货随着亚洲股票的减少而下降，因为投资者在Nvidia公司提交延迟季度金融报告的最后期限之前对人工智能交易持谨慎态度，而美联储的利率决定则增加了不确定性。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克股指期货"
@@ -3089,26 +3141,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
-      "published_at": "2026-12-02T06:36:32Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gold Fields Ltd. sweetened its takeover bid for Australia’s biggest gold miner Northern Star Resources Ltd., lifting the cash component of an earlier offer that was rejected by the target company.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "Gold Fields Ltd.对澳大利亚最大的金矿公司Northern Star Resources Ltd的收购投标进行了甜化，取消了早先被目标公司拒绝的报价中的现金部分。",
       "translation_version": 2
     }
   ]
