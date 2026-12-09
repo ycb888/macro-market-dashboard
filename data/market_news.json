@@ -80,7 +80,9 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "随着结束伊朗战争的外交努力停滞不前，美国打赌，经济压力将迫使伊朗伊斯兰共和国放弃并恢复通过霍尔木兹海峡的正常航运。",
+      "translation_version": 2
     },
     {
       "title": "Defense Policy Bill Cuts Warren-Proposed Shares Buyback Limit",
@@ -98,7 +100,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "一项禁止美国国防承包商在五角大楼不放弃的情况下回购股份和发放股利的建议，从星期二的1.15万亿美元的国防政策法案中被削减.",
+      "translation_version": 2
     },
     {
       "title": "Stocks Climb in Toronto After ‘Dovish Hike’ From Bank of Canada",
@@ -120,7 +124,9 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "多伦多股权在星期三延长了收益，因为投资者说加拿大央行行长蒂夫·麦克莱姆(Tiff Macklem)在星期三早上上扬了道维什利率。",
+      "translation_version": 2
     },
     {
       "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
@@ -138,7 +144,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储的利率决定会影响从抵押贷款到汽车贷款的一切",
+      "translation_version": 2
     },
     {
       "title": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
@@ -709,7 +717,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于对人工智能股票交易的担忧，美国国库在美联储利率决定之前，刺激了对避风港的需求。",
+      "translation_version": 2
     },
     {
       "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
@@ -846,7 +856,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "总统唐纳德·特朗普(DonaldTrump)直接致函美联储理事会成员，敦促他们降低利率，据熟悉此事的人称，他加紧了对美国中央银行的压力运动，要求其放弃周三广泛预期的利率上扬.",
+      "translation_version": 2
     },
     {
       "title": "New Zealand Sees Further ‘Calibrated’ Tightening After Rate Hike",
@@ -1011,7 +1023,9 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "华尔街交易商在Nvidia公司攀升时将股票推高，市场也在等待联邦储备局的利率决定。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
