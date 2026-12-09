@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "随着油价高涨，居民和企业必须找到新的方法来节省资金.",
+      "translation_version": 2
     },
     {
       "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
@@ -98,7 +100,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Mauritius Central Bank Sees Little Room for Rate Cut on Prices",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "毛里求斯中央银行认为削减利率的空间有限，因为通货膨胀压力、脆弱的当地货币和不断上升的外部成本使货币宽松的情况更加复杂。",
+      "translation_version": 2
     },
     {
       "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
@@ -498,7 +503,9 @@
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克股指期货"
-      }
+      },
+      "facts_zh": "纳斯达克期货随着亚洲股权的下降而下降，因为投资者在Nvidia公司提交季度金融报告最后期限之前对人工智能贸易持谨慎态度。在美联储的利率决定之前，国债在避风港需求中上升。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
