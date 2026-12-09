@@ -1,69 +1,127 @@
 {
-  "checked_at": "2026-12-09T22:50:19Z",
-  "collected_at": "2026-12-09T22:50:19Z",
+  "checked_at": "2026-12-09T23:50:58Z",
+  "collected_at": "2026-12-09T23:50:58Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
-      "latest_published_at": "2026-12-09T22:30:22Z"
+      "last_success_at": "2026-12-09T23:50:58Z",
+      "latest_published_at": "2026-12-09T23:05:36Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-12-09T22:39:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
-      "latest_published_at": "2026-12-09T22:34:18Z"
+      "last_success_at": "2026-12-09T23:50:58Z",
+      "latest_published_at": "2026-12-09T23:22:10Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
-      "latest_published_at": "2026-12-09T21:05:59Z"
+      "last_success_at": "2026-12-09T23:50:58Z",
+      "latest_published_at": "2026-12-09T23:48:03Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-12-09T21:41:34Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T22:50:19Z",
+      "last_success_at": "2026-12-09T23:50:58Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-09T23:05:36Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US equity-index futures and bonds rose as Federal Reserve Chair Kevin Warsh’s comments following an expected interest-rate increase fueled optimism that inflation may be brought under control without substantial further tightening.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股股指期货",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "美股股指期货"
+      }
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 10",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+      "published_at": "2026-12-09T23:02:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied in thin trading as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
+      "published_at": "2026-12-09T22:44:12Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The US House passed legislation to bar the president, members of Congress and Supreme Court Justices from buying individual stocks after rejecting broader trading restrictions for themselves and President Donald Trump.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "RBNZ Wary Sustained Low Currency May Fan Inflation, Silk Says",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/rbnz-wary-sustained-low-currency-may-fan-inflation-silk-says",
