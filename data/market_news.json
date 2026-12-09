@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "加上伯克利的薪水差",
+      "translation_version": 2
     },
     {
       "title": "Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery",
@@ -98,7 +100,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "对美国紧缩货币政策的担忧可能达到顶峰，特别是考虑到股票在今天会议前的一段时间里已经像以前一样贬值了。",
+      "translation_version": 2
     },
     {
       "title": "FTSE 100 Live: UK Stocks Set to Outperform as Tech Selloff Returns",
@@ -134,7 +139,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "FTSE 100 Live:作为技术销售收益，联合王国的股票将超过业绩",
+      "translation_version": 2
     },
     {
       "title": "'Oil costs are so high I boil a kettle to wash up'",
@@ -172,7 +179,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Swiggy Ltd和Eternal Ltd的股份在星期三猛增，有迹象表明，印度快速商业市场的竞争可能正在达到顶峰，因为公司在大力扩张后转向盈利。",
+      "translation_version": 2
     },
     {
       "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
@@ -229,7 +238,9 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "也门支持的胡塞叛军警告说，他们正准备在星期二晚上袭击前袭击王国塔.",
+      "translation_version": 2
     },
     {
       "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
@@ -266,7 +277,8 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Air France-KLM, Ryanair Show Split in European Airline Stocks",
