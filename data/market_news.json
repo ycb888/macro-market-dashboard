@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "随着美联储实现广泛预期的利率提升，美元攀升，并预示着今后将进一步紧缩政策。",
+      "translation_version": 2
     },
     {
       "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "JPMorgan资产管理公司的Bob Michele表示，美联储决策者的预测暴露了他们对需要增加利率的关注，并向华尔街教授了2027年的前景“我们所有人都错了”。",
+      "translation_version": 2
     },
     {
       "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
@@ -156,7 +160,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "随着美联储最新的利率增长和货币进一步收紧的信号，国库增加，导致人们担心与通货膨胀作斗争会以经济增长为代价。",
+      "translation_version": 2
     },
     {
       "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
@@ -194,7 +200,9 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "美联储官员一致投票决定将利率提高四分之一，并预示明年会有更多涨幅，以对抗持续的通货膨胀，而无视唐纳德·特朗普总统关于降低借贷成本的呼吁.",
+      "translation_version": 2
     },
     {
       "title": "Key Takeaways From Fed Decision to Raise Interest Rates",
@@ -537,7 +545,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国的股票在美联储表示将继续提高利率，以便在周三出现广泛预期的季度涨幅后减少通货膨胀。",
+      "translation_version": 2
     },
     {
       "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
@@ -1290,7 +1300,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于美国政府的数据表明库存在增加，石油在薄薄贸易中稳定下来，从而缓解了一些供应方面的担忧，因为对油轮的袭击不断升级，威胁到中东的出口。",
+      "translation_version": 2
     },
     {
       "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
