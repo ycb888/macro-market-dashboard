@@ -1,69 +1,145 @@
 {
-  "checked_at": "2026-12-09T14:50:17Z",
-  "collected_at": "2026-12-09T14:50:17Z",
+  "checked_at": "2026-12-09T15:50:17Z",
+  "collected_at": "2026-12-09T15:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
-      "latest_published_at": "2026-12-09T14:45:00Z"
+      "last_success_at": "2026-12-09T15:50:17Z",
+      "latest_published_at": "2026-12-09T15:42:37Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
-      "latest_published_at": "2026-12-09T13:54:33Z"
+      "last_success_at": "2026-12-09T15:50:17Z",
+      "latest_published_at": "2026-12-09T15:16:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
-      "latest_published_at": "2026-12-09T14:18:39Z"
+      "last_success_at": "2026-12-09T15:50:17Z",
+      "latest_published_at": "2026-12-09T15:30:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
-      "latest_published_at": "2026-12-09T14:44:10Z"
+      "last_success_at": "2026-12-09T15:50:17Z",
+      "latest_published_at": "2026-12-09T15:40:05Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
-      "latest_published_at": "2026-12-09T14:14:29Z"
+      "last_success_at": "2026-12-09T15:50:17Z",
+      "latest_published_at": "2026-12-09T15:39:22Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
+      "last_success_at": "2026-12-09T15:50:17Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
+      "last_success_at": "2026-12-09T15:50:17Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
+      "last_success_at": "2026-12-09T15:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
+      "last_success_at": "2026-12-09T15:50:17Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T14:50:17Z",
+      "last_success_at": "2026-12-09T15:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Iran’s Economy Under Pressure From Trump’s War, Sanctions, Hormuz Blockade",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
+      "published_at": "2026-12-09T15:30:00Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "As diplomatic efforts to end the Iran war have stalled, the US is betting that economic pressure will force the Islamic Republic to capitulate and restore normal shipping through the Strait of Hormuz.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Defense Policy Bill Cuts Warren-Proposed Shares Buyback Limit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/defense-policy-bill-cuts-warren-proposed-shares-buyback-limit",
+      "published_at": "2026-12-09T15:28:01Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "A proposal to bar US defense contractors from buying back shares and issuing dividends without a waiver from the Pentagon was cut from a $1.15 trillion defense policy bill on Tuesday.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Stocks Climb in Toronto After ‘Dovish Hike’ From Bank of Canada",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stocks-climb-in-toronto-after-dovish-hike-from-bank-of-canada",
+      "published_at": "2026-12-09T15:21:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Equities extended gains in Toronto on Wednesday as investors say Bank of Canada Governor Tiff Macklem delivered a dovish rate hike on Wednesday morning.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      }
+    },
+    {
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+      "published_at": "2026-12-09T15:05:02Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/bgn-snaps-up-senior-oil-and-metals-traders-in-fresh-hiring-spree",
@@ -618,14 +694,14 @@
       "translation_version": 2
     },
     {
-      "title": "Treasuries Rally as Traders Eye AI Risks Before Fed Decision",
+      "title": "Treasuries Gain as Traders Eye AI Risks Before Fed Decision",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
       "published_at": "2026-12-09T03:43:18Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "US Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens and traders geared up for a Federal Reserve interest-rate decision.",
+      "facts": "US Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens ahead of a Federal Reserve interest-rate decision.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -633,9 +709,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "对人工智能股票交易的担忧推动了对避风港和交易商的需求，这些交易商准备做出一项美联储利率决定。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
@@ -757,14 +831,14 @@
       "translation_version": 2
     },
     {
-      "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
+      "title": "Trump Demands Rate Cut in Emailed Appeal to Fed Governors",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
       "published_at": "2026-12-09T01:09:50Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "President Donald Trump wrote directly to members of the Federal Reserve’s Board of Governors urging them to lower rates, CNBC and the New York Times reported, escalating his ongoing pressure campaign to get the US central bank to abandon what’s widely expected to be a rate hike Wednesday.",
+      "facts": "President Donald Trump wrote directly to members of the Federal Reserve’s Board of Governors urging them to lower interest rates, according to people familiar with the matter, escalating his pressure campaign on the US central bank to abandon its widely expected rate hike on Wednesday.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -772,8 +846,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "New Zealand Sees Further ‘Calibrated’ Tightening After Rate Hike",
@@ -919,24 +992,26 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Drift Before Fed Decision as Nvidia Climbs: Markets Wrap",
+      "title": "Stocks Rise Before Fed Decision as Nvidia Rebounds: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-08T22:08:46Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Wall Street traders left stocks wavering before the Federal Reserve decision, with Nvidia Corp. rebounding as investors awaited its financial statement.",
+      "category": "markets",
+      "facts": "Wall Street traders drove stocks higher as Nvidia Corp. climbed, with the market also awaiting the Federal Reserve rate decision.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "华尔街交易商在美联储做出决定前离开股票摇摆,Nvidia公司在投资者等待其财务报表时反弹。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
