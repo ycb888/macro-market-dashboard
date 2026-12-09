@@ -84,7 +84,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
