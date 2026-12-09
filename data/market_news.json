@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "商品商BGN在继续扩大其全球业务时，雇用了更多的资深石油和金属贸易商。",
+      "translation_version": 2
     },
     {
       "title": "Path to US-Mexico Trade Deal Outlined in Atlantic Council Report",
@@ -98,7 +100,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "大西洋理事会的一份新报告概述了美国和墨西哥之间潜在的贸易协定可能是什么样子，描述了三个狭义的交易，这些交易将在正在进行的北美贸易协定审查中为会谈提供动力。",
+      "translation_version": 2
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -116,7 +120,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "阿拉斯加的运输燃料市场受到其广阔的地理，亚北极气候和崎岖的地形的严重影响. 喷气燃料需求在阿拉斯加尤其强劲，因为空中旅行是连接边远社区的必要条件.",
+      "translation_version": 2
     },
     {
       "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry",
@@ -134,7 +140,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "调查未来两天市场风险的商人发现，在关键的通货膨胀数据之后，美国股票波动的可能性比人们广泛预期的美联储利率上升要大。",
+      "translation_version": 2
     },
     {
       "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
@@ -926,7 +934,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "华尔街交易商在美联储做出决定前离开股票摇摆,Nvidia公司在投资者等待其财务报表时反弹。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -1182,7 +1192,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "亚利桑那州是该国人口增长最快的州之一，导致对运输燃料的需求不断增长。它也是PADD 5中唯一一个没有任何石油炼油厂运营的州，通过管道从南加利福尼亚州，新墨西哥州和德克萨斯州接收炼油产品.",
+      "translation_version": 2
     },
     {
       "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
@@ -1779,7 +1791,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "What this remote location reveals about your energy bills",
