@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-09T06:50:24Z",
-  "collected_at": "2026-12-09T06:50:24Z",
+  "checked_at": "2026-12-09T07:50:16Z",
+  "collected_at": "2026-12-09T07:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
-      "latest_published_at": "2026-12-09T06:33:27Z"
+      "last_success_at": "2026-12-09T07:50:16Z",
+      "latest_published_at": "2026-12-09T07:38:37Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
+      "last_success_at": "2026-12-09T07:50:16Z",
       "latest_published_at": "2026-12-09T06:32:57Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
-      "latest_published_at": "2026-12-09T06:00:00Z"
+      "last_success_at": "2026-12-09T07:50:16Z",
+      "latest_published_at": "2026-12-09T07:18:59Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
-      "latest_published_at": "2026-12-09T06:38:04Z"
+      "last_success_at": "2026-12-09T07:50:16Z",
+      "latest_published_at": "2026-12-09T07:34:38Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
-      "latest_published_at": "2026-12-09T02:54:35Z"
+      "last_success_at": "2026-12-09T07:50:16Z",
+      "latest_published_at": "2026-12-09T05:54:58Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
+      "last_success_at": "2026-12-09T07:50:16Z",
       "latest_published_at": "2026-11-24T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
+      "last_success_at": "2026-12-09T07:50:16Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
+      "last_success_at": "2026-12-09T07:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
+      "last_success_at": "2026-12-09T07:50:16Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T06:50:24Z",
+      "last_success_at": "2026-12-09T07:50:16Z",
       "latest_published_at": "2026-12-08T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "UK’s Consumer Stocks Lose Their Defensive Appeal",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/uk-s-consumer-stocks-lose-their-defensive-appeal",
+      "published_at": "2026-12-09T07:35:01Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Plus, Berkeley posts a revenue miss",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dangote-eyes-supplying-half-of-africa-s-fuel-with-egypt-refinery",
+      "published_at": "2026-12-09T07:34:15Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Nigerian billionaire Aliko Dangote announced plans for a new refinery in Egypt that would rank his company alongside the US’s biggest oil refiners and give it the capacity to meet much of Africa’s fuel demand.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock",
+      "published_at": "2026-12-09T07:16:08Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The worries about tight US monetary policy are probably at a peak, especially considering that equities have de-rated like rarely before in the run-up to today’s meeting.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "FTSE 100 Live: UK Stocks Set to Outperform as Tech Selloff Returns",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-09/ftse-100-live-updates-pound-gilts-ai-stocks-iran-oil-prices-what-s-moving-uk-markets-right-now-markets-today-mxfrupzb",
+      "published_at": "2026-12-09T06:53:22Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "FTSE 100 Live: UK Stocks Set to Outperform as Tech Selloff Returns",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "'Oil costs are so high I boil a kettle to wash up'",
       "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
@@ -83,6 +155,24 @@
       },
       "facts_zh": "随着油价高涨，居民和企业必须找到新的方法来节省资金.",
       "translation_version": 2
+    },
+    {
+      "title": "Swiggy, Eternal Shares Soar on Signs Quick-Commerce Fight Ebbing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/swiggy-eternal-shares-quick-commerce-fight",
+      "published_at": "2026-12-09T06:36:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Shares of Swiggy Ltd. and Eternal Ltd. surged Wednesday, buoyed by signs that competition in India’s quick-commerce market may be peaking as companies shift their focus toward profitability after an aggressive expansion.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
@@ -124,6 +214,24 @@
       "translation_version": 2
     },
     {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+      "published_at": "2026-12-09T05:46:52Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      }
+    },
+    {
       "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower",
       "published_at": "2026-12-09T05:28:25Z",
@@ -143,14 +251,14 @@
       "translation_version": 2
     },
     {
-      "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
+      "title": "Houthis Injure 13 in Strike on Saudi Prince Alwaleed’s Tower",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
       "published_at": "2026-12-09T05:26:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "Iran-backed Houthi militants struck Riyadh’s landmark Kingdom Tower in an attack that injured 13 people and marked the latest in a series of tit-for-tat strikes between the militant group and Saudi Arabia.",
+      "facts": "The Houthis injured 13 people with an attack on Riyadh’s iconic Kingdom Tower, the latest in a series of strikes between the Iran-backed militant group and Saudi Arabia.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -158,9 +266,7 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      },
-      "facts_zh": "伊朗支持的胡塞激进分子袭击了具有里程碑意义的利雅得王国塔，袭击造成13人受伤，并标志着该军事团体与沙特阿拉伯之间一系列攻击的最新事件。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Air France-KLM, Ryanair Show Split in European Airline Stocks",
@@ -361,7 +467,7 @@
       "translation_version": 2
     },
     {
-      "title": "Luxury Villa Operator NOTA Shares Tumble 23% on Tokyo Debut",
+      "title": "Luxury Villa Operator NOTA Shares Tumble 18% on Tokyo Debut",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
       "published_at": "2026-12-09T00:18:45Z",
       "feed": "bloomberg-markets",
@@ -500,12 +606,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "纳斯达克期货随着亚洲股权的下降而下降，因为投资者在Nvidia公司提交季度金融报告最后期限之前对人工智能贸易持谨慎态度。在美联储的利率决定之前，国债在避风港需求中上升。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克股指期货"
-      },
-      "facts_zh": "纳斯达克期货随着亚洲股权的下降而下降，因为投资者在Nvidia公司提交季度金融报告最后期限之前对人工智能贸易持谨慎态度。在美联储的利率决定之前，国债在避风港需求中上升。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
@@ -3129,25 +3235,6 @@
         "basis": "待确认"
       },
       "facts_zh": "据熟悉此事的人说,Northern Star Resources Ltd.正在考虑拒绝Gold Fields Ltd的温馨收购提议。",
-      "translation_version": 2
-    },
-    {
-      "title": "Swiss Inflation Slows for the First Time in Four Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/swiss-inflation-slowed-in-november-for-first-time-in-four-months",
-      "published_at": "2026-12-02T07:30:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Swiss inflation slowed in November for the first time in four months, curbed by lower energy costs.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
