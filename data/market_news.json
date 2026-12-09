@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Fed Dot Plot Explained: What It Signals for Interest Rates in 2027",
@@ -98,7 +99,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
@@ -116,7 +118,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴西央行持有的借贷成本稳定，因为高于目标的通货膨胀和对路易斯·伊纳西奥·卢拉·达席尔瓦总统财政政策的不确定性阻碍了利率的削减，尽管经济疲软的迹象越来越多。",
+      "translation_version": 2
     },
     {
       "title": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
@@ -134,7 +138,8 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Trump Accuses Fed of Trying to ‘Kill’ US Economy With Rate Hike",
@@ -312,7 +317,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "在美联储提高基准利率并发出更多增长信号后，美国国库纷纷崛起，提高了贸易商对央行降低通胀决心的信心。",
+      "translation_version": 2
     },
     {
       "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
@@ -1486,7 +1493,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于美联储再次承诺使通货膨胀达到目标，股票回升，债券收益下降。",
+      "translation_version": 2
     },
     {
       "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
