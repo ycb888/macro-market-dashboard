@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "自从第二任期开始以来，唐纳德·特朗普总统发动了一场将自己的意志强加于美联储的激烈运动，打破了将美国中央银行从政治干预中屏蔽的现代惯例，至少公开.",
+      "translation_version": 2
     },
     {
       "title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
@@ -558,7 +560,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日元在预期的美联储利率周三上扬前减弱，将其推向让贸易商警惕日本当局可能干预的水平.",
+      "translation_version": 2
     },
     {
       "title": "UK’s Consumer Stocks Lose Their Defensive Appeal",
