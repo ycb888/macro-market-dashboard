@@ -1,73 +1,91 @@
 {
-  "checked_at": "2026-12-10T20:50:17Z",
-  "collected_at": "2026-12-10T20:50:17Z",
+  "checked_at": "2026-12-10T21:50:24Z",
+  "collected_at": "2026-12-10T21:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
-      "latest_published_at": "2026-12-10T20:06:56Z"
+      "last_success_at": "2026-12-10T21:50:24Z",
+      "latest_published_at": "2026-12-10T21:36:23Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
-      "latest_published_at": "2026-12-10T20:24:37Z"
+      "last_success_at": "2026-12-10T21:50:24Z",
+      "latest_published_at": "2026-12-10T21:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
-      "latest_published_at": "2026-12-10T20:40:14Z"
+      "last_success_at": "2026-12-10T21:50:24Z",
+      "latest_published_at": "2026-12-10T21:47:31Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
-      "latest_published_at": "2026-12-10T20:34:54Z"
+      "last_success_at": "2026-12-10T21:50:24Z",
+      "latest_published_at": "2026-12-10T21:17:19Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
-      "latest_published_at": "2026-12-10T20:21:05Z"
+      "last_success_at": "2026-12-10T21:50:24Z",
+      "latest_published_at": "2026-12-10T21:05:53Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
+      "last_success_at": "2026-12-10T21:50:24Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
+      "last_success_at": "2026-12-10T21:50:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
+      "last_success_at": "2026-12-10T21:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
+      "last_success_at": "2026-12-10T21:50:24Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T20:50:17Z",
+      "last_success_at": "2026-12-10T21:50:24Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
+      "title": "Australia Unveils $8.5 Billion in Budget Cuts to Fight Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation",
+      "published_at": "2026-12-10T21:30:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Australia’s government will slash spending across a range of programs to help contain inflation, targeting more than A$13 billion ($8.5 billion) in savings even as a slowing economy and rising unemployment push the budget deeper into the red in coming years.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-      "published_at": "2026-12-10T20:34:54Z",
+      "published_at": "2026-12-10T21:17:19Z",
       "feed": "bbc-business",
       "source": "BBC News",
       "group": "bbc",
@@ -84,7 +102,25 @@
       "translation_version": 2
     },
     {
-      "title": "Ukrainian Central Banker Resigns Citing Tension With Zelenskyy",
+      "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
+      "published_at": "2026-12-10T21:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bank of Japan watchers widely expect the central bank to raise interest rates next week and again in March, while lifting their forecasts for how high borrowing costs will climb during the current policy cycle.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Ukraine Central Banker Resigns Citing Tension With Zelenskyy",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
       "published_at": "2026-12-10T20:24:37Z",
       "feed": "bloomberg-economics",
@@ -120,6 +156,24 @@
         "basis": "待确认"
       },
       "translation_version": 2
+    },
+    {
+      "title": "Nvidia Shares Close Pennies From Wiping Out Their Huang Bounce",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
+      "published_at": "2026-12-10T18:47:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Nvidia Corp. shares came inches from wiping out the $952 billion rally that followed the chipmaker’s shocking decision to reinstate Jensen Huang as chief executive officer a few weeks ago.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
     },
     {
       "title": "White House Keeps Monday Hearing on Fed’s Cook Despite Rebuff",
@@ -185,34 +239,36 @@
       }
     },
     {
-      "title": "Big US Bank Stocks Head for Bear Market as Fed Hikes Loom",
+      "title": "Big US Bank Stocks Fall Into Bear Market as Fed Hikes Loom",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
       "published_at": "2026-12-10T15:39:03Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Shares of large US lenders were poised to enter a bear market after inflation data reinforced expectations for more Federal Reserve interest-rate hikes and tighter financial conditions.",
+      "category": "markets",
+      "facts": "Shares of large US lenders entered a bear market after inflation data reinforced expectations for more Federal Reserve interest-rate hikes and tighter financial conditions.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "在通货膨胀数据加强了对美联储利率上升和财政状况更严格的期望之后，美国大放款人的股份准备进入熊市。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
     },
     {
-      "title": "Dollar Surges to 20-Month High as CPI Cements Rate-Hike Bets",
+      "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
       "published_at": "2026-12-10T15:36:41Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "The dollar rallied to its highest level since April 2025, sending peers in the $9.5 trillion-a-day foreign-exchange market tumbling as investors loaded up on bets for higher US interest rates.",
+      "facts": "The dollar posted its biggest one-day jump since May 2025 as investors bet the currency stands to benefit from a mix of haven demand and higher US interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -220,8 +276,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader",
@@ -701,7 +756,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "US stocks tumbled Thursday as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
+      "facts": "US stocks retreated Thursday as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -709,9 +764,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "美联储将不断提高利率。",
-      "translation_version": 2
+      }
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
