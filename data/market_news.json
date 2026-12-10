@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
@@ -117,7 +118,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Ukraine Central Banker Resigns Citing Tension With Zelenskyy",
@@ -173,7 +175,8 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "White House Keeps Monday Hearing on Fed’s Cook Despite Rebuff",
@@ -258,7 +261,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "美国大放款人的股份进入熊市，因为通货膨胀数据加强了对美联储利率上升和财政状况更紧的预期。",
+      "translation_version": 2
     },
     {
       "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
@@ -276,7 +281,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader",
@@ -764,7 +770,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
