@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油每周下降，因为强劲供应的前景超过对中东油轮不断升级的攻击。",
+      "translation_version": 2
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "秘鲁央行在星期四意外地将基准利率维持在4.50% , 并打赌通货膨胀的暴涨将证明是暂时的。",
+      "translation_version": 2
     },
     {
       "title": "US Stock Futures Drop on AI Jitters, Dollar Jumps: Markets Wrap",
@@ -120,7 +124,8 @@
       "reported_move": {
         "direction": "down",
         "market": "美股股指期货"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
