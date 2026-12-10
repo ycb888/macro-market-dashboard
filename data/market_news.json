@@ -1,78 +1,78 @@
 {
-  "checked_at": "2026-12-10T08:50:26Z",
-  "collected_at": "2026-12-10T08:50:26Z",
+  "checked_at": "2026-12-10T09:50:14Z",
+  "collected_at": "2026-12-10T09:50:14Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
-      "latest_published_at": "2026-12-10T08:38:56Z"
+      "last_success_at": "2026-12-10T09:50:14Z",
+      "latest_published_at": "2026-12-10T09:31:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
-      "latest_published_at": "2026-12-10T08:36:43Z"
+      "last_success_at": "2026-12-10T09:50:14Z",
+      "latest_published_at": "2026-12-10T08:41:13Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
-      "latest_published_at": "2026-12-10T08:10:28Z"
+      "last_success_at": "2026-12-10T09:50:14Z",
+      "latest_published_at": "2026-12-10T08:59:29Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
-      "latest_published_at": "2026-12-10T08:18:07Z"
+      "last_success_at": "2026-12-10T09:50:14Z",
+      "latest_published_at": "2026-12-10T09:49:32Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
-      "latest_published_at": "2026-12-10T07:27:46Z"
+      "last_success_at": "2026-12-10T09:50:14Z",
+      "latest_published_at": "2026-12-10T09:49:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
+      "last_success_at": "2026-12-10T09:50:14Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
+      "last_success_at": "2026-12-10T09:50:14Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
+      "last_success_at": "2026-12-10T09:50:14Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
+      "last_success_at": "2026-12-10T09:50:14Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T08:50:26Z",
+      "last_success_at": "2026-12-10T09:50:14Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/snb-keeps-rate-at-zero-while-stepping-up-vigilance-on-inflation",
-      "published_at": "2026-12-10T08:36:43Z",
-      "feed": "bloomberg-economics",
+      "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
+      "published_at": "2026-12-10T09:04:25Z",
+      "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "The Swiss National Bank kept borrowing costs unchanged, holding off on an increase for now while intensifying its focus on inflation risks.",
+      "facts": "A rally in US Treasuries stalled as investors were split over whether Federal Reserve Chair Kevin Warsh’s hawkish message went far enough, with Thursday’s inflation data set to offer fresh clues on the path of interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -80,9 +80,43 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "瑞士国家银行一直保持借贷成本不变，暂时搁置增长，同时加大了对通货膨胀风险的关注。",
-      "translation_version": 2
+      }
+    },
+    {
+      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+      "published_at": "2026-12-10T09:00:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Inside the Bloomberg Price Project.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/snb-keeps-rate-at-zero-while-stepping-up-vigilance-on-inflation",
+      "published_at": "2026-12-10T08:36:43Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Swiss National Bank held off on an increase in borrowing costs for now, but signaled that officials are intensifying their focus on inflation risks.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
     },
     {
       "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
@@ -121,12 +155,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "美国股指期货在Nscale Plc决定暂停建造支持Anthropic PBC的关键数据中心项目后, 围绕人工智能前景而重新陷入紧张状态。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克 100 指数期货"
-      },
-      "facts_zh": "美国股指期货在Nscale Plc决定暂停建造支持Anthropic PBC的关键数据中心项目后, 围绕人工智能前景而重新陷入紧张状态。",
-      "translation_version": 2
+      }
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -264,6 +298,24 @@
       },
       "facts_zh": "FTSE 100 Live: 消费股票帮助指数 持之以恒的欧洲瀑布",
       "translation_version": 2
+    },
+    {
+      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+      "published_at": "2026-12-10T06:07:39Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
@@ -562,12 +614,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "美国股指期货下跌，在高收购数据中心项目暂停后，技术股主要亏损，导致人工智能融资紧张。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "美国股指期货下跌，在高收购数据中心项目暂停后，技术股主要亏损，导致人工智能融资紧张。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
@@ -1148,14 +1200,14 @@
       }
     },
     {
-      "title": "BGN Snaps Up Senior Oil and Metals Traders in Fresh Hiring Spree",
+      "title": "Commodities Merchant BGN Hires More Senior Traders",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/bgn-snaps-up-senior-oil-and-metals-traders-in-fresh-hiring-spree",
       "published_at": "2026-12-09T14:07:44Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Commodities merchant BGN has hired more senior oil and metals traders as it continues to expand its global operations.",
+      "facts": "BGN has hired more senior oil and metals traders as it continues to expand its global operations.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1163,9 +1215,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "商品商BGN在继续扩大其全球业务时，雇用了更多的资深石油和金属贸易商。",
-      "translation_version": 2
+      }
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -4339,65 +4389,6 @@
       "group": "bloomberg",
       "category": "macro",
       "facts": "Toronto home sales slumped in November as buyers held back after Canada’s central bank hiked interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "ECB’s Stournaras Says December Hike Likely, 2027 Path Unsure",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure",
-      "published_at": "2026-12-03T09:44:08Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank is likely to increase borrowing costs later this month, Governing Council member Yannis Stournaras said, adding that 2027 moves are up in the air.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "欧洲央行本月晚些时候可能会增加借款费用，理事会理事扬尼斯·斯托纳拉斯(Yannis Stournaras)说，他补充说,2027个移动正在上升。",
-      "translation_version": 2
-    },
-    {
-      "title": "Modi Adviser Warns ‘Silent Killer’ Inflation May Hurt Growth",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/modi-advisor-warns-silent-killer-inflation-may-hurt-growth",
-      "published_at": "2026-12-03T09:42:54Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "A top adviser to Prime Minister Narendra Modi on Thursday warned that India’s rising inflation is a “silent killer” that threatens household purchasing power.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "总理莫迪(Narendra Modi)的一位高级顾问星期四警告说，印度不断上升的通货膨胀是一个威胁家庭购买力的“沉默杀手”。",
-      "translation_version": 2
-    },
-    {
-      "title": "Incoming ECB Leaders Pledge to Tackle Gender Imbalance",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/incoming-ecb-leaders-pledge-to-tackle-gender-imbalance",
-      "published_at": "2026-12-03T08:55:02Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank’s incoming leadership pledged to improve the representation of women at the institution, which is set to have just one female policymaker when Christine Lagarde steps down in February.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
