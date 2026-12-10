@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-10T16:50:17Z",
-  "collected_at": "2026-12-10T16:50:17Z",
+  "checked_at": "2026-12-10T17:50:19Z",
+  "collected_at": "2026-12-10T17:50:19Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
-      "latest_published_at": "2026-12-10T16:45:24Z"
+      "last_success_at": "2026-12-10T17:50:19Z",
+      "latest_published_at": "2026-12-10T17:13:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-10T15:00:07Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
-      "latest_published_at": "2026-12-10T16:22:18Z"
+      "last_success_at": "2026-12-10T17:50:19Z",
+      "latest_published_at": "2026-12-10T17:24:45Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-10T15:32:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
-      "latest_published_at": "2026-12-10T16:12:12Z"
+      "last_success_at": "2026-12-10T17:50:19Z",
+      "latest_published_at": "2026-12-10T17:31:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T16:50:17Z",
+      "last_success_at": "2026-12-10T17:50:19Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
+      "published_at": "2026-12-10T17:18:30Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The UK has started a new initiative to crack down on the use of cryptoassets by criminals as it seeks to beef up efforts to enforce sanctions against Russia and other nations.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
@@ -81,11 +99,11 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Big US Bank Stocks Head for Bear Market as Fed Hikes Loom",
@@ -281,14 +299,14 @@
       "translation_version": 2
     },
     {
-      "title": "Treasuries Slip as CPI Data Backs Case for More Fed Hikes",
+      "title": "Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes",
       "published_at": "2026-12-10T13:44:58Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Treasuries edged lower after US consumer prices data in line with expectations affirmed traders’ bets that the Federal Reserve will keep raising interest rates in the coming months.",
+      "facts": "Treasuries rose as stock-market declines underscored the risk to the US economy of Federal Reserve interest-rate hikes aimed at quelling inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -296,9 +314,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "在美国消费价格数据与预期相符之后，美国国库更低，这证实了贸易商的赌注，即美联储将在未来几个月继续提高利率。",
-      "translation_version": 2
+      }
     },
     {
       "title": "It’s Never Mattered More That Gold Can’t Be Hacked",
@@ -596,27 +612,21 @@
       "translation_version": 2
     },
     {
-      "title": "US Stocks Fall With Rate-Hike Bets Reinforced, AI Fears Renewed",
+      "title": "US Stock Rout Resumes as Angst Around CPI, Fed Path Creeps Back",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
       "published_at": "2026-12-10T08:06:57Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks fell after an in-line inflation report bolstered the case for the Federal Reserve to keep raising interest rates. Traders are also contending with renewed concerns about the AI trade after updates from Nscale Plc and Nvidia Corp.",
+      "category": "macro",
+      "facts": "US stocks fell on Thursday, with all major indexes retreating at least 2%, as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "美国的股票在线上通货膨胀报告支持美联储不断提高利率的说法之后下跌了。在Nscale Plc和Nvidia公司更新后，贸易商们也开始对AI贸易重新表示担忧。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "美股"
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
       }
     },
     {
@@ -1072,12 +1082,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "美联储将不断提高利率, 以对抗通货膨胀。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "美联储将不断提高利率, 以对抗通货膨胀。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
