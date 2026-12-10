@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国通货膨胀数据强化了美联储将继续提高利率的预期后，美元在一个月内升值最多，与所有主要对应方相比急剧上升。",
+      "translation_version": 2
     },
     {
       "title": "Dutch Treasury Warns Hedge Funds Holding More Government Bonds Risk Stability",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "荷兰财政部警告说，政府债券市场上对冲基金的活动日益增加，对金融稳定构成更广泛的风险，并可能在压力下扩大波动。",
+      "translation_version": 2
     },
     {
       "title": "Wall Street Split on Fed Restarting Reserve Management Purchases",
@@ -191,7 +196,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "唐纳德·特朗普总统批评他亲手挑选的美联储主席凯文·沃什(Kevin Warsh)，指责他不愿意挑战央行的其他决策者降低利率.",
+      "translation_version": 2
     },
     {
       "title": "Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal",
@@ -248,7 +255,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "在美国消费价格数据与预期相符之后，美国国库更低，这证实了贸易商的赌注，即美联储将在未来几个月继续提高利率。",
+      "translation_version": 2
     },
     {
       "title": "It’s Never Mattered More That Gold Can’t Be Hacked",
@@ -565,7 +574,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国的股票在线上通货膨胀报告支持美联储不断提高利率的说法之后下跌了。在Nscale Plc和Nvidia公司更新后，贸易商们也开始对AI贸易重新表示担忧。",
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -1024,7 +1035,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
