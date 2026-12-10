@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-10T04:50:29Z",
-  "collected_at": "2026-12-10T04:50:29Z",
+  "checked_at": "2026-12-10T05:50:16Z",
+  "collected_at": "2026-12-10T05:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
-      "latest_published_at": "2026-12-10T04:46:41Z"
+      "last_success_at": "2026-12-10T05:50:16Z",
+      "latest_published_at": "2026-12-10T05:41:58Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
-      "latest_published_at": "2026-12-10T03:23:14Z"
+      "last_success_at": "2026-12-10T05:50:16Z",
+      "latest_published_at": "2026-12-10T05:00:31Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-12-10T03:04:41Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-12-10T03:59:52Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
-      "latest_published_at": "2026-12-10T03:04:24Z"
+      "last_success_at": "2026-12-10T05:50:16Z",
+      "latest_published_at": "2026-12-10T03:59:52Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T04:50:29Z",
+      "last_success_at": "2026-12-10T05:50:16Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "India Stock Fund Inflows Sink to Multi-Year Low in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-stock-fund-inflows-sink-to-multi-year-low-in-november",
+      "published_at": "2026-12-10T05:11:15Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Indian investors sharply curtailed investments in equity mutual funds in November, driving net inflows to their lowest since July 2023 as a stock-market rally spurred profit-taking.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
@@ -329,7 +347,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil held a decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+      "facts": "Oil steadied after declining Wednesday as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -337,9 +355,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油产量下降，因为强劲供应的前景超过对中东油轮不断升级的攻击。",
-      "translation_version": 2
+      }
     },
     {
       "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
@@ -4217,25 +4233,6 @@
         "basis": "待确认"
       },
       "facts_zh": "英国广播公司的一项测试和贸易标准调查发现，黄金估值可有数百磅不等.",
-      "translation_version": 2
-    },
-    {
-      "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish",
-      "published_at": "2026-12-03T05:15:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Turkish equities are the cheapest in the emerging market world after a stock manipulation scandal, yet they’re still no bargain for most international investors.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
       "translation_version": 2
     }
   ]
