@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "战略家警告说，如果东京证券交易所延长交易时间，日本股票很可能面临流动性更弱和波动性更大的问题，而在此之前，据报导，明年将成立一个工作组来讨论可能的延长期限问题。",
+      "translation_version": 2
     },
     {
       "title": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "当美联储主席凯文·沃什(Kevin Warsh)星期三宣布他并非全部专注于股市的摇摆时，它向华尔街的许多人发出了一个明确的信息:不要指望美联储支持股价。",
+      "translation_version": 2
     },
     {
       "title": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation",
@@ -116,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "唐纳德·特朗普(英语:DonaldTrump)亲自挑选来指导美联储周三展示的人物可以调侃总统.",
+      "translation_version": 2
     },
     {
       "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
@@ -217,7 +223,9 @@
       "reported_move": {
         "direction": "up",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "作为美联储主席凯文·沃什(Kevin Warsh)的言论，股票与债券一起发展，使人们更加乐观地认为，通货膨胀可以在没有大幅提高利率的情况下得到控制。 芯片股票攀升。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
@@ -512,7 +520,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国国库在美联储利率提高后持有收益，因为凯文·沃什主席的口吻比一些分析家预期的要小。",
+      "translation_version": 2
     },
     {
       "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
