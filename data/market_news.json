@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-10T17:50:19Z",
-  "collected_at": "2026-12-10T17:50:19Z",
+  "checked_at": "2026-12-10T18:50:23Z",
+  "collected_at": "2026-12-10T18:50:23Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-10T17:13:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-10T15:00:07Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
-      "latest_published_at": "2026-12-10T17:24:45Z"
+      "last_success_at": "2026-12-10T18:50:23Z",
+      "latest_published_at": "2026-12-10T18:44:35Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-10T15:32:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-10T17:31:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T17:50:19Z",
+      "last_success_at": "2026-12-10T18:50:23Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "White House Keeps Monday Hearing on Fed’s Cook Despite Rebuff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/white-house-keeps-monday-hearing-on-fed-s-cook-despite-rebuff",
+      "published_at": "2026-12-10T17:46:08Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The White House is proceeding with a hearing on Monday into allegations of unproven mortgage fraud against Federal Reserve Governor Lisa Cook even after she declined to participate.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-targets-criminal-use-of-cryptoassets-in-fresh-sanctions-push",
@@ -115,7 +133,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Shares of large US lenders were on track to enter their first bear market since April 2025’s tariff selloff after a report showing a slight easing in inflation failed to alter expectations for further Federal Reserve interest-rate hikes and tighter financial conditions.",
+      "facts": "Shares of large US lenders were poised to enter a bear market after inflation data reinforced expectations for more Federal Reserve interest-rate hikes and tighter financial conditions.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -123,18 +141,17 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
+      }
     },
     {
-      "title": "Dollar Rises to 20-Month High as CPI Cements Rate-Hike Bets",
+      "title": "Dollar Surges to 20-Month High as CPI Cements Rate-Hike Bets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
       "published_at": "2026-12-10T15:36:41Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "The dollar rallied by the most in nearly three months, rising sharply against all of its major counterparts, after US inflation data cemented expectations that the Federal Reserve will continue raising interest rates.",
+      "facts": "The dollar rallied to its highest level since April 2025, sending peers in the $9.5 trillion-a-day foreign-exchange market tumbling as investors loaded up on bets for higher US interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -142,11 +159,10 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
+      }
     },
     {
-      "title": "Colombia, US Seek Closer Ties After Drone Attack on President",
+      "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/colombia-us-seek-closer-ties-after-drone-attack-on-president",
       "published_at": "2026-12-10T15:35:51Z",
       "feed": "bloomberg-politics",
@@ -262,14 +278,14 @@
       "translation_version": 2
     },
     {
-      "title": "Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal",
+      "title": "Repsol, Reliance, ONGC Close to Signing Venezuela Oil Deal",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal",
       "published_at": "2026-12-10T14:23:22Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Repsol SA, Reliance Industries Ltd. and ONGC Videsh Ltd. are close to signing a joint oil deal in Venezuela, according to people familiar with the agreement who were not authorized to speak about it publicly.",
+      "facts": "Repsol SA of Spain and India’s Reliance Industries Ltd. and ONGC Videsh Ltd. are close to signing a joint oil deal in Venezuela, according to people familiar with the matter.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -277,9 +293,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "Repsol SA,Reliance Industries Ltd.和ONGC Videsh Ltd 即将在委内瑞拉签署一项联合石油交易，据熟悉协议的人称，他们没有被授权公开谈论该协议。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
@@ -616,14 +630,14 @@
       "translation_version": 2
     },
     {
-      "title": "US Stock Rout Resumes as Angst Around CPI, Fed Path Creeps Back",
+      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
       "published_at": "2026-12-10T08:06:57Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "US stocks fell on Thursday, with all major indexes retreating at least 2%, as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
+      "facts": "US stocks extended their decline Thursday, with the Nasdaq 100 retreating 3%, as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -631,9 +645,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "美国的股票在星期四下跌，所有主要指数都退缩了至少2%，因为对AI的焦虑重新浮出水面，通货膨胀报告加强了美联储将继续提高利率的期望。",
-      "translation_version": 2
+      }
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -1072,27 +1084,21 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Fall as AI Jitters, Fed Bets Rattle Trading: Markets Wrap",
+      "title": "Nasdaq 100 Sinks 3% on AI Funding Fears, Fed Bets: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-09T23:05:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "A selloff in some of the world’s largest technology companies dragged down stocks, which also fell on bets the Federal Reserve will keep lifting rates to fight inflation.",
+      "category": "macro",
+      "facts": "Wall Street was rattled by a rout in technology stocks as worries about funding the artificial-intelligence buildout emerged with the Federal Reserve expected to keep boosting borrowing costs.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "美联储将不断提高利率, 以对抗通货膨胀。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
       }
     },
     {
