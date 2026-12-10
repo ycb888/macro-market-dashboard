@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "白宫正在周一举行听证会, 调查对美联储州长丽莎·库克的无证抵押贷款欺诈的指控, 甚至在她拒绝参与之后。",
+      "translation_version": 2
     },
     {
       "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push",
@@ -141,7 +143,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "在通货膨胀数据加强了对美联储利率上升和财政状况更严格的期望之后，美国大放款人的股份准备进入熊市。",
+      "translation_version": 2
     },
     {
       "title": "Dollar Surges to 20-Month High as CPI Cements Rate-Hike Bets",
@@ -159,7 +163,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader",
@@ -293,7 +298,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "西班牙的Repsol SA和印度的Reliance Industries有限公司以及ONGC Videsh Ltd.据熟悉此事的人说，即将在委内瑞拉签署一项联合石油交易。",
+      "translation_version": 2
     },
     {
       "title": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
@@ -645,7 +652,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -1099,7 +1107,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
