@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-10T09:50:14Z",
-  "collected_at": "2026-12-10T09:50:14Z",
+  "checked_at": "2026-12-10T10:50:20Z",
+  "collected_at": "2026-12-10T10:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
-      "latest_published_at": "2026-12-10T09:31:56Z"
+      "last_success_at": "2026-12-10T10:50:20Z",
+      "latest_published_at": "2026-12-10T10:25:53Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
-      "latest_published_at": "2026-12-10T08:41:13Z"
+      "last_success_at": "2026-12-10T10:50:20Z",
+      "latest_published_at": "2026-12-10T10:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
-      "latest_published_at": "2026-12-10T08:59:29Z"
+      "last_success_at": "2026-12-10T10:50:20Z",
+      "latest_published_at": "2026-12-10T09:48:53Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
-      "latest_published_at": "2026-12-10T09:49:32Z"
+      "last_success_at": "2026-12-10T10:50:20Z",
+      "latest_published_at": "2026-12-10T10:26:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
-      "latest_published_at": "2026-12-10T09:49:13Z"
+      "last_success_at": "2026-12-10T10:50:20Z",
+      "latest_published_at": "2026-12-10T10:18:59Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
+      "last_success_at": "2026-12-10T10:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
+      "last_success_at": "2026-12-10T10:50:20Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
+      "last_success_at": "2026-12-10T10:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
+      "last_success_at": "2026-12-10T10:50:20Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T09:50:14Z",
+      "last_success_at": "2026-12-10T10:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
+      "published_at": "2026-12-10T10:18:59Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Peru Central Bank’s Second Straight Rate Hike Looms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-s-second-straight-rate-hike-looms",
+      "published_at": "2026-12-10T10:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Peru’s central bank will likely raise its benchmark interest rate for the second straight meeting on Thursday as inflation accelerates further above target.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
@@ -592,7 +628,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Gold declined after the Federal Reserve raised interest rates and flagged at least two more hikes next year to combat sticky inflation.",
+      "facts": "Gold fell, reversing gains as investors weighed the Federal Reserve’s signal of further interest-rate hikes next year against Chair Kevin Warsh’s less-hawkish-than-expected comments.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -600,9 +636,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "在美联储提高利率后，黄金下降，并至少在明年再提两次，以遏制粘滞的通货膨胀。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
@@ -4387,25 +4421,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "货币基金组织再次关注巨额公共债务对货币政策构成的挑战。",
-      "translation_version": 2
-    },
-    {
-      "title": "Toronto Home Sales Plunged in November as Rate Hike Put Off Buyers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/toronto-home-sales-plunged-in-november-as-rate-hike-put-off-buyers",
-      "published_at": "2026-12-03T10:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Toronto home sales slumped in November as buyers held back after Canada’s central bank hiked interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
