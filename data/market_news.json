@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "厄瓜多尔政府在谋杀率飙升后，发起了针对帮派的长期安全行动.",
+      "translation_version": 2
     },
     {
       "title": "Peru Central Bank’s Second Straight Rate Hike Looms",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "秘鲁央行可能会在星期四的第二次直会中提高基准利率，因为通货膨胀会进一步加速超过目标.",
+      "translation_version": 2
     },
     {
       "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
@@ -636,7 +640,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储认为明年会进一步提高利率，而凯文·沃什主席的评论却比预期的要少。",
+      "translation_version": 2
     },
     {
       "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
