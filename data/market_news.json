@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-10T14:50:18Z",
-  "collected_at": "2026-12-10T14:50:18Z",
+  "checked_at": "2026-12-10T15:50:37Z",
+  "collected_at": "2026-12-10T15:50:37Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
-      "latest_published_at": "2026-12-10T14:39:42Z"
+      "last_success_at": "2026-12-10T15:50:37Z",
+      "latest_published_at": "2026-12-10T15:39:03Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
-      "latest_published_at": "2026-12-10T14:35:57Z"
+      "last_success_at": "2026-12-10T15:50:37Z",
+      "latest_published_at": "2026-12-10T15:00:07Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
-      "latest_published_at": "2026-12-10T14:36:52Z"
+      "last_success_at": "2026-12-10T15:50:37Z",
+      "latest_published_at": "2026-12-10T15:35:21Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
-      "latest_published_at": "2026-12-10T14:37:50Z"
+      "last_success_at": "2026-12-10T15:50:37Z",
+      "latest_published_at": "2026-12-10T15:32:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
-      "latest_published_at": "2026-12-10T14:49:33Z"
+      "last_success_at": "2026-12-10T15:50:37Z",
+      "latest_published_at": "2026-12-10T15:21:37Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
+      "last_success_at": "2026-12-10T15:50:37Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
+      "last_success_at": "2026-12-10T15:50:37Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
+      "last_success_at": "2026-12-10T15:50:37Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
+      "last_success_at": "2026-12-10T15:50:37Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T14:50:18Z",
+      "last_success_at": "2026-12-10T15:50:37Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
+      "published_at": "2026-12-10T15:39:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Shares of large US lenders are on track to enter their first bear market since April 2025 after a report showing a slight easing in inflation wasn’t enough to alter bets the Federal Reserve will raise rates further.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+      "published_at": "2026-12-10T15:36:41Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The dollar rallied by the most in a month, rising sharply against all of its major counterparts, after US inflation data cemented expectations that the Federal Reserve will continue raising interest rates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Dutch Treasury Warns Hedge Funds Holding More Government Bonds Risk Stability",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/dutch-treasury-warns-hedge-funds-holding-more-government-bonds-risk-stability",
+      "published_at": "2026-12-10T15:09:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The increasing activity of hedge funds in government bond markets poses broader risks to financial stability and could amplify volatility at times of stress, the Dutch treasury warned.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Wall Street Split on Fed Restarting Reserve Management Purchases",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-split-on-fed-restarting-reserve-management-purchases",
@@ -122,14 +176,14 @@
       "translation_version": 2
     },
     {
-      "title": "Trump Says Warsh Doesn’t Want to Take On Fed Board on Rates",
+      "title": "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates",
       "published_at": "2026-12-10T14:25:49Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "President Donald Trump criticized his handpicked Federal Reserve Chairman Kevin Warsh accusing him of not being willing to challenge other policymakers on the central bank to lower interest rates.",
+      "facts": "President Donald Trump criticized his handpicked Federal Reserve Chairman Kevin Warsh, accusing him of not being willing to challenge other policymakers on the central bank to lower interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -137,9 +191,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "总统唐纳德·特朗普(DonaldTrump)批评他亲手挑选的美联储主席凯文·沃什(Kevin Warsh)指责他不愿意挑战央行的其他决策者降低利率.",
-      "translation_version": 2
+      }
     },
     {
       "title": "Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal",
@@ -181,14 +233,14 @@
       "translation_version": 2
     },
     {
-      "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+      "title": "Treasuries Slip as CPI Data Backs Case for More Fed Hikes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes",
       "published_at": "2026-12-10T13:44:58Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Treasuries edged lower after US consumer prices came in-line with expectations, affirming traders’ bets that the Federal Reserve will keep raising interest rates in the coming months.",
+      "facts": "Treasuries edged lower after US consumer prices data in line with expectations affirmed traders’ bets that the Federal Reserve will keep raising interest rates in the coming months.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -196,9 +248,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "美国消费者价格随预期而下降，这证实了贸易商的赌注，即美联储将在未来几个月继续提高利率。",
-      "translation_version": 2
+      }
     },
     {
       "title": "It’s Never Mattered More That Gold Can’t Be Hacked",
@@ -496,27 +546,25 @@
       "translation_version": 2
     },
     {
-      "title": "US Stock Futures Slide as Neocloud Fears Weigh on Tech Trade",
+      "title": "US Stocks Fall With Rate-Hike Bets Reinforced, AI Fears Renewed",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
       "published_at": "2026-12-10T08:06:57Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stock futures declined on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
+      "facts": "US stocks fell after an in-line inflation report bolstered the case for the Federal Reserve to keep raising interest rates. Traders are also contending with renewed concerns about the AI trade after updates from Nscale Plc and Nvidia Corp.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股股指期货",
+        "market": "美股",
         "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "美国股指期货在Nscale Plc决定暂停建设支持Anthropic PBC的关键数据中心项目后, 围绕人工智能前景而恢复的紧张度下降。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
-        "market": "美股股指期货"
+        "market": "美股"
       }
     },
     {
@@ -957,14 +1005,14 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Fall as CPI Fuels Bets on January Fed Hike: Markets Wrap",
+      "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-09T23:05:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The latest inflation report reinforced Wall Street’s bets that the Federal Reserve will keep raising interest rates, spurring a decline in stocks as a rally in bonds stalled.",
+      "facts": "A selloff in technology companies dragged down stocks, which also got hit by concerns the Federal Reserve will keep raising interest rates to fight inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -976,9 +1024,7 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "最新通货膨胀报告强化了华尔街的赌注，即美联储将继续提高利率，并促使股票下降，因为债券的聚集停滞了。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
