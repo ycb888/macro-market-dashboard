@@ -1,92 +1,162 @@
 {
-  "checked_at": "2026-12-09T23:50:58Z",
-  "collected_at": "2026-12-09T23:50:58Z",
+  "checked_at": "2026-12-10T00:50:21Z",
+  "collected_at": "2026-12-10T00:50:21Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
-      "latest_published_at": "2026-12-09T23:05:36Z"
+      "last_success_at": "2026-12-10T00:50:21Z",
+      "latest_published_at": "2026-12-10T00:24:28Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
-      "latest_published_at": "2026-12-09T22:39:06Z"
+      "last_success_at": "2026-12-10T00:50:21Z",
+      "latest_published_at": "2026-12-10T00:01:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
-      "latest_published_at": "2026-12-09T23:22:10Z"
+      "last_success_at": "2026-12-10T00:50:21Z",
+      "latest_published_at": "2026-12-09T23:40:17Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
-      "latest_published_at": "2026-12-09T23:48:03Z"
+      "last_success_at": "2026-12-10T00:50:21Z",
+      "latest_published_at": "2026-12-10T00:00:10Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
+      "last_success_at": "2026-12-10T00:50:21Z",
       "latest_published_at": "2026-12-09T21:41:34Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
+      "last_success_at": "2026-12-10T00:50:21Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
+      "last_success_at": "2026-12-10T00:50:21Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
+      "last_success_at": "2026-12-10T00:50:21Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
+      "last_success_at": "2026-12-10T00:50:21Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-09T23:50:58Z",
+      "last_success_at": "2026-12-10T00:50:21Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+      "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending",
+      "published_at": "2026-12-09T23:50:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Japanese defense stocks are poised for a potential comeback in 2027 as Prime Minister Sanae Takaichi prepares to ramp up military spending, offering a fresh boost to orders and earnings for the country’s biggest weapons makers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
+      "published_at": "2026-12-09T23:48:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Hong Kong Monetary Authority raised its key interest rate on Thursday, following the US Federal Reserve’s decision to tighten policy to tackle inflationary pressures.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
+      "published_at": "2026-12-09T23:33:29Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "A less hawkish tone adopted by Federal Reserve Chair Kevin Warsh after the central bank raised its policy rate as expected removes a key risk for markets and could be favorable for Asian assets, according to market watchers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "mixed",
+        "market": "美股",
+        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
+        "watch": "2 年期美债、利率期货、政策声明",
+        "basis": "情景研判"
+      }
+    },
+    {
+      "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+      "published_at": "2026-12-09T23:33:11Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold held a gain, supported by a retreat in Treasury yields, as investors weighed the Federal Reserve’s signals for more interest-rate hikes against less hawkish comments by its chairman.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Stocks Rise as Fed Seen Less Hawkish, Nvidia Gains: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-09T23:05:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity-index futures and bonds rose as Federal Reserve Chair Kevin Warsh’s comments following an expected interest-rate increase fueled optimism that inflation may be brought under control without substantial further tightening.",
+      "facts": "Stocks advanced alongside bonds as Federal Reserve Chair Kevin Warsh’s comments following an expected interest-rate increase fueled optimism that inflation can be brought under control without substantial further tightening. Technology shares climbed.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股股指期货",
+        "market": "报道所涉股市",
         "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
       "reported_move": {
         "direction": "up",
-        "market": "美股股指期货"
-      },
-      "facts_zh": "美国股本指数期货和债券随着美联储主席凯文·沃什(Kevin Warsh)在预期利率上升后发表的评论而上升，这激起了人们的乐观情绪，认为通货膨胀可能会得到控制，而不会进一步大幅收紧。",
-      "translation_version": 2
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
@@ -167,14 +237,14 @@
       "translation_version": 2
     },
     {
-      "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
+      "title": "Brazil Central Bank Keeps Selic at 13.75%",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
       "published_at": "2026-12-09T21:54:34Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Brazil’s central bank held borrowing costs steady as above-target inflation and uncertainty over President Luiz Inácio Lula da Silva’s fiscal policies stand in the way of interest rate cuts despite growing signs of economic weakness.",
+      "facts": "Brazil’s central bank kept its benchmark interest rate steady and signaled it’s in no rush to resume cutting it as inflation runs above target despite evidence of a slowing economy.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -182,9 +252,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "巴西央行持有的借贷成本稳定，因为高于目标的通货膨胀和对路易斯·伊纳西奥·卢拉·达席尔瓦总统财政政策的不确定性阻碍了利率的削减，尽管经济疲软的迹象越来越多。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
