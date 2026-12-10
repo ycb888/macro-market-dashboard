@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国货币政策收紧时，主席说，他并不`完全专注于'股票市场。",
+      "translation_version": 2
     },
     {
       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
@@ -298,7 +301,8 @@
       "reported_move": {
         "direction": "down",
         "market": "美股股指期货"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
