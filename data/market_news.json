@@ -1,69 +1,199 @@
 {
-  "checked_at": "2026-12-10T07:50:15Z",
-  "collected_at": "2026-12-10T07:50:15Z",
+  "checked_at": "2026-12-10T08:50:26Z",
+  "collected_at": "2026-12-10T08:50:26Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
-      "latest_published_at": "2026-12-10T07:17:43Z"
+      "last_success_at": "2026-12-10T08:50:26Z",
+      "latest_published_at": "2026-12-10T08:38:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
-      "latest_published_at": "2026-12-10T07:10:30Z"
+      "last_success_at": "2026-12-10T08:50:26Z",
+      "latest_published_at": "2026-12-10T08:36:43Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
-      "latest_published_at": "2026-12-10T07:34:56Z"
+      "last_success_at": "2026-12-10T08:50:26Z",
+      "latest_published_at": "2026-12-10T08:10:28Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
-      "latest_published_at": "2026-12-10T07:44:17Z"
+      "last_success_at": "2026-12-10T08:50:26Z",
+      "latest_published_at": "2026-12-10T08:18:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
-      "latest_published_at": "2026-12-10T03:59:52Z"
+      "last_success_at": "2026-12-10T08:50:26Z",
+      "latest_published_at": "2026-12-10T07:27:46Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
+      "last_success_at": "2026-12-10T08:50:26Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
+      "last_success_at": "2026-12-10T08:50:26Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
+      "last_success_at": "2026-12-10T08:50:26Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
+      "last_success_at": "2026-12-10T08:50:26Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T07:50:15Z",
+      "last_success_at": "2026-12-10T08:50:26Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/snb-keeps-rate-at-zero-while-stepping-up-vigilance-on-inflation",
+      "published_at": "2026-12-10T08:36:43Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Swiss National Bank kept borrowing costs unchanged, holding off on an increase for now while intensifying its focus on inflation risks.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
+      "url": "https://www.bloomberg.com/sessions/2026-12-11/live-q-amp-a-how-was-asia-s-first-week-trading-us-stocks-overnight",
+      "published_at": "2026-12-10T08:33:47Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Bloomberg journalists answer your questions on how Wall Street’s extended trading hours for US stocks are reshaping Asian investor behavior, liquidity, and competition with local exchanges on December 11, 2026 at 3 p.m. HKT / 12:30 p.m.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+      "published_at": "2026-12-10T08:06:57Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US stock futures tumbled on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "纳斯达克 100 指数期货",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "纳斯达克 100 指数期货"
+      }
+    },
+    {
+      "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz",
+      "published_at": "2026-12-10T08:05:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "More tankers planning to pick up oil just outside the Strait of Hormuz are staying away from the area, a sign that an uptick in attacks on ships may be rattling owners and disrupting the shuttle trade.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "India Gold ETF Flows at 10-Month High as Price Rout Lures Buyers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-gold-etf-flows-at-10-month-high-as-price-rout-lures-buyers",
+      "published_at": "2026-12-10T08:01:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Indian investors ramped up purchases of gold-backed exchange-traded funds in November to the highest level in 10 months as a drop in global prices lured buyers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
+      "published_at": "2026-12-10T08:00:27Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Analysts are raising their near-term estimates on the Indian rupee after a rally fueled by falling oil prices and record foreign inflows into local equities.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/indonesia-adds-white-paper-data-site-to-avert-msci-downgrade",
+      "published_at": "2026-12-10T07:48:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Indonesia will publish a white paper outlining plans to strengthen beneficial-owner disclosure and capital-market enforcement, adding to measures that include a recently launched bilingual transparency portal, as regulators seek to avert MSCI Inc.’s proposed two-step downgrade of the country’s…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/bank-bulls-see-golden-period-lasting-another-year-taking-stock",
@@ -103,24 +233,22 @@
       "translation_version": 2
     },
     {
-      "title": "FTSE 100 Live: UK Stocks Set to Outperform as Traders Digest Fed Hike",
+      "title": "FTSE 100 Live: Consumer Stocks Help Index Hold Up as Europe Falls",
       "url": "https://www.bloomberg.com/news/live-blog/2026-12-10/ftse-100-live-updates-pound-gilts-bonds-fed-rates-warsh-trump-gold-prices-what-s-moving-uk-markets-right-now-markets-today-mxh78syq",
       "published_at": "2026-12-10T06:51:59Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "FTSE 100 Live: UK Stocks Set to Outperform as Traders Digest Fed Hike",
+      "category": "markets",
+      "facts": "FTSE 100 Live: Consumer Stocks Help Index Hold Up as Europe Falls",
       "facts_basis": "headline",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "FTSE 100 Live:作为贸易商文摘Fed Hike，英国的股票将超越业绩",
-      "translation_version": 2
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
@@ -403,24 +531,26 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+      "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-09T23:05:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Stocks fluctuated as traders debated the implications of the Federal Reserve’s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes would undermine economic growth. Bonds rose.",
+      "category": "markets",
+      "facts": "US stock futures fell, with technology shares leading losses after a pause in a high-stakes data center project brought strains in artificial intelligence financing to the fore.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "随着贸易商对美联储利率前景的影响展开辩论，股票波动，将控制通货膨胀的前景与进一步扩张会破坏经济增长的风险相权衡。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
@@ -4259,26 +4389,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
-      "published_at": "2026-12-03T07:51:32Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Governing Council member Olli Rehn signaled that the European Central Bank will probably increase borrowing costs later this month, citing elevated prices and the Iran war.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "理事会成员奥尔利·雷恩(Olli Rehn)表示，欧洲中央银行本月晚些时候很可能会增加借款费用，理由是价格上涨和伊朗战争。",
       "translation_version": 2
     }
   ]
