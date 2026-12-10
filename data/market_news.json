@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国消费者价格随预期而下降，这证实了贸易商的赌注，即美联储将在未来几个月继续提高利率。",
+      "translation_version": 2
     },
     {
       "title": "US Consumer Prices Fall 0.1% on Cheaper Gas, Core CPI Eases",
@@ -116,7 +119,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "CPI for all items decreases 0.1% in November; gasoline falls",
@@ -134,7 +138,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
@@ -191,7 +196,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "欧洲央行工作人员想知道即将离任的总统克里斯蒂娜·拉加德是否披露了她计划在国内参加世界经济论坛的情况，并说她似乎已经在指定为公务的会议中谈判过这一转变。",
+      "translation_version": 2
     },
     {
       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
@@ -391,7 +398,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股股指期货"
-      }
+      },
+      "facts_zh": "美国股指期货在Nscale Plc决定暂停建设支持Anthropic PBC的关键数据中心项目后, 围绕人工智能前景而恢复的紧张度下降。",
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -850,7 +859,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "在最新的通货膨胀数据没有改变美联储将继续提高利率的赌注之后，股票损失增加。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
