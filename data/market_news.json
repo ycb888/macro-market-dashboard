@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-10T10:50:20Z",
-  "collected_at": "2026-12-10T10:50:20Z",
+  "checked_at": "2026-12-10T11:50:22Z",
+  "collected_at": "2026-12-10T11:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
-      "latest_published_at": "2026-12-10T10:25:53Z"
+      "last_success_at": "2026-12-10T11:50:22Z",
+      "latest_published_at": "2026-12-10T11:38:52Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
-      "latest_published_at": "2026-12-10T10:00:00Z"
+      "last_success_at": "2026-12-10T11:50:22Z",
+      "latest_published_at": "2026-12-10T11:08:07Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
-      "latest_published_at": "2026-12-10T09:48:53Z"
+      "last_success_at": "2026-12-10T11:50:22Z",
+      "latest_published_at": "2026-12-10T11:21:57Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
+      "last_success_at": "2026-12-10T11:50:22Z",
       "latest_published_at": "2026-12-10T10:26:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
-      "latest_published_at": "2026-12-10T10:18:59Z"
+      "last_success_at": "2026-12-10T11:50:22Z",
+      "latest_published_at": "2026-12-10T11:32:50Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
+      "last_success_at": "2026-12-10T11:50:22Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
+      "last_success_at": "2026-12-10T11:50:22Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
+      "last_success_at": "2026-12-10T11:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
+      "last_success_at": "2026-12-10T11:50:22Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T10:50:20Z",
+      "last_success_at": "2026-12-10T11:50:22Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+      "published_at": "2026-12-10T11:38:52Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank is stepping up efforts to assess banks’ exposure to the artificial intelligence industry, as concern mounts that existing data doesn’t capture the full range of risks from the booming sector.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Don’t Count on Kevin Warsh to Stop This Selloff in Stocks",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/don-t-count-on-kevin-warsh-to-stop-this-selloff-in-stocks",
+      "published_at": "2026-12-10T11:03:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Fed chairman says he’s focused more on other measures of household wealth.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-teapot-refiners-swap-iraqi-crude-to-beat-quota-cutoff",
+      "published_at": "2026-12-10T10:50:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Some independent Chinese refiners are swapping Iraqi crude cargoes for shipments guaranteed to arrive before the end of the year, hoping to use up import quotas even at a time when tanker attacks have disrupted transits.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
       "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
@@ -105,7 +159,7 @@
       "translation_version": 2
     },
     {
-      "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
+      "title": "Treasury Rally Fizzles, Fed’s Inflation Fight Faces CPI Test",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
       "published_at": "2026-12-10T09:04:25Z",
       "feed": "bloomberg-markets",
@@ -345,7 +399,7 @@
       "translation_version": 2
     },
     {
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
       "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
       "published_at": "2026-12-10T06:07:39Z",
       "feed": "bbc-world",
@@ -652,7 +706,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stock futures fell, with technology shares leading losses after a pause in a high-stakes data center project brought strains in artificial intelligence financing to the fore.",
+      "facts": "US stock futures fell, with technology shares leading losses after a pause in a key data center project brought strains in artificial intelligence financing to the fore.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -661,8 +715,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "美国股指期货下跌，在高收购数据中心项目暂停后，技术股主要亏损，导致人工智能融资紧张。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
@@ -676,7 +728,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil steadied after declining Wednesday as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+      "facts": "Oil held near $90 a barrel amid thin trading as the robust supply outlook and a stronger dollar helped counter fears over escalating attacks in the Middle East.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -684,9 +736,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油在星期三下降后稳定下来，因为强劲供应的前景超过了对中东油轮不断升级的攻击。",
-      "translation_version": 2
+      }
     },
     {
       "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
