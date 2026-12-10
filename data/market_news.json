@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "瑞士国家银行一直保持借贷成本不变，暂时搁置增长，同时加大了对通货膨胀风险的关注。",
+      "translation_version": 2
     },
     {
       "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Bloomberg记者回答你的问题:华尔街延长美国股票交易时间如何改变亚洲投资者的行为、流动性以及2026年12月11日下午3时/中午12时30分与当地交易所的竞争。",
+      "translation_version": 2
     },
     {
       "title": "Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment",
@@ -120,7 +124,9 @@
       "reported_move": {
         "direction": "down",
         "market": "纳斯达克 100 指数期货"
-      }
+      },
+      "facts_zh": "美国股指期货在Nscale Plc决定暂停建造支持Anthropic PBC的关键数据中心项目后, 围绕人工智能前景而重新陷入紧张状态。",
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -138,7 +144,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "计划从霍尔穆兹海峡外取油的油轮正在远离该地区，这表明在袭击船只时的上升可能使船主大发雷霆，扰乱了航天飞机贸易。",
+      "translation_version": 2
     },
     {
       "title": "India Gold ETF Flows at 10-Month High as Price Rout Lures Buyers",
@@ -156,7 +164,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop",
@@ -174,7 +183,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "分析家们在油价下跌和创纪录的外国资本流入当地股票后, 提高了对印度卢比的近期估计。",
+      "translation_version": 2
     },
     {
       "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
@@ -192,7 +203,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "印度尼西亚将发表一份白皮书，概述加强受益所有人披露和资本市场执法的计划，并补充包括最近推出的双语透明度门户在内的措施，因为监管者力求避免MSCI Inc.提出的国家分两步降级.",
+      "translation_version": 2
     },
     {
       "title": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year",
@@ -248,7 +261,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "FTSE 100 Live: 消费股票帮助指数 持之以恒的欧洲瀑布",
+      "translation_version": 2
     },
     {
       "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
@@ -550,7 +565,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "美国股指期货下跌，在高收购数据中心项目暂停后，技术股主要亏损，导致人工智能融资紧张。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
