@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-10T21:50:24Z",
-  "collected_at": "2026-12-10T21:50:24Z",
+  "checked_at": "2026-12-10T22:50:15Z",
+  "collected_at": "2026-12-10T22:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
-      "latest_published_at": "2026-12-10T21:36:23Z"
+      "last_success_at": "2026-12-10T22:50:15Z",
+      "latest_published_at": "2026-12-10T22:43:46Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
-      "latest_published_at": "2026-12-10T21:30:00Z"
+      "last_success_at": "2026-12-10T22:50:15Z",
+      "latest_published_at": "2026-12-10T22:00:03Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
-      "latest_published_at": "2026-12-10T21:47:31Z"
+      "last_success_at": "2026-12-10T22:50:15Z",
+      "latest_published_at": "2026-12-10T22:39:49Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
+      "last_success_at": "2026-12-10T22:50:15Z",
       "latest_published_at": "2026-12-10T21:17:19Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
-      "latest_published_at": "2026-12-10T21:05:53Z"
+      "last_success_at": "2026-12-10T22:50:15Z",
+      "latest_published_at": "2026-12-10T21:51:00Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
+      "last_success_at": "2026-12-10T22:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
+      "last_success_at": "2026-12-10T22:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
+      "last_success_at": "2026-12-10T22:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
+      "last_success_at": "2026-12-10T22:50:15Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T21:50:24Z",
+      "last_success_at": "2026-12-10T22:50:15Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Asian Stocks to Slide on AI Jitters, Dollar Jumps: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-10T22:22:23Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks were poised to slump after concerns over the cost of funding the artificial-intelligence buildout roiled US equities, with an inflation report reinforcing expectations of further Federal Reserve interest-rate hikes. The dollar jumped the most since May 2025 on haven demand.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
+      "url": "https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks",
+      "published_at": "2026-12-10T22:00:03Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Central bankers used to think tighter credit didn’t work on inflation driven by wars and disruptions. As price increases persist, they’re raising rates anyway.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Venezuela Earmarks 41% More Spending in 2027 on Higher Oil Flow",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/venezuela-earmarks-41-more-spending-in-2027-on-higher-oil-flow",
+      "published_at": "2026-12-10T21:55:20Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Venezuela’s interim government proposed a 2027 budget equivalent to $27.7 billion, around 41% more than the 2026 outlay, as it seeks to build on a recovery in oil production nearly a year after the US capture of Nicolás Maduro.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Australia Unveils $8.5 Billion in Budget Cuts to Fight Inflation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation",
@@ -179,7 +233,7 @@
       "translation_version": 2
     },
     {
-      "title": "White House Keeps Monday Hearing on Fed’s Cook Despite Rebuff",
+      "title": "White House Keeps Hearing on Fed’s Cook Despite Her Rebuff",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/white-house-keeps-monday-hearing-on-fed-s-cook-despite-rebuff",
       "published_at": "2026-12-10T17:46:08Z",
       "feed": "bloomberg-politics",
@@ -258,12 +312,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "美国大放款人的股份进入熊市，因为通货膨胀数据加强了对美联储利率上升和财政状况更紧的预期。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "美国大放款人的股份进入熊市，因为通货膨胀数据加强了对美联储利率上升和财政状况更紧的预期。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
@@ -4787,69 +4841,6 @@
       },
       "facts_zh": "RBI 政策直播:印度hikes 率50个基点到6%降温通胀率",
       "translation_version": 2
-    },
-    {
-      "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-      "published_at": "2026-12-03T23:49:51Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "黄金在\"财阀\"的崛起和美元疲软 数据显示美国职位空缺出现意外收缩。",
-      "translation_version": 2
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 4",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-      "published_at": "2026-12-03T23:02:34Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil fell as scant trading volume and a broader market slump prompted investors to peel back risk ahead of the weekend.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "石油下降，因为贸易量很少，市场大萧条，促使投资者在周末前降低风险。",
-      "translation_version": 2
-    },
-    {
-      "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-03T22:25:57Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "由于就业数据比预期更弱,美国股票下跌,人工智能交易的紧张局势加剧了人们对股票在几周的动荡之后的期望.",
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
-      }
     }
   ]
 }
