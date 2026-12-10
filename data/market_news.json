@@ -80,7 +80,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日本五年的政府债券拍卖吸引了恐慌的需求，因为投资者评估了日本银行进一步提高利率的前景。",
+      "translation_version": 2
     },
     {
       "title": "Asia’s Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI",
@@ -116,7 +119,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
@@ -134,7 +138,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "铜在美联储将利率提高四分之一后下降，并预测明年将进一步上升，这增加了金属需求前景的不确定性。",
+      "translation_version": 2
     },
     {
       "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
@@ -311,7 +317,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "随着贸易商对美联储利率前景的影响展开辩论，股票波动，将控制通货膨胀的前景与进一步扩张会破坏经济增长的风险相权衡。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
