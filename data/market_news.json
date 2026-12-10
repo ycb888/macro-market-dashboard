@@ -80,7 +80,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
@@ -355,7 +356,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油在星期三下降后稳定下来，因为强劲供应的前景超过了对中东油轮不断升级的攻击。",
+      "translation_version": 2
     },
     {
       "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
