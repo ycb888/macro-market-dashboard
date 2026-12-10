@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-10T03:43:45Z",
-  "collected_at": "2026-12-10T03:43:45Z",
+  "checked_at": "2026-12-10T04:50:29Z",
+  "collected_at": "2026-12-10T04:50:29Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
-      "latest_published_at": "2026-12-10T03:38:05Z"
+      "last_success_at": "2026-12-10T04:50:29Z",
+      "latest_published_at": "2026-12-10T04:46:41Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
-      "latest_published_at": "2026-12-10T01:12:48Z"
+      "last_success_at": "2026-12-10T04:50:29Z",
+      "latest_published_at": "2026-12-10T03:23:14Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-12-10T03:04:41Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
-      "latest_published_at": "2026-12-10T02:58:01Z"
+      "last_success_at": "2026-12-10T04:50:29Z",
+      "latest_published_at": "2026-12-10T03:59:52Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-12-10T03:04:24Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-11-10T12:55:47Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-12-08T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T03:43:45Z",
+      "last_success_at": "2026-12-10T04:50:29Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
+      "published_at": "2026-12-10T04:18:16Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "China has seen its biggest-ever drop in oil demand, after the Iran war disrupted imports and the economy accelerated its shift to alternative fuel sources, according to a researcher at the country’s largest refiner.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-five-year-bond-sale-demand-in-line-with-12-month-average-mxh0bg3b",
+      "published_at": "2026-12-10T03:38:05Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Japan’s five-year government bond auction drew tepid demand as investors assessed the prospect of further interest-rate hikes by the Bank of Japan.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Asia’s Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/asia-s-rate-hike-cycle-nears-peak-on-receding-risk-of-inflation-from-oil-ai",
+      "published_at": "2026-12-10T03:23:14Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Asia was first mover in the global rate-hiking cycle of 2026, and now it’s approaching the exit.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
@@ -72,7 +126,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Copper slumped after the Federal Reserve hiked interest rates by a quarter point and forecast further increases next year, raising more uncertainty about the outlook for metals demand.",
+      "facts": "Copper dropped after the Federal Reserve hiked interest rates by a quarter point and forecast further increases next year, raising more uncertainty about the outlook for metals demand.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -80,9 +134,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "铜在美联储将利率提高四分之一并预测明年将进一步增长之后陷入低谷，对金属需求的前景增加了更多的不确定性。",
-      "translation_version": 2
+      }
     },
     {
       "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
@@ -125,7 +177,7 @@
       "translation_version": 2
     },
     {
-      "title": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+      "title": "Fed Raises Rates, Warsh Downplays Stock Market Focus in Policy Shift",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
       "published_at": "2026-12-10T01:14:46Z",
       "feed": "bloomberg-markets",
@@ -135,11 +187,11 @@
       "facts": "When Kevin Warsh, the chairman of the Federal Reserve, declared Wednesday that he isn’t all that focused on swings in the stock market, it sent a clear message to many on Wall Street: Don’t count on the Fed to prop up share prices.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "direction": "mixed",
+        "market": "美股",
+        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
+        "watch": "2 年期美债、利率期货、政策声明",
+        "basis": "情景研判"
       },
       "facts_zh": "当美联储主席凯文·沃什(Kevin Warsh)星期三宣布他并非全部专注于股市的摇摆时，它向华尔街的许多人发出了一个明确的信息:不要指望美联储支持股价。",
       "translation_version": 2
@@ -184,7 +236,7 @@
       "translation_version": 2
     },
     {
-      "title": "Hong Kong Follows Fed With Rate Hike, Testing Property Rebound",
+      "title": "Hong Kong Follows Fed Rate Hike, Testing Property Rebound",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
       "published_at": "2026-12-09T23:48:38Z",
       "feed": "bloomberg-markets",
@@ -251,7 +303,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Stocks fluctuated as traders debated the implications of the Federal Reserve’s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes may undermine economic growth. Bonds rose.",
+      "facts": "Stocks fluctuated as traders debated the implications of the Federal Reserve’s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes would undermine economic growth. Bonds rose.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -259,9 +311,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "随着贸易商对美联储利率前景的影响展开辩论，股票波动不定，将控制通货膨胀的前景与进一步扩张可能破坏经济增长的风险相权衡。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
