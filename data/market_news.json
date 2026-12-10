@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-10T12:50:48Z",
-  "collected_at": "2026-12-10T12:50:48Z",
+  "checked_at": "2026-12-10T13:50:20Z",
+  "collected_at": "2026-12-10T13:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
-      "latest_published_at": "2026-12-10T12:38:44Z"
+      "last_success_at": "2026-12-10T13:50:20Z",
+      "latest_published_at": "2026-12-10T13:44:58Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
-      "latest_published_at": "2026-12-10T12:37:39Z"
+      "last_success_at": "2026-12-10T13:50:20Z",
+      "latest_published_at": "2026-12-10T13:31:51Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
+      "last_success_at": "2026-12-10T13:50:20Z",
       "latest_published_at": "2026-12-10T12:14:26Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
-      "latest_published_at": "2026-12-10T12:48:14Z"
+      "last_success_at": "2026-12-10T13:50:20Z",
+      "latest_published_at": "2026-12-10T13:49:52Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
+      "last_success_at": "2026-12-10T13:50:20Z",
       "latest_published_at": "2026-12-10T12:14:04Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
+      "last_success_at": "2026-12-10T13:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
-      "latest_published_at": "2026-11-10T12:55:47Z"
+      "last_success_at": "2026-12-10T13:50:20Z",
+      "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
+      "last_success_at": "2026-12-10T13:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
-      "latest_published_at": "2026-12-08T13:30:00Z"
+      "last_success_at": "2026-12-10T13:50:20Z",
+      "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T12:50:48Z",
+      "last_success_at": "2026-12-10T13:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+      "published_at": "2026-12-10T13:49:52Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "US inflation eased slightly in November due to lower petrol prices.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes",
+      "published_at": "2026-12-10T13:44:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Treasuries edged lower after US consumer prices came in-line with expectations, affirming traders’ bets that the Federal Reserve will keep raising interest rates in the coming months.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "US Consumer Prices Fall 0.1% on Cheaper Gas, Core CPI Eases",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-consumer-prices-fall-0-1-on-cheaper-gas-core-gauge-eases",
+      "published_at": "2026-12-10T13:31:51Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "US consumer prices declined in November on cheaper gasoline, offering some relief for Americans grappling with persistent inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "published_at": "2026-12-10T13:00:44Z",
+      "feed": "bls-cpi",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
       "url": "https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates",
@@ -102,6 +174,24 @@
       },
       "facts_zh": "美国货币政策收紧时，主席说，他并不`完全专注于'股票市场。",
       "translation_version": 2
+    },
+    {
+      "title": "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-staff-ask-if-lagarde-disclosed-talks-over-her-switch-to-wef",
+      "published_at": "2026-12-10T11:59:52Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "European Central Bank staff want to know whether outgoing President Christine Lagarde disclosed her planned move to the World Economic Forum internally, saying she appears to have negotiated the switch during meetings designated as official business.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
     },
     {
       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
@@ -289,7 +379,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stock futures fell on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
+      "facts": "US stock futures declined on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -301,8 +391,7 @@
       "reported_move": {
         "direction": "down",
         "market": "美股股指期货"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -742,14 +831,14 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+      "title": "Stocks Fall as CPI Does Little to Ease Fed Wagers: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-09T23:05:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stock futures fell, with technology shares leading losses after a pause in a key data center project brought strains in artificial intelligence financing to the fore.",
+      "facts": "Stocks extended losses after the latest inflation data did little to alter bets the Federal Reserve will keep raising rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -758,8 +847,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "美国股指期货下跌，在关键数据中心项目暂停后，技术股主要亏损，导致人工智能融资紧张。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
@@ -4425,26 +4512,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "波兰央行行长表示，决策者将在决定明年是否需要收紧货币政策之前密切监测能源价格。",
-      "translation_version": 2
-    },
-    {
-      "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
-      "published_at": "2026-12-03T13:32:48Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Applications for US unemployment benefits declined last week to the lowest since 1969, highlighting the stability of the labor market.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美国失业救济金的申请上周下降到1969年以来的最低水平，这凸显了劳动力市场的稳定。",
       "translation_version": 2
     }
   ]
