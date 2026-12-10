@@ -84,7 +84,9 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "欧洲的国防储备在2026年的大部分时间里都蒸蒸日上，因为一项大型政府合同的取消动摇了投资者的信心，而伊朗的战争强化了对现代战争不断变化的观念，使该部门处于十字路口。",
+      "translation_version": 2
     },
     {
       "title": "India Stock Fund Inflows Sink to Multi-Year Low in November",
@@ -338,7 +340,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "在美联储提高利率后，黄金下降，并至少在明年再提两次，以遏制粘滞的通货膨胀。",
+      "translation_version": 2
     },
     {
       "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
