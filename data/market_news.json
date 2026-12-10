@@ -80,7 +80,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "联合王国已开始一项新倡议，打击犯罪分子使用秘密资产的行为，并努力加大对俄罗斯和其他国家实施制裁的力度。",
+      "translation_version": 2
     },
     {
       "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
@@ -314,7 +316,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "股市下跌凸显了美联储为平息通货膨胀而提高利率对美国经济的风险。",
+      "translation_version": 2
     },
     {
       "title": "It’s Never Mattered More That Gold Can’t Be Hacked",
@@ -627,7 +631,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国的股票在星期四下跌，所有主要指数都退缩了至少2%，因为对AI的焦虑重新浮出水面，通货膨胀报告加强了美联储将继续提高利率的期望。",
+      "translation_version": 2
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
