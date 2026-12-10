@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -117,7 +118,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Trump Says Warsh Doesn’t Want to Take On Fed Board on Rates",
@@ -135,7 +137,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "总统唐纳德·特朗普(DonaldTrump)批评他亲手挑选的美联储主席凯文·沃什(Kevin Warsh)指责他不愿意挑战央行的其他决策者降低利率.",
+      "translation_version": 2
     },
     {
       "title": "Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal",
@@ -153,7 +157,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Repsol SA,Reliance Industries Ltd.和ONGC Videsh Ltd 即将在委内瑞拉签署一项联合石油交易，据熟悉协议的人称，他们没有被授权公开谈论该协议。",
+      "translation_version": 2
     },
     {
       "title": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
@@ -171,7 +177,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
@@ -209,7 +216,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "随着加密破解技术的加速发展，对实物黄金的需求正在增加。 这使得贵金属和其他实物资产处于一种独特的地位，可以超过诸如股票、债券和加密货币等网络易变资产。",
+      "translation_version": 2
     },
     {
       "title": "US Consumer Prices Fall 0.1% on Cheaper Gas, Core CPI Eases",
@@ -943,7 +952,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "Gold倒下, 扭转了联邦储备后拉力赛, 贸易商权衡决策者对进一步提高利率的预测, 以反对Kevin Warsh主席更审慎地评论通货膨胀。",
+      "translation_version": 2
     },
     {
       "title": "Stocks Fall as CPI Fuels Bets on January Fed Hike: Markets Wrap",
@@ -965,7 +976,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "最新通货膨胀报告强化了华尔街的赌注，即美联储将继续提高利率，并促使股票下降，因为债券的聚集停滞了。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 10",
@@ -983,7 +996,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "布伦特一桶石油贸易接近90美元，但交易却很薄，因为强劲的供应前景和较强的美元有助于消除人们对中东不断升级的袭击所感到的恐惧。",
+      "translation_version": 2
     },
     {
       "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
