@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "彭博物价项目内部.",
+      "translation_version": 2
     },
     {
       "title": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "瑞士国家银行目前对借贷成本的增长持搁置态度，但表示官员们正在加紧关注通货膨胀风险。",
+      "translation_version": 2
     },
     {
       "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
@@ -315,7 +320,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "一架无人机坠入总统阿贝拉尔多·德拉埃斯普列拉所称\"恐怖袭击\"的一所房屋后，一名妇女被炸死.",
+      "translation_version": 2
     },
     {
       "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
@@ -1215,7 +1222,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "BGN在继续扩大其全球业务时，雇用了更多的高级石油和金属贸易商。",
+      "translation_version": 2
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
