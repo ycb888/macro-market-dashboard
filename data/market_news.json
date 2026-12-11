@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-11T20:50:27Z",
-  "collected_at": "2026-12-11T20:50:27Z",
+  "checked_at": "2026-12-11T21:50:16Z",
+  "collected_at": "2026-12-11T21:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
-      "latest_published_at": "2026-12-11T20:36:49Z"
+      "last_success_at": "2026-12-11T21:50:16Z",
+      "latest_published_at": "2026-12-11T21:25:41Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
+      "last_success_at": "2026-12-11T21:50:16Z",
       "latest_published_at": "2026-12-11T19:35:49Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
-      "latest_published_at": "2026-12-11T19:58:43Z"
+      "last_success_at": "2026-12-11T21:50:16Z",
+      "latest_published_at": "2026-12-11T21:31:46Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
-      "latest_published_at": "2026-12-11T13:53:36Z"
+      "last_success_at": "2026-12-11T21:50:16Z",
+      "latest_published_at": "2026-12-11T21:22:27Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
-      "latest_published_at": "2026-12-11T18:56:18Z"
+      "last_success_at": "2026-12-11T21:50:16Z",
+      "latest_published_at": "2026-12-11T21:09:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
+      "last_success_at": "2026-12-11T21:50:16Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
+      "last_success_at": "2026-12-11T21:50:16Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
+      "last_success_at": "2026-12-11T21:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
+      "last_success_at": "2026-12-11T21:50:16Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T20:50:27Z",
+      "last_success_at": "2026-12-11T21:50:16Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
+      "published_at": "2026-12-11T21:12:01Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
+      "published_at": "2026-12-11T21:03:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A fintech that owns stakes in some of Venezuela’s oldest oil fields is planning an initial share sale as soon as next year to fund drilling, extraction and pipeline upgrades.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Fed Restarts Reserve Management Buying With Eye on Year-End",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
@@ -239,24 +275,22 @@
       "translation_version": 2
     },
     {
-      "title": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call",
+      "title": "Putin, Zelenskyy Back Trump ‘Holiday Ceasefire’ Plan After Calls",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
       "published_at": "2026-12-11T17:16:45Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "President Donald Trump said Russian leader Vladimir Putin agreed to a ceasefire in Ukraine during the upcoming holidays, following a phone call.",
+      "facts": "Russia’s Vladimir Putin and Ukraine’s Volodymyr Zelenskyy offered support for a short-term ceasefire proposal during the upcoming holidays and agreed to the largest prisoner exchange of the war, following calls with Donald Trump.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "bullish",
-        "market": "受冲突影响的地区股市",
-        "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
-        "watch": "执行进展、航线恢复、布伦特油价",
-        "basis": "情景研判"
-      },
-      "facts_zh": "唐纳德·特朗普总统说，俄罗斯领导人弗拉基米尔·普京在接到电话后，同意在即将到来的节日期间在乌克兰停火.",
-      "translation_version": 2
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
@@ -277,6 +311,24 @@
       },
       "facts_zh": "美国各大证券交易所的连夜交易在没有任何烟火或疯狂交易的情况下展开，市场专家说这很好。",
       "translation_version": 2
+    },
+    {
+      "title": "Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-goolsbee-sees-risk-officials-are-behind-on-inflation",
+      "published_at": "2026-12-11T15:51:44Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Federal Reserve Bank of Chicago President Austan Goolsbee said he’s concerned about elevated inflation and sees a risk the US central bank is late in delivering the interest-rate increases needed to cool price pressures.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
     },
     {
       "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
@@ -357,7 +409,7 @@
       "translation_version": 2
     },
     {
-      "title": "Argentina’s Beaten-Down Stocks Get Second Look From Investors",
+      "title": "Argentina’s Battered Stocks Get Second Look From Investors",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/argentina-s-beaten-down-stocks-get-second-look-from-investors",
       "published_at": "2026-12-11T13:50:28Z",
       "feed": "bloomberg-markets",
@@ -1174,14 +1226,14 @@
       "translation_version": 2
     },
     {
-      "title": "Tech Stocks Drive Wall Street’s Cautious Rebound: Markets Wrap",
+      "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-10T22:22:23Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Wall Street is ending a turbulent week with gains in stocks and bonds as artificial-intelligence shares bounced and oil prices plunged.",
+      "facts": "Wall Street ended a turbulent week with gains in stocks as artificial-intelligence shares bounced and oil prices plunged.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1189,9 +1241,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "华尔街正在结束一个动荡的星期，股票和债券的收益随着人工智能股票的回升和石油价格的下跌而增加。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -4784,65 +4834,6 @@
         "basis": "待确认"
       },
       "facts_zh": "周末发生的攻击事件可能会令船主不放心，但事实证明，该行业在寻找战时的变通办法方面是很有才智的。",
-      "translation_version": 2
-    },
-    {
-      "title": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-debt-binge-is-upending-a-40-year-norm-in-the-us-bond-market",
-      "published_at": "2026-12-07T12:30:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "For decades, mortgage debt eclipsed corporate bonds in the US fixed-income world. The historic flood of borrowing to finance the artificial intelligence boom has turned that relationship on its head.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "几十年来，抵押贷款债务吞噬了美国固定收入世界的公司债券。 历史上为人工智能繁荣融资的借贷潮流已经将这种关系推向了头顶。",
-      "translation_version": 2
-    },
-    {
-      "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/trump-administration-shines-a-light-on-an-intriguing-fed-treasury-idea",
-      "published_at": "2026-12-07T12:00:01Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Almost all economists expect a rate hike, but the US president is making a different argument.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "几乎所有经济学家都期望利率上升，但美国总统却在提出不同的论点。",
-      "translation_version": 2
-    },
-    {
-      "title": "ECB Rate Hike Next Week Shouldn’t Come as a Surprise, Nagel Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-rate-hike-next-week-shouldn-t-come-as-a-surprise-nagel-says",
-      "published_at": "2026-12-07T11:07:25Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "A European Central Bank interest-rate increase shouldn’t come as a surprise next week considering risks that price pressures will become entrenched, according to Governing Council member Joachim Nagel.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
