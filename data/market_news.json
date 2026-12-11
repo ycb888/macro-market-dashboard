@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴西的年通胀率进一步超过目标，因为中央银行继续维持两位数的利率和经济降温。",
+      "translation_version": 2
     },
     {
       "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
@@ -102,7 +104,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "BlackRock公司认为，星期四的市场销售更多地是投资者不愿购买而不是急于出售的反映，而流动性微薄则加剧了这一下降。",
+      "translation_version": 2
     },
     {
       "title": "Trump’s Tariffs Undermine US Standing in the Global South",
@@ -120,7 +124,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "新兴国家的政治和商界领袖说，美国失去了领导和伙伴的地位。",
+      "translation_version": 2
     },
     {
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -356,7 +362,9 @@
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
-      }
+      },
+      "facts_zh": "欧洲股票下跌了第二天，因为油价下跌冲击了能源储备，人们对围绕一个鹰式联邦储备的担忧也心存不满，大赦国际的资金压力也越来越大。",
+      "translation_version": 2
     },
     {
       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
@@ -436,7 +444,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "基准国库在三个星期内保持了最佳的一周，但星期五的主权债务收益被称作股票的出售。",
+      "translation_version": 2
     },
     {
       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
@@ -799,7 +809,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "技术库存的出售耗尽了蒸汽，股权与人工智能的积累联系在一起，在一周的末期以对融资的担忧为主。 油价暴跌。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
