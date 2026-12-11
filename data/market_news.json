@@ -80,7 +80,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "TNG Digital Sdn.)是马来西亚一家由Ant International Co.和CIMB Group Holdings Bhd.支持的Fintech公司，据了解此事的人称，该公司在马来西亚选取了银行进行首次公开报价.",
+      "translation_version": 2
     },
     {
       "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
@@ -102,7 +104,9 @@
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
-      }
+      },
+      "facts_zh": "欧洲股票下跌，使区域基准达到三周来的最大损失，因为担心AI的资金紧缩会影响更广泛的经济。",
+      "translation_version": 2
     },
     {
       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
@@ -120,7 +124,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
@@ -138,7 +143,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "根据对约1900名商界、政府和民间社会领袖的调查, 唐纳德·特朗普总统的关税和外援削减被认为损害了美国在整个发展中世界的地位。",
+      "translation_version": 2
     },
     {
       "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
@@ -298,7 +305,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
@@ -518,7 +526,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
