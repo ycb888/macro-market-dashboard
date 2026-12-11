@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-11T21:50:16Z",
-  "collected_at": "2026-12-11T21:50:16Z",
+  "checked_at": "2026-12-11T22:50:42Z",
+  "collected_at": "2026-12-11T22:50:42Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
-      "latest_published_at": "2026-12-11T21:25:41Z"
+      "last_success_at": "2026-12-11T22:50:42Z",
+      "latest_published_at": "2026-12-11T22:24:33Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
-      "latest_published_at": "2026-12-11T19:35:49Z"
+      "last_success_at": "2026-12-11T22:50:42Z",
+      "latest_published_at": "2026-12-11T22:27:44Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
-      "latest_published_at": "2026-12-11T21:31:46Z"
+      "last_success_at": "2026-12-11T22:50:42Z",
+      "latest_published_at": "2026-12-11T22:43:42Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
-      "latest_published_at": "2026-12-11T21:22:27Z"
+      "last_success_at": "2026-12-11T22:50:42Z",
+      "latest_published_at": "2026-12-11T21:49:15Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
-      "latest_published_at": "2026-12-11T21:09:39Z"
+      "last_success_at": "2026-12-11T22:50:42Z",
+      "latest_published_at": "2026-12-11T22:21:56Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
+      "last_success_at": "2026-12-11T22:50:42Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
+      "last_success_at": "2026-12-11T22:50:42Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
+      "last_success_at": "2026-12-11T22:50:42Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
+      "last_success_at": "2026-12-11T22:50:42Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T21:50:16Z",
+      "last_success_at": "2026-12-11T22:50:42Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -241,7 +241,7 @@
       "translation_version": 2
     },
     {
-      "title": "US Treasury Helps Venezuela Pay Nearly $3 Billion in IDB Debt",
+      "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt",
       "published_at": "2026-12-11T17:41:15Z",
       "feed": "bloomberg-economics",
