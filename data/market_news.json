@@ -84,7 +84,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "facts_zh": "在Avid 财产集团控股有限公司可能提出的收购提议落空后,Ingenia Community Group的股份在17年多里跌幅最大。",
+      "translation_version": 2
     },
     {
       "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
@@ -102,7 +104,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "日本的药品储备正逐渐成为替代疲软的人工智能贸易的最有希望的替代品之一，因为放松美国药品价格压力和加强新疗法管道的希望增加了它们的吸引力。",
+      "translation_version": 2
     },
     {
       "title": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
@@ -120,7 +124,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
@@ -182,7 +187,8 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
