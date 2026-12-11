@@ -84,7 +84,8 @@
       "reported_move": {
         "direction": "down",
         "market": "英国股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
@@ -384,7 +385,9 @@
       "reported_move": {
         "direction": "down",
         "market": "日本股市"
-      }
+      },
+      "facts_zh": "日本的股票随着对AI buil-dout融资成本上升以及美联储进一步收紧的前景的日益担忧而减少，助长了芯片股票的出售。",
+      "translation_version": 2
     },
     {
       "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
@@ -485,7 +488,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "随着人们对AI繁荣的可持续性和美联储进一步收紧技术股损失的风险重新产生怀疑，全球股票的出售进一步加深。 债券随着投资者寻求避风港而兴起。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
