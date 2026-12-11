@@ -1,69 +1,127 @@
 {
-  "checked_at": "2026-12-10T23:50:17Z",
-  "collected_at": "2026-12-10T23:50:17Z",
+  "checked_at": "2026-12-11T00:50:17Z",
+  "collected_at": "2026-12-11T00:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
-      "latest_published_at": "2026-12-10T23:04:47Z"
+      "last_success_at": "2026-12-11T00:50:17Z",
+      "latest_published_at": "2026-12-11T00:23:23Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
-      "latest_published_at": "2026-12-10T22:00:03Z"
+      "last_success_at": "2026-12-11T00:50:17Z",
+      "latest_published_at": "2026-12-11T00:03:51Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
-      "latest_published_at": "2026-12-10T23:23:43Z"
+      "last_success_at": "2026-12-11T00:50:17Z",
+      "latest_published_at": "2026-12-10T23:44:30Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
-      "latest_published_at": "2026-12-10T21:17:19Z"
+      "last_success_at": "2026-12-11T00:50:17Z",
+      "latest_published_at": "2026-12-11T00:02:31Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
-      "latest_published_at": "2026-12-10T23:23:00Z"
+      "last_success_at": "2026-12-11T00:50:17Z",
+      "latest_published_at": "2026-12-11T00:11:25Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
+      "last_success_at": "2026-12-11T00:50:17Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
+      "last_success_at": "2026-12-11T00:50:17Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
+      "last_success_at": "2026-12-11T00:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
+      "last_success_at": "2026-12-11T00:50:17Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-10T23:50:17Z",
+      "last_success_at": "2026-12-11T00:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
+      "published_at": "2026-12-11T00:23:23Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Ingenia Communities Group shares tumbled the most in more than 17 years after a potential takeover offer from Avid Property Group Holdings Ltd. fell through.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉个股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉个股"
+      }
+    },
+    {
+      "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes",
+      "published_at": "2026-12-11T00:00:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Japanese pharmaceutical stocks are emerging as one of the most promising alternatives to the faltering AI trade, as hopes for an easing of US drug-price pressure and a stronger pipeline of new treatments add to their appeal.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Gold Extends Drop as Stubborn US Inflation Fuels Rate-Hike Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+      "published_at": "2026-12-10T23:35:47Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold extended a decline — after the biggest one-day drop since September — as sticky US inflation cemented expectations for more rate hikes by the Federal Reserve.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
@@ -105,27 +163,26 @@
       "translation_version": 2
     },
     {
-      "title": "US Stock Futures Drop on AI Jitters, Dollar Jumps: Markets Wrap",
+      "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-10T22:22:23Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity-index futures fell alongside Asian contracts as jitters over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology stocks. The dollar posted its biggest gain since May 2025 on haven demand.",
+      "facts": "Asian stocks fell alongside US equity-index futures as mounting concerns over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology shares. The dollar held its biggest gain since May 2025 on haven demand.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股股指期货",
+        "market": "亚太股市",
         "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
       "reported_move": {
         "direction": "down",
-        "market": "美股股指期货"
-      },
-      "translation_version": 2
+        "market": "亚太股市"
+      }
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -4786,69 +4843,6 @@
         "basis": "待确认"
       },
       "facts_zh": "欧洲汽车制造商在经历了一场前所未有的市场暴风雨后正在复苏，但到场速度将缓慢，可能会被一些大名所取代。",
-      "translation_version": 2
-    },
-    {
-      "title": "FTSE 100 Live: UK Stocks Rise to Burnish Anti-AI Trade Credentials",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/ftse-100-live-pound-gilts-openai-nvidia-pmi-data-ab-foods-boe-what-s-moving-uk-markets-right-now-markets-today",
-      "published_at": "2026-12-04T06:52:44Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "FTSE 100 Live: UK Stocks Rise to Burnish Anti-AI Trade Credentials",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "英国股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "up",
-        "market": "英国股市"
-      },
-      "facts_zh": "FTSE 100 Live:英国股票崛起燃烧 反AI贸易证书",
-      "translation_version": 2
-    },
-    {
-      "title": "Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
-      "published_at": "2026-12-04T06:18:31Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The oil market is in line for a “healthy surplus” in 2027 that’ll pull prices lower, according to Macquarie Group Ltd., adding its voice to a chorus of forecasters flagging a glut after a tough year for predictions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "RBI Surprises With Jumbo India Rate Hike, Signals More to Come",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike",
-      "published_at": "2026-12-04T04:34:53Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "India’s central bank delivered a larger-than-forecast interest rate increase on Friday, striking an unusually hawkish tone as it signaled further hikes ahead to combat inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "印度央行在星期五的利率上升幅度大于预期，这标志着为遏制通货膨胀而进一步攀升，从而打击了异乎寻常的雄辩语气。",
       "translation_version": 2
     }
   ]
