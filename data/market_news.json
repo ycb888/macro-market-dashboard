@@ -1,69 +1,145 @@
 {
-  "checked_at": "2026-12-11T07:50:18Z",
-  "collected_at": "2026-12-11T07:50:18Z",
+  "checked_at": "2026-12-11T08:50:17Z",
+  "collected_at": "2026-12-11T08:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
-      "latest_published_at": "2026-12-11T07:39:43Z"
+      "last_success_at": "2026-12-11T08:50:17Z",
+      "latest_published_at": "2026-12-11T08:30:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-11T07:05:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
-      "latest_published_at": "2026-12-11T07:40:34Z"
+      "last_success_at": "2026-12-11T08:50:17Z",
+      "latest_published_at": "2026-12-11T08:13:19Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
-      "latest_published_at": "2026-12-11T07:41:25Z"
+      "last_success_at": "2026-12-11T08:50:17Z",
+      "latest_published_at": "2026-12-11T08:45:53Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-11T06:03:06Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T07:50:18Z",
+      "last_success_at": "2026-12-11T08:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo",
+      "published_at": "2026-12-11T08:29:33Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "TNG Digital Sdn., a Malaysian fintech company backed by Ant International Co. and CIMB Group Holdings Bhd., has picked banks for an initial public offering in Malaysia, according to people with knowledge of the matter.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+      "published_at": "2026-12-11T08:20:30Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "European equities fell, driving the regional benchmark to its biggest loss in three weeks, on concern that a funding crunch in AI will weigh on the broader economy.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "欧洲股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "欧洲股市"
+      }
+    },
+    {
+      "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/uk-gilts-to-stay-under-pressure-despite-weak-gdp-data",
+      "published_at": "2026-12-11T08:07:39Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Plus, BAE Systems wins a £3.85 billion contract",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-tariffs-eroding-us-standing-in-global-south-survey-shows",
+      "published_at": "2026-12-11T07:51:57Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "President Donald Trump’s tariffs and foreign aid cuts are seen as damaging the US’s standing across the developing world, according to a survey of about 1,900 leaders in business, government and civil society.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
       "url": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
@@ -214,7 +290,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks tumbled, led by technology-heavy markets in Taiwan and South Korea, on investor concerns over chip controls and financing for the artificial-intelligence buildout.",
+      "facts": "Asian stocks tumbled, dragged lower largely by tech-heavy markets in Taiwan and South Korea on concerns over chip controls and AI-buildout financing.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -222,9 +298,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "亚洲股票暴跌由台湾和韩国科技繁忙的市场主导，关注投资者对芯片控制和人为智能建设融资的担忧.",
-      "translation_version": 2
+      }
     },
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
@@ -436,7 +510,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil tumbled on Friday as a risk-off mood filtered through broader markets, compounding pressure from expectations of robust supply despite escalating attacks on tankers in the Middle East.",
+      "facts": "Oil sank to the lowest since August as a risk-off mood spread through broader markets, adding to pressure from a robust supply outlook despite escalating attacks on tankers in the Middle East.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -444,9 +518,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油在周五作为风险释放的情绪从更广泛的市场中过滤出来，加剧了对强劲供应的期待所施加的压力，尽管对中东油轮的袭击不断升级。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
@@ -4766,88 +4838,6 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-      "published_at": "2026-12-04T21:14:42Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)股价",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "许多技术和人工智能领域的关键问题对投资者产生了影响,   关键AI 股和更广泛的美国市场.  它们  们  关键 AI 关键问题  关键的AI 关键的问题  关",
-      "reported_move": {
-        "direction": "down",
-        "market": "英伟达 (NVDA)股价"
-      }
-    },
-    {
-      "title": "Trump Touts TSMC Investment in US Chip Plant to Support AI Boom",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
-      "published_at": "2026-12-04T18:06:10Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "President Donald Trump underscored his support for the US artificial intelligence boom at a groundbreaking ceremony for a new chipmaking plant in Arizona on Friday, heralding — and falsely inflating — an investment by Taiwan Semiconductor Manufacturing Co. while pledging to win the race for…",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "台积电 (TSM)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "唐纳德·特朗普总统在星期五亚利桑那州新芯片制造厂的一次开创性仪式上强调，他支持美国人工智能繁荣，预示着台湾半导体制造公司的投资——并谎称膨胀——同时承诺赢得比赛.",
-      "translation_version": 2
-    },
-    {
-      "title": "EU Lawmakers Pitch Plan to Overhaul Regional Stocks Clearing",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-lawmakers-pitch-plan-to-overhaul-regional-stocks-clearing",
-      "published_at": "2026-12-04T16:43:27Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The European Parliament is making a last-minute pitch to tackle clearinghouse competition within the European Union’s larger revamp of markets, as negotiations on the broader package enter their final phase.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Hassett ‘Intrigued’ by Idea Rate Cuts Could Lower Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hassett-intrigued-by-idea-fed-rate-cuts-could-lower-inflation",
-      "published_at": "2026-12-04T16:24:57Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "White House National Economic Council Director Kevin Hassett called attention to an unorthodox argument that lower short-term interest rates could dampen inflation, and provide a basis for reducing the budget deficit.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "白宫国家经济委员会主任凯文·哈塞特(Kevin Hassett)呼吁注意一种不合常理的论点，认为降低短期利率可以抑制通货膨胀，并为减少预算赤字提供依据.",
       "translation_version": 2
     }
   ]
