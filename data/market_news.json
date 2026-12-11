@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美联储行长克里斯托弗·沃勒(Christopher Waller)承认他在周末收到了唐纳德·特朗普总统的一封电子邮件，敦促央行降低利率——但他很快就予以驳回.",
+      "translation_version": 2
     },
     {
       "title": "US Wants More Oil Tankers Through Hormuz, Energy Boss Says",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国官员要求船主和商品商在伦敦召开的一次关于加强中东能源流动的会议期间，通过霍尔木兹海峡派出更多的油轮，能源部长克丽斯·赖特说，周五会增加攻击。",
+      "translation_version": 2
     },
     {
       "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
@@ -116,7 +120,8 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
@@ -134,7 +139,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Healey Tells UK Petrol Pumps to Lower Their Prices as Oil Falls",
