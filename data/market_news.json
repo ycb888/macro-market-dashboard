@@ -1,69 +1,91 @@
 {
-  "checked_at": "2026-12-11T06:50:16Z",
-  "collected_at": "2026-12-11T06:50:16Z",
+  "checked_at": "2026-12-11T07:50:18Z",
+  "collected_at": "2026-12-11T07:50:18Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
-      "latest_published_at": "2026-12-11T06:29:47Z"
+      "last_success_at": "2026-12-11T07:50:18Z",
+      "latest_published_at": "2026-12-11T07:39:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
-      "latest_published_at": "2026-12-11T06:00:57Z"
+      "last_success_at": "2026-12-11T07:50:18Z",
+      "latest_published_at": "2026-12-11T07:05:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
-      "latest_published_at": "2026-12-11T06:48:26Z"
+      "last_success_at": "2026-12-11T07:50:18Z",
+      "latest_published_at": "2026-12-11T07:40:34Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
-      "latest_published_at": "2026-12-11T06:20:05Z"
+      "last_success_at": "2026-12-11T07:50:18Z",
+      "latest_published_at": "2026-12-11T07:41:25Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
+      "last_success_at": "2026-12-11T07:50:18Z",
       "latest_published_at": "2026-12-11T06:03:06Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
+      "last_success_at": "2026-12-11T07:50:18Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
+      "last_success_at": "2026-12-11T07:50:18Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
+      "last_success_at": "2026-12-11T07:50:18Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
+      "last_success_at": "2026-12-11T07:50:18Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T06:50:16Z",
+      "last_success_at": "2026-12-11T07:50:18Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
+      "published_at": "2026-12-11T06:49:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "英国股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "英国股市"
+      }
+    },
     {
       "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
@@ -343,14 +365,14 @@
       }
     },
     {
-      "title": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
+      "title": "Japan Stocks Sink as AI Shares Drop on Rising Rate Worries",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade",
       "published_at": "2026-12-11T00:16:44Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Japanese stocks plunged as mounting concerns over rising financing costs for the AI buildout and the prospect of further Federal Reserve tightening fueled a selloff in chip stocks.",
+      "facts": "Japanese equities plunged as mounting concerns over rising financing costs for the AI buil-dout and the prospect of further Federal Reserve tightening fueled a selloff in chip stocks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -359,8 +381,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "日本的股票随着对AI建设融资成本的上升以及美联储进一步收紧的前景的日益担忧而减少，助长了芯片股票的出售。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "日本股市"
@@ -446,14 +466,14 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Slump as AI Concerns Mount, Bonds Climb: Markets Wrap",
+      "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-10T22:22:23Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "A selloff in global stocks deepened as renewed doubts over the sustainability of the AI boom and the prospect of further Federal Reserve tightening fueled losses in technology shares. Bonds rallied as investors sought havens.",
+      "facts": "A selloff in global stocks deepened as renewed doubts over the sustainability of the AI boom and the risk of further Federal Reserve tightening fueled losses in technology shares. Bonds rallied as investors sought havens.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -465,9 +485,7 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "随着人们对AI繁荣的可持续性和美联储进一步收紧技术份额损失的前景重新产生怀疑，全球股票的出售进一步加深。 债券如投资者所寻求的避风港般兴起。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -4825,26 +4843,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "白宫国家经济委员会主任凯文·哈塞特(Kevin Hassett)呼吁注意一种不合常理的论点，认为降低短期利率可以抑制通货膨胀，并为减少预算赤字提供依据.",
-      "translation_version": 2
-    },
-    {
-      "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nasdaq-ignored-pump-and-dump-risks-on-microcap-ipos-sec-says",
-      "published_at": "2026-12-04T15:46:17Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Nasdaq ignored red flags about potential pump-and-dump trading when deciding whether to let more than 50 tiny companies debut on the stock exchange, the Securities and Exchange Commission said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "Nasdaq在决定是否让50多家小公司在证券交易所上市时，无视关于潜在泵和泵交易的红旗。",
       "translation_version": 2
     }
   ]
