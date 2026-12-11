@@ -80,7 +80,8 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "BOJ Is Said to See Conditions for More Hikes After December Move",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日本银行认为，据熟悉此事的人说，金融条件可能允许它在下星期预期增长之后继续提高利率。",
+      "translation_version": 2
     },
     {
       "title": "Russia’s Budget Gap Reaches 2% of GDP as Putin Plays Down Risks",
@@ -116,7 +119,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "US Stock Futures Erase Losses Amid Technical Support, Lower Oil",
@@ -134,7 +138,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国股票指数期货消除了早先的损失，并找到技术支持，因为泡沫购买者在星期四售出之后介入，而较低的石油价格也提供了一些缓解。",
+      "translation_version": 2
     },
     {
       "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
@@ -152,7 +158,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "国际能源机构削减了对全球石油供应的估计，因为中东和俄罗斯目前的冲突使产量再次减少。",
+      "translation_version": 2
     },
     {
       "title": "Chip Curbs Put Malaysia Stocks on Longest Losing Run Since 2020",
@@ -213,7 +221,8 @@
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
@@ -293,7 +302,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "基准国债在三周内进入了最佳的一周，而英国、日本和德国的债券也纷纷崛起，因为股票损失助长了对政府债务安全的需求。",
+      "translation_version": 2
     },
     {
       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
@@ -612,7 +623,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
@@ -669,7 +681,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "技术库存的出售耗尽了蒸汽，贸易商在一天保持谨慎，其他资产普遍亏损。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
