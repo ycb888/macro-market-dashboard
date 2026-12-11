@@ -80,7 +80,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -118,7 +119,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
@@ -136,7 +138,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll",
@@ -400,7 +403,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国股票在周四股票惩罚日之后于星期五开盘。尽管油价低廉提供了一些缓解，但投资者解析了Nvidia公司和德克萨斯州的更多人工智能新闻。",
+      "translation_version": 2
     },
     {
       "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
@@ -724,7 +729,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
@@ -868,7 +874,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
@@ -886,7 +893,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油在从风险中逃出而进入全球市场时陷入了薄薄的贸易之中，原油贸易商专注于需求疲软和具有弹性的中东供应。",
+      "translation_version": 2
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
@@ -924,7 +933,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
