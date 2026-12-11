@@ -80,7 +80,8 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Trump Says Putin Agrees to ‘Holiday Ceasefire’ in Phone Call",
@@ -98,7 +99,9 @@
         "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
         "watch": "执行进展、航线恢复、布伦特油价",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "总统唐纳德·特朗普表示，俄罗斯领导人弗拉基米尔·普京在接到电话后，同意在即将到来的节日期间停火.",
+      "translation_version": 2
     },
     {
       "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
@@ -973,7 +976,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
