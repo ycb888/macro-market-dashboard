@@ -84,7 +84,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "星期四，人们没有看到以前股市下架几天的痛苦——向防御性股票相对安全方向的飞行，这表明对经济前景的怀疑正在增加。",
+      "translation_version": 2
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -102,7 +104,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "在美国和以色列发生事件后，基准油价下跌，这促使人们对中东的敌对行动有所缓和抱有希望。",
+      "translation_version": 2
     },
     {
       "title": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil",
@@ -124,7 +128,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
@@ -142,7 +147,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴西的通货膨胀进一步超过目标，因为中央银行继续维持两位数的利率和经济降温。",
+      "translation_version": 2
     },
     {
       "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
