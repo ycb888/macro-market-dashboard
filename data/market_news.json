@@ -99,7 +99,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "澳大利亚债券作为技术驱动的股票滑动和广泛的网络攻击，扩大了对避风港资产的需求。",
+      "translation_version": 2
     },
     {
       "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
@@ -117,7 +119,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
@@ -135,7 +138,8 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
@@ -260,7 +264,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "由于对AI融资的日益担忧和美联储进一步收紧的前景，亚洲股票萎缩，引发了科技公司的销量。 债券充斥着避风港需求。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
