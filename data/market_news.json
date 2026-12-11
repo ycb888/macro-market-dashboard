@@ -99,7 +99,8 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
@@ -117,7 +118,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief",
@@ -174,7 +176,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "英国雇主预计明年工资增长幅度会较小，尽管面临生活费用危机，但家庭的通胀预期仍然微乎其微地上升，这令人怀疑英格兰银行是否会在下星期再次提高利率.",
+      "translation_version": 2
     },
     {
       "title": "Russia’s Budget Gap Reaches 2% of GDP as Putin Plays Down Risks",
@@ -478,7 +482,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "新兴市场货币随着美元疲软而减少损失，即使对人工智能融资的担忧和美国利率上升的前景也引发了发展中国家股票的销售。",
+      "translation_version": 2
     },
     {
       "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
@@ -698,7 +704,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油在从风险中逃出，横扫全球市场后急剧下降，使强劲的供应前景的压力更为严重，即使中东油轮受到的袭击加剧。",
+      "translation_version": 2
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
@@ -736,7 +744,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "技术储备的出售耗尽了蒸汽，股权与人工智能建设挂钩，在一周后以融资问题为主的暂停期。 油价暴跌。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
