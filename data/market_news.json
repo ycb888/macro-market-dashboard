@@ -1,78 +1,140 @@
 {
-  "checked_at": "2026-12-11T12:50:17Z",
-  "collected_at": "2026-12-11T12:50:17Z",
+  "checked_at": "2026-12-11T13:50:23Z",
+  "collected_at": "2026-12-11T13:50:23Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
-      "latest_published_at": "2026-12-11T12:18:41Z"
+      "last_success_at": "2026-12-11T13:50:23Z",
+      "latest_published_at": "2026-12-11T13:31:07Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
+      "last_success_at": "2026-12-11T13:50:23Z",
       "latest_published_at": "2026-12-11T12:16:16Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
-      "latest_published_at": "2026-12-11T12:06:27Z"
+      "last_success_at": "2026-12-11T13:50:23Z",
+      "latest_published_at": "2026-12-11T13:04:51Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
-      "latest_published_at": "2026-12-11T12:29:12Z"
+      "last_success_at": "2026-12-11T13:50:23Z",
+      "latest_published_at": "2026-12-11T13:47:05Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
-      "latest_published_at": "2026-12-11T12:37:28Z"
+      "last_success_at": "2026-12-11T13:50:23Z",
+      "latest_published_at": "2026-12-11T13:33:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
+      "last_success_at": "2026-12-11T13:50:23Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
+      "last_success_at": "2026-12-11T13:50:23Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
+      "last_success_at": "2026-12-11T13:50:23Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
+      "last_success_at": "2026-12-11T13:50:23Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T12:50:17Z",
+      "last_success_at": "2026-12-11T13:50:23Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Brazil Inflation Picks Up Again as Central Bank Holds Rates High",
+      "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/stock-dip-buyers-flee-as-steady-drumbeat-of-bad-news-takes-toll",
+      "published_at": "2026-12-11T13:31:07Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "What lessened the pain of prior down days in the stock market — a flight to the relative safety of defensive stocks — was absent on Thursday, signaling that doubts about the economic outlook are mounting.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
+    },
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+      "published_at": "2026-12-11T13:18:58Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "markets",
+      "facts": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
+      "published_at": "2026-12-11T13:14:19Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A slide in oil prices Friday weighed on energy producers’ shares, while lifting airlines and cruise line operators on hopes that they’ll see lower fuel bills.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
+    },
+    {
+      "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
       "published_at": "2026-12-11T12:16:16Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Brazil’s annual inflation accelerated further above target as the central bank sticks to double-digit interest rates and the economy cools.",
+      "facts": "Brazil’s inflation accelerated further above target as the central bank sticks to double-digit interest rates and the economy cools.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -80,9 +142,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "巴西的年通胀率进一步超过目标，因为中央银行继续维持两位数的利率和经济降温。",
-      "translation_version": 2
+      }
     },
     {
       "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
@@ -101,12 +161,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "BlackRock公司认为，星期四的市场销售更多地是投资者不愿购买而不是急于出售的反映，而流动性微薄则加剧了这一下降。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "BlackRock公司认为，星期四的市场销售更多地是投资者不愿购买而不是急于出售的反映，而流动性微薄则加剧了这一下降。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Trump’s Tariffs Undermine US Standing in the Global South",
@@ -359,12 +419,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "欧洲股票下跌了第二天，因为油价下跌冲击了能源储备，人们对围绕一个鹰式联邦储备的担忧也心存不满，大赦国际的资金压力也越来越大。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
-      },
-      "facts_zh": "欧洲股票下跌了第二天，因为油价下跌冲击了能源储备，人们对围绕一个鹰式联邦储备的担忧也心存不满，大赦国际的资金压力也越来越大。",
-      "translation_version": 2
+      }
     },
     {
       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
@@ -4792,65 +4852,6 @@
         "basis": "待确认"
       },
       "facts_zh": "几十年来，寻求接触美国股票的亚洲投资者不得不绕着华尔街的日程工作，依赖其他交易场所，或者通过相关的亚洲股票进行代理赌注。随着美国主要交易所将交易扩展到近24小时的一天，这种情况正在发生变化。",
-      "translation_version": 2
-    },
-    {
-      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-      "published_at": "2026-12-06T00:13:07Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "中央情报局主任约翰·拉特克利夫(John Ratcliffe)说，到今年年底，伊朗将无石油收入，这是47年来第一次，他指出，该国领导人接受美国要求的经济压力将增加。",
-      "translation_version": 2
-    },
-    {
-      "title": "People going without heating due to 'diabolical' price of oil",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo",
-      "published_at": "2026-12-06T00:04:01Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "消费者委员会的最新数据显示，本周有500升家庭供暖油耗资485.36英镑.",
-      "translation_version": 2
-    },
-    {
-      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "published_at": "2026-12-05T21:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
