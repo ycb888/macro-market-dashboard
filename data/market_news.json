@@ -99,7 +99,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
@@ -117,7 +118,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
@@ -221,7 +223,9 @@
       "reported_move": {
         "direction": "down",
         "market": "日本股市"
-      }
+      },
+      "facts_zh": "日本的股票随着对AI建设融资成本的上升以及美联储进一步收紧的前景的日益担忧而减少，助长了芯片股票的出售。",
+      "translation_version": 2
     },
     {
       "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
