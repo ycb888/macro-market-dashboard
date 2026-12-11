@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "基准国库将带来第三天的收益，因为技术储备的损失助长了对美国政府债务安全的需求。",
+      "translation_version": 2
     },
     {
       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
@@ -463,7 +465,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "随着人们对AI繁荣的可持续性和美联储进一步收紧技术份额损失的前景重新产生怀疑，全球股票的出售进一步加深。 债券如投资者所寻求的避风港般兴起。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
