@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "英国财政大臣John Healey在竞争主管部门说前庭过于缓慢，无法将近期油价跌落给机动车手之后，命令汽油零售商“降低价格”。",
+      "translation_version": 2
     },
     {
       "title": "US Treasury Helps Venezuela Pay Nearly $3 Billion in IDB Debt",
@@ -98,7 +100,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Spain Balks at EU Bid to Lift Sanctions on Venezuela’s Rodriguez",
@@ -135,7 +138,9 @@
         "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
         "watch": "执行进展、航线恢复、布伦特油价",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "唐纳德·特朗普总统说，俄罗斯领导人弗拉基米尔·普京在接到电话后，同意在即将到来的节日期间在乌克兰停火.",
+      "translation_version": 2
     },
     {
       "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
@@ -540,7 +545,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国的股票在周四的受罚日之后于星期五上升了。 油价的下调提供了一些缓解，而技术股票却在回扣。",
+      "translation_version": 2
     },
     {
       "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
