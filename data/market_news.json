@@ -80,7 +80,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
@@ -911,7 +912,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油在薄薄的贸易中暴跌，因为摆脱风险的飞行席卷全球市场，刺激了算法式的销售，而具有弹性的中东供应继续压在价格上。",
+      "translation_version": 2
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
@@ -949,7 +952,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "华尔街正在结束一个动荡的星期，股票和债券收益增加，因为石油价格的下跌掩盖了对人为情报前景的担忧。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
