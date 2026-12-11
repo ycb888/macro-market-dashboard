@@ -80,7 +80,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
@@ -400,7 +401,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "随着人们对AI繁荣可持续性的日益担忧和美联储进一步收紧的前景，亚洲的股票也随之下降，从而引发了技术股的重新出售。 债券聚集在避风港需求上。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
