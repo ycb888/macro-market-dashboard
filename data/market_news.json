@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-11T01:50:41Z",
-  "collected_at": "2026-12-11T01:50:41Z",
+  "checked_at": "2026-12-11T02:50:15Z",
+  "collected_at": "2026-12-11T02:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
-      "latest_published_at": "2026-12-11T01:03:50Z"
+      "last_success_at": "2026-12-11T02:50:15Z",
+      "latest_published_at": "2026-12-11T02:30:52Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
+      "last_success_at": "2026-12-11T02:50:15Z",
       "latest_published_at": "2026-12-11T00:48:43Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
-      "latest_published_at": "2026-12-11T00:53:47Z"
+      "last_success_at": "2026-12-11T02:50:15Z",
+      "latest_published_at": "2026-12-11T02:24:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
-      "latest_published_at": "2026-12-11T01:17:07Z"
+      "last_success_at": "2026-12-11T02:50:15Z",
+      "latest_published_at": "2026-12-11T02:42:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
-      "latest_published_at": "2026-12-11T00:11:25Z"
+      "last_success_at": "2026-12-11T02:50:15Z",
+      "latest_published_at": "2026-12-11T00:57:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
+      "last_success_at": "2026-12-11T02:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
+      "last_success_at": "2026-12-11T02:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
+      "last_success_at": "2026-12-11T02:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
+      "last_success_at": "2026-12-11T02:50:15Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T01:50:41Z",
+      "last_success_at": "2026-12-11T02:50:15Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -67,7 +67,7 @@
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-      "published_at": "2026-12-11T01:17:07Z",
+      "published_at": "2026-12-11T02:42:20Z",
       "feed": "bbc-business",
       "source": "BBC News",
       "group": "bbc",
@@ -82,6 +82,42 @@
         "basis": "待确认"
       },
       "translation_version": 2
+    },
+    {
+      "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
+      "published_at": "2026-12-11T02:30:52Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Gold ETFs drew inflows of 90.76 billion rupees, the highest in 10 months.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
+      "published_at": "2026-12-11T02:11:32Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Texas bought nearly $500 million in gold bars using money from its rainy day fund, the reserve it can draw on to cover budget shortfalls.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
@@ -163,6 +199,28 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
+      }
+    },
+    {
+      "title": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade",
+      "published_at": "2026-12-11T00:16:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Japanese stocks plunged as mounting concerns over rising financing costs for the AI buildout and the prospect of further Federal Reserve tightening fueled a selloff in chip stocks.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "日本股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "日本股市"
       }
     },
     {
@@ -261,12 +319,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "由于对AI融资的日益担忧和美联储进一步收紧的前景，亚洲股票萎缩，引发了科技公司的销量。 债券充斥着避风港需求。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      },
-      "facts_zh": "由于对AI融资的日益担忧和美联储进一步收紧的前景，亚洲股票萎缩，引发了科技公司的销量。 债券充斥着避风港需求。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -4785,66 +4843,6 @@
         "market": "美股"
       },
       "facts_zh": "美国的股票在星期五下跌，因为技术巨头在人为情报建设和Nvidia公司的未来不确定性上滑坡，对主要指数有影响。",
-      "translation_version": 2
-    },
-    {
-      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-      "published_at": "2026-12-04T12:17:21Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "研究组织说，更高的能源成本和天气的波动可能破坏明年的增长。",
-      "translation_version": 2
-    },
-    {
-      "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
-      "published_at": "2026-12-04T11:49:54Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "India’s booming economy is giving its central bank room to tackle inflation more forcefully, as rising prices threaten to become a political headache for Prime Minister Narendra Modi’s government.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "印度经济蓬勃发展，让其中央银行有余地更有力地应对通货膨胀，因为价格上涨有可能成为总理莫迪政府的政治头痛。",
-      "translation_version": 2
-    },
-    {
-      "title": "Economists See Fed Hiking Twice Over Coming Months: Survey",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
-      "published_at": "2026-12-04T11:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Economists expect the Federal Reserve to raise interest rates at least two more times over the next four months, according to a Bloomberg survey, as persistent inflation pushes policymakers to try and curb some of the demand in the economy that’s helping to drive prices higher.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "经济学家们期望美联储在未来四个月中至少再提高两次利率，根据彭博调查，因为持续的通货膨胀迫使决策者试图遏制一些有助于推动物价上涨的经济需求。",
       "translation_version": 2
     }
   ]
