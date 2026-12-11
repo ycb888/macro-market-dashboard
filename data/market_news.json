@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-11T02:50:15Z",
-  "collected_at": "2026-12-11T02:50:15Z",
+  "checked_at": "2026-12-11T03:50:30Z",
+  "collected_at": "2026-12-11T03:50:30Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
-      "latest_published_at": "2026-12-11T02:30:52Z"
+      "last_success_at": "2026-12-11T03:50:30Z",
+      "latest_published_at": "2026-12-11T03:38:32Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
-      "latest_published_at": "2026-12-11T00:48:43Z"
+      "last_success_at": "2026-12-11T03:50:30Z",
+      "latest_published_at": "2026-12-11T03:38:07Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
-      "latest_published_at": "2026-12-11T02:24:23Z"
+      "last_success_at": "2026-12-11T03:50:30Z",
+      "latest_published_at": "2026-12-11T03:26:13Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-11T02:42:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-11T00:57:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T02:50:15Z",
+      "last_success_at": "2026-12-11T03:50:30Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes",
+      "published_at": "2026-12-11T03:38:07Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of Japan said momentum for robust wage increases next year is extending to companies even outside major cities, bolstering the case for further interest rate hikes.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+      "published_at": "2026-12-11T03:31:14Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Emerging-market stocks slumped, driven by a selloff in technology shares, as signs that US borrowing costs may rise further deepened concerns over the massing funding needs of artificial intelligence projects.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
+      "published_at": "2026-12-11T02:54:55Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks tumbled, led by technology-heavy markets in Taiwan and South Korea, on investor concerns over chip controls and financing for the artificial-intelligence buildout.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
@@ -220,12 +274,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "日本的股票随着对AI建设融资成本的上升以及美联储进一步收紧的前景的日益担忧而减少，助长了芯片股票的出售。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "日本股市"
-      },
-      "facts_zh": "日本的股票随着对AI建设融资成本的上升以及美联储进一步收紧的前景的日益担忧而减少，助长了芯片股票的出售。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
@@ -307,27 +361,21 @@
       "translation_version": 2
     },
     {
-      "title": "Asian Stocks Tumble on AI Concerns, Bonds Climb: Markets Wrap",
+      "title": "AI Selloff Drags Asian Stocks Lower, Bonds Climb: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-10T22:22:23Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks slumped as mounting concerns over AI funding and prospects for further Federal Reserve tightening sparked a selloff in technology companies. Bonds rallied on haven demand.",
+      "facts": "Asian stocks tumbled as mounting concerns over the sustainability of the AI boom and prospects for further Federal Reserve tightening sparked a renewed selloff in technology shares. Bonds rallied on haven demand.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "亚太股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "由于对AI融资的日益担忧和美联储进一步收紧的前景，亚洲股票萎缩，引发了科技公司的销量。 债券充斥着避风港需求。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "亚太股市"
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
       }
     },
     {
@@ -920,6 +968,24 @@
       },
       "facts_zh": "一些独立的中国炼油厂正在将伊拉克的原油换成保证在年底前到货的货物，希望即使在油轮袭击中断了过境时也能使用进口配额。",
       "translation_version": 2
+    },
+    {
+      "title": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+      "published_at": "2026-12-10T10:19:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "China signaled a focus on risk prevention at the Communist Party’s top meeting on the economy, pledging greater efforts to improve employment and AI governance as it clings to a growth model centered around manufacturing and technology.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
     },
     {
       "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
@@ -4764,89 +4830,6 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-      "published_at": "2026-12-04T13:40:04Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Treasuries gained after a surprisingly weak US jobs report prompted traders to trim wagers on how aggressively the Federal Reserve will tighten monetary policy heading into next year to curb inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "在一份令人惊讶的微弱的美国就业报告促使贸易商对美联储将如何大力收紧货币政策以遏制通货膨胀进行打赌后，国库获得了收益。",
-      "translation_version": 2
-    },
-    {
-      "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
-      "published_at": "2026-12-04T13:30:01Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Canadian employment rose more than expected last month while the jobless rate dropped sharply, clearing the path for the Bank of Canada to raise interest rates next week.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "加拿大就业比上个月预期的要多，而失业率则急剧下降，为加拿大央行下周提高利率铺平了道路。",
-      "translation_version": 2
-    },
-    {
-      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
-      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
-      "published_at": "2026-12-04T12:57:35Z",
-      "feed": "bls-jobs",
-      "source": "U.S. Bureau of Labor Statistics",
-      "group": "bls",
-      "category": "macro",
-      "facts": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-      "published_at": "2026-12-04T12:26:06Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "美股"
-      },
-      "facts_zh": "美国的股票在星期五下跌，因为技术巨头在人为情报建设和Nvidia公司的未来不确定性上滑坡，对主要指数有影响。",
       "translation_version": 2
     }
   ]
