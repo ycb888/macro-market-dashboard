@@ -1,69 +1,109 @@
 {
-  "checked_at": "2026-12-11T08:50:17Z",
-  "collected_at": "2026-12-11T08:50:17Z",
+  "checked_at": "2026-12-11T09:43:43Z",
+  "collected_at": "2026-12-11T09:43:43Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
-      "latest_published_at": "2026-12-11T08:30:00Z"
+      "last_success_at": "2026-12-11T09:43:43Z",
+      "latest_published_at": "2026-12-11T09:11:18Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
-      "latest_published_at": "2026-12-11T07:05:06Z"
+      "last_success_at": "2026-12-11T09:43:43Z",
+      "latest_published_at": "2026-12-11T08:55:35Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
-      "latest_published_at": "2026-12-11T08:13:19Z"
+      "last_success_at": "2026-12-11T09:43:43Z",
+      "latest_published_at": "2026-12-11T08:48:36Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
-      "latest_published_at": "2026-12-11T08:45:53Z"
+      "last_success_at": "2026-12-11T09:43:43Z",
+      "latest_published_at": "2026-12-11T09:00:30Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
-      "latest_published_at": "2026-12-11T06:03:06Z"
+      "last_success_at": "2026-12-11T09:43:43Z",
+      "latest_published_at": "2026-12-11T08:58:59Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
+      "last_success_at": "2026-12-11T09:43:43Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
+      "last_success_at": "2026-12-11T09:43:43Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
+      "last_success_at": "2026-12-11T09:43:43Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
+      "last_success_at": "2026-12-11T09:43:43Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T08:50:17Z",
+      "last_success_at": "2026-12-11T09:43:43Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US Stock Index Futures Drop as AI Selloff Extends Into Friday",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+      "published_at": "2026-12-11T09:11:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US stock index futures dropped as a global selloff fueled by concerns over the sustainability of the AI boom and further Federal Reserve interest rate hikes extended into Friday.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股股指期货",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "美股股指期货"
+      }
+    },
+    {
+      "title": "Chip Curbs Put Malaysia Stocks on Longest Losing Run Since 2020",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/chip-curbs-put-malaysia-stocks-on-longest-losing-run-since-2020",
+      "published_at": "2026-12-11T08:39:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Malaysian stocks are headed for their longest losing streak since the Covid-19 pandemic as growing unease over the artificial intelligence trade amid tighter chip curbs weigh on sentiment.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo",
@@ -101,12 +141,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "欧洲股票下跌，使区域基准达到三周来的最大损失，因为担心AI的资金紧缩会影响更广泛的经济。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
-      },
-      "facts_zh": "欧洲股票下跌，使区域基准达到三周来的最大损失，因为担心AI的资金紧缩会影响更广泛的经济。",
-      "translation_version": 2
+      }
     },
     {
       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
@@ -4808,45 +4848,6 @@
         "basis": "待确认"
       },
       "facts_zh": "唐纳德·特朗普总统表示，一架美国F-16战斗机在霍尔木兹海峡附近坠毁，飞行员已获救.",
-      "translation_version": 2
-    },
-    {
-      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-      "published_at": "2026-12-04T21:42:09Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and selling vessels as part of its sanctions enforcement.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "一名美国联邦法官驳回了司法部出售去年封锁委内瑞拉时扣押的一艘石油超级油罐车的努力，他质疑特朗普政府将扣押和出售船只作为其执行制裁的一部分的战略。",
-      "translation_version": 2
-    },
-    {
-      "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
-      "published_at": "2026-12-04T21:36:32Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
       "translation_version": 2
     }
   ]
