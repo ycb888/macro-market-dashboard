@@ -84,7 +84,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股股指期货"
-      }
+      },
+      "facts_zh": "美国股票指数期货下跌，因为人们对AI繁荣的可持续性以及美联储利率进一步攀升至星期五的担忧助长了全球销售。",
+      "translation_version": 2
     },
     {
       "title": "Chip Curbs Put Malaysia Stocks on Longest Losing Run Since 2020",
@@ -102,7 +104,8 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
