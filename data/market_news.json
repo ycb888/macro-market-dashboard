@@ -1,69 +1,127 @@
 {
-  "checked_at": "2026-12-11T11:50:18Z",
-  "collected_at": "2026-12-11T11:50:18Z",
+  "checked_at": "2026-12-11T12:50:17Z",
+  "collected_at": "2026-12-11T12:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
-      "latest_published_at": "2026-12-11T11:41:46Z"
+      "last_success_at": "2026-12-11T12:50:17Z",
+      "latest_published_at": "2026-12-11T12:18:41Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
-      "latest_published_at": "2026-12-11T10:05:15Z"
+      "last_success_at": "2026-12-11T12:50:17Z",
+      "latest_published_at": "2026-12-11T12:16:16Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
-      "latest_published_at": "2026-12-11T11:00:01Z"
+      "last_success_at": "2026-12-11T12:50:17Z",
+      "latest_published_at": "2026-12-11T12:06:27Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
-      "latest_published_at": "2026-12-11T11:15:53Z"
+      "last_success_at": "2026-12-11T12:50:17Z",
+      "latest_published_at": "2026-12-11T12:29:12Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
-      "latest_published_at": "2026-12-11T11:40:39Z"
+      "last_success_at": "2026-12-11T12:50:17Z",
+      "latest_published_at": "2026-12-11T12:37:28Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
+      "last_success_at": "2026-12-11T12:50:17Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
+      "last_success_at": "2026-12-11T12:50:17Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
+      "last_success_at": "2026-12-11T12:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
+      "last_success_at": "2026-12-11T12:50:17Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T11:50:18Z",
+      "last_success_at": "2026-12-11T12:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Brazil Inflation Picks Up Again as Central Bank Holds Rates High",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
+      "published_at": "2026-12-11T12:16:16Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Brazil’s annual inflation accelerated further above target as the central bank sticks to double-digit interest rates and the economy cools.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/blackrock-sees-buyers-strike-not-panic-behind-stock-selloff",
+      "published_at": "2026-12-11T12:13:36Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "BlackRock Inc. saw Thursday’s market selloff as more a reflection of investors’ reluctance to buy than a rush to sell, with thin liquidity exacerbating the decline.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      }
+    },
+    {
+      "title": "Trump’s Tariffs Undermine US Standing in the Global South",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/trump-s-tariffs-undermine-us-standing-in-the-global-south",
+      "published_at": "2026-12-11T12:00:01Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Political and business chiefs in emerging nations say US lost standing as leader and partner",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
@@ -279,14 +337,14 @@
       "translation_version": 2
     },
     {
-      "title": "European Stocks Fall Most Since March on Mounting Fed, AI Fears",
+      "title": "European Stocks Decline as Lower Oil Prices Hit Energy Shares",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
       "published_at": "2026-12-11T08:20:30Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "European equities fell by the most since March, on concerns that a hawkish Federal Reserve and an AI funding crunch will weigh on the global economy.",
+      "facts": "European equities fell for a second day as lower oil prices hit energy stocks, with sentiment also subdued on concerns around a hawkish Federal Reserve and mounting strains in AI funding.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -295,7 +353,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
@@ -364,14 +421,14 @@
       "translation_version": 2
     },
     {
-      "title": "Global Bonds Rally as Stock Losses and Lower Oil Fuel Haven Bids",
+      "title": "Global Bond Rally Loses Steam as Stocks Pare Losses",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
       "published_at": "2026-12-11T06:29:47Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Benchmark Treasuries headed for their best week in three weeks, while UK, Japanese and German bonds also rallied, as losses in stocks fueled demand for the safety of government debt.",
+      "facts": "Benchmark Treasuries remained on track for their best week in three weeks, but Friday’s gains in sovereign debt ebbed as a selloff in stocks petered out.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -379,9 +436,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "基准国债在三周内进入了最佳的一周，而英国、日本和德国的债券也纷纷崛起，因为股票损失助长了对政府债务安全的需求。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
@@ -479,12 +534,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "新兴市场货币随着美元疲软而减少损失，即使对人工智能融资的担忧和美国利率上升的前景也引发了发展中国家股票的销售。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "新兴市场货币随着美元疲软而减少损失，即使对人工智能融资的担忧和美国利率上升的前景也引发了发展中国家股票的销售。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
@@ -729,14 +784,14 @@
       "translation_version": 2
     },
     {
-      "title": "Tech Rout Loses Steam as Oil Prices Fall Sharply: Markets Wrap",
+      "title": "Tech Stocks Stage Modest Rebound as Oil Sinks: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-10T22:22:23Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "A selloff in technology stocks ran out of steam, with shares tied to the artificial intelligence buildout finding respite at the end of a week dominated by financing concerns. Oil prices tumbled.",
+      "facts": "A selloff in technology stocks ran out of steam, with shares tied to the artificial intelligence buildout finding respite at the end of a week dominated by worries over financing. Oil prices tumbled.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -744,9 +799,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "技术储备的出售耗尽了蒸汽，股权与人工智能建设挂钩，在一周后以融资问题为主的暂停期。 油价暴跌。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -4786,66 +4839,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-      "published_at": "2026-12-05T19:04:15Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
-        "basis": "待确认"
-      },
-      "facts_zh": "唐纳德·特朗普(DonaldTrump)表示飞行员\"体型很好\",\"没有人知道飞机到底发生了什么\".",
-      "translation_version": 2
-    },
-    {
-      "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-      "published_at": "2026-12-05T11:45:02Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "At 100, Michael Blumenthal explains how to address Washington’s missteps in dealing with Beijing.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "100时，迈克尔·布卢门塔尔(Michael Blumenthal)解释了如何解决华盛顿在处理北京问题上的失误.",
-      "translation_version": 2
-    },
-    {
-      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-      "published_at": "2026-12-05T10:35:45Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "一艘悬挂印度国旗的运载原油的油轮在阿拉伯联合酋长国Fujairah港附近遭到不明的射弹袭击，引起人们对该区域商业航运安全的新关切。",
       "translation_version": 2
     }
   ]
