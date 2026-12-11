@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "2026年华尔街的兴起 正在让位给更黑暗的事物",
+      "translation_version": 2
     },
     {
       "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "一个拥有委内瑞拉一些最古老油田股份的鳍技术公司计划明年立即进行首次股份销售，以资助钻井、开采和输油管升级。",
+      "translation_version": 2
     },
     {
       "title": "Fed Restarts Reserve Management Buying With Eye on Year-End",
@@ -290,7 +294,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "俄罗斯的弗拉基米尔·普京和乌克兰的沃洛德米尔·泽连斯基在即将到来的节日期间表示支持短期停火建议，并和唐纳德·特朗普通电话后同意进行战争中最大的囚犯交换.",
+      "translation_version": 2
     },
     {
       "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
@@ -328,7 +334,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "芝加哥联邦储备银行(Federal Reserve Bank)总裁奥斯坦·高尔斯比(Austan Goolsbee)表示，他担心通货膨胀升高, 认为美国央行推迟支付降息压力所需的利率上调风险。",
+      "translation_version": 2
     },
     {
       "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
@@ -1241,7 +1249,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "华尔街结束一个动荡的星期，随着人工智能股票的回升和石油价格的下跌，股票收益增加。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
