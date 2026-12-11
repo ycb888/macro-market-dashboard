@@ -1,69 +1,142 @@
 {
-  "checked_at": "2026-12-11T00:50:17Z",
-  "collected_at": "2026-12-11T00:50:17Z",
+  "checked_at": "2026-12-11T01:50:41Z",
+  "collected_at": "2026-12-11T01:50:41Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
-      "latest_published_at": "2026-12-11T00:23:23Z"
+      "last_success_at": "2026-12-11T01:50:41Z",
+      "latest_published_at": "2026-12-11T01:03:50Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
-      "latest_published_at": "2026-12-11T00:03:51Z"
+      "last_success_at": "2026-12-11T01:50:41Z",
+      "latest_published_at": "2026-12-11T00:48:43Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
-      "latest_published_at": "2026-12-10T23:44:30Z"
+      "last_success_at": "2026-12-11T01:50:41Z",
+      "latest_published_at": "2026-12-11T00:53:47Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
-      "latest_published_at": "2026-12-11T00:02:31Z"
+      "last_success_at": "2026-12-11T01:50:41Z",
+      "latest_published_at": "2026-12-11T01:17:07Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
+      "last_success_at": "2026-12-11T01:50:41Z",
       "latest_published_at": "2026-12-11T00:11:25Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
+      "last_success_at": "2026-12-11T01:50:41Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
+      "last_success_at": "2026-12-11T01:50:41Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
+      "last_success_at": "2026-12-11T01:50:41Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
+      "last_success_at": "2026-12-11T01:50:41Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-11T00:50:17Z",
+      "last_success_at": "2026-12-11T01:50:41Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "published_at": "2026-12-11T01:17:07Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "translation_version": 2
+    },
+    {
+      "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand",
+      "published_at": "2026-12-11T01:03:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Australian bonds extended a rally as a tech-driven slide in stocks and widespread cyberattacks lift demand for haven assets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
+      "published_at": "2026-12-11T00:58:57Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/saudi-crown-prince-cancels-g20-plans-amid-strife-with-houthis",
+      "published_at": "2026-12-11T00:51:05Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Crown Prince Mohammed bin Salman of Saudi Arabia has canceled plans to attend the upcoming Group of 20 summit in Florida as missile and drone attacks by Yemen’s Houthis continue to disrupt the kingdom, according to a senior Saudi official.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/ingenia-shares-plunge-after-second-suitor-withdraws-takeover-bid",
@@ -81,12 +154,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "在Avid 财产集团控股有限公司可能提出的收购提议落空后,Ingenia Community Group的股份在17年多里跌幅最大。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      },
-      "facts_zh": "在Avid 财产集团控股有限公司可能提出的收购提议落空后,Ingenia Community Group的股份在17年多里跌幅最大。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
@@ -168,14 +241,14 @@
       "translation_version": 2
     },
     {
-      "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
+      "title": "Asian Stocks Tumble on AI Concerns, Bonds Climb: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-10T22:22:23Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks fell alongside US equity-index futures as mounting concerns over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology shares. The dollar held its biggest gain since May 2025 on haven demand.",
+      "facts": "Asian stocks slumped as mounting concerns over AI funding and prospects for further Federal Reserve tightening sparked a selloff in technology companies. Bonds rallied on haven demand.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -187,8 +260,7 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -245,25 +317,6 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-      "published_at": "2026-12-10T21:17:19Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
       },
       "translation_version": 2
     },
@@ -4786,69 +4839,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "经济学家们期望美联储在未来四个月中至少再提高两次利率，根据彭博调查，因为持续的通货膨胀迫使决策者试图遏制一些有助于推动物价上涨的经济需求。",
-      "translation_version": 2
-    },
-    {
-      "title": "ECB’s Radev Says Another Rate Hike Is a Real Possibility",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility",
-      "published_at": "2026-12-04T10:44:52Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "There’s a meaningful chance that the European Central Bank will raise interest rates further, according to Governing Council member Dimitar Radev.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
-      "published_at": "2026-12-04T08:11:02Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "European stocks traded lower after a report that OpenAI is trailing a revenue goal renewed concerns about the durability of the artificial intelligence trade.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "欧洲股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "欧洲股市"
-      },
-      "facts_zh": "欧洲股票交易较低，因为OpenAI正走在收入目标之后，人们再次担心人工智能贸易的持久性。",
-      "translation_version": 2
-    },
-    {
-      "title": "Europe’s Autos Stocks Near Turning Point After €220 Billion Rout",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/investors-see-bottom-for-european-autos-after-rout-taking-stock",
-      "published_at": "2026-12-04T07:16:16Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Recovery is on the horizon for European automakers after an unprecedented market rout, but it will be slow to arrive and may pass by some of the biggest names.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "欧洲汽车制造商在经历了一场前所未有的市场暴风雨后正在复苏，但到场速度将缓慢，可能会被一些大名所取代。",
       "translation_version": 2
     }
   ]
