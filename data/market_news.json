@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国各大证券交易所的连夜交易在没有任何烟火或疯狂交易的情况下展开，市场专家说这很好。",
+      "translation_version": 2
     },
     {
       "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
@@ -98,7 +100,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "欧洲联盟将禁止俄罗斯前战斗人员进入该集团，以限制其领土上的秘密行动。",
+      "translation_version": 2
     },
     {
       "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
@@ -240,7 +244,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "石油价格的滑坡在星期五引发了一家航空公司的股票和游轮运营商的集会，希望他们能看到较低的燃料账单，而能源生产商却退缩了。",
+      "translation_version": 2
     },
     {
       "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
@@ -461,7 +467,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国的股票在周四股票惩罚日之后于星期五上涨。虽然油价低廉提供了一些缓解，但投资者继续从Nvidia公司和德克萨斯州分析更多的人工智能新闻。",
+      "translation_version": 2
     },
     {
       "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
@@ -624,7 +632,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
@@ -987,7 +996,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "华尔街正在结束一个动荡的一周，随着人工智能股票的回升和石油价格的下跌，股票和债券的收益也随之增加。",
+      "translation_version": 2
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
