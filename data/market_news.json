@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-12T08:50:30Z",
-  "collected_at": "2026-12-12T08:50:30Z",
+  "checked_at": "2026-12-12T09:50:18Z",
+  "collected_at": "2026-12-12T09:50:18Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
-      "latest_published_at": "2026-12-12T07:48:29Z"
+      "last_success_at": "2026-12-12T09:50:18Z",
+      "latest_published_at": "2026-12-12T09:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-12T01:21:50Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-12T08:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
-      "latest_published_at": "2026-12-12T07:37:42Z"
+      "last_success_at": "2026-12-12T09:50:18Z",
+      "latest_published_at": "2026-12-12T09:17:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-12T07:42:08Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T08:50:30Z",
+      "last_success_at": "2026-12-12T09:50:18Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+      "published_at": "2026-12-12T09:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Europe’s role as a hedge against the AI volatility that’s roiling global markets helped regional stocks outperform this year. Some of the world’s biggest asset managers are skeptical of a repeat in 2027.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
@@ -4824,26 +4842,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Iran-Linked Gas Tankers Hit as US Steps Up Blockade Pressure",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure",
-      "published_at": "2026-12-07T12:57:30Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Two US-sanctioned tankers linked to Iranian liquefied petroleum gas shipments were attacked in the Gulf of Oman over the weekend as Washington seeks to tighten its maritime blockade on Tehran.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国批准的两艘与伊朗液化石油气运输有关的油轮在周末在阿曼湾遭到袭击，因为华盛顿试图加紧对德黑兰的海上封锁。",
       "translation_version": 2
     }
   ]
