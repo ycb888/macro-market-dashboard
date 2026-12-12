@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-12T18:08:01Z",
-  "collected_at": "2026-12-12T18:08:01Z",
+  "checked_at": "2026-12-12T18:50:18Z",
+  "collected_at": "2026-12-12T18:50:18Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-12T16:51:04Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-12T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
-      "latest_published_at": "2026-12-12T17:05:24Z"
+      "last_success_at": "2026-12-12T18:50:18Z",
+      "latest_published_at": "2026-12-12T18:03:49Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-12T11:14:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
-      "latest_published_at": "2026-12-12T18:04:30Z"
+      "last_success_at": "2026-12-12T18:50:18Z",
+      "latest_published_at": "2026-12-12T18:35:31Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T18:08:01Z",
+      "last_success_at": "2026-12-12T18:50:18Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -85,7 +85,7 @@
       "translation_version": 2
     },
     {
-      "title": "Plunging US Bank Stocks Are Dangerous Sign for Economy",
+      "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
       "published_at": "2026-12-12T14:30:00Z",
       "feed": "bloomberg-markets",
