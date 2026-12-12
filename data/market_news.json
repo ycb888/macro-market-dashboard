@@ -80,7 +80,8 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
