@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-12T10:50:22Z",
-  "collected_at": "2026-12-12T10:50:22Z",
+  "checked_at": "2026-12-12T11:50:20Z",
+  "collected_at": "2026-12-12T11:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-12T09:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
-      "latest_published_at": "2026-12-12T10:00:00Z"
+      "last_success_at": "2026-12-12T11:50:20Z",
+      "latest_published_at": "2026-12-12T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-12T08:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
-      "latest_published_at": "2026-12-12T09:17:46Z"
+      "last_success_at": "2026-12-12T11:50:20Z",
+      "latest_published_at": "2026-12-12T11:14:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
-      "latest_published_at": "2026-12-12T07:42:08Z"
+      "last_success_at": "2026-12-12T11:50:20Z",
+      "latest_published_at": "2026-12-12T11:33:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T10:50:22Z",
+      "last_success_at": "2026-12-12T11:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+      "published_at": "2026-12-12T11:25:39Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
@@ -4825,25 +4843,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "明年年初即将接管欧洲央行的巴勃罗·赫南德斯·德科斯(Pablo Hernandez de Cos)表示，他准备采取必要的果断行动，将通胀率恢复到2%。",
-      "translation_version": 2
-    },
-    {
-      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "published_at": "2026-12-07T14:00:00Z",
-      "feed": "eia-energy",
-      "source": "U.S. Energy Information Administration",
-      "group": "eia",
-      "category": "markets",
-      "facts": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along…",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
       "translation_version": 2
     }
   ]
