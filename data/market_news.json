@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-12T16:50:42Z",
-  "collected_at": "2026-12-12T16:50:42Z",
+  "checked_at": "2026-12-12T17:50:16Z",
+  "collected_at": "2026-12-12T17:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
-      "latest_published_at": "2026-12-12T15:50:16Z"
+      "last_success_at": "2026-12-12T17:50:16Z",
+      "latest_published_at": "2026-12-12T16:51:04Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-12T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
-      "latest_published_at": "2026-12-12T16:23:14Z"
+      "last_success_at": "2026-12-12T17:50:16Z",
+      "latest_published_at": "2026-12-12T17:05:24Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-12T11:14:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
-      "latest_published_at": "2026-12-12T16:46:40Z"
+      "last_success_at": "2026-12-12T17:50:16Z",
+      "latest_published_at": "2026-12-12T17:15:24Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T16:50:42Z",
+      "last_success_at": "2026-12-12T17:50:16Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Argentina Recalls Chile Ambassador Amid Falklands Shipping Spat",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat",
+      "published_at": "2026-12-12T16:52:47Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Argentina moved to replace its ambassador to Chile amid rising tensions between the South American nations over plans by a private shipping company to transport goods to the disputed Falkland Islands.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
@@ -4825,25 +4843,6 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "UK Trade Secretary Reynolds Hints at China Trade Talks Next Year",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-trade-secretary-reynolds-hints-at-china-trade-talks-next-year",
-      "published_at": "2026-12-07T14:09:11Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Trade Secretary Jonathan Reynolds hinted the UK is preparing to start trade talks for a services deal with China, a move that could spark tensions across the political spectrum with lawmakers wary of the Asian nation’s motivations.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
       },
       "translation_version": 2
     }
