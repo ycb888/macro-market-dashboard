@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "在南美国家之间因一家私营航运公司计划向有争议的福克兰群岛运送货物而日益紧张的情况下，阿根廷取代其驻智利大使。",
+      "translation_version": 2
     },
     {
       "title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy",
