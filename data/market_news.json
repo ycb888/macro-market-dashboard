@@ -1,71 +1,71 @@
 {
-  "checked_at": "2026-12-12T19:50:18Z",
-  "collected_at": "2026-12-12T19:50:18Z",
+  "checked_at": "2026-12-12T20:50:21Z",
+  "collected_at": "2026-12-12T20:50:21Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
-      "latest_published_at": "2026-12-12T16:51:04Z"
+      "last_success_at": "2026-12-12T20:50:21Z",
+      "latest_published_at": "2026-12-12T20:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-12T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
-      "latest_published_at": "2026-12-12T18:03:49Z"
+      "last_success_at": "2026-12-12T20:50:21Z",
+      "latest_published_at": "2026-12-12T20:09:10Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-12T11:14:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-12T19:36:43Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T19:50:18Z",
+      "last_success_at": "2026-12-12T20:50:21Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Argentina Recalls Chile Ambassador Amid Falklands Shipping Spat",
+      "title": "Argentina Recalls Top Chile Diplomat Amid Shipping Spat",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat",
       "published_at": "2026-12-12T16:52:47Z",
       "feed": "bloomberg-politics",
