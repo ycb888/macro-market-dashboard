@@ -80,7 +80,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "最近的袭击打破了对以色列新任总理加迪·艾森科特的到来的一种谨慎的乐观情绪。",
+      "translation_version": 2
     },
     {
       "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
