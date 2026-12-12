@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "欧洲作为AI波动的对冲作用——这一波动导致全球市场动荡—— 有助于地区股票今年的成败。 世界上一些最大的资产管理者对2027年的复发持怀疑态度。",
+      "translation_version": 2
     },
     {
       "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
