@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-12T09:50:18Z",
-  "collected_at": "2026-12-12T09:50:18Z",
+  "checked_at": "2026-12-12T10:50:22Z",
+  "collected_at": "2026-12-12T10:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-12T09:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
-      "latest_published_at": "2026-12-12T01:21:50Z"
+      "last_success_at": "2026-12-12T10:50:22Z",
+      "latest_published_at": "2026-12-12T10:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-12T08:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-12T09:17:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-12T07:42:08Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T09:50:18Z",
+      "last_success_at": "2026-12-12T10:50:22Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
+      "published_at": "2026-12-12T10:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Federal Reserve officials voted unanimously to nudge up interest rates and signaled more hikes are likely next year to combat persistent inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "mixed",
+        "market": "美股",
+        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
+        "watch": "2 年期美债、利率期货、政策声明",
+        "basis": "情景研判"
+      }
+    },
     {
       "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
@@ -4824,25 +4842,6 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "What this remote location reveals about your energy bills",
-      "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo",
-      "published_at": "2026-12-07T13:11:04Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
       },
       "translation_version": 2
     }
