@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "伦敦、法兰克福和东京预计的利率将在未来一周内上涨，这可能会再次证实富裕经济体一致推动恢复对通货膨胀的控制。",
+      "translation_version": 2
     },
     {
       "title": "Argentina Recalls Top Chile Diplomat Amid Shipping Spat",
