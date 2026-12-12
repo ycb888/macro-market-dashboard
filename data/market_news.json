@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-12T20:50:21Z",
-  "collected_at": "2026-12-12T20:50:21Z",
+  "checked_at": "2026-12-12T21:50:25Z",
+  "collected_at": "2026-12-12T21:50:25Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
-      "latest_published_at": "2026-12-12T20:00:00Z"
+      "last_success_at": "2026-12-12T21:50:25Z",
+      "latest_published_at": "2026-12-12T20:45:47Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
-      "latest_published_at": "2026-12-12T11:45:01Z"
+      "last_success_at": "2026-12-12T21:50:25Z",
+      "latest_published_at": "2026-12-12T21:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-12T20:09:10Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-12T11:14:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
-      "latest_published_at": "2026-12-12T19:36:43Z"
+      "last_success_at": "2026-12-12T21:50:25Z",
+      "latest_published_at": "2026-12-12T21:08:28Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-12T20:50:21Z",
+      "last_success_at": "2026-12-12T21:50:25Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+      "published_at": "2026-12-12T21:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Interest rate hikes expected in London, Frankfurt and Tokyo in the coming week may reaffirm the concerted push by rich economies to bring inflation back under control.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Argentina Recalls Top Chile Diplomat Amid Shipping Spat",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/argentina-recalls-chile-ambassador-amid-falklands-shipping-spat",
@@ -4819,25 +4837,6 @@
       "group": "bloomberg",
       "category": "macro",
       "facts": "Measures by the European Central Bank can’t be a substitute for governments getting their fiscal houses in order, according to Laurence Boone, who’s set to join the Executive Board in January.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/consumers-inflation-expectations-dip-new-york-fed-survey-finds",
-      "published_at": "2026-12-07T16:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Americans’ expectations for inflation and their finances improved last month, even as fears about becoming unemployed worsened, according to a Federal Reserve Bank of New York survey released Monday.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
