@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "明尼阿波利斯联邦储备银行(Federal Reserve Bank of Minneapolis)总裁尼尔·卡什卡里(Neel Kashkari)表示，美国中央银行致力于冷却通货膨胀的工作.",
+      "translation_version": 2
     },
     {
       "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
@@ -102,7 +104,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "facts_zh": "数月来，投资者对一系列关键事件视而不见，他们希望这些事件能唤起华尔街的动物精神，并引发年终股票反弹。",
+      "translation_version": 2
     },
     {
       "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
