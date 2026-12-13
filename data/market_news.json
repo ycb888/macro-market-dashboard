@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-13T23:08:39Z",
-  "collected_at": "2026-12-13T23:08:39Z",
+  "checked_at": "2026-12-13T23:56:06Z",
+  "collected_at": "2026-12-13T23:56:06Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
-      "latest_published_at": "2026-12-13T22:29:08Z"
+      "last_success_at": "2026-12-13T23:56:06Z",
+      "latest_published_at": "2026-12-13T23:11:59Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-13T22:00:17Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-13T22:40:54Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-13T07:13:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
-      "latest_published_at": "2026-12-13T20:59:41Z"
+      "last_success_at": "2026-12-13T23:56:06Z",
+      "latest_published_at": "2026-12-13T23:34:11Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-13T23:08:39Z",
+      "last_success_at": "2026-12-13T23:56:06Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 14",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
+      "published_at": "2026-12-13T23:02:04Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied after plunging on Friday as increasing concerns of looming oversupply outweighed attacks in the Strait of Hormuz.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/mexico-echoes-us-in-playing-down-prospects-for-trade-deal-at-g20",
@@ -85,14 +103,14 @@
       "translation_version": 2
     },
     {
-      "title": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap",
+      "title": "US Stock Futures Open Higher, Oil Holds Losses: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks were set for a cautious start to the week as lingering doubts over the artificial intelligence boom threatened to prolong market volatility.",
+      "facts": "US equity-index futures advanced alongside their Asian peers as technology stocks looked to extend a rebound, even as doubts over the sustainability of the artificial intelligence boom lingered. Oil steadied after tumbling on Friday.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -100,9 +118,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "由于对人工智能繁荣的长期怀疑有可能延长市场波动，亚洲的股票被设定为本周的谨慎开端。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4829,25 +4845,6 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
-      "published_at": "2026-12-08T02:08:51Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Copper advanced after a two-day decline ahead of the Federal Reserve’s interest-rate decision on Wednesday, as metals continued to be whipsawed by broader market volatility.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
       },
       "translation_version": 2
     }
