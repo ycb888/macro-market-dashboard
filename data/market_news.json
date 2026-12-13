@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-13T18:50:46Z",
-  "collected_at": "2026-12-13T18:50:46Z",
+  "checked_at": "2026-12-13T19:50:17Z",
+  "collected_at": "2026-12-13T19:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-13T18:30:01Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-13T16:50:20Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-13T18:40:35Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-13T07:13:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
-      "latest_published_at": "2026-12-13T16:43:12Z"
+      "last_success_at": "2026-12-13T19:50:17Z",
+      "latest_published_at": "2026-12-13T19:22:18Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-13T18:50:46Z",
+      "last_success_at": "2026-12-13T19:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
