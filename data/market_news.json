@@ -80,7 +80,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "以色列总理加迪·艾森科特敦促欧洲联盟搁置对犹太国家实施制裁的动议，因为他承诺恢复与该集团的关系。",
+      "translation_version": 2
     },
     {
       "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
