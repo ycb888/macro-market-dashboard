@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国的国库前景正日益与投资者对人工智能投资繁荣的可持续性的忧虑交织在一起。",
+      "translation_version": 2
     },
     {
       "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "伊拉克正与欧佩克就其扩大生产和提高出口配额的愿望举行更多的谈判，重申它不会因为在这个问题上的长期僵局而与石油卡特尔断绝关系。",
+      "translation_version": 2
     },
     {
       "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided",
