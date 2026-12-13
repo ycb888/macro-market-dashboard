@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于对人工智能繁荣的长期怀疑有可能延长市场波动，亚洲的股票被设定为本周的谨慎开端。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
