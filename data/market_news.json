@@ -1,69 +1,149 @@
 {
-  "checked_at": "2026-12-14T05:50:20Z",
-  "collected_at": "2026-12-14T05:50:20Z",
+  "checked_at": "2026-12-14T06:50:33Z",
+  "collected_at": "2026-12-14T06:50:33Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
-      "latest_published_at": "2026-12-14T05:22:24Z"
+      "last_success_at": "2026-12-14T06:50:33Z",
+      "latest_published_at": "2026-12-14T06:38:21Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
-      "latest_published_at": "2026-12-14T05:06:38Z"
+      "last_success_at": "2026-12-14T06:50:33Z",
+      "latest_published_at": "2026-12-14T05:52:56Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
-      "latest_published_at": "2026-12-14T01:32:37Z"
+      "last_success_at": "2026-12-14T06:50:33Z",
+      "latest_published_at": "2026-12-14T06:30:54Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
-      "latest_published_at": "2026-12-14T04:45:19Z"
+      "last_success_at": "2026-12-14T06:50:33Z",
+      "latest_published_at": "2026-12-14T06:25:50Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
-      "latest_published_at": "2026-12-14T01:45:17Z"
+      "last_success_at": "2026-12-14T06:50:33Z",
+      "latest_published_at": "2026-12-14T05:33:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
+      "last_success_at": "2026-12-14T06:50:33Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
+      "last_success_at": "2026-12-14T06:50:33Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
+      "last_success_at": "2026-12-14T06:50:33Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
+      "last_success_at": "2026-12-14T06:50:33Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T05:50:20Z",
+      "last_success_at": "2026-12-14T06:50:33Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/palm-oil-swings-as-traders-weigh-supply-glut-demand-outlook",
+      "published_at": "2026-12-14T06:38:21Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Palm oil fluctuated after a modest weekly decline as traders weighed record Malaysian stockpiles against a possible pickup in demand.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+      "published_at": "2026-12-14T05:54:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Anthropic PBC shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions that could unleash fresh selling pressure, while rival OpenAI heightened competition with the launch of a new version of its most advanced model.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉个股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉个股"
+      }
+    },
+    {
+      "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
+      "published_at": "2026-12-14T05:52:56Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Emerging-market stocks rose on Monday, recovering some of last week’s losses as investors bought beaten-down technology shares.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      }
+    },
+    {
+      "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/taiwan-dollar-tests-decade-long-link-to-greenback-on-stock-rout",
+      "published_at": "2026-12-14T05:44:36Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A decade-long trading relationship between the Taiwan dollar and the US currency is showing signs of strain, underscoring how artificial intelligence-led foreign equity outflows have eclipsed traditional macro drivers for the island’s currency.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
@@ -224,14 +304,14 @@
       "translation_version": 2
     },
     {
-      "title": "Tech Rebound Drives Asian Stocks Higher, Oil Rises: Markets Wrap",
+      "title": "Stocks Start Busy Week With Cautious Gains, Oil Up: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian equities rose as technology stocks bounced back from last week’s selloff, with investors gearing up for a series of central bank decisions and diplomatic meetings that could sway financial markets.",
+      "facts": "Global stocks began the week with modest gains as investors geared up for earnings from some major technology firms and a series of central bank decisions that could set the tone for markets heading into year-end.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -239,9 +319,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "亚洲股票上升，因为技术股票从上周的销售回弹，投资者准备进行一系列央行决定和外交会议，这些决定和会议可以左右金融市场。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4768,89 +4846,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "加拿大央行将提高关键利率, 以举行第二次直面会议, 政策制定者们正面临越来越多的问题, 即他们需要多高的借贷成本来遏制通货膨胀。",
-      "translation_version": 2
-    },
-    {
-      "title": "US Stocks Gain as Investors Await Nvidia Filing, Fed Decision",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
-      "published_at": "2026-12-08T12:57:29Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks gained on Tuesday as traders await Nvidia Corp.’s delayed quarterly financing statement filing and Wednesday’s Federal Reserve meeting.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "美国股本在星期二增加, 交易商等待Nvidia公司推迟季度财务申报和星期三的美联储会议。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      }
-    },
-    {
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
-      "published_at": "2026-12-08T12:40:14Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "该计划得到了伦敦证券交易所的支持，但最初不会涵盖最大的公司。",
-      "translation_version": 2
-    },
-    {
-      "title": "Top Warsh Adviser Takes Helm of Fed’s Anti-Redlining Overhaul",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/top-warsh-adviser-takes-helm-of-fed-s-anti-redlining-overhaul",
-      "published_at": "2026-12-08T11:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "A key architect of a Heritage Foundation blueprint to rein in the Federal Reserve is now leading work to rewrite how the central bank enforces a consequential civil rights-era law on equal access to credit, according to people familiar with the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "根据熟悉此事的人的看法，传统基金会控制联邦储备局蓝图的主要设计者目前正在领导重写中央银行如何执行随后产生的关于平等获得信贷的民权时代法律。",
-      "translation_version": 2
-    },
-    {
-      "title": "ECB Hike This Month Would Be Proportionate Response, Lane Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-hike-this-month-would-be-proportionate-response-lane-says",
-      "published_at": "2026-12-08T07:55:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Should the European Central Bank decide to lift borrowing costs this month such a move would be “proportionate and measured,” according to Chief Economist Philip Lane",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
