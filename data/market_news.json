@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-14T12:50:28Z",
-  "collected_at": "2026-12-14T12:50:28Z",
+  "checked_at": "2026-12-14T13:50:23Z",
+  "collected_at": "2026-12-14T13:50:23Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
-      "latest_published_at": "2026-12-14T12:45:02Z"
+      "last_success_at": "2026-12-14T13:50:23Z",
+      "latest_published_at": "2026-12-14T13:24:32Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
-      "latest_published_at": "2026-12-14T12:00:02Z"
+      "last_success_at": "2026-12-14T13:50:23Z",
+      "latest_published_at": "2026-12-14T13:30:03Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
-      "latest_published_at": "2026-12-14T12:41:50Z"
+      "last_success_at": "2026-12-14T13:50:23Z",
+      "latest_published_at": "2026-12-14T13:01:15Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
-      "latest_published_at": "2026-12-14T12:31:22Z"
+      "last_success_at": "2026-12-14T13:50:23Z",
+      "latest_published_at": "2026-12-14T13:31:30Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
+      "last_success_at": "2026-12-14T13:50:23Z",
       "latest_published_at": "2026-12-14T12:38:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
+      "last_success_at": "2026-12-14T13:50:23Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
+      "last_success_at": "2026-12-14T13:50:23Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
+      "last_success_at": "2026-12-14T13:50:23Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
+      "last_success_at": "2026-12-14T13:50:23Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T12:50:28Z",
+      "last_success_at": "2026-12-14T13:50:23Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
+      "published_at": "2026-12-14T13:30:03Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Inflation slowed in Canada by more than expected in November as gasoline prices fell on the month, bringing yearly price pressures into the Bank of Canada’s target range.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+      "published_at": "2026-12-14T13:17:07Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters ahead of a Monday proceeding tied to allegations over her mortgage contracts — in what a senior Democratic senator dubbed a “show trial.”",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/russian-crude-oil-output-resumed-decline-in-november-opec-says",
+      "published_at": "2026-12-14T13:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Russian crude production resumed a decline in November, after a brief recovery the month before, as Ukrainian attacks limited the nation’s processing capacity.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
+      "published_at": "2026-12-14T13:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Saudi Arabia notified OPEC that its crude production retreated 12% last month from the wartime peak reached in October amid a resurgence in Iranian attacks on tankers in the Persian Gulf.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature",
@@ -340,7 +412,7 @@
       "translation_version": 2
     },
     {
-      "title": "This Looks Worryingly Like the Gloomy End to 2018: Taking Stock",
+      "title": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
       "published_at": "2026-12-14T07:33:20Z",
       "feed": "bloomberg-markets",
@@ -523,6 +595,24 @@
       "translation_version": 2
     },
     {
+      "title": "Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
+      "published_at": "2026-12-14T05:03:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Wheat futures fluctuated as the market weighed signs of demand against upbeat harvest estimates from major producer Argentina and the prospect of a “holiday ceasefire” between Russia and Ukraine.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
+    },
+    {
       "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/bank-of-england-boe-fuels-expectation-interest-rate-hikes",
       "published_at": "2026-12-14T05:00:00Z",
@@ -610,7 +700,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil edged up, after plunging to a four-month low on Friday as increasing concerns of looming oversupply outweighed attacks in the Strait of Hormuz.",
+      "facts": "Oil edged up from a four-month low as traders looked for direction ahead of year-end, weighing continued attacks in the Strait of Hormuz with uncertainty over the size of a looming oversupply.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -618,9 +708,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油在星期五跌入四个月的低点之后，由于对即将到来的供过于求的担忧超过了霍尔穆兹海峡的攻击。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
@@ -650,7 +738,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stock futures rose in cautious trading to kick off another event-packed week that will test whether beaten-down technology shares can stage a year-end recovery.",
+      "facts": "A recovery in US stocks held up in cautious trading at the start of another week stacked with tests for riskier assets.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -659,8 +747,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "美国股指期货在谨慎交易中崛起，以启动另一个事件组合的周，这将考验被打倒的技术股能否实现年终复苏。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股股指期货"
@@ -4753,106 +4839,6 @@
         "basis": "待确认"
       },
       "facts_zh": "本月的一次关键经济会议可能为中国股票提供新的支持，投资者预计北京公司会继续致力于股票，同时缓和全面刺激的希望。",
-      "translation_version": 2
-    },
-    {
-      "title": "Gold Rises as Warsh’s Tone Offsets Signal of More Fed Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-      "published_at": "2026-12-08T23:26:45Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold advanced in volatile trading as investors weighed the Federal Reserve’s signal of further interest-rate hikes next year against Chair Kevin Warsh’s less-hawkish-than-expected comments.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美联储表示明年将进一步提高利率, 以抵挡凯文·沃什(Kevin Warsh)主席的评论比预期的要少。",
-      "translation_version": 2
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 9",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
-      "published_at": "2026-12-08T23:05:14Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil steadied in thin trading as US government data pointed to growing stockpiles, easing some supply concerns as escalating attacks on tankers threaten Middle East exports.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "由于美国政府的数据表明库存在增加，石油在薄薄贸易中稳定下来，从而缓解了一些供应方面的担忧，因为对油轮的袭击不断升级，威胁到中东的出口。",
-      "translation_version": 2
-    },
-    {
-      "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
-      "url": "https://www.bloomberg.com/news/features/2026-12-08/takaichi-needs-inflation-to-beat-debt-even-if-voters-hate-it",
-      "published_at": "2026-12-08T22:15:22Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Japanese premier’s fortunes may hinge on her ability to get prices rising by just the right amount",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "日本首府的财富 可能要靠她的能力让物价涨价",
-      "translation_version": 2
-    },
-    {
-      "title": "Stocks Erase Post-Fed Losses as Bond Yields Fall: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-08T22:08:46Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Stocks bounced and bond yields fell as the Federal Reserve reiterated a commitment to bring inflation to the target.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "由于美联储再次承诺使通货膨胀达到目标，股票回升，债券收益下降。",
-      "translation_version": 2
-    },
-    {
-      "title": "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/fed-faces-trump-s-wrath-with-another-interest-rate-hike-on-tap",
-      "published_at": "2026-12-08T21:04:02Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Kevin Warsh owes his job as chair to the president, but he has vowed to steer the central bank clear of politics.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "凯文·沃什(英语:Kevin Warsh)将他的工作归功于总统，但他发誓要引导央行远离政治.",
       "translation_version": 2
     }
   ]
