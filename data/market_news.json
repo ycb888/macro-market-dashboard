@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-14T11:50:28Z",
-  "collected_at": "2026-12-14T11:50:28Z",
+  "checked_at": "2026-12-14T12:50:28Z",
+  "collected_at": "2026-12-14T12:50:28Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
-      "latest_published_at": "2026-12-14T11:42:53Z"
+      "last_success_at": "2026-12-14T12:50:28Z",
+      "latest_published_at": "2026-12-14T12:45:02Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
-      "latest_published_at": "2026-12-14T10:37:05Z"
+      "last_success_at": "2026-12-14T12:50:28Z",
+      "latest_published_at": "2026-12-14T12:00:02Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
-      "latest_published_at": "2026-12-14T11:30:56Z"
+      "last_success_at": "2026-12-14T12:50:28Z",
+      "latest_published_at": "2026-12-14T12:41:50Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
-      "latest_published_at": "2026-12-14T11:13:21Z"
+      "last_success_at": "2026-12-14T12:50:28Z",
+      "latest_published_at": "2026-12-14T12:31:22Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
-      "latest_published_at": "2026-12-14T11:12:55Z"
+      "last_success_at": "2026-12-14T12:50:28Z",
+      "latest_published_at": "2026-12-14T12:38:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
+      "last_success_at": "2026-12-14T12:50:28Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
+      "last_success_at": "2026-12-14T12:50:28Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
+      "last_success_at": "2026-12-14T12:50:28Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
+      "last_success_at": "2026-12-14T12:50:28Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T11:50:28Z",
+      "last_success_at": "2026-12-14T12:50:28Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature",
+      "published_at": "2026-12-14T12:45:02Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The two previous bearish year-end outlooks ended up missing the mark.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+      "published_at": "2026-12-14T12:38:03Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-bond-head-says-market-risks-getting-inflation-wrong-again",
+      "published_at": "2026-12-14T12:27:56Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The market is placing too much faith in central banks’ ability to get price pressures under control, burnishing the appeal of inflation-linked bonds, according to the head of fixed income at Amundi SA, Europe’s largest asset manager.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Serica to Become a Top-3 UK Oil Producer After BP Deal, CEO Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/serica-to-become-a-top-3-uk-oil-producer-after-bp-deal-ceo-says",
+      "published_at": "2026-12-14T12:16:25Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Serica Energy Plc will become the UK’s third-largest oil and gas producer after acquisition of BP’s assets in the nation’s North Sea, according to Chief Executive Officer Chris Cox.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
@@ -165,14 +237,14 @@
       "translation_version": 2
     },
     {
-      "title": "Pakistan Holds Interest Rate as Inflation Risks Persist",
+      "title": "Pakistan Holds Rates, Sees Inflation Returning to Target",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists",
       "published_at": "2026-12-14T10:37:05Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Pakistan kept its benchmark interest rate unchanged as policymakers wait to see whether previous tightening is sufficient to bring inflation back within the central bank’s target range.",
+      "facts": "Pakistan kept its benchmark interest rate steady as policymakers judged borrowing costs were high enough to bring inflation back within the central bank’s target range, even as volatile energy and food prices cloud the outlook.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -180,9 +252,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "巴基斯坦保持基准利率不变，因为决策者等着看之前的紧缩是否足以使通货膨胀回到中央银行的目标范围。",
-      "translation_version": 2
+      }
     },
     {
       "title": "India’s Higher November CPI Cements Case for Further Hikes",
@@ -581,12 +651,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "美国股指期货在谨慎交易中崛起，以启动另一个事件组合的周，这将考验被打倒的技术股能否实现年终复苏。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股股指期货"
-      },
-      "facts_zh": "美国股指期货在谨慎交易中崛起，以启动另一个事件组合的周，这将考验被打倒的技术股能否实现年终复苏。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4775,86 +4845,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "凯文·沃什(英语:Kevin Warsh)将他的工作归功于总统，但他发誓要引导央行远离政治.",
-      "translation_version": 2
-    },
-    {
-      "title": "Wells Fargo Investment Institute Sees Earnings Driving 2027 Stock Market Gains",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-      "published_at": "2026-12-08T20:47:42Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Earnings growth will be the key driver of further equity market gains in 2027, according to Wells Fargo Investment Institute.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "据Wells Fargo投资研究所称，收益增长将是2027年进一步股权市场收益的主要驱动力。",
-      "translation_version": 2
-    },
-    {
-      "title": "ECB’s Measured Rate Increases Appropriate, Vujcic Tells Euronews",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-measured-rate-increases-appropriate-vujcic-tells-euronews",
-      "published_at": "2026-12-08T20:10:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank considers its current gradual interest-rate hikes sufficient to bring inflation back to 2%, Vice President Boris Vujcic told Euronews.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "欧洲央行认为其目前的逐步利率提升足以使通胀回落到2%，副总统鲍里斯·武伊西奇告诉了Euronews.",
-      "translation_version": 2
-    },
-    {
-      "title": "US Invites Oil Traders to Talks About Boosting Mideast Flows",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
-      "published_at": "2026-12-08T20:01:42Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The US called oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East while shipping is under near-daily attack around the Strait of Hormuz.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国称石油贸易商、波斯湾生产商和全球航运公司在伦敦开会，讨论在霍尔木兹海峡周围的航运几乎每天都受到攻击时，支持中东能源流动的想法。",
-      "translation_version": 2
-    },
-    {
-      "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
-      "published_at": "2026-12-08T19:42:09Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "David Rosenberg predicts the yield on the 10-year US Treasury will fall to 4% by the end of next year as the economy weakens “precipitously” and the Federal Reserve is forced to cut rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "大卫·罗森伯格预测，美国10年国库的收益到明年年底将降至4%，因为经济“迅速”衰弱，美联储被迫削减利率。",
       "translation_version": 2
     }
   ]
