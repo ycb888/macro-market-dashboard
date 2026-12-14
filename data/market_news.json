@@ -80,7 +80,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "随着美国股票和石油价格未能保持早期收益，对债券的需求再度上升，成为了风险的隐患。",
+      "translation_version": 2
     },
     {
       "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
@@ -116,7 +119,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "一个英印联合企业正与委内瑞拉进行谈判，以获得该国一些最贪婪的黄金矿藏，因为政府加速了重新向外商投资开采的努力。",
+      "translation_version": 2
     },
     {
       "title": "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
@@ -134,7 +139,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "欧洲央行的下一代纸币会以鸟类和河流为特色，由壁画家和王渔取而代之的是通名门和桥梁.",
+      "translation_version": 2
     },
     {
       "title": "Trump Says US in Talks to Send Oil to China for Refining",
@@ -152,7 +159,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "唐纳德·特朗普总统表示，他正在与中国达成协议，将美国石油送到那里进行精炼，这一举动可能标志着近两年来第一次这样的出货.",
+      "translation_version": 2
     },
     {
       "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
@@ -1003,7 +1012,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "美国股本推低了，而投资者则为Oracle Corp.本周通货膨胀数据过后的收入准备了更多的资金。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
