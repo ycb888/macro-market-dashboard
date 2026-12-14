@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-14T17:50:24Z",
-  "collected_at": "2026-12-14T17:50:24Z",
+  "checked_at": "2026-12-14T18:50:30Z",
+  "collected_at": "2026-12-14T18:50:30Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
-      "latest_published_at": "2026-12-14T17:42:40Z"
+      "last_success_at": "2026-12-14T18:50:30Z",
+      "latest_published_at": "2026-12-14T18:23:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
-      "latest_published_at": "2026-12-14T16:40:24Z"
+      "last_success_at": "2026-12-14T18:50:30Z",
+      "latest_published_at": "2026-12-14T17:49:14Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
-      "latest_published_at": "2026-12-14T17:23:00Z"
+      "last_success_at": "2026-12-14T18:50:30Z",
+      "latest_published_at": "2026-12-14T18:32:28Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
-      "latest_published_at": "2026-12-14T15:57:33Z"
+      "last_success_at": "2026-12-14T18:50:30Z",
+      "latest_published_at": "2026-12-14T17:52:09Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
-      "latest_published_at": "2026-12-14T17:17:00Z"
+      "last_success_at": "2026-12-14T18:50:30Z",
+      "latest_published_at": "2026-12-14T18:17:42Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
+      "last_success_at": "2026-12-14T18:50:30Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
+      "last_success_at": "2026-12-14T18:50:30Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
+      "last_success_at": "2026-12-14T18:50:30Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
+      "last_success_at": "2026-12-14T18:50:30Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T17:50:24Z",
+      "last_success_at": "2026-12-14T18:50:30Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -993,28 +993,26 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Drop Ahead of Oracle Results; Dollar Gains: Markets Wrap",
+      "title": "US Stocks Drop as Risk-Off Sentiment Prevails: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks pushed lower while investors braced for Oracle Corp.’s earnings after the close and more inflation data this week.",
+      "facts": "US stocks declined while investors braced for Oracle Corp.’s earnings after the close and more inflation data this week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
+        "market": "美股",
         "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
       "reported_move": {
         "direction": "down",
-        "market": "报道所涉股市"
-      },
-      "facts_zh": "美国股本推低了，而投资者则为Oracle Corp.本周通货膨胀数据过后的收入准备了更多的资金。",
-      "translation_version": 2
+        "market": "美股"
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
