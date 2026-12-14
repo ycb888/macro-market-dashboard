@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-14T14:50:21Z",
-  "collected_at": "2026-12-14T14:50:21Z",
+  "checked_at": "2026-12-14T15:50:32Z",
+  "collected_at": "2026-12-14T15:50:32Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
-      "latest_published_at": "2026-12-14T14:01:51Z"
+      "last_success_at": "2026-12-14T15:50:32Z",
+      "latest_published_at": "2026-12-14T15:47:16Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
-      "latest_published_at": "2026-12-14T13:40:30Z"
+      "last_success_at": "2026-12-14T15:50:32Z",
+      "latest_published_at": "2026-12-14T15:05:31Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
-      "latest_published_at": "2026-12-14T14:33:38Z"
+      "last_success_at": "2026-12-14T15:50:32Z",
+      "latest_published_at": "2026-12-14T15:28:06Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
-      "latest_published_at": "2026-12-14T14:38:35Z"
+      "last_success_at": "2026-12-14T15:50:32Z",
+      "latest_published_at": "2026-12-14T15:44:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
-      "latest_published_at": "2026-12-14T14:14:09Z"
+      "last_success_at": "2026-12-14T15:50:32Z",
+      "latest_published_at": "2026-12-14T15:03:43Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
+      "last_success_at": "2026-12-14T15:50:32Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
+      "last_success_at": "2026-12-14T15:50:32Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
+      "last_success_at": "2026-12-14T15:50:32Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
+      "last_success_at": "2026-12-14T15:50:32Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:50:21Z",
+      "last_success_at": "2026-12-14T15:50:32Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+      "published_at": "2026-12-14T15:25:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s inflation breached the central bank’s 6% upper tolerance limit for a second straight month in November, while the trade deficit widened to a record high, suggesting policymakers still have more work to do.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Kazakh Central Bank to Slow Gold Sales Pace as Rebound Forecast",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/kazakh-central-bank-to-slow-gold-sales-pace-as-rebound-forecast",
+      "published_at": "2026-12-14T15:20:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Kazakhstan’s central bank will slow the pace of gold sales, with policymakers wary of offloading too much of the precious metal ahead of a potential price recovery.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Oil Tanker Hit for Second Time in Weeks in Latest Iranian Salvo",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/oil-tanker-hit-for-second-time-in-weeks-in-latest-iranian-salvo",
+      "published_at": "2026-12-14T15:20:46Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "An oil tanker was struck in the Middle East for the second time since early October, a sign of Tehran’s repeated attacks on shipping that are seeking to disrupt energy flows in the region.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/ecb-endorses-de-cos-to-take-over-from-lagarde-as-president",
+      "published_at": "2026-12-14T15:05:31Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank endorsed the appointment of Pablo Hernandez de Cos as its next president, the Governing Council said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
@@ -105,7 +177,7 @@
       "translation_version": 2
     },
     {
-      "title": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
+      "title": "Loonie Hits Lowest in 21 Months as Canada Inflation Decelerates",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
       "published_at": "2026-12-14T13:30:03Z",
       "feed": "bloomberg-economics",
@@ -747,7 +819,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil edged up from a four-month low as traders looked for direction ahead of year-end, weighing continued attacks in the Strait of Hormuz with uncertainty over the size of a looming oversupply.",
+      "facts": "Oil edged up from a four-month low as traders step back from the market ahead of year-end, while continued attacks in the Strait of Hormuz add to uncertainty over the size of a projected oversupply.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -755,9 +827,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油从四个月的低点开始倾斜，因为贸易商在年终之前寻找方向，把霍尔木兹海峡的持续袭击与即将到来的供过于求规模的不确定性相权衡。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
@@ -780,27 +850,22 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Rise, Treasuries Gain to Kick Off Busy Week: Markets Wrap",
+      "title": "Tech Propels Stocks Higher to Kick Off Busy Week: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks started Monday’s cash-trading session higher as investors gear up for Oracle Corp.’s earnings after the close and more inflation data this week.",
+      "facts": "Tech stocks pushed US equity indexes higher as investors gear up for Oracle Corp.’s earnings after the close and more inflation data this week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "up",
-        "market": "报道所涉股市"
-      },
-      "translation_version": 2
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4767,89 +4832,6 @@
         "basis": "需核对预期"
       },
       "translation_version": 2
-    },
-    {
-      "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
-      "published_at": "2026-12-09T01:23:06Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Citigroup Inc. set a lower target for South Korean stocks for 2027, joining other Wall Street banks in dialing back bullishness on the market due to doubts over the artificial intelligence trade.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "花旗集团股份有限公司为2027年的韩国股票设定了较低的目标，由于对人工智能交易的怀疑，与其他华尔街银行一起在市场上拨号回粗鲁.",
-      "translation_version": 2
-    },
-    {
-      "title": "Trump Demands Rate Cut in Emailed Appeal to Fed Governors",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
-      "published_at": "2026-12-09T01:09:50Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "President Donald Trump wrote directly to members of the Federal Reserve’s Board of Governors urging them to lower interest rates, according to people familiar with the matter, escalating his pressure campaign on the US central bank to abandon its widely expected rate hike on Wednesday.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "总统唐纳德·特朗普(DonaldTrump)直接致函美联储理事会成员，敦促他们降低利率，据熟悉此事的人称，他加紧了对美国中央银行的压力运动，要求其放弃周三广泛预期的利率上扬.",
-      "translation_version": 2
-    },
-    {
-      "title": "New Zealand Sees Further ‘Calibrated’ Tightening After Rate Hike",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures",
-      "published_at": "2026-12-09T01:02:54Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "New Zealand policy makers anticipate further “calibrated” policy tightening in 2027 after raising interest rates for a third time this year in an effort to combat mounting inflationary pressures.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "新西兰决策者预计,2027年将进一步“调整”紧缩政策，在此之前，今年第三次提高利率，以努力应对日益严重的通货膨胀压力。",
-      "translation_version": 2
-    },
-    {
-      "title": "Luxury Villa Operator NOTA Shares Tumble 18% on Tokyo Debut",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
-      "published_at": "2026-12-09T00:18:45Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "NOTA Inc. shares dropped on its debut on Wednesday after the luxury villa operator and its backers raised ¥25 billion ($156 million) in an initial public offering.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉个股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉个股"
-      }
     }
   ]
 }
