@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks",
@@ -98,7 +99,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "在一场出乎意料的中东战争、一次石油冲击和人工智能繁荣的一年里，美国股市的飙升和反弹，这是最灵巧的华尔街预报员登顶。",
+      "translation_version": 2
     },
     {
       "title": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
@@ -116,7 +119,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "This Looks Worryingly Like the Gloomy End to 2018: Taking Stock",
@@ -219,7 +223,9 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "新兴市场的股票在星期一上升，随着投资者购买被打倒的技术股份，上周的一些亏损得以恢复，而大多数货币交易则较为疲软。",
+      "translation_version": 2
     },
     {
       "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
@@ -439,7 +445,9 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "股票在积极的方面开始了一个活动组合的一周，随着买方对被打倒的股票的进一步收益的赌注而扩大了反弹。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
