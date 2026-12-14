@@ -80,7 +80,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "爱尔兰总理塔瓦塞克·米歇尔·马丁(Taoiseach Micheal Martin)是20国集团领导人之一，他们斥责俄罗斯总统普京通过视频链接在峰会讲话时入侵乌克兰的理由。",
+      "translation_version": 2
     },
     {
       "title": "BOJ Set to Cap Historic Year of Rate Hikes With More to Come",
@@ -98,7 +100,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 15",
@@ -116,7 +119,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于霍尔木兹海峡继续遭到袭击，石油储量接近四个月的低点，增加了预计过剩量的不确定性。",
+      "translation_version": 2
     },
     {
       "title": "RBA Sold About 36 Tons of Gold, Just Under Half of Holdings",
@@ -134,7 +139,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "澳大利亚中央银行出售了大约36吨黄金，略低于其控股的一半，同时出售其加拿大元，助理总督克里斯托弗·肯特(Christopher Kent)在一次关于该国外汇储备的演讲中说.",
+      "translation_version": 2
     },
     {
       "title": "US Stock Futures Rise as Oracle Beat Lifts Tech: Markets Wrap",
@@ -156,7 +163,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股股指期货"
-      }
+      },
+      "facts_zh": "Oracle公司报告收入增长高于预期之后，美国股本指数期货的推出有助于缓解对人工智能繁荣可持续性的担忧。",
+      "translation_version": 2
     },
     {
       "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
@@ -194,7 +203,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国和印度签署了一份贸易协定，承诺促进双边贸易，但就其确切条件提供的细节不多，使各方都对获得和牺牲什么而产生尚未解决的广泛问题。",
+      "translation_version": 2
     },
     {
       "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
