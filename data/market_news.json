@@ -80,7 +80,9 @@
         "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
         "watch": "执行进展、航线恢复、布伦特油价",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "俄罗斯表示，在双方早些时候支持暂时停止战斗以纪念冬季节日后，它将与乌克兰就天主教圣诞节停火.",
+      "translation_version": 2
     },
     {
       "title": "Fed’s Musalem Says ‘a Few’ More Rate Hikes Needed",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "圣路易斯联邦储备银行(Federal Reserve Bank of St. Louis President Alberto Musalem)表示，利率仍在刺激经济，需要提高利率才能及时使通胀回到央行2%的目标.",
+      "translation_version": 2
     },
     {
       "title": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
@@ -155,7 +159,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
@@ -794,7 +799,8 @@
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
