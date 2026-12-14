@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "之前两个熊熊的年终展望最终都错过了这个标记.",
+      "translation_version": 2
     },
     {
       "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
@@ -98,7 +100,8 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "据欧洲最大资产管理人Amundi SA的固定收入负责人说，市场对中央银行控制价格压力的能力过于信任，从而激发了与通货膨胀挂钩的债券的吸引力。",
+      "translation_version": 2
     },
     {
       "title": "Serica to Become a Top-3 UK Oil Producer After BP Deal, CEO Says",
@@ -134,7 +139,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
@@ -252,7 +258,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴基斯坦保持其基准利率稳定，因为决策者认为借贷成本高得足以使通货膨胀回到中央银行的目标范围，即使波动的能源和粮食价格掩盖了前景。",
+      "translation_version": 2
     },
     {
       "title": "India’s Higher November CPI Cements Case for Further Hikes",
