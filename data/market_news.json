@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-14T03:50:27Z",
-  "collected_at": "2026-12-14T03:50:27Z",
+  "checked_at": "2026-12-14T04:50:18Z",
+  "collected_at": "2026-12-14T04:50:18Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
-      "latest_published_at": "2026-12-14T03:32:04Z"
+      "last_success_at": "2026-12-14T04:50:18Z",
+      "latest_published_at": "2026-12-14T04:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
-      "latest_published_at": "2026-12-14T03:13:16Z"
+      "last_success_at": "2026-12-14T04:50:18Z",
+      "latest_published_at": "2026-12-14T04:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-14T01:32:37Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-14T03:42:45Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-14T01:45:17Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T03:50:27Z",
+      "last_success_at": "2026-12-14T04:50:18Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -72,7 +72,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Chinese electric vehicle shares gained on speculation that trade-in subsidies will be extended into 2027. Great Wall Motor Co. led gains following news that it had received an overseas tax rebate.",
+      "facts": "Chinese electric vehicle shares rose on speculation that trade-in subsidies will be extended into 2027, with Great Wall Motor Co. leading gains following news that it had received an overseas tax rebate.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -80,9 +80,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "中国电动汽车股份通过投机获利，认为交易补贴将延长至2027年. 长城汽车公司在获悉其已获得海外退税的消息后率先获得收益.",
-      "translation_version": 2
+      }
     },
     {
       "title": "India Stocks in Focus as Canada Trade Pact, US Talks Fuel Optimism",
