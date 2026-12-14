@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "与此同时,IPO在印度的筹款创下了连续第三年的纪录.",
+      "translation_version": 2
     },
     {
       "title": "Tankan Rises to Highest Since 1991, Bolsters Case for BOJ Hike",
@@ -98,7 +100,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日本大制造商的信心上升到了1991年以来的最高水平，这加强了日本银行本周晚些时候将提高利率的预期，明年将增加利率。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 14",
@@ -160,7 +164,8 @@
       "reported_move": {
         "direction": "up",
         "market": "亚太股市"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
