@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "白宫和美联储州长利萨·库克的律师在星期一诉讼前的换文中发生冲突，这些换文与对她抵押合同的指控有关—— 民主党资深参议员称之为“展示审判 ” 。",
+      "translation_version": 2
     },
     {
       "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
@@ -116,7 +119,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
@@ -134,7 +138,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
@@ -610,7 +615,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "小麦期货波动不一，因为市场权衡了需求迹象与阿根廷主要生产者的丰收估计值以及俄罗斯和乌克兰之间“全天停火”的前景。",
+      "translation_version": 2
     },
     {
       "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
@@ -708,7 +715,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油从四个月的低点开始倾斜，因为贸易商在年终之前寻找方向，把霍尔木兹海峡的持续袭击与即将到来的供过于求规模的不确定性相权衡。",
+      "translation_version": 2
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
@@ -750,7 +759,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股股指期货"
-      }
+      },
+      "facts_zh": "在另一个星期开始时，美国库存的回收被谨慎交易所扣留，同时对风险较大的资产进行测试。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
