@@ -80,7 +80,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国和越南将在华盛顿威胁对全国征收更高关税数周后签署一份贸易协议。",
+      "translation_version": 2
     },
     {
       "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
@@ -98,7 +100,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "英格兰银行自其最后的利率决定以来，有五个星期的时间来逆向扩张。 市场认为州长安德鲁·贝利和他的同事已经坚定地选择了不这样做。",
+      "translation_version": 2
     },
     {
       "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies",
@@ -234,7 +239,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "亚洲股票上升，因为技术股票从上周的销售回弹，投资者准备进行一系列央行决定和外交会议，这些决定和会议可以左右金融市场。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
