@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-14T04:50:18Z",
-  "collected_at": "2026-12-14T04:50:18Z",
+  "checked_at": "2026-12-14T05:50:20Z",
+  "collected_at": "2026-12-14T05:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
-      "latest_published_at": "2026-12-14T04:00:00Z"
+      "last_success_at": "2026-12-14T05:50:20Z",
+      "latest_published_at": "2026-12-14T05:22:24Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
-      "latest_published_at": "2026-12-14T04:00:00Z"
+      "last_success_at": "2026-12-14T05:50:20Z",
+      "latest_published_at": "2026-12-14T05:06:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-14T01:32:37Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
-      "latest_published_at": "2026-12-14T03:42:45Z"
+      "last_success_at": "2026-12-14T05:50:20Z",
+      "latest_published_at": "2026-12-14T04:45:19Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-14T01:45:17Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T04:50:18Z",
+      "last_success_at": "2026-12-14T05:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
+      "published_at": "2026-12-14T05:06:38Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The US and Vietnam are set to sign a trade deal Monday, weeks after Washington threatened higher tariffs against the nation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/bp-investors-set-out-wish-lists-before-oil-major-strategy-day",
+      "published_at": "2026-12-14T05:05:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "BP Plc will hold a strategy day for investors on Tuesday, eight months after Chief Executive Officer Meg O’Neill joined as the beleaguered company’s first-ever outsider CEO.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/bank-of-england-boe-fuels-expectation-interest-rate-hikes",
+      "published_at": "2026-12-14T05:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of England had five weeks, since its last interest rates decision, to push back against the prospect of back-to-back hikes. Markets think that Governor Andrew Bailey and his colleagues have chosen firmly not to do so.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies",
@@ -165,14 +219,14 @@
       "translation_version": 2
     },
     {
-      "title": "Tech Stocks Lead Gains in Asia, Oil Edges Higher: Markets Wrap",
+      "title": "Tech Rebound Drives Asian Stocks Higher, Oil Rises: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian equities rose as technology stocks rebounded from last week’s selloff, ahead of a flurry of central bank decisions and diplomatic meetings that could sway markets.",
+      "facts": "Asian equities rose as technology stocks bounced back from last week’s selloff, with investors gearing up for a series of central bank decisions and diplomatic meetings that could sway financial markets.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -180,9 +234,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "亚洲股票上升，因为技术股票从上星期的销售中回升，而中央银行的决定和外交会议却会摇摆不定市场。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4791,65 +4843,6 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "ECB’s Lane Says Mélenchon Debt Cancelation Would Be ‘Disaster’",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-lane-says-melenchon-debt-cancelation-would-be-disaster",
-      "published_at": "2026-12-08T07:47:11Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "European Central Bank Chief Economist Philip Lane added his voice to criticisms of a far-left proposal to cancel a portion of France’s mountain of debt.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "欧洲央行首席经济学家菲利普·莱恩(英语:Philip Lane)在批评法国取消部分债务的极左提案时加入了他的声音.",
-      "translation_version": 2
-    },
-    {
-      "title": "Oil Supertankers Bound for Fujairah U-Turn After Attacks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
-      "published_at": "2026-12-08T07:04:37Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A couple of Japanese-controlled oil supertankers heading to Fujairah have paused in the Arabian Sea, a possible sign shipowners are becoming wary of picking up crude in the trans-shipment area following multiple attacks in recent days.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "日本控制的几艘前往富贾伊拉的石油超级油罐船在阿拉伯海停了下来，在最近几天的多次袭击之后，船主们可能越来越警惕在转运区捡到原油。",
-      "translation_version": 2
-    },
-    {
-      "title": "China Rebuilds Oil Stocks as Imports Jump Above Pre-War Levels",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
-      "published_at": "2026-12-08T02:52:08Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Chinese crude oil imports topped 50 million tons in November, climbing above pre-war levels as refiners resumed stockpiling and more cargoes arrived from outside the Middle East.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
       },
       "translation_version": 2
     }
