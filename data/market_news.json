@@ -1008,7 +1008,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于贸易商提前到年底就退出市场，而霍尔木兹海峡的持续袭击增加了预计供过于求的不确定性。",
+      "translation_version": 2
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
