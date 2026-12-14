@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Kazakh Central Bank to Slow Gold Sales Pace as Rebound Forecast",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "哈萨克斯坦央行将放慢黄金销售速度，决策者担心在价格可能回升前卸下过多的贵重金属。",
+      "translation_version": 2
     },
     {
       "title": "Oil Tanker Hit for Second Time in Weeks in Latest Iranian Salvo",
@@ -116,7 +119,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
@@ -134,7 +138,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "欧洲中央银行认可任命巴勃罗·赫尔南德斯·德科斯为下任行长，管理委员会说.",
+      "translation_version": 2
     },
     {
       "title": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
@@ -827,7 +833,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于贸易商提前到年底就退出市场，石油从四个月的低点中脱颖而出，而霍尔木兹海峡的持续袭击则增加了预计供过于求规模的不确定性。",
+      "translation_version": 2
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
@@ -865,7 +873,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
