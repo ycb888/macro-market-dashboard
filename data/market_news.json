@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "据高盛集团公司(Goldmansachs Group Inc.)的沙龙·贝尔(Sharon Bell)说，通胀下降是欧洲股票和债券市场进入2027年的最重要驱动力之一，他看到了整个地区的零星机会。",
+      "translation_version": 2
     },
     {
       "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Oracle公司今天下午的收入报告预计会显示强劲的收入增长，然而，单靠这一点不可能加速25年来最糟糕的年业绩。",
+      "translation_version": 2
     },
     {
       "title": "India’s Top Aluminum Maker Tells Court Refinery Is Low on Ore",
@@ -116,7 +120,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Vedanta Ltd星期一告诉印度的最高法院，它唯一的铝矿炼油厂可能在两天内耗尽原材料，因为它在与州政府拥有的矿工的定价纠纷中寻求紧急听证。",
+      "translation_version": 2
     },
     {
       "title": "Can Trump Fire Fed Governor Lisa Cook? What to Know About the Hearing",
@@ -134,7 +140,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "一年多来，唐纳德·特朗普一直试图解雇美联储州长丽莎·库克(Lisa Cook)，这是美国总统为赢得更多对央行的影响力而做出的多方努力之一.今年秋天，白宫宣布成立一个委员会来评价未经证实的抵押贷款欺诈指控. .",
+      "translation_version": 2
     },
     {
       "title": "Iran Targets US Center at Kuwait Base for Aiding ‘Oil Smuggling’",
@@ -152,7 +160,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "伊朗表示，它在科威特空军基地的美国无人机通信中心发动袭击，在海湾国家遭到类似袭击数周后，两名意大利人丧生.",
+      "translation_version": 2
     },
     {
       "title": "Pakistan Holds Interest Rate as Inflation Risks Persist",
@@ -170,7 +180,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴基斯坦保持基准利率不变，因为决策者等着看之前的紧缩是否足以使通货膨胀回到中央银行的目标范围。",
+      "translation_version": 2
     },
     {
       "title": "India’s Higher November CPI Cements Case for Further Hikes",
@@ -207,7 +219,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks",
@@ -571,7 +584,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股股指期货"
-      }
+      },
+      "facts_zh": "美国股指期货在谨慎交易中崛起，以启动另一个事件组合的周，这将考验被打倒的技术股能否实现年终复苏。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
