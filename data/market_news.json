@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "中国电动汽车股份通过投机获利，认为交易补贴将延长至2027年. 长城汽车公司在获悉其已获得海外退税的消息后率先获得收益.",
+      "translation_version": 2
     },
     {
       "title": "India Stocks in Focus as Canada Trade Pact, US Talks Fuel Optimism",
@@ -178,7 +180,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "亚洲股票上升，因为技术股票从上星期的销售中回升，而中央银行的决定和外交会议却会摇摆不定市场。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
