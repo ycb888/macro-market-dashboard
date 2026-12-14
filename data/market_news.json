@@ -80,7 +80,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "Trump Media& Technology Group Corp的股东星期一批准了一份协议，将该公司与一家核聚变公司合并，据一位知道投票情况的人称，他要求在公开宣布之前匿名披露结果.",
+      "translation_version": 2
     },
     {
       "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "加拿大皇家银行的资本市场司预测，明年该国基准股票指数将出现低于共识的先行情况，预计波动和资金流量会减少以压入股票。",
+      "translation_version": 2
     },
     {
       "title": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
@@ -195,7 +199,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "唐纳德·特朗普总统表示，他正在与中国达成协议，将美国石油送到那里进行提炼，这一举动将标志着近两年来第一次这样的出货.",
+      "translation_version": 2
     },
     {
       "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
