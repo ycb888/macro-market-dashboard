@@ -1012,7 +1012,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国股本下降，而投资者则在Oracle公司本周通货膨胀数据过后，为Oracel公司的收入准备了资金。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
