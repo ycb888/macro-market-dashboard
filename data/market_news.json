@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "日本大制造商的信心上升到了1991年以来的最高水平，这加强了日本银行本周晚些时候提高利率的期望。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 14",
@@ -142,7 +144,9 @@
       "reported_move": {
         "direction": "up",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "亚洲股票与美国股本指数期货并列，因为技术股票从上周的销售中回弹，甚至对人工智能繁荣的可持续性存有疑虑。 石油在星期五倒塌后稳定下来。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
