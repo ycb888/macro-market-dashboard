@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-14T19:50:48Z",
-  "collected_at": "2026-12-14T19:50:48Z",
+  "checked_at": "2026-12-14T20:51:13Z",
+  "collected_at": "2026-12-14T20:51:13Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
-      "latest_published_at": "2026-12-14T19:17:19Z"
+      "last_success_at": "2026-12-14T20:51:13Z",
+      "latest_published_at": "2026-12-14T20:37:39Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
-      "latest_published_at": "2026-12-14T17:49:14Z"
+      "last_success_at": "2026-12-14T20:51:13Z",
+      "latest_published_at": "2026-12-14T20:20:19Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
-      "latest_published_at": "2026-12-14T19:39:19Z"
+      "last_success_at": "2026-12-14T20:51:13Z",
+      "latest_published_at": "2026-12-14T20:23:02Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-14T17:52:09Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-14T19:37:42Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T19:50:48Z",
+      "last_success_at": "2026-12-14T20:51:13Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -1000,7 +1000,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil edged up from a four-month low as traders step back from the market ahead of year-end, while continued attacks in the Strait of Hormuz add to uncertainty over the size of a projected oversupply.",
+      "facts": "Oil edged up as traders step back from the market ahead of year-end, while continued attacks in the Strait of Hormuz add to uncertainty over the size of a projected oversupply.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1008,9 +1008,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "由于贸易商提前到年底就退出市场，石油从四个月的低点中脱颖而出，而霍尔木兹海峡的持续袭击则增加了预计供过于求规模的不确定性。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
@@ -1033,7 +1031,7 @@
       "translation_version": 2
     },
     {
-      "title": "US Stocks Drop as Risk-Off Sentiment Prevails: Markets Wrap",
+      "title": "Stocks Drop, Treasuries Rally Before Oracle Report: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
@@ -1044,7 +1042,7 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
+        "market": "报道所涉股市",
         "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
@@ -1053,7 +1051,7 @@
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
-        "market": "美股"
+        "market": "报道所涉股市"
       }
     },
     {
