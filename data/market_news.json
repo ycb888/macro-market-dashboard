@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "总统唐纳德·特朗普表示，他正在与中国达成一份协议，将美国石油送往中国进行精炼.",
+      "translation_version": 2
     },
     {
       "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
@@ -98,7 +100,9 @@
         "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "欧洲联盟将审查更多的俄罗斯签证限制措施，以便有可能将这些措施纳入今后的一揽子制裁措施。",
+      "translation_version": 2
     },
     {
       "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
@@ -116,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "加拿大元在通货膨胀减速后对美元贬值到21个月内的最低水平，给货币增加了更大的压力.",
+      "translation_version": 2
     },
     {
       "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
@@ -685,7 +691,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "大多数新兴市场货币对美元贬值，因为美联储将继续提高风险资产利率。",
+      "translation_version": 2
     },
     {
       "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
@@ -921,7 +929,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国的股票收益随着投资者为Oracle公司本周的接近和更多的通货膨胀数据所准备的收入而平分。",
+      "translation_version": 2
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
