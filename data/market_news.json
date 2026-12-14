@@ -1,74 +1,128 @@
 {
-  "checked_at": "2026-12-14T15:50:32Z",
-  "collected_at": "2026-12-14T15:50:32Z",
+  "checked_at": "2026-12-14T16:50:28Z",
+  "collected_at": "2026-12-14T16:50:28Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
-      "latest_published_at": "2026-12-14T15:47:16Z"
+      "last_success_at": "2026-12-14T16:50:28Z",
+      "latest_published_at": "2026-12-14T16:34:06Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
-      "latest_published_at": "2026-12-14T15:05:31Z"
+      "last_success_at": "2026-12-14T16:50:28Z",
+      "latest_published_at": "2026-12-14T16:13:59Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
-      "latest_published_at": "2026-12-14T15:28:06Z"
+      "last_success_at": "2026-12-14T16:50:28Z",
+      "latest_published_at": "2026-12-14T16:33:24Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
-      "latest_published_at": "2026-12-14T15:44:55Z"
+      "last_success_at": "2026-12-14T16:50:28Z",
+      "latest_published_at": "2026-12-14T15:57:33Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
-      "latest_published_at": "2026-12-14T15:03:43Z"
+      "last_success_at": "2026-12-14T16:50:28Z",
+      "latest_published_at": "2026-12-14T16:23:19Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
+      "last_success_at": "2026-12-14T16:50:28Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
+      "last_success_at": "2026-12-14T16:50:28Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
+      "last_success_at": "2026-12-14T16:50:28Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
+      "last_success_at": "2026-12-14T16:50:28Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T15:50:32Z",
+      "last_success_at": "2026-12-14T16:50:28Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
+      "title": "Trump Says US in Talks to Send Oil to China for Refining",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3",
+      "published_at": "2026-12-14T16:33:24Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "President Donald Trump said he is working on a deal with China to send US oil there for refinement.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/eu-to-explore-tighter-russian-visa-curbs-in-next-sanctions-push",
+      "published_at": "2026-12-14T16:00:26Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The European Union will examine more Russian visa restrictions to potentially include in future sanctions packages.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation",
+      "published_at": "2026-12-14T15:47:54Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Canadian dollar weakened to its lowest level in 21 months against the US dollar after the country’s inflation decelerated, adding more pressure on the currency.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
       "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
       "published_at": "2026-12-14T15:25:06Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -616,27 +670,21 @@
       }
     },
     {
-      "title": "Emerging-Market Stocks Rebound on Tech Rally, Currencies Weaken",
+      "title": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
       "published_at": "2026-12-14T05:52:56Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "Emerging-market stocks rose on Monday, recovering some of last week’s losses as investors bought beaten-down technology shares, while most currencies traded weaker.",
+      "category": "macro",
+      "facts": "Most emerging-market currencies weakened against the dollar as expectations the Federal Reserve will continue to hike rates weighed on risk assets.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "新兴市场的股票在星期一上升，随着投资者购买被打倒的技术股份，上周的一些亏损得以恢复，而大多数货币交易则较为疲软。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "up",
-        "market": "报道所涉股市"
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
       }
     },
     {
@@ -858,14 +906,14 @@
       "translation_version": 2
     },
     {
-      "title": "Tech Propels Stocks Higher to Kick Off Busy Week: Markets Wrap",
+      "title": "US Stocks Trim Gains Ahead of Oracle Results: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Tech stocks pushed US equity indexes higher as investors gear up for Oracle Corp.’s earnings after the close and more inflation data this week.",
+      "facts": "US stocks pared gains as investors braced for Oracle Corp.’s earnings after the close and more inflation data this week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -873,8 +921,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4781,65 +4828,6 @@
         "basis": "待确认"
       },
       "facts_zh": "摩根斯坦利在第一季度将布伦特原油的价格前景每桶减少5美元，以明年可能恢复全球盈余为例。",
-      "translation_version": 2
-    },
-    {
-      "title": "Copper Rises as Market Focuses on Final Fed Decision of Year",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting",
-      "published_at": "2026-12-09T02:35:06Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Copper gained ahead of the Federal Reserve’s interest-rate decision later Wednesday, with investors also seeking clues on the outlook for monetary policy next year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "铜在美联储的利率决定之前获得了收益，而投资者也寻求明年货币政策前景的线索。",
-      "translation_version": 2
-    },
-    {
-      "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/container-shipping-windfall-year-set-to-give-way-to-vessel-glut",
-      "published_at": "2026-12-09T02:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Container shipping lines face a glut of new vessels next year that threatens to erode profits, ending a windfall year fueled by war-related disruption and port congestion.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "集装箱航运公司明年面临大量新船，有可能损害利润，结束因战争造成的干扰和港口堵塞而引发的暴风雨年。",
-      "translation_version": 2
-    },
-    {
-      "title": "China’s Supply Glut Adds to Cheaper Oil in Cooling Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months",
-      "published_at": "2026-12-09T01:34:19Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "China’s monthly producer and consumer inflation turned negative for the first time since July, as less expensive energy relieved pressure on prices and signs of overcapacity lingered in some sectors.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
