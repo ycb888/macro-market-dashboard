@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-14T06:50:33Z",
-  "collected_at": "2026-12-14T06:50:33Z",
+  "checked_at": "2026-12-14T07:50:46Z",
+  "collected_at": "2026-12-14T07:50:46Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
-      "latest_published_at": "2026-12-14T06:38:21Z"
+      "last_success_at": "2026-12-14T07:50:46Z",
+      "latest_published_at": "2026-12-14T07:40:06Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
-      "latest_published_at": "2026-12-14T05:52:56Z"
+      "last_success_at": "2026-12-14T07:50:46Z",
+      "latest_published_at": "2026-12-14T05:16:28Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
-      "latest_published_at": "2026-12-14T06:30:54Z"
+      "last_success_at": "2026-12-14T07:50:46Z",
+      "latest_published_at": "2026-12-14T07:16:52Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-14T06:25:50Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-14T05:33:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T06:50:33Z",
+      "last_success_at": "2026-12-14T07:50:46Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "This Looks Worryingly Like the Gloomy End to 2018: Taking Stock",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
+      "published_at": "2026-12-14T07:33:20Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The resolutely hawkish Federal Reserve and a relentless technology selloff are threatening to undo what’s left of the rally and leave investors with few appealing equity choices.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "FTSE 100 Live: UK Stocks Set For Muted Start After Rollercoaster Week",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-14/ftse-100-live-updates-pound-gbp-g20-ai-stocks-oil-prices-eu-bp-astrazeneca-what-s-moving-uk-markets-right-now-markets-today",
+      "published_at": "2026-12-14T06:56:27Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "FTSE 100 Live: UK Stocks Set For Muted Start After Rollercoaster Week",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/palm-oil-swings-as-traders-weigh-supply-glut-demand-outlook",
@@ -100,18 +136,18 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "而竞争对手OpenAI则因推出新版最先进的模式而加强了竞争。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      },
-      "facts_zh": "而竞争对手OpenAI则因推出新版最先进的模式而加强了竞争。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
       "published_at": "2026-12-14T05:52:56Z",
-      "feed": "bloomberg-economics",
+      "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
@@ -124,12 +160,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "新兴市场的股票在星期一上升，随着投资者购买被打倒的技术股份，上星期的一些亏损得以恢复。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "新兴市场的股票在星期一上升，随着投资者购买被打倒的技术股份，上星期的一些亏损得以恢复。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
@@ -311,24 +347,26 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Start Busy Week With Cautious Gains, Oil Up: Markets Wrap",
+      "title": "Stocks Rise at Start of Event-Packed Week, Oil Up: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Global stocks began the week with modest gains as investors geared up for earnings from some major technology firms and a series of central bank decisions that could set the tone for markets heading into year-end.",
+      "facts": "Global stocks began the week with cautious gains as investors geared up for earnings from some major technology firms and a series of central bank decisions that could set the tone for markets heading into year-end.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "全球股票在这一周开始时，投资者从一些主要技术公司获得收益，并作出一系列中央银行决定，为走向年终的市场定下基调。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4815,46 +4853,6 @@
         "basis": "待确认"
       },
       "facts_zh": "零售商曾经是最可靠的股价买家，但现在却有迹象显示对股市反弹能力的信心正在减弱。",
-      "translation_version": 2
-    },
-    {
-      "title": "Europe Gasoline Margin Turns Negative, Squeezing Refiner Profits",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/europe-gasoline-margin-turns-negative-squeezing-refiner-profits",
-      "published_at": "2026-12-08T13:16:19Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gasoline fell below the cost of crude in Europe, a sharp downward move that pressurizes refiners’ production and could ultimately threaten oil demand.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "在欧洲，汽油价格低于原油成本，这一急剧下降的趋势对炼油厂的生产造成压力，最终可能威胁到石油需求。",
-      "translation_version": 2
-    },
-    {
-      "title": "Bank of Canada’s Macklem Seen Hiking Rates to 2.75% With Inflation Above 3%",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/bank-of-canada-s-macklem-seen-hiking-rates-to-2-75-with-inflation-above-3",
-      "published_at": "2026-12-08T13:00:59Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Bank of Canada is expected to raise its key rate for a second straight meeting, with policymakers facing growing questions about how high they’ll need to push borrowing costs to contain inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "加拿大央行将提高关键利率, 以举行第二次直面会议, 政策制定者们正面临越来越多的问题, 即他们需要多高的借贷成本来遏制通货膨胀。",
       "translation_version": 2
     }
   ]
