@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-14T21:50:22Z",
-  "collected_at": "2026-12-14T21:50:22Z",
+  "checked_at": "2026-12-14T22:50:19Z",
+  "collected_at": "2026-12-14T22:50:19Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
-      "latest_published_at": "2026-12-14T21:41:04Z"
+      "last_success_at": "2026-12-14T22:50:19Z",
+      "latest_published_at": "2026-12-14T22:34:49Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-14T21:45:16Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
-      "latest_published_at": "2026-12-14T21:42:33Z"
+      "last_success_at": "2026-12-14T22:50:19Z",
+      "latest_published_at": "2026-12-14T22:24:16Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-14T17:52:09Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
-      "latest_published_at": "2026-12-14T19:37:42Z"
+      "last_success_at": "2026-12-14T22:50:19Z",
+      "latest_published_at": "2026-12-14T22:25:15Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T21:50:22Z",
+      "last_success_at": "2026-12-14T22:50:19Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-14T22:19:53Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks were poised to decline Tuesday as US chipmakers tumbled on doubts over the artificial intelligence trade before Oracle Corp. reported revenue growth that beat analysts’ estimates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods",
@@ -83,6 +101,24 @@
       },
       "facts_zh": "唐纳德·特朗普总统说，美国与越南达成贸易协议，取消几乎所有美国出口品的关税，包括越南主要购买飞机，农货和国防设备.",
       "translation_version": 2
+    },
+    {
+      "title": "US and India Sign Trade Deal But Offer Scant Details on Terms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-tells-g20-leaders-he-ll-sign-trade-agreement-with-india",
+      "published_at": "2026-12-14T19:44:03Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The US and India signed a trade agreement with a promise to boost bilateral trade to $500 billion by 2030 but offered few details on its exact terms, leaving unresolved the question of what each side gained and sacrificed.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
@@ -815,7 +851,7 @@
       }
     },
     {
-      "title": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
+      "title": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
       "published_at": "2026-12-14T05:52:56Z",
       "feed": "bloomberg-markets",
@@ -1060,7 +1096,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks declined on Monday as investors braced for Oracle Corp.’s earnings after the close and more inflation data this week.",
+      "facts": "US stocks declined on Monday as investors awaited additional inflation data this week. They also parsed Oracle Corp.’s earnings report that came in after cash trading closed.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1068,9 +1104,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "美国的股票在星期一下跌，因为投资者在本周通货膨胀数据过后为Oracle Corp.的收入准备了资金。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4800,45 +4834,6 @@
         "basis": "待确认"
       },
       "facts_zh": "随着油价高涨，居民和企业必须找到新的方法来节省资金.",
-      "translation_version": 2
-    },
-    {
-      "title": "Swiggy, Eternal Shares Soar on Signs Quick-Commerce Fight Ebbing",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/swiggy-eternal-shares-quick-commerce-fight",
-      "published_at": "2026-12-09T06:36:50Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Shares of Swiggy Ltd. and Eternal Ltd. surged Wednesday, buoyed by signs that competition in India’s quick-commerce market may be peaking as companies shift their focus toward profitability after an aggressive expansion.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "Swiggy Ltd和Eternal Ltd的股份在星期三猛增，有迹象表明，印度快速商业市场的竞争可能正在达到顶峰，因为公司在大力扩张后转向盈利。",
-      "translation_version": 2
-    },
-    {
-      "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/australia-retirement-trust-pension-art-recession-risk-rba-rate-hikes-inflation-andrew-fisher",
-      "published_at": "2026-12-09T06:07:44Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Australian Retirement Trust is grappling with the risk of the country entering into a recession even as it holds out optimism that improving productivity from the AI boom can stave one off.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
       "translation_version": 2
     }
   ]
