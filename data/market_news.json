@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-14T09:50:19Z",
-  "collected_at": "2026-12-14T09:50:19Z",
+  "checked_at": "2026-12-14T10:44:23Z",
+  "collected_at": "2026-12-14T10:44:23Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
-      "latest_published_at": "2026-12-14T09:00:09Z"
+      "last_success_at": "2026-12-14T10:44:23Z",
+      "latest_published_at": "2026-12-14T10:26:02Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
-      "latest_published_at": "2026-12-14T07:16:52Z"
+      "last_success_at": "2026-12-14T10:44:23Z",
+      "latest_published_at": "2026-12-14T10:34:04Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
-      "latest_published_at": "2026-12-14T09:04:49Z"
+      "last_success_at": "2026-12-14T10:44:23Z",
+      "latest_published_at": "2026-12-14T10:34:11Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
-      "latest_published_at": "2026-12-14T08:45:52Z"
+      "last_success_at": "2026-12-14T10:44:23Z",
+      "latest_published_at": "2026-12-14T10:01:31Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
-      "latest_published_at": "2026-12-14T09:43:56Z"
+      "last_success_at": "2026-12-14T10:44:23Z",
+      "latest_published_at": "2026-12-14T10:30:41Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
+      "last_success_at": "2026-12-14T10:44:23Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
+      "last_success_at": "2026-12-14T10:44:23Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
+      "last_success_at": "2026-12-14T10:44:23Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
+      "last_success_at": "2026-12-14T10:44:23Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-14T09:50:19Z",
+      "last_success_at": "2026-12-14T10:44:23Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "India’s Inflation Quickens to 6.17% After Jumbo RBI Hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
+      "published_at": "2026-12-14T10:34:04Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s inflation breached the upper limit of the Reserve Bank of India’s 2%-6% tolerance band for a second consecutive month in November, reinforcing the case for further monetary tightening.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/the-wall-street-strategists-who-called-a-chaotic-year-in-stocks",
+      "published_at": "2026-12-14T10:00:01Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "In a year when an unexpected Middle East war, an oil shock and the artificial intelligence boom sent routs and rebounds racing through the US stock market, it was the most nimble Wall Street forecasters who came out on top.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hong-kong-bourse-to-launch-local-dollar-yuan-futures-in-march",
+      "published_at": "2026-12-14T09:53:49Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Hong Kong plans to introduce futures contracts on the local dollar against the offshore yuan from March 1, expanding its currency hedging products as the city seek to strengthen its role as an offshore yuan hub.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "This Looks Worryingly Like the Gloomy End to 2018: Taking Stock",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
@@ -146,14 +200,14 @@
       }
     },
     {
-      "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains",
+      "title": "Emerging-Market Stocks Rebound on Tech Rally, Currencies Weaken",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
       "published_at": "2026-12-14T05:52:56Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Emerging-market stocks rose on Monday, recovering some of last week’s losses as investors bought beaten-down technology shares.",
+      "facts": "Emerging-market stocks rose on Monday, recovering some of last week’s losses as investors bought beaten-down technology shares, while most currencies traded weaker.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -162,8 +216,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "新兴市场的股票在星期一上升，随着投资者购买被打倒的技术股份，上星期的一些亏损得以恢复。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
@@ -368,24 +420,26 @@
       "translation_version": 2
     },
     {
-      "title": "Stocks Extend Rebound as Busy Week Gets Underway: Markets Wrap",
+      "title": "Stocks Rise With Another Week of Tests in Store: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-13T22:06:20Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Stocks are starting an event-packed week on a positive note, extending a rebound as buyers bet on further gains in beaten-down shares.",
+      "facts": "Stocks started an event-packed week on a positive note, extending a rebound as buyers bet on further gains in beaten-down shares.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "股票正以积极的姿态开始一个活动组合周，随着买家对被打倒的股票的进一步收益的赌注而扩大反弹。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      }
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -4792,66 +4846,6 @@
         "basis": "待确认"
       },
       "facts_zh": "伊朗几乎每天都有导弹和无人驾驶飞机袭击霍尔木兹海峡附近的航运，这是波斯湾石油和天然气流动恢复的最严峻考验。",
-      "translation_version": 2
-    },
-    {
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "published_at": "2026-12-08T14:00:00Z",
-      "feed": "eia-energy",
-      "source": "U.S. Energy Information Administration",
-      "group": "eia",
-      "category": "markets",
-      "facts": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "亚利桑那州是该国人口增长最快的州之一，导致对运输燃料的需求不断增长。它也是PADD 5中唯一一个没有任何石油炼油厂运营的州，通过管道从南加利福尼亚州，新墨西哥州和德克萨斯州接收炼油产品.",
-      "translation_version": 2
-    },
-    {
-      "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/saudi-arabia-to-resume-oil-loadings-from-mediterranean-in-days",
-      "published_at": "2026-12-08T13:59:07Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Saudi Arabia is preparing to resume crude loadings from a key Mediterranean export terminal in the next few days, offering some relief to European refiners grappling with a string of supply disruptions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "沙特阿拉伯正准备在今后几天内恢复从地中海主要出口终点站的原油装载，为欧洲精炼厂在面临一连串供应中断时提供一些救济。",
-      "translation_version": 2
-    },
-    {
-      "title": "Mauritius Urges Early Talks for Extended US-Africa Trade Deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/mauritius-urges-early-talks-for-extended-us-africa-trade-deal",
-      "published_at": "2026-12-08T13:58:22Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Mauritius has called for expedited talks with Washington on a new Africa preferential trade agreement as the US seeks to expand its trade and investment on the continent.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "毛里求斯呼吁与华盛顿就一项新的非洲优惠贸易协定进行快速谈判，因为美国正在寻求扩大对非洲大陆的贸易和投资。",
       "translation_version": 2
     }
   ]
