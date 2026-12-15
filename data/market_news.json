@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "根据世界黄金理事会和帕赫勒印度基金会的一份报告，印度在过去十年中拍卖了几十个街区后，尚未开出一个新的金矿.",
+      "translation_version": 2
     },
     {
       "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
@@ -98,7 +100,9 @@
         "summary": "若供应或航运受扰推高油价，上游能源股可能受益，航空和运输企业则面临成本压力。",
         "watch": "布伦特油价、航运与产量公告",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "另一艘卡塔尔液化天然气油轮在本月从霍尔木兹海峡过境时被不明物体损坏，因为中东对船只的袭击不断升级。",
+      "translation_version": 2
     },
     {
       "title": "Angola Fails to Maximize Oil Boon With Vote Looming, Citi Says",
@@ -116,7 +120,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "安哥拉明年的选举可能标志着非洲第三大石油生产国的转折点，因为根据花旗集团公司的说法，它浪费了来自高原油价格的暴利来重塑其经济。",
+      "translation_version": 2
     },
     {
       "title": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
@@ -134,7 +140,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "印度急于在可能存在的与厄尔尼诺有关的短缺之前储存可食用油，这给世界上最大的进口商造成了过剩，后者拥有压倒性的储油罐，并使数十艘船只被困入港口。",
+      "translation_version": 2
     },
     {
       "title": "South African Investment Hurt by Public Debt, Central Bank Says",
@@ -232,7 +240,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "韩国LS公司的一个金属炼制单位提供了韩国银行购买的350公斤国内出产的黄金，因为中央银行寻求使其外汇储备多样化。",
+      "translation_version": 2
     },
     {
       "title": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure",
@@ -470,7 +480,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国股权指数期货随着Oracle公司报告的结果比预期的好而反弹，为因对人工智能繁荣的可持续性产生怀疑而惊慌失措的投资者提供了一些缓解。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
