@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "JPMorgan Chase& Co. 战略家们将2027年底美国股票的预测推向了华尔街各大公司中最低的，理由是财务状况收紧，人工智能周期面临风险.",
+      "translation_version": 2
     },
     {
       "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
@@ -98,7 +100,9 @@
         "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
-      }
+      },
+      "facts_zh": "美国直接贷款的压力将随着美联储利率的上涨而形成，这些借款人近年来以宽松的条件获得信贷，据资产管理人ZCG说，预期利率会下降。",
+      "translation_version": 2
     },
     {
       "title": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
@@ -136,7 +140,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油贸易商Mercuria Energy Group在伊朗战争后为世界主要油轮油轮价格而输掉了一场关键的法律战，即使伦敦法官在基准出版商面前斥责高级高管如何处理他们知道与市场现实脱节的油轮价格。",
+      "translation_version": 2
     },
     {
       "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
@@ -238,7 +244,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国股票放弃了早先的收益，星期二正用红色进行交易，此前指出持续通货膨胀的数据证实了美联储继续提高利率的理由。",
+      "translation_version": 2
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -890,7 +898,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "尽管油轮不断受到攻击，但经过霍尔木兹海峡的原油流动仍有恢复力的迹象，在此情况下，以四个月的低速交易石油。",
+      "translation_version": 2
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
