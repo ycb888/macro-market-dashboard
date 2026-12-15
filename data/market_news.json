@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "今年华尔街的投资者几乎还没有超越美国海岸，即使全球股票已经与美国同行串联起来，而且经常表现优于美国同行。",
+      "translation_version": 2
     },
     {
       "title": "US Stock Futures Today: AbSci, Cloudflare, Kestra, Oracle, Tesla",
@@ -98,7 +100,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "纽约的S&P 500指数期货从早上7:49上升了0.8% 。 Oracle的优于预期的结果为投资者提供了一些解脱，他们担心人工智能繁荣的可持续性。",
+      "translation_version": 2
     },
     {
       "title": "Hungary Holds Rates as Central Bank Opts for Caution Over Cuts",
@@ -116,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "匈牙利中央银行在通货膨胀加速和弱股权风险与削减情况相比，在当年最后一次会议上保持了稳定利率。",
+      "translation_version": 2
     },
     {
       "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
@@ -138,7 +144,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股股指期货"
-      }
+      },
+      "facts_zh": "在软件和云计算巨型甲骨文公司为人工智能贸易提供新的支持后，美国股权期货比预期的要高。",
+      "translation_version": 2
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -175,7 +183,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "巴勃罗·赫尔南德斯·德·科斯赢得了欧洲立法者对明年欧洲中央银行主席的广泛支持.",
+      "translation_version": 2
     },
     {
       "title": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
@@ -851,7 +861,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国的股指期货在贸易商分析新的通货膨胀数据以了解美联储前进道路的线索时，大都持有收益。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
