@@ -179,7 +179,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "匈牙利央行在大幅取消明年通货膨胀预测后，表示货币政策更加谨慎。",
+      "translation_version": 2
     },
     {
       "title": "US Stocks Gain as Oracle Earnings Boost AI Trade Optimism",
@@ -922,7 +924,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国股票减少，因为贸易商仍然担心人工智能的积累以及美联储利率进一步上升的前景。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
