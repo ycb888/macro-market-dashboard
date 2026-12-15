@@ -1,69 +1,159 @@
 {
-  "checked_at": "2026-12-15T10:50:25Z",
-  "collected_at": "2026-12-15T10:50:25Z",
+  "checked_at": "2026-12-15T11:50:24Z",
+  "collected_at": "2026-12-15T11:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
-      "latest_published_at": "2026-12-15T10:34:05Z"
+      "last_success_at": "2026-12-15T11:50:24Z",
+      "latest_published_at": "2026-12-15T11:37:38Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
-      "latest_published_at": "2026-12-15T10:07:27Z"
+      "last_success_at": "2026-12-15T11:50:24Z",
+      "latest_published_at": "2026-12-15T11:14:11Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
-      "latest_published_at": "2026-12-15T10:19:35Z"
+      "last_success_at": "2026-12-15T11:50:24Z",
+      "latest_published_at": "2026-12-15T11:25:29Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
-      "latest_published_at": "2026-12-15T10:48:53Z"
+      "last_success_at": "2026-12-15T11:50:24Z",
+      "latest_published_at": "2026-12-15T11:07:11Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
-      "latest_published_at": "2026-12-15T10:24:52Z"
+      "last_success_at": "2026-12-15T11:50:24Z",
+      "latest_published_at": "2026-12-15T11:43:25Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
+      "last_success_at": "2026-12-15T11:50:24Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
+      "last_success_at": "2026-12-15T11:50:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
+      "last_success_at": "2026-12-15T11:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
+      "last_success_at": "2026-12-15T11:50:24Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T10:50:25Z",
+      "last_success_at": "2026-12-15T11:50:24Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/tanker-rates-on-key-route-hit-three-month-low-despite-attacks",
+      "published_at": "2026-12-15T11:37:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Crude oil shipping rates on a major route extended their slide to a three-month low as an earlier surge in earnings drew more vessels into the market, boosting available tonnage despite escalating attacks around the Strait of Hormuz.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Riksbank Set to Keep February Rate Hike in Play: Decision Guide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/riksbank-set-to-keep-february-rate-hike-in-play-decision-guide",
+      "published_at": "2026-12-15T11:04:46Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Sweden’s central bank is likely to prime investors this week for another interest-rate increase early next year as it acts to contain inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Wall Street’s New Problem Is Too Much Stock",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock",
+      "published_at": "2026-12-15T11:01:53Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A deluge of new shares is hitting the market.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
+      "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
+      "published_at": "2026-12-15T11:00:10Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "As top-tier drilling spots dwindle in Permian Basin, producers are venturing farther below the surface",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
+      "published_at": "2026-12-15T10:54:02Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Russia has resumed deliveries of its crude to Syria for the first time since the Mediterranean nation was persuaded by the US to “drastically” reduce imports.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
@@ -572,7 +662,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity-index futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.",
+      "facts": "US stock futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -580,9 +670,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "美国股权指数期货在Oracle公司取得比预期更好的结果后上涨，为投资者们提供了一些解脱，他们对于人工智能繁荣的可持续性感到怀疑。",
-      "translation_version": 2
+      }
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
@@ -4741,106 +4829,6 @@
         "basis": "待确认"
       },
       "facts_zh": "Megaspy的老板说，一个声称代表公司行事的人\"从来没有授权\"这样做.",
-      "translation_version": 2
-    },
-    {
-      "title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/qrt-stops-payouts-on-external-stock-tips-as-strategy-disappoints",
-      "published_at": "2026-12-09T17:07:03Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Qube Research & Technologies has stopped actively trading under a program that pays contributors for their stock picking ideas and will instead use simulations to monitor ideas after the strategy delivered weaker than expected returns this year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "Qube Research& Technologies已经停止在一个方案下积极进行交易，这个方案向贡献者支付其股票采摘想法的费用，而是将使用模拟来监测今年战略交付低于预期回报后的想法.",
-      "translation_version": 2
-    },
-    {
-      "title": "WHO Seeks Six-Month Congo Ceasefire to Curb Deadly Ebola Crisis",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/who-seeks-six-month-congo-ceasefire-to-curb-deadly-ebola-crisis",
-      "published_at": "2026-12-09T17:06:11Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The World Health Organization asked the United Nations Security Council to push for a six-month ceasefire in eastern Democratic Republic of Congo, aimed at containing an Ebola outbreak on pace to become the world’s worst ever.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "世界卫生组织要求联合国安理会推动刚果民主共和国东部六个月的停火，旨在遏制埃博拉疫情迅速爆发，成为世界上最糟糕的疫情。",
-      "translation_version": 2
-    },
-    {
-      "title": "Oil Tanker Shuttling Shifts Toward Oman as Fujairah Risks Mount",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/oil-tanker-shuttling-shifts-toward-oman-as-fujairah-risks-mount",
-      "published_at": "2026-12-09T16:43:14Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A growing number of oil tankers are carrying out vital ship-to-ship cargo transfers away from the United Arab Emirates port of Fujairah, a sign that recent attacks on vessels there may be pressuring a key workaround for getting Middle East supplies to the global market.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "越来越多的油轮正在从阿拉伯联合酋长国的富贾伊拉港进行重要的船对船货物转运，这表明最近对那里船只的袭击可能给将中东用品运入全球市场的重要工作带来压力。",
-      "translation_version": 2
-    },
-    {
-      "title": "Fed Defies Trump With Interest-Rate Hike: Full Coverage",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-09/fed-rate-decision-and-warsh-press-conference-live-updates",
-      "published_at": "2026-12-09T16:16:44Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Fed Defies Trump With Interest-Rate Hike: Full Coverage",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美联储德军特朗普加盟 暴风雪:全覆盖",
-      "translation_version": 2
-    },
-    {
-      "title": "Iran’s Economy Under Pressure From Trump’s War, Sanctions, Hormuz Blockade",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/iran-s-economy-under-pressure-from-trump-s-war-sanctions-hormuz-blockade",
-      "published_at": "2026-12-09T15:30:00Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "As diplomatic efforts to end the Iran war have stalled, the US is betting that economic pressure will force the Islamic Republic to capitulate and restore normal shipping through the Strait of Hormuz.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
-        "basis": "待确认"
-      },
-      "facts_zh": "随着结束伊朗战争的外交努力停滞不前，美国打赌，经济压力将迫使伊朗伊斯兰共和国放弃并恢复通过霍尔木兹海峡的正常航运。",
       "translation_version": 2
     }
   ]
