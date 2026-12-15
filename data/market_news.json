@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "伦敦的股权市场已经从今年的由能源驱动的通货膨胀压力和对AI支出的日益焦虑中崛起出来，而AI支出则是对技术部门动荡的最终对冲.",
+      "translation_version": 2
     },
     {
       "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
@@ -98,7 +100,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "FTSE 100 Live:英国和欧洲的股票给Oracle-Driven小姐",
+      "translation_version": 2
     },
     {
       "title": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
@@ -120,7 +124,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "facts_zh": "韩国的股票在星期二暴跌, 外国投资者在对全球货币进一步收紧的日益担忧中, 削减了在芯片制造商和银行中的地位。",
+      "translation_version": 2
     },
     {
       "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
@@ -538,7 +544,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国股权指数期货在Oracle公司取得比预期更好的结果后上涨，为投资者们提供了一些解脱，他们对于人工智能繁荣的可持续性感到怀疑。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
