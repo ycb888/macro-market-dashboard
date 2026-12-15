@@ -80,7 +80,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "印度与美国的贸易协定仍在等待最终文本和国内批准，但当地毒品制造者、炼油厂、纺织出口商、珠宝制造商和玻璃制造者已经从更大的市场准入和贸易确定性中成为可能的赢家。",
+      "translation_version": 2
     },
     {
       "title": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
@@ -118,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "南非储备银行下个月在通货膨胀加速与预测相符而预期喜忧参半后, 交易商对利率上涨投下赌注。",
+      "translation_version": 2
     },
     {
       "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
@@ -156,7 +160,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "韩国的股权, 并赢得周二的暴跌, 外国投资者在日益担心全球货币进一步收紧的情况下, 削减了在芯片制造商和银行的地位。",
+      "translation_version": 2
     },
     {
       "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
@@ -511,7 +517,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于波斯湾原油流量强劲，其石油储量接近四个月的低点，超过了霍尔穆兹海峡的持续袭击。",
+      "translation_version": 2
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
