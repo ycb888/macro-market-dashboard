@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-15T04:50:22Z",
-  "collected_at": "2026-12-15T04:50:22Z",
+  "checked_at": "2026-12-15T05:50:20Z",
+  "collected_at": "2026-12-15T05:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
-      "latest_published_at": "2026-12-15T04:37:35Z"
+      "last_success_at": "2026-12-15T05:50:20Z",
+      "latest_published_at": "2026-12-15T05:34:02Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
-      "latest_published_at": "2026-12-15T04:23:05Z"
+      "last_success_at": "2026-12-15T05:50:20Z",
+      "latest_published_at": "2026-12-15T05:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
-      "latest_published_at": "2026-12-15T02:32:36Z"
+      "last_success_at": "2026-12-15T05:50:20Z",
+      "latest_published_at": "2026-12-15T05:15:18Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-15T04:05:57Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-15T04:15:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T04:50:22Z",
+      "last_success_at": "2026-12-15T05:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "South African Investment Hurt by Public Debt, Central Bank Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth",
+      "published_at": "2026-12-15T05:30:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "South Africa’s high level of public debt makes private investment more sensitive to tighter monetary policy, according to a new study from the central bank, highlighting the importance of fiscal discipline in promoting economic growth.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz",
+      "published_at": "2026-12-15T05:00:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "To keep crude flowing through the perilous Strait of Hormuz, Iraq slashed prices on its exports, offering huge profits for companies willing to risk the journey.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "BOK Warns Late Response to Inflation Could Raise Economic Costs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate",
+      "published_at": "2026-12-15T05:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of Korea warned that delaying action against emerging inflation risks could make restoring price stability more costly, as the semiconductor boom threatens to prolong price pressures stemming from the Middle East war.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "India’s IPO Stocks Outshine Market, Fueling Optimism for 2027",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027",
@@ -305,14 +359,14 @@
       }
     },
     {
-      "title": "Asian Stocks Slide in Broad Selloff, Bitcoin Falls: Markets Wrap",
+      "title": "Asian Stocks Drop to Three-Week Low, Bitcoin Falls: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks slumped as concerns over the sustainability of the artificial intelligence boom and prospects of further US monetary tightening kept investors on edge.",
+      "facts": "Asian stocks slumped, led by technology and financials, as the prospect of tighter global monetary policy and doubts over the sustainability of the artificial intelligence boom weighed on sentiment.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -324,9 +378,7 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      },
-      "facts_zh": "由于对人工智能繁荣的可持续性以及美国货币进一步紧缩的前景的担忧，亚洲股票萎缩，使投资者陷入困境。",
-      "translation_version": 2
+      }
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
@@ -4787,66 +4839,6 @@
         "basis": "待确认"
       },
       "facts_zh": "两党的努力面临着一条不确定的道路。",
-      "translation_version": 2
-    },
-    {
-      "title": "US export controls on advanced chips",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/us-export-controls-on-advanced-chips",
-      "published_at": "2026-12-09T12:00:02Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The use of export controls is already drawing criticism from Europe",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "出口管制的使用已经受到欧洲的批评",
-      "translation_version": 2
-    },
-    {
-      "title": "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike?",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/key-question-for-fed-policy-meeting-is-will-it-be-a-dovish-or-hawkish-hike",
-      "published_at": "2026-12-09T12:00:01Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Kevin Warsh will need to set the tone against a backdrop of AI jitters and political pressure.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "Kevin Warsh需要以AI的焦虑和政治压力为背景来设定基调.",
-      "translation_version": 2
-    },
-    {
-      "title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot",
-      "published_at": "2026-12-09T10:56:09Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Options trades show bets on a rally in Treasuries.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "选项交易显示在宝藏的集会上下注.",
       "translation_version": 2
     }
   ]
