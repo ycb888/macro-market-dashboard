@@ -80,7 +80,8 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "官员们可能不愿意在领导人交接之前发出进一步升迁的信号。",
+      "translation_version": 2
     },
     {
       "title": "Kazakh Central Bank to Deploy Up to $3 Billion for Growth Plan",
@@ -116,7 +119,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "BofA Survey Shows Sentiment Nowhere Near Bear Level for Stocks",
@@ -134,7 +138,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "尽管最近市场发生了剧烈波动，但全球投资者仍然胆大妄为，美国银行的一项调查显示，如果情绪恶化，还有进一步出售的余地。",
+      "translation_version": 2
     },
     {
       "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
@@ -688,7 +694,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于来自中东的桶的主要基准被削弱，石油贸易接近四个月的低点，这是通过霍尔木兹海峡的原油流动在面对对油轮的持续袭击时具有弹性的又一个迹象。",
+      "translation_version": 2
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
