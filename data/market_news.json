@@ -1,69 +1,123 @@
 {
-  "checked_at": "2026-12-15T13:50:22Z",
-  "collected_at": "2026-12-15T13:50:22Z",
+  "checked_at": "2026-12-15T14:50:25Z",
+  "collected_at": "2026-12-15T14:50:25Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
-      "latest_published_at": "2026-12-15T13:32:44Z"
+      "last_success_at": "2026-12-15T14:50:25Z",
+      "latest_published_at": "2026-12-15T14:36:24Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
+      "last_success_at": "2026-12-15T14:50:25Z",
       "latest_published_at": "2026-12-15T13:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
-      "latest_published_at": "2026-12-15T13:39:22Z"
+      "last_success_at": "2026-12-15T14:50:25Z",
+      "latest_published_at": "2026-12-15T14:09:05Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
-      "latest_published_at": "2026-12-15T13:32:22Z"
+      "last_success_at": "2026-12-15T14:50:25Z",
+      "latest_published_at": "2026-12-15T14:30:22Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
-      "latest_published_at": "2026-12-15T13:18:32Z"
+      "last_success_at": "2026-12-15T14:50:25Z",
+      "latest_published_at": "2026-12-15T14:06:38Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
+      "last_success_at": "2026-12-15T14:50:25Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
+      "last_success_at": "2026-12-15T14:50:25Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
+      "last_success_at": "2026-12-15T14:50:25Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
+      "last_success_at": "2026-12-15T14:50:25Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T13:50:22Z",
+      "last_success_at": "2026-12-15T14:50:25Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/denmark-s-biggest-pension-fund-buys-local-stocks-cuts-us-assets",
+      "published_at": "2026-12-15T14:23:26Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Denmark’s largest pension fund has ramped up investments in local stocks, financing the purchases mainly by selling US equities as it seeks to capitalize on cheap valuations at home and reduce concentration risk.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+      "published_at": "2026-12-15T14:14:25Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil trader Mercuria Energy Group lost a crucial UK court battle over the Baltic Exchange‘s decision to continue publishing a key oil tanker rate even as the war in Iran effectively halted shipping through the Strait of Hormuz in March.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/russia-s-oil-exports-to-syria-resume-even-as-total-shipments-fall",
+      "published_at": "2026-12-15T13:51:42Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Four tankers hauling Moscow’s oil appeared off the Mediterranean nation in recent weeks.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Investors Stick to ‘America First’ Trade as Global Stocks Rally",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/investors-stick-to-america-first-trade-as-global-stocks-rally",
@@ -125,28 +179,26 @@
       "translation_version": 2
     },
     {
-      "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
+      "title": "US Stocks Gain as Oracle Earnings Boosts AI Trade Optimism",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
       "published_at": "2026-12-15T12:43:59Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity futures are higher after better-than-expected results from software and cloud-computing giant Oracle Corp. offered fresh support for the artificial intelligence trade.",
+      "facts": "US equities rose on Tuesday, after better-than-expected results from software and cloud-computing giant Oracle Corp. offered fresh support for the bruised artificial intelligence trade.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股股指期货",
+        "market": "美股",
         "summary": "关注报道中的走势能否延续。",
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
       "reported_move": {
         "direction": "up",
-        "market": "美股股指期货"
-      },
-      "facts_zh": "在软件和云计算巨型甲骨文公司为人工智能贸易提供新的支持后，美国股权期货比预期的要高。",
-      "translation_version": 2
+        "market": "美股"
+      }
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -171,7 +223,7 @@
       "title": "De Cos Backed by European Parliament to Become ECB President",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/de-cos-backed-by-european-parliament-to-become-ecb-president",
       "published_at": "2026-12-15T12:06:47Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -846,24 +898,26 @@
       }
     },
     {
-      "title": "US Futures Hold Gains as Traders Assess PPI Data: Markets Wrap",
+      "title": "US Stocks Gain as Oracle Results Overshadow PPI: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stock futures broadly held gains as traders parsed fresh inflation data for clues on the Federal Reserve’s path ahead.",
+      "facts": "US stocks advanced, with Oracle Corp.’s better-than-expected results eclipsing latest data showing persistent inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "美国的股指期货在贸易商分析新的通货膨胀数据以了解美联储前进道路的线索时，大都持有收益。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "up",
+        "market": "美股"
+      }
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
@@ -4784,66 +4838,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "美联储的瓦尔什时代的肖像正在出现。 前进方向比许多人所希望的要少。",
-      "translation_version": 2
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-      "published_at": "2026-12-09T21:02:37Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "特朗普称更高的利率\"非常不公平\"，并表示降低利率将有助于政府偿还债务.",
-      "translation_version": 2
-    },
-    {
-      "title": "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
-      "published_at": "2026-12-09T19:43:29Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The dollar edged lower on Wednesday after touching the highest level in more than a year, as the Federal Reserve hiked interest rates and signaled further policy tightening is likely ahead to tame inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美元在达到一年多来的最高水平后，星期三贬值，因为美联储提高了利率，并表明进一步收紧政策，这很可能会遏制通货膨胀。",
-      "translation_version": 2
-    },
-    {
-      "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bob-michele-says-fed-s-dot-plot-reveals-how-wrong-we-all-were",
-      "published_at": "2026-12-09T19:40:21Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "JPMorgan Asset Management’s Bob Michele said Federal Reserve policymakers’ forecast exposed their concern over the need for more interest-rate increases and taught Wall Street “how wrong we all were” about the outlook for 2027.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "JPMorgan资产管理公司的Bob Michele表示，美联储决策者的预测暴露了他们对需要增加利率的关注，并向华尔街教授了2027年的前景“我们所有人都错了”。",
       "translation_version": 2
     }
   ]
