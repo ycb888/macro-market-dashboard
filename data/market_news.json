@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "一条主要航线的原油运价跌至三个月的低点，因为早先的收入激增吸引了更多的船只进入市场，尽管霍尔木兹海峡周围的攻击不断升级，但现有吨位却有所上升。",
+      "translation_version": 2
     },
     {
       "title": "Riksbank Set to Keep February Rate Hike in Play: Decision Guide",
@@ -98,7 +100,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Wall Street’s New Problem Is Too Much Stock",
@@ -116,7 +119,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "新股暴涨冲击市场.",
+      "translation_version": 2
     },
     {
       "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
@@ -134,7 +139,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "由于佩尔米安盆地的顶层钻井点逐渐减少，生产商在地表以下更远处探险",
+      "translation_version": 2
     },
     {
       "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
@@ -152,7 +159,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "自美国劝说地中海国家“戏剧性”减少进口以来，俄罗斯首次恢复向叙利亚运送原油。",
+      "translation_version": 2
     },
     {
       "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
@@ -670,7 +679,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国股指期货在Oracle公司取得比预期更好的结果后上涨，为投资者们提供了一些解脱，他们对于人工智能繁荣的可持续性感到怀疑。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
