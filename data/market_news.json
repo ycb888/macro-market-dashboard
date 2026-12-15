@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-15T00:59:01Z",
-  "collected_at": "2026-12-15T00:59:01Z",
+  "checked_at": "2026-12-15T01:50:20Z",
+  "collected_at": "2026-12-15T01:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
-      "latest_published_at": "2026-12-15T00:13:03Z"
+      "last_success_at": "2026-12-15T01:50:20Z",
+      "latest_published_at": "2026-12-15T01:35:55Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
-      "latest_published_at": "2026-12-15T00:30:49Z"
+      "last_success_at": "2026-12-15T01:50:20Z",
+      "latest_published_at": "2026-12-15T01:22:34Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
-      "latest_published_at": "2026-12-15T00:18:35Z"
+      "last_success_at": "2026-12-15T01:50:20Z",
+      "latest_published_at": "2026-12-15T01:06:45Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-15T00:55:35Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-15T00:57:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T00:59:01Z",
+      "last_success_at": "2026-12-15T01:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -203,14 +203,14 @@
       "translation_version": 2
     },
     {
-      "title": "RBA Sold About 36 Tons of Gold, Just Under Half of Holdings",
+      "title": "RBA Sold Nearly Half of Gold Holdings in First Sale Since 1997",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
       "published_at": "2026-12-14T22:54:08Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Australia’s central bank sold about 36 tons of gold, a little under half of its holdings, while selling off its Canadian dollars, Assistant Governor Christopher Kent said in a speech on the country’s foreign reserves.",
+      "facts": "Australia’s central bank offloaded about 36 metric tons of gold, a little under half of its holdings, marking its first sale in almost 30 years, Assistant Governor Christopher Kent announced in a speech on the country’s foreign reserves.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -218,9 +218,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "澳大利亚中央银行出售了大约36吨黄金，略低于其控股的一半，同时出售其加拿大元，助理总督克里斯托弗·肯特(Christopher Kent)在一次关于该国外汇储备的演讲中说.",
-      "translation_version": 2
+      }
     },
     {
       "title": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
@@ -239,21 +237,21 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      },
-      "translation_version": 2
+      }
     },
     {
-      "title": "Asian Stocks Drop as Oracle Fails to Ease AI Woes: Markets Wrap",
+      "title": "Asian Stocks Slump as Oracle Fails to Ease AI Woes: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks dropped as Oracle Corp.’s better-than-expected revenue growth failed to ease concerns over the sustainability of the artificial intelligence boom. The dollar held gains near its highest level since early 2025.",
+      "facts": "Asian stocks tumbled as Oracle Corp.’s better-than-expected revenue growth failed to ease concerns over the sustainability of the artificial intelligence boom. The dollar held gains near its highest level since early 2025.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -265,9 +263,7 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      },
-      "facts_zh": "亚洲股票下跌，因为Oracle公司的收入增长比预期的要好，无法缓解对人工智能繁荣可持续性的担忧。 美元的收益维持在2025年初以来的最高水平。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
