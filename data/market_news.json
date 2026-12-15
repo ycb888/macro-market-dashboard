@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "美国的国库就像股票滑动一样，对避风港资产的需求再次上升，领先的是时间较短的到期日。",
+      "translation_version": 2
     },
     {
       "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
@@ -98,7 +100,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
@@ -176,7 +179,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
@@ -194,7 +198,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "美国天然气期货在中午的预测转向显示整个东方更温暖的天气后终止。 米尔德冬季的天气表明，随着消费者拨回暖气需求，对炉子燃料的需求降低。",
+      "translation_version": 2
     },
     {
       "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
@@ -212,7 +218,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "JPMorgan Chase& Co. 战略家以紧缩金融条件和人工智能周期的风险为由，将2027年底美国股票的预测推向华尔街各大公司的最低水平。",
+      "translation_version": 2
     },
     {
       "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
@@ -270,7 +278,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "石油贸易商Mercuria Energy Group输掉了一场针对世界主要油轮价格的关键性法律战，尽管一位伦敦法官也在波罗的海交易所斥责高层高管处理伊朗战争后他们知道与市场现实脱节的量表。",
+      "translation_version": 2
     },
     {
       "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
