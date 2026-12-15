@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-15T08:50:24Z",
-  "collected_at": "2026-12-15T08:50:24Z",
+  "checked_at": "2026-12-15T09:51:02Z",
+  "collected_at": "2026-12-15T09:51:02Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
-      "latest_published_at": "2026-12-15T08:38:13Z"
+      "last_success_at": "2026-12-15T09:51:02Z",
+      "latest_published_at": "2026-12-15T09:47:44Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
-      "latest_published_at": "2026-12-15T08:22:58Z"
+      "last_success_at": "2026-12-15T09:51:02Z",
+      "latest_published_at": "2026-12-15T08:29:39Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-15T08:24:33Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
-      "latest_published_at": "2026-12-15T08:44:20Z"
+      "last_success_at": "2026-12-15T09:51:02Z",
+      "latest_published_at": "2026-12-15T09:37:23Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-15T08:08:27Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T08:50:24Z",
+      "last_success_at": "2026-12-15T09:51:02Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -105,7 +105,7 @@
       "translation_version": 2
     },
     {
-      "title": "Traders Trim South Africa Rate Hike Bets on Mixed Inflation Data",
+      "title": "South Africa Rate-Hike Bets Cut After Mixed Inflation Data",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-inflation-expectations-fall-supporting-rate-hold",
       "published_at": "2026-12-15T07:08:04Z",
       "feed": "bloomberg-economics",
@@ -565,7 +565,7 @@
       }
     },
     {
-      "title": "US Futures Climb After Oracle Beat, Bitcoin Slumps: Markets Wrap",
+      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
