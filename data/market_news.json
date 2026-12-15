@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-15T05:50:20Z",
-  "collected_at": "2026-12-15T05:50:20Z",
+  "checked_at": "2026-12-15T06:50:30Z",
+  "collected_at": "2026-12-15T06:50:30Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
-      "latest_published_at": "2026-12-15T05:34:02Z"
+      "last_success_at": "2026-12-15T06:50:30Z",
+      "latest_published_at": "2026-12-15T06:35:08Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
-      "latest_published_at": "2026-12-15T05:30:00Z"
+      "last_success_at": "2026-12-15T06:50:30Z",
+      "latest_published_at": "2026-12-15T06:01:13Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
-      "latest_published_at": "2026-12-15T05:15:18Z"
+      "last_success_at": "2026-12-15T06:50:30Z",
+      "latest_published_at": "2026-12-15T06:00:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-15T04:05:57Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-15T04:15:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T05:50:20Z",
+      "last_success_at": "2026-12-15T06:50:30Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/indian-mine-gold-auctioned-blocks-pahle-foundation-wgc",
+      "published_at": "2026-12-15T06:35:08Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "India has yet to open a new gold mine after auctioning dozens of blocks over the past decade, according to a report by the World Gold Council and Pahle India Foundation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
+      "published_at": "2026-12-15T06:10:54Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "A second Qatari liquefied natural gas tanker has been damaged by an unidentified object while transiting the Strait of Hormuz this month, as attacks against vessels escalate in the Middle East.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "mixed",
+        "market": "能源股 / 航空与运输股",
+        "summary": "若供应或航运受扰推高油价，上游能源股可能受益，航空和运输企业则面临成本压力。",
+        "watch": "布伦特油价、航运与产量公告",
+        "basis": "情景研判"
+      }
+    },
+    {
+      "title": "Angola Fails to Maximize Oil Boon With Vote Looming, Citi Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/angola-fails-to-maximize-oil-boon-with-vote-looming-citi-says",
+      "published_at": "2026-12-15T06:01:13Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Angola’s elections next year could mark a turning point for Africa’s third-biggest oil producer, after it squandered a windfall from higher crude prices to reshape its economy, according to Citigroup Inc.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
+      "published_at": "2026-12-15T05:47:45Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "India’s rush to stockpile edible oils ahead of potential El Niño-related shortages has created a glut for the world’s biggest importer that’s overwhelming storage tanks and leaving dozens of vessels stranded at ports.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "South African Investment Hurt by Public Debt, Central Bank Says",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth",
@@ -143,6 +215,24 @@
       },
       "facts_zh": "在创纪录的这一年中上市的多数印度公司，其业绩远远超过了更广泛的市场，刺激了投资者对新报价的需求，并为2027年的又一个强劲年份创造了条件。",
       "translation_version": 2
+    },
+    {
+      "title": "BOK Taps LS Unit For First Homegrown Gold Purchase in Decades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/ls-corp-unit-supplies-gold-for-bok-s-reserve-diversification",
+      "published_at": "2026-12-15T02:45:21Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A metals refining unit of South Korean conglomerate LS Corp. supplied the 350 kilograms of domestically produced gold purchased by the Bank of Korea as the central bank seeks to diversify its foreign-exchange reserves.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure",
@@ -365,28 +455,22 @@
       }
     },
     {
-      "title": "Asian Stocks Drop to Three-Week Low, Bitcoin Falls: Markets Wrap",
+      "title": "US Futures Rebound on Oracle Beat, Bitcoin Slumps: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks slumped, led by technology and financials, as the prospect of tighter global monetary policy and doubts over the sustainability of the artificial intelligence boom weighed on sentiment.",
+      "facts": "US equity-index futures rebounded as Oracle Corp. reported better-than-expected results, offering some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "亚太股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "亚太股市"
-      },
-      "facts_zh": "亚洲的股票在技术和金融的主导下下降，因为紧缩全球货币政策的前景和对人工智能繁荣可持续性的怀疑影响了人们的情绪。",
-      "translation_version": 2
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
@@ -4748,105 +4832,6 @@
         "basis": "待确认"
       },
       "facts_zh": "大西洋理事会的一份新报告概述了美国和墨西哥之间潜在的贸易协定可能是什么样子，描述了三个狭义的交易，这些交易将在正在进行的北美贸易协定审查中为会谈提供动力。",
-      "translation_version": 2
-    },
-    {
-      "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry",
-      "published_at": "2026-12-09T13:54:33Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Traders surveying the market risks over the next two days see a greater chance of volatility in US stocks after pivotal inflation data than a widely expected Federal Reserve interest-rate hike.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "调查未来两天市场风险的商人发现，在关键的通货膨胀数据之后，美国股票波动的可能性比人们广泛预期的美联储利率上升要大。",
-      "translation_version": 2
-    },
-    {
-      "title": "Tech Stocks Wipe Out Post-Fed Slump Ahead of Key Inflation Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings",
-      "published_at": "2026-12-09T12:47:31Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "US stocks reversed course after initially declining as the Federal Reserve indicated it would continue to raise interest rates to tamp down on inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "由于美联储表示将继续提高利率，以抑制通货膨胀，美国股票在最初下降之后逆转了走势。",
-      "translation_version": 2
-    },
-    {
-      "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/vitol-in-talks-with-sk-innovation-over-buying-oil-refinery-stake",
-      "published_at": "2026-12-09T12:28:26Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Vitol Group is in late stage talks with South Korea’s SK Innovation Co. about acquiring half of one of the firm’s oil refineries, the latest example of commodity trading houses buying physical assets across the oil supply chain.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "Vitol Group与韩国SK创新公司正在晚期会谈，讨论收购该公司炼油厂的一半，这是商品交易公司在整个石油供应链购买有形资产的最新例子。",
-      "translation_version": 2
-    },
-    {
-      "title": "Mexico Inflation Rate Ticks Up Before Expected Banxico Hold",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/mexico-s-inflation-ticks-up-ahead-of-expected-banxico-rate-hold",
-      "published_at": "2026-12-09T12:19:34Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Mexico’s annual inflation accelerated less than expected in November, likely cementing a pause at next week’s central bank meeting following last month’s surprise cut.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Corruption Fears Fuel Bipartisan DC Stock Ban Push",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/corruption-fears-fuel-bipartisan-dc-stock-ban-push",
-      "published_at": "2026-12-09T12:18:50Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The bipartisan effort faces an uncertain road.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "两党的努力面临着一条不确定的道路。",
       "translation_version": 2
     }
   ]
