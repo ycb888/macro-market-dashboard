@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-15T03:50:20Z",
-  "collected_at": "2026-12-15T03:50:20Z",
+  "checked_at": "2026-12-15T04:50:22Z",
+  "collected_at": "2026-12-15T04:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
-      "latest_published_at": "2026-12-15T02:42:18Z"
+      "last_success_at": "2026-12-15T04:50:22Z",
+      "latest_published_at": "2026-12-15T04:37:35Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
-      "latest_published_at": "2026-12-15T03:26:36Z"
+      "last_success_at": "2026-12-15T04:50:22Z",
+      "latest_published_at": "2026-12-15T04:23:05Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
+      "last_success_at": "2026-12-15T04:50:22Z",
       "latest_published_at": "2026-12-15T02:32:36Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
-      "latest_published_at": "2026-12-15T00:55:35Z"
+      "last_success_at": "2026-12-15T04:50:22Z",
+      "latest_published_at": "2026-12-15T04:05:57Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
-      "latest_published_at": "2026-12-15T02:21:05Z"
+      "last_success_at": "2026-12-15T04:50:22Z",
+      "latest_published_at": "2026-12-15T04:15:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
+      "last_success_at": "2026-12-15T04:50:22Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
+      "last_success_at": "2026-12-15T04:50:22Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
+      "last_success_at": "2026-12-15T04:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
+      "last_success_at": "2026-12-15T04:50:22Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T03:50:20Z",
+      "last_success_at": "2026-12-15T04:50:22Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "India’s IPO Stocks Outshine Market, Fueling Optimism for 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027",
+      "published_at": "2026-12-15T03:50:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Most Indian companies that went public during this record-setting year have far outperformed the wider market, fueling investor demand for new offerings and setting the stage for another strong year in 2027.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/us-india-trade-pact-signed-as-inflation-keeps-rbi-under-pressure",
@@ -143,14 +161,14 @@
       "translation_version": 2
     },
     {
-      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+      "title": "Gold Rises as Retreat in Oil has Traders Weighing Rate-Hike Bets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes",
       "published_at": "2026-12-15T00:01:40Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Gold held a decline as the dollar strengthened and prospects of further US interest-rate hikes weighed on the outlook.",
+      "facts": "Gold advanced as traders monitored a pullback in oil prices to gauge whether lower energy costs could temper inflation and ease pressure on the Federal Reserve to hike interest rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -158,9 +176,7 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "随着美元升值，黄金呈下降趋势，美国利率进一步攀升的前景受到冲击。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
@@ -285,14 +301,14 @@
       }
     },
     {
-      "title": "Asian Stocks Slide as AI Worries Persist, Oil Dips: Markets Wrap",
+      "title": "Asian Stocks Slide in Broad Selloff, Bitcoin Falls: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks slumped as doubts over the sustainability of the artificial intelligence boom persisted even as Oracle Corp.’s cloud revenue more than doubled, with a selloff in financials adding to the pressure.",
+      "facts": "Asian stocks slumped as concerns over the sustainability of the artificial intelligence boom and prospects of further US monetary tightening kept investors on edge.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -304,19 +320,17 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      },
-      "facts_zh": "即便甲骨文公司(Oracle Corp.)的云收入翻了一番以上，金融业的出售也增加了压力。",
-      "translation_version": 2
+      }
     },
     {
-      "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
+      "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods",
       "published_at": "2026-12-14T20:58:27Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "President Donald Trump said the US reached a trade deal with Vietnam that eliminates duties on almost all American exports and includes major Vietnamese purchases of planes, farm goods and defense equipment.",
+      "facts": "President Donald Trump announced a trade deal with Vietnam that would eliminate tariffs on almost all US industrial and agricultural exports and include major Vietnamese purchases of American goods, though key details, including the final US tariff rate on Vietnamese products, remain unclear.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -324,9 +338,7 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      },
-      "facts_zh": "唐纳德·特朗普总统说，美国与越南达成贸易协议，取消几乎所有美国出口品的关税，包括越南主要购买飞机，农货和国防设备.",
-      "translation_version": 2
+      }
     },
     {
       "title": "US, India Sign Trade Deal But Offer Scant Details on Terms",
@@ -4827,26 +4839,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "选项交易显示在宝藏的集会上下注.",
-      "translation_version": 2
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-      "published_at": "2026-12-09T10:33:42Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源股 / 航空与运输股",
-        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
-        "watch": "布伦特油价、船运通行与产量公告",
-        "basis": "待确认"
-      },
-      "facts_zh": "也门支持的胡塞叛军警告说，他们正准备在星期二晚上袭击前袭击王国塔.",
       "translation_version": 2
     }
   ]
