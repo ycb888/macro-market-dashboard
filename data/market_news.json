@@ -257,7 +257,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "澳大利亚中央银行最近几个月卸下约36公吨黄金，略低于其控股的一半，标志着近30年来首次发售.",
+      "translation_version": 2
     },
     {
       "title": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
@@ -302,7 +304,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "即便甲骨文公司(Oracle Corp.)的云收入翻了一番以上，金融业的出售也增加了压力。",
+      "translation_version": 2
     },
     {
       "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
