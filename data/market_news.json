@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-15T18:50:19Z",
-  "collected_at": "2026-12-15T18:50:19Z",
+  "checked_at": "2026-12-15T19:50:22Z",
+  "collected_at": "2026-12-15T19:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
-      "latest_published_at": "2026-12-15T18:44:45Z"
+      "last_success_at": "2026-12-15T19:50:22Z",
+      "latest_published_at": "2026-12-15T19:31:05Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
-      "latest_published_at": "2026-12-15T18:15:00Z"
+      "last_success_at": "2026-12-15T19:50:22Z",
+      "latest_published_at": "2026-12-15T19:20:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
-      "latest_published_at": "2026-12-15T18:37:40Z"
+      "last_success_at": "2026-12-15T19:50:22Z",
+      "latest_published_at": "2026-12-15T19:41:58Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
+      "last_success_at": "2026-12-15T19:50:22Z",
       "latest_published_at": "2026-12-15T16:46:39Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
-      "latest_published_at": "2026-12-15T18:22:58Z"
+      "last_success_at": "2026-12-15T19:50:22Z",
+      "latest_published_at": "2026-12-15T19:32:53Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
+      "last_success_at": "2026-12-15T19:50:22Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
+      "last_success_at": "2026-12-15T19:50:22Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
+      "last_success_at": "2026-12-15T19:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
+      "last_success_at": "2026-12-15T19:50:22Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T18:50:19Z",
+      "last_success_at": "2026-12-15T19:50:22Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
+      "published_at": "2026-12-15T19:31:05Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
+      "published_at": "2026-12-15T19:14:33Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Monthly inflation in Argentina slowed in November despite the peso depreciating against the dollar, matching the lowest level since President Javier Milei took office.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
@@ -88,7 +124,7 @@
       "title": "Colombia Raises 2027 Minimum Wage 10.1%, Pressuring Central Bank",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank",
       "published_at": "2026-12-15T18:27:29Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -125,14 +161,32 @@
       "translation_version": 2
     },
     {
-      "title": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
-      "published_at": "2026-12-15T16:18:47Z",
+      "title": "IMF Says Egypt Should Focus on Taming Inflation as Program Ends",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-says-egypt-should-focus-on-taming-inflation-as-program-ends",
+      "published_at": "2026-12-15T17:38:36Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The International Monetary Fund urged Egypt to keep monetary policy as tight as needed to rein in inflation that’s quickened for the first time in months, as the North African country’s $8 billion loan program comes to an end.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-natural-gas-wavers-on-cold-outlook-expected-storage-overhang",
+      "published_at": "2026-12-15T16:45:08Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to the lowest among major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
+      "facts": "US natural gas futures ended lower after midday forecasts shifted to show warmer weather across the East. Milder winter weather indicates lower demand for the furnace fuel as consumers dial back their heating needs.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -140,9 +194,25 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "JPMorgan Chase& Co. 战略家们将2027年底美国股票的预测推向了华尔街各大公司中最低的，理由是财务状况收紧，人工智能周期面临风险.",
-      "translation_version": 2
+      }
+    },
+    {
+      "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
+      "published_at": "2026-12-15T16:18:47Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to among the lowest for major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
     },
     {
       "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
@@ -192,7 +262,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they knew to be out of touch with market reality.",
+      "facts": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate, though a London judge also rebuked senior executives at the Baltic Exchange over their handling of a gauge they knew to be out of touch with market reality in the aftermath of the Iran war.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -200,9 +270,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "石油贸易商Mercuria Energy Group在伊朗战争后为世界主要油轮油轮价格而输掉了一场关键的法律战，即使伦敦法官在基准出版商面前斥责高级高管如何处理他们知道与市场现实脱节的油轮价格。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
@@ -301,11 +369,11 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      },
-      "translation_version": 2
+      }
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -1005,25 +1073,21 @@
       }
     },
     {
-      "title": "US Stocks Decline as Fed, AI Concerns Persist: Markets Wrap",
+      "title": "US Stocks Push Lower on Fed Path, AI Concerns: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
+      "category": "macro",
       "facts": "US stocks fell as investors remain worried about the prospect of further interest-rate increases by the Federal Reserve after latest data showed persistent inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "美股"
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
       },
       "facts_zh": "美国股票下跌，因为投资者仍然担心，在最新数据显示通货膨胀持续后，美联储将进一步增加利率。",
       "translation_version": 2
@@ -4770,84 +4834,6 @@
         "basis": "待确认"
       },
       "facts_zh": "石油在薄薄的交易中波动，因为供应前景强劲，而美元更强平稳的投资者担心，中东不断升级的袭击会进一步扰乱资金流动。",
-      "translation_version": 2
-    },
-    {
-      "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
-      "published_at": "2026-12-09T22:44:12Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The US House passed legislation to bar the president, members of Congress and Supreme Court Justices from buying individual stocks after rejecting broader trading restrictions for themselves and President Donald Trump.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国众议院通过立法，禁止总统，国会议员和最高法院法官在为自己和总统唐纳德·特朗普拒绝更广泛的贸易限制后购买个人股票.",
-      "translation_version": 2
-    },
-    {
-      "title": "RBNZ Wary Sustained Low Currency May Fan Inflation, Silk Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/rbnz-wary-sustained-low-currency-may-fan-inflation-silk-says",
-      "published_at": "2026-12-09T22:39:06Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "New Zealand’s central bank is closely monitoring the low kiwi dollar over concerns sustained weakness may fan inflation, Assistant Governor Karen Silk said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Fed Dot Plot Explained: What It Signals for Interest Rates in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-dot-plot-explained-what-it-signals-for-interest-rates-in-2027",
-      "published_at": "2026-12-09T22:03:27Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "For more than a decade, officials at the US Federal Reserve have shared their predictions on future interest rates via a small scatter chart published four times a year. Nineteen central bank policymakers can offer their projections, reflected anonymously on the dot plot.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Brazil Central Bank Keeps Selic at 13.75%",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
-      "published_at": "2026-12-09T21:54:34Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Brazil’s central bank kept its benchmark interest rate steady and signaled it’s in no rush to resume cutting it as inflation runs above target despite evidence of a slowing economy.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "巴西央行保持其基准利率稳定，并毫不急于恢复削减利率，因为尽管有证据表明经济放缓。",
       "translation_version": 2
     }
   ]
