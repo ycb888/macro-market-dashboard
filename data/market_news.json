@@ -80,7 +80,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "在创纪录的这一年中上市的多数印度公司，其业绩远远超过了更广泛的市场，刺激了投资者对新报价的需求，并为2027年的又一个强劲年份创造了条件。",
+      "translation_version": 2
     },
     {
       "title": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure",
@@ -176,7 +178,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "由于贸易商监测石油价格的回升，以判断较低的能源成本能否缓解通货膨胀，减轻对美联储提高利率的压力。",
+      "translation_version": 2
     },
     {
       "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
@@ -320,7 +324,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "由于对人工智能繁荣的可持续性以及美国货币进一步紧缩的前景的担忧，亚洲股票萎缩，使投资者陷入困境。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
@@ -338,7 +344,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "唐纳德·特朗普总统宣布与越南达成贸易协议，将取消几乎所有美国工农业出口的关税，并包括越南主要购买美国商品，但关键细节，包括美国对越南产品的最后关税税率，仍不清楚.",
+      "translation_version": 2
     },
     {
       "title": "US, India Sign Trade Deal But Offer Scant Details on Terms",
