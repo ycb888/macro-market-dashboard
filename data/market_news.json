@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Copper Falls to One-Year Low on AI Spending Doubts, Fed Hikes",
@@ -98,7 +99,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "铜在一年中下降到最低水平，因为人们担心人工智能开支和联邦储备局收紧工业金属的压力。",
+      "translation_version": 2
     },
     {
       "title": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
@@ -301,7 +304,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "随着Oracle Corp.的优于预期的收入增长，亚洲股票下跌，但未能缓解对人工智能繁荣可持续性的担忧。 美元的收益维持在2025年初以来的最高水平。",
+      "translation_version": 2
     },
     {
       "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
