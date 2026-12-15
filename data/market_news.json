@@ -1035,7 +1035,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "尽管油轮不断受到攻击，但经过霍尔木兹海峡的原油流动仍有恢复力的迹象，石油下降到四个月的低点。",
+      "translation_version": 2
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
