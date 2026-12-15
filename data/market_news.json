@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "南非的高额公债使私人投资对紧缩的货币政策更加敏感，根据中央银行的一项新研究，这凸显了财政纪律在促进经济增长方面的重要性。",
+      "translation_version": 2
     },
     {
       "title": "Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz",
@@ -98,7 +100,9 @@
         "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "为了保持原油流经危险的霍尔穆兹海峡，伊拉克降低了出口价格，为愿意冒险旅行的公司提供了巨额利润。",
+      "translation_version": 2
     },
     {
       "title": "BOK Warns Late Response to Inflation Could Raise Economic Costs",
@@ -116,7 +120,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "韩国银行警告说，推迟对新出现的通货膨胀风险采取行动可能使恢复价格稳定的成本更高，因为半导体繁荣有可能延长中东战争产生的价格压力。",
+      "translation_version": 2
     },
     {
       "title": "India’s IPO Stocks Outshine Market, Fueling Optimism for 2027",
@@ -378,7 +384,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "亚洲的股票在技术和金融的主导下下降，因为紧缩全球货币政策的前景和对人工智能繁荣可持续性的怀疑影响了人们的情绪。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
