@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "在数据表明美国持续通货膨胀使美联储进一步增加利率的预期值增加之后，亚洲的股票准备下降。",
+      "translation_version": 2
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
