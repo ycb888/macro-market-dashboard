@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-15T14:50:25Z",
-  "collected_at": "2026-12-15T14:50:25Z",
+  "checked_at": "2026-12-15T15:50:40Z",
+  "collected_at": "2026-12-15T15:50:40Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
-      "latest_published_at": "2026-12-15T14:36:24Z"
+      "last_success_at": "2026-12-15T15:50:40Z",
+      "latest_published_at": "2026-12-15T15:41:13Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
-      "latest_published_at": "2026-12-15T13:30:00Z"
+      "last_success_at": "2026-12-15T15:50:40Z",
+      "latest_published_at": "2026-12-15T15:10:55Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
-      "latest_published_at": "2026-12-15T14:09:05Z"
+      "last_success_at": "2026-12-15T15:50:40Z",
+      "latest_published_at": "2026-12-15T15:00:38Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
-      "latest_published_at": "2026-12-15T14:30:22Z"
+      "last_success_at": "2026-12-15T15:50:40Z",
+      "latest_published_at": "2026-12-15T15:22:51Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
-      "latest_published_at": "2026-12-15T14:06:38Z"
+      "last_success_at": "2026-12-15T15:50:40Z",
+      "latest_published_at": "2026-12-15T15:28:02Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
+      "last_success_at": "2026-12-15T15:50:40Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
+      "last_success_at": "2026-12-15T15:50:40Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
+      "last_success_at": "2026-12-15T15:50:40Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
+      "last_success_at": "2026-12-15T15:50:40Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T14:50:25Z",
+      "last_success_at": "2026-12-15T15:50:40Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -164,14 +164,14 @@
       "translation_version": 2
     },
     {
-      "title": "Hungary Holds Rates as Central Bank Opts for Caution Over Cuts",
+      "title": "Hungary Boosts Monetary Policy Caution as Inflation Quickens",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
       "published_at": "2026-12-15T13:00:18Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Hungary’s central bank held interest rates steady at its final meeting of the year after an acceleration in inflation and the risk of a weaker forint weighed against the case for a cut.",
+      "facts": "Hungary’s central bank signaled increased prudence in monetary policy after sharply lifting its inflation forecast for next year.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -179,12 +179,10 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "facts_zh": "匈牙利中央银行在通货膨胀加速和弱股权风险与削减情况相比，在当年最后一次会议上保持了稳定利率。",
-      "translation_version": 2
+      }
     },
     {
-      "title": "US Stocks Gain as Oracle Earnings Boosts AI Trade Optimism",
+      "title": "US Stocks Gain as Oracle Earnings Boost AI Trade Optimism",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
       "published_at": "2026-12-15T12:43:59Z",
       "feed": "bloomberg-markets",
@@ -200,12 +198,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "在软件和云计算巨型甲骨文公司取得比预期更好的结果之后，美国股票在星期二上升，为破损的人工智能贸易提供了新的支持。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      },
-      "facts_zh": "在软件和云计算巨型甲骨文公司取得比预期更好的结果之后，美国股票在星期二上升，为破损的人工智能贸易提供了新的支持。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -905,14 +903,14 @@
       }
     },
     {
-      "title": "US Stocks Gain as Oracle Results Overshadow PPI: Markets Wrap",
+      "title": "US Stocks Drop as Concerns About Fed, AI Linger: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks advanced, with Oracle Corp.’s better-than-expected results eclipsing latest data showing persistent inflation.",
+      "facts": "US stocks declined as traders remain worried about the artificial intelligence build-out and the prospect of further interest-rate increases by the Federal Reserve.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -922,11 +920,9 @@
         "basis": "后续方向待确认"
       },
       "reported_move": {
-        "direction": "up",
+        "direction": "down",
         "market": "美股"
-      },
-      "facts_zh": "Oracle公司的结果比预期的要好, 最新数据显示通货膨胀持续。",
-      "translation_version": 2
+      }
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
