@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Will the Nvidia scandal help rival chip makers?",
@@ -98,7 +99,9 @@
         "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "随着Nvidia的CEO陷入丑闻中，竞争的芯片制造者能从自己的市场份额中吃一口吗?.",
+      "translation_version": 2
     },
     {
       "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
@@ -116,7 +119,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "随着美元升值，黄金呈下降趋势，美国利率进一步攀升的前景受到冲击。",
+      "translation_version": 2
     },
     {
       "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
@@ -134,7 +139,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "分析家们说，香港的股权集团面临一条更艰难的下一年收益之路，此前，在资产销售和增加股东收益的计划的推动下，股权大涨。",
+      "translation_version": 2
     },
     {
       "title": "Ireland’s Martin Calls for a More Lasting Ceasefire in Ukraine",
@@ -235,7 +242,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Asian Stocks Drop as Oracle Fails to Ease AI Woes: Markets Wrap",
@@ -257,7 +265,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "亚洲股票下跌，因为Oracle公司的收入增长比预期的要好，无法缓解对人工智能繁荣可持续性的担忧。 美元的收益维持在2025年初以来的最高水平。",
+      "translation_version": 2
     },
     {
       "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
