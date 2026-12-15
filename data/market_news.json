@@ -80,7 +80,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "丹麦最大的养老基金加大了对当地股票的投资，主要通过出售美国股票来为购买提供资金，因为基金试图利用国内廉价估值并减少集中风险。",
+      "translation_version": 2
     },
     {
       "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates",
@@ -98,7 +100,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
@@ -116,7 +119,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "四艘运莫斯科石油的油轮最近几周出现在地中海国家之外。",
+      "translation_version": 2
     },
     {
       "title": "Investors Stick to ‘America First’ Trade as Global Stocks Rally",
@@ -198,7 +203,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "facts_zh": "在软件和云计算巨型甲骨文公司取得比预期更好的结果之后，美国股票在星期二上升，为破损的人工智能贸易提供了新的支持。",
+      "translation_version": 2
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -917,7 +924,9 @@
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "facts_zh": "Oracle公司的结果比预期的要好, 最新数据显示通货膨胀持续。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
