@@ -1,74 +1,92 @@
 {
-  "checked_at": "2026-12-15T07:58:57Z",
-  "collected_at": "2026-12-15T07:58:57Z",
+  "checked_at": "2026-12-15T08:50:24Z",
+  "collected_at": "2026-12-15T08:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
-      "latest_published_at": "2026-12-15T07:44:37Z"
+      "last_success_at": "2026-12-15T08:50:24Z",
+      "latest_published_at": "2026-12-15T08:38:13Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
-      "latest_published_at": "2026-12-15T07:25:25Z"
+      "last_success_at": "2026-12-15T08:50:24Z",
+      "latest_published_at": "2026-12-15T08:22:58Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
-      "latest_published_at": "2026-12-15T07:15:23Z"
+      "last_success_at": "2026-12-15T08:50:24Z",
+      "latest_published_at": "2026-12-15T08:24:33Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
-      "latest_published_at": "2026-12-15T07:42:31Z"
+      "last_success_at": "2026-12-15T08:50:24Z",
+      "latest_published_at": "2026-12-15T08:44:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
-      "latest_published_at": "2026-12-15T07:53:08Z"
+      "last_success_at": "2026-12-15T08:50:24Z",
+      "latest_published_at": "2026-12-15T08:08:27Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
+      "last_success_at": "2026-12-15T08:50:24Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
+      "last_success_at": "2026-12-15T08:50:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
+      "last_success_at": "2026-12-15T08:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
+      "last_success_at": "2026-12-15T08:50:24Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:58:57Z",
+      "last_success_at": "2026-12-15T08:50:24Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
+      "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
+      "published_at": "2026-12-15T08:22:58Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "India’s trade agreement with the US is still awaiting a final text and domestic approvals, but local drugmakers, oil refiners, textile exporters, jewelry manufacturers and glassmakers are already emerging as likely winners from the greater market access and trade certainty.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
+    {
       "title": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/the-uk-ticks-all-the-boxes-to-hedge-ai-exposure-taking-stock",
       "published_at": "2026-12-15T07:25:25Z",
-      "feed": "bloomberg-economics",
+      "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
@@ -83,6 +101,24 @@
       },
       "facts_zh": "伦敦的股权市场已经从今年的由能源驱动的通货膨胀压力和对AI支出的日益焦虑中崛起出来，而AI支出则是对技术部门动荡的最终对冲.",
       "translation_version": 2
+    },
+    {
+      "title": "Traders Trim South Africa Rate Hike Bets on Mixed Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-inflation-expectations-fall-supporting-rate-hold",
+      "published_at": "2026-12-15T07:08:04Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Traders pared bets on interest-rate hikes by the South African Reserve Bank next month, after inflation accelerated in line with forecasts while expectations were mixed.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
     },
     {
       "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
@@ -105,27 +141,21 @@
       "translation_version": 2
     },
     {
-      "title": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
+      "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
       "published_at": "2026-12-15T06:44:43Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "South Korean stocks tumbled Tuesday as foreign investors cut positions in chipmakers and banks amid mounting concerns over further global monetary tightening.",
+      "category": "macro",
+      "facts": "South Korean stocks and won tumbled Tuesday as foreign investors cut positions in chipmakers and banks amid mounting concerns over further global monetary tightening.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "韩国的股票在星期二暴跌, 外国投资者在对全球货币进一步收紧的日益担忧中, 削减了在芯片制造商和银行中的地位。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
       }
     },
     {
@@ -473,7 +503,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil held near a four-month low, as continued attacks in the Strait of Hormuz add to uncertainty over the size of a projected glut.",
+      "facts": "Oil held near a four-month low as robust Persian Gulf crude flows outweighed continued attacks in the Strait of Hormuz.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -481,9 +511,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "由于霍尔木兹海峡继续遭到袭击，石油储量接近四个月的低点，增加了预计过剩量的不确定性。",
-      "translation_version": 2
+      }
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
@@ -4806,49 +4834,6 @@
       },
       "facts_zh": "随着结束伊朗战争的外交努力停滞不前，美国打赌，经济压力将迫使伊朗伊斯兰共和国放弃并恢复通过霍尔木兹海峡的正常航运。",
       "translation_version": 2
-    },
-    {
-      "title": "Defense Policy Bill Cuts Warren-Proposed Shares Buyback Limit",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/defense-policy-bill-cuts-warren-proposed-shares-buyback-limit",
-      "published_at": "2026-12-09T15:28:01Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "A proposal to bar US defense contractors from buying back shares and issuing dividends without a waiver from the Pentagon was cut from a $1.15 trillion defense policy bill on Tuesday.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "一项禁止美国国防承包商在五角大楼不放弃的情况下回购股份和发放股利的建议，从星期二的1.15万亿美元的国防政策法案中被削减.",
-      "translation_version": 2
-    },
-    {
-      "title": "Stocks Rise in Toronto After Bank of Canada’s ‘Dovish Hike’",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stocks-climb-in-toronto-after-dovish-hike-from-bank-of-canada",
-      "published_at": "2026-12-09T15:21:58Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Equities rallied in Toronto on Wednesday after the Bank of Canada raised interest rates but its governor, Tiff Macklem, signaled the bank may be more cautious in raising rates again.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "up",
-        "market": "报道所涉股市"
-      }
     }
   ]
 }
