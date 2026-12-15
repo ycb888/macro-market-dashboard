@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-15T07:50:20Z",
-  "collected_at": "2026-12-15T07:50:20Z",
+  "checked_at": "2026-12-15T07:58:57Z",
+  "collected_at": "2026-12-15T07:58:57Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-15T07:44:37Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-15T07:25:25Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-15T07:15:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-15T07:42:31Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
-      "latest_published_at": "2026-12-15T07:34:59Z"
+      "last_success_at": "2026-12-15T07:58:57Z",
+      "latest_published_at": "2026-12-15T07:53:08Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T07:50:20Z",
+      "last_success_at": "2026-12-15T07:58:57Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -121,12 +121,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "韩国的股票在星期二暴跌, 外国投资者在对全球货币进一步收紧的日益担忧中, 削减了在芯片制造商和银行中的地位。",
+      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      },
-      "facts_zh": "韩国的股票在星期二暴跌, 外国投资者在对全球货币进一步收紧的日益担忧中, 削减了在芯片制造商和银行中的地位。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
