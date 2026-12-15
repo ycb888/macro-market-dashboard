@@ -1,69 +1,105 @@
 {
-  "checked_at": "2026-12-15T01:50:20Z",
-  "collected_at": "2026-12-15T01:50:20Z",
+  "checked_at": "2026-12-15T02:50:17Z",
+  "collected_at": "2026-12-15T02:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
-      "latest_published_at": "2026-12-15T01:35:55Z"
+      "last_success_at": "2026-12-15T02:50:17Z",
+      "latest_published_at": "2026-12-15T02:42:18Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
-      "latest_published_at": "2026-12-15T01:22:34Z"
+      "last_success_at": "2026-12-15T02:50:17Z",
+      "latest_published_at": "2026-12-15T02:01:45Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
-      "latest_published_at": "2026-12-15T01:06:45Z"
+      "last_success_at": "2026-12-15T02:50:17Z",
+      "latest_published_at": "2026-12-15T02:32:36Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-15T00:55:35Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-15T00:57:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T01:50:20Z",
+      "last_success_at": "2026-12-15T02:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/us-india-trade-pact-signed-as-inflation-keeps-rbi-under-pressure",
+      "published_at": "2026-12-15T02:33:23Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Consumer prices rose 6.17% in November, breaching the 6% upper limit of the central bank’s tolerance band for a second straight month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Copper Falls to One-Year Low on AI Spending Doubts, Fed Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes",
+      "published_at": "2026-12-15T02:28:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Copper extended declines to the lowest level in a year as concerns over artificial intelligence spending and Federal Reserve tightening pressured industrial metals.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors",
@@ -253,7 +289,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks tumbled as Oracle Corp.’s better-than-expected revenue growth failed to ease concerns over the sustainability of the artificial intelligence boom. The dollar held gains near its highest level since early 2025.",
+      "facts": "Asian stocks fell as Oracle Corp.’s better-than-expected revenue growth failed to ease concerns over the sustainability of the artificial intelligence boom. The dollar held gains near its highest level since early 2025.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -265,9 +301,7 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      },
-      "facts_zh": "作为甲骨文公司的亚洲股票暴跌，收入增长比预期的要好，但未能缓解人们对人工智能繁荣可持续性的担忧。 美元的收益接近2025年初以来的最高水平。",
-      "translation_version": 2
+      }
     },
     {
       "title": "Trump Signs Deal With Vietnam Cutting Tariffs on US Goods",
@@ -4808,46 +4842,6 @@
         "basis": "待确认"
       },
       "facts_zh": "也门支持的胡塞叛军警告说，他们正准备在星期二晚上袭击前袭击王国塔.",
-      "translation_version": 2
-    },
-    {
-      "title": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide",
-      "published_at": "2026-12-09T10:30:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year, as persistent inflation pressures and concerns about President Luiz Inácio Lula da Silva’s fiscal policy outweigh mounting evidence that Latin America’s largest economy is losing momentum.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "巴西央行在当年的最后决定中很可能保持利率不变，因为持续的通货膨胀压力和对路易斯·伊纳西奥·卢拉·达席尔瓦总统财政政策的担忧超过了越来越多的证据表明拉丁美洲最大经济体正在失去势头。",
-      "translation_version": 2
-    },
-    {
-      "title": "B&M Shares Head for Record Year as Turnaround Takes Hold",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/b-m-shares-head-for-record-year-as-turnaround-takes-hold",
-      "published_at": "2026-12-09T09:29:44Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A turnaround at UK discount retailer B&M is delivering a stock-market revival, putting the shares on track for their best year on record.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "英国贴现零售商B&M的转机正在带来股市复苏，使股票创下了最佳年度纪录。",
       "translation_version": 2
     }
   ]
