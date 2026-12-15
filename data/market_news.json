@@ -1,69 +1,141 @@
 {
-  "checked_at": "2026-12-15T11:50:24Z",
-  "collected_at": "2026-12-15T11:50:24Z",
+  "checked_at": "2026-12-15T12:50:17Z",
+  "collected_at": "2026-12-15T12:50:17Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
-      "latest_published_at": "2026-12-15T11:37:38Z"
+      "last_success_at": "2026-12-15T12:50:17Z",
+      "latest_published_at": "2026-12-15T12:31:34Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
-      "latest_published_at": "2026-12-15T11:14:11Z"
+      "last_success_at": "2026-12-15T12:50:17Z",
+      "latest_published_at": "2026-12-15T12:00:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
-      "latest_published_at": "2026-12-15T11:25:29Z"
+      "last_success_at": "2026-12-15T12:50:17Z",
+      "latest_published_at": "2026-12-15T12:30:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
-      "latest_published_at": "2026-12-15T11:07:11Z"
+      "last_success_at": "2026-12-15T12:50:17Z",
+      "latest_published_at": "2026-12-15T12:42:06Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
-      "latest_published_at": "2026-12-15T11:43:25Z"
+      "last_success_at": "2026-12-15T12:50:17Z",
+      "latest_published_at": "2026-12-15T12:17:43Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
+      "last_success_at": "2026-12-15T12:50:17Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
+      "last_success_at": "2026-12-15T12:50:17Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
+      "last_success_at": "2026-12-15T12:50:17Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
+      "last_success_at": "2026-12-15T12:50:17Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T11:50:24Z",
+      "last_success_at": "2026-12-15T12:50:17Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/georgian-homebuilder-aims-to-double-market-share-with-london-ipo",
+      "published_at": "2026-12-15T12:08:34Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Georgian homebuilder BK Holding Group Plc is preparing to list in London this month as the company aims to double its share of the country’s residential property market within four years amid rising incomes that are fueling demand.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/lagarde-s-early-exit-clouds-the-ecb-s-rate-outlook",
+      "published_at": "2026-12-15T12:00:01Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Officials may be reluctant to signal further hikes before the leadership handover.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Kazakh Central Bank to Deploy Up to $3 Billion for Growth Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/kazakh-central-bank-to-deploy-up-to-3-billion-for-growth-plan",
+      "published_at": "2026-12-15T11:55:13Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Kazakhstan’s central bank plans to deploy as much as $3 billion from the funds it manages for long-term lending to state-owned companies to boost growth and diversify the biggest Central Asian economy away from energy.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "BofA Survey Shows Sentiment Nowhere Near Bear Level for Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bofa-survey-shows-sentiment-nowhere-near-bear-level-for-stocks",
+      "published_at": "2026-12-15T11:40:16Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Global investors remain bullish despite recent sharp market swings, a Bank of America Corp. survey showed, suggesting there’s still scope for further selling should sentiment deteriorate.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
     {
       "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/tanker-rates-on-key-route-hit-three-month-low-despite-attacks",
@@ -608,7 +680,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil held near a four-month low as robust Persian Gulf crude flows outweighed continued attacks in the Strait of Hormuz.",
+      "facts": "Oil traded near a four-month low as key benchmarks for barrels from the Middle East weakened, yet another sign that crude flows through the Strait of Hormuz have been resilient in the face continued attacks on tankers.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -616,9 +688,7 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      },
-      "facts_zh": "由于波斯湾原油流量强劲，其石油储量接近四个月的低点，超过了霍尔穆兹海峡的持续袭击。",
-      "translation_version": 2
+      }
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
@@ -664,7 +734,7 @@
       }
     },
     {
-      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+      "title": "US Futures Bounce as Oracle Beat Eases AI Jitters: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
@@ -4761,85 +4831,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_at": "2026-12-09T19:00:00Z",
-      "feed": "fed-monetary",
-      "source": "Federal Reserve",
-      "group": "fed",
-      "category": "macro",
-      "facts": "Federal Reserve issues FOMC statement",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美联储发布FOMC声明",
-      "translation_version": 2
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "published_at": "2026-12-09T19:00:00Z",
-      "feed": "fed-monetary",
-      "source": "Federal Reserve",
-      "group": "fed",
-      "category": "macro",
-      "facts": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Can Trump Influence the Federal Reserve and Interest Rates?",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/can-trump-influence-the-federal-reserve-and-interest-rates",
-      "published_at": "2026-12-09T18:16:29Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Since the start of his second term, President Donald Trump has waged a fierce campaign to impose his will on the Federal Reserve, breaking with the modern convention of walling off the US central bank from political interference, at least publicly.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "自从第二任期开始以来，唐纳德·特朗普总统发动了一场将自己的意志强加于美联储的激烈运动，打破了将美国中央银行从政治干预中屏蔽的现代惯例，至少公开.",
-      "translation_version": 2
-    },
-    {
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
-      "published_at": "2026-12-09T17:45:48Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "Megaspy的老板说，一个声称代表公司行事的人\"从来没有授权\"这样做.",
       "translation_version": 2
     }
   ]
