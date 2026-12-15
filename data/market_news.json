@@ -1,69 +1,87 @@
 {
-  "checked_at": "2026-12-15T20:50:32Z",
-  "collected_at": "2026-12-15T20:50:32Z",
+  "checked_at": "2026-12-15T21:50:15Z",
+  "collected_at": "2026-12-15T21:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
-      "latest_published_at": "2026-12-15T20:33:58Z"
+      "last_success_at": "2026-12-15T21:50:15Z",
+      "latest_published_at": "2026-12-15T21:32:22Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
-      "latest_published_at": "2026-12-15T19:20:00Z"
+      "last_success_at": "2026-12-15T21:50:15Z",
+      "latest_published_at": "2026-12-15T21:00:31Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
-      "latest_published_at": "2026-12-15T20:23:08Z"
+      "last_success_at": "2026-12-15T21:50:15Z",
+      "latest_published_at": "2026-12-15T21:33:37Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
+      "last_success_at": "2026-12-15T21:50:15Z",
       "latest_published_at": "2026-12-15T20:12:06Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
-      "latest_published_at": "2026-12-15T19:32:53Z"
+      "last_success_at": "2026-12-15T21:50:15Z",
+      "latest_published_at": "2026-12-15T21:32:38Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
+      "last_success_at": "2026-12-15T21:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
+      "last_success_at": "2026-12-15T21:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
+      "last_success_at": "2026-12-15T21:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
+      "last_success_at": "2026-12-15T21:50:15Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T20:50:32Z",
+      "last_success_at": "2026-12-15T21:50:15Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
+      "published_at": "2026-12-15T21:32:22Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Foreign holdings of US Treasuries rebounded in October to the highest level since June, led by gains in the stockpiles of France and Japan.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
     {
       "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
@@ -363,14 +381,14 @@
       "translation_version": 2
     },
     {
-      "title": "US Stocks Decline on Rate Hike Fears; Oracle Up on Earnings",
+      "title": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
       "published_at": "2026-12-15T12:43:59Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equities slid on Tuesday after data pointing to sticky inflation bolstered the case for the Federal Reserve to continue raising interest rates.",
+      "facts": "US equities slid on Tuesday, as worries over sticky inflation outweighed strong results from software and cloud-computing giant Oracle Corp.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -379,7 +397,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "美股"
@@ -1083,14 +1100,14 @@
       }
     },
     {
-      "title": "US Stocks Decline on Fed Path, AI Concerns: Markets Wrap",
+      "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-14T22:19:53Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks fell as investors remain worried about the prospect of further interest-rate increases by the Federal Reserve after latest data showed persistent inflation.",
+      "facts": "US stocks fell as investors remained worried about the prospect of further interest-rate increases by the Federal Reserve after latest data showed persistent inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1099,8 +1116,6 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "facts_zh": "美国股票下跌，因为投资者仍然担心，在最新数据显示通货膨胀持续后，美联储将进一步增加利率。",
-      "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "美股"
@@ -4828,26 +4843,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 10",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-      "published_at": "2026-12-09T23:02:18Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil fluctuated in thin trading as a robust supply outlook and a stronger dollar tempered investor concerns that escalating attacks in the Middle East would disrupt flows further.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "石油在薄薄的交易中波动，因为供应前景强劲，而美元更强平稳的投资者担心，中东不断升级的袭击会进一步扰乱资金流动。",
       "translation_version": 2
     }
   ]
