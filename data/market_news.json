@@ -819,7 +819,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "黄金在贸易商权衡油价回落与美国持续通货膨胀和对利率上升的担忧，而股票和密码的出售则暴露出脆弱的风险胃口。",
+      "translation_version": 2
     },
     {
       "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
@@ -963,7 +965,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国股票下降，因为投资者仍然担心，在最新数据显示通货膨胀持续之后，美联储还会进一步增加利率。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
