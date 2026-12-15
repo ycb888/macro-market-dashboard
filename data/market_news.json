@@ -80,7 +80,8 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
@@ -400,7 +401,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国股票在星期二滑落，因为对粘滞通货膨胀的担忧超过了软件和云计算巨型甲骨文公司的强效结果.",
+      "translation_version": 2
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -1119,7 +1122,9 @@
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "facts_zh": "美国股票下跌，因为投资者仍然担心，在最新数据显示通货膨胀持续之后，美联储将进一步增加利率。",
+      "translation_version": 2
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
