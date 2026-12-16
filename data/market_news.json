@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-16T11:50:21Z",
-  "collected_at": "2026-12-16T11:50:21Z",
+  "checked_at": "2026-12-16T12:50:13Z",
+  "collected_at": "2026-12-16T12:50:13Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
-      "latest_published_at": "2026-12-16T11:18:10Z"
+      "last_success_at": "2026-12-16T12:50:13Z",
+      "latest_published_at": "2026-12-16T12:30:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
-      "latest_published_at": "2026-12-16T11:38:44Z"
+      "last_success_at": "2026-12-16T12:50:13Z",
+      "latest_published_at": "2026-12-16T12:39:16Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
-      "latest_published_at": "2026-12-16T11:16:23Z"
+      "last_success_at": "2026-12-16T12:50:13Z",
+      "latest_published_at": "2026-12-16T12:15:08Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
-      "latest_published_at": "2026-12-16T10:44:59Z"
+      "last_success_at": "2026-12-16T12:50:13Z",
+      "latest_published_at": "2026-12-16T12:39:36Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
-      "latest_published_at": "2026-12-16T10:02:36Z"
+      "last_success_at": "2026-12-16T12:50:13Z",
+      "latest_published_at": "2026-12-16T12:45:48Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
+      "last_success_at": "2026-12-16T12:50:13Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
+      "last_success_at": "2026-12-16T12:50:13Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
+      "last_success_at": "2026-12-16T12:50:13Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
+      "last_success_at": "2026-12-16T12:50:13Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T11:50:21Z",
+      "last_success_at": "2026-12-16T12:50:13Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Rolex and Gold Gifts for Trump Prompt Rebuke by Swiss Lawmakers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/rolex-and-gold-gifts-for-trump-prompt-rebuke-by-swiss-lawmakers",
+      "published_at": "2026-12-16T12:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A furor over Swiss corporate gifts for President Donald Trump is threatening to reignite after a committee of lawmakers in Bern criticized how the move came about.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Fed Chairman Warsh’s Favorite US Job Market Gauge Raises Eyebrows",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/fed-chairman-warsh-s-favorite-us-job-market-gauge-raises-eyebrows",
@@ -81,9 +100,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "但美联储主席凯文·沃什(Kevin Warsh)上周的选择引起了一些关注。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth",
@@ -102,12 +121,12 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Pound Volatility Jumps as Inflation Complicates BOE Rate Path",
@@ -126,9 +145,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "英镑对美元创下20个月的新低点，对冲货币波动的成本在英国通货膨胀读数较软后猛增。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Norway’s Inflation Worry to Keep Interest Rates on Hold",
@@ -147,9 +166,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "挪威官员担心通货膨胀，本周将重申发达经济体需要最高利率之一。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
@@ -214,7 +233,7 @@
       "priority": "normal"
     },
     {
-      "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
       "published_at": "2026-12-16T09:11:30Z",
       "feed": "bbc-business",
@@ -251,9 +270,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "Zara业主Inditex SA被设定在市场资本化中超过法国豪华巨头LVMH，使其成为欧洲最有价值的时尚股票，因为对更廉价服装的需求与奢侈品支出放缓形成鲜明对比。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
@@ -293,9 +312,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "美国检察官已经放弃了对Guggenheim Partners和由体育巨头Mark Walter控制的保险公司的大部分调查。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Steady Inflation and Weak Growth Cloud the Path to a BOE Hike",
@@ -471,7 +490,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Copper rebounded from a one-year low as investors weighed supply disruptions to China and a rally in technology shares bolstered demand outlook for the metal used in power infrastructure and data centers.",
+      "facts": "Copper rebounded from a one-year low as a rally in technology shares bolstered sentiment and buyers in China weighed disruptions to imported supplies.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -480,8 +499,6 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "facts_zh": "铜从一年的低潮中反弹，因为投资者权衡了对中国的供应中断情况，而技术份额的汇聚增强了对电力基础设施和数据中心所使用的金属的需求前景。",
-      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "铜"
@@ -722,9 +739,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "在中东和俄罗斯能源基础设施持续受到威胁的情况下，石油从四个月的低点上升，即使关键物质基准有所缓解，波斯湾的出口也显示出面对持续袭击的韧性。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Stock Market Today: Dow, S&P Live Updates for December 16",
@@ -734,7 +751,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Technology stocks drove US equity futures higher in the latest attempt to mount a recovery after strong early gains gave way to losses in each of the past two sessions.",
+      "facts": "Technology stocks drove US equity futures higher in the latest attempt at a recovery after strong early gains gave way to losses in each of the past two sessions.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -743,8 +760,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "技术储备促使美国股权期货上升，这是在最近两届会议中，美国股权的首次尝试，在强劲的早期收益让位于损失之后。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5143,27 +5158,6 @@
         "basis": "市场广度"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-teapot-refiners-swap-iraqi-crude-to-beat-quota-cutoff",
-      "published_at": "2026-12-10T10:50:43Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Some independent Chinese refiners are swapping Iraqi crude cargoes for shipments guaranteed to arrive before the end of the year, hoping to use up import quotas even at a time when tanker attacks have disrupted transits.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "一些独立的中国炼油厂正在将伊拉克的原油换成保证在年底前到货的货物，希望即使在油轮袭击中断了过境时也能使用进口配额。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
