@@ -1,69 +1,149 @@
 {
-  "checked_at": "2026-12-16T10:50:24Z",
-  "collected_at": "2026-12-16T10:50:24Z",
+  "checked_at": "2026-12-16T11:50:21Z",
+  "collected_at": "2026-12-16T11:50:21Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
-      "latest_published_at": "2026-12-16T10:29:07Z"
+      "last_success_at": "2026-12-16T11:50:21Z",
+      "latest_published_at": "2026-12-16T11:18:10Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
-      "latest_published_at": "2026-12-16T09:30:00Z"
+      "last_success_at": "2026-12-16T11:50:21Z",
+      "latest_published_at": "2026-12-16T11:38:44Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
-      "latest_published_at": "2026-12-16T10:00:13Z"
+      "last_success_at": "2026-12-16T11:50:21Z",
+      "latest_published_at": "2026-12-16T11:16:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-16T10:44:59Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-16T10:02:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T10:50:24Z",
+      "last_success_at": "2026-12-16T11:50:21Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Fed Chairman Warsh’s Favorite US Job Market Gauge Raises Eyebrows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/fed-chairman-warsh-s-favorite-us-job-market-gauge-raises-eyebrows",
+      "published_at": "2026-12-16T11:30:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Economists have long debated which metric best captures the health of the labor market, but Federal Reserve Chairman Kevin Warsh’s choice raised some eyebrows last week.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/stock-gains-are-evaporating-as-concerns-mount-on-economic-growth",
+      "published_at": "2026-12-16T11:18:10Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "S&P 500 is up less than 1% in 2026 after three strong years.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Pound Volatility Jumps as Inflation Complicates BOE Rate Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/pound-volatility-jumps-as-inflation-complicates-boe-rate-path",
+      "published_at": "2026-12-16T11:08:15Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The pound hit a fresh 20-month low against the dollar and the cost of hedging currency swings surged after a softer UK inflation reading.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Norway’s Inflation Worry to Keep Interest Rates on Hold",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/norway-s-inflation-worry-to-keep-rates-on-hold-decision-guide",
+      "published_at": "2026-12-16T11:03:45Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Norwegian officials worrying about inflation are this week set to reaffirm the need for one of the highest interest rates among advanced economies.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
@@ -81,9 +161,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "投资者将获得“极具吸引力的机会”重新进入AI贸易，特别是半导体贸易，根据UBS集团AG首席战略家Bhanu Baweja的说法，一旦算法动力的销售在几周内结束。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
@@ -102,9 +182,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "经济学家们说，印度本周强劲的制造业活动和与世界一些最大经济体的贸易协定缓解了人们对印度增长前景的担忧，而此时央行正准备进一步提高利率。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
@@ -127,7 +207,7 @@
       "priority": "normal"
     },
     {
-      "title": "UK inflation rate remains at 3.6%",
+      "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
       "published_at": "2026-12-16T09:11:30Z",
       "feed": "bbc-business",
@@ -145,6 +225,25 @@
       },
       "facts_zh": "国家统计局说，柴油和汽油价格的降低有助于抵消食品和服装方面较高的通货膨胀。",
       "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "Zara Owner Tops LVMH as Europe’s Most Valuable Fashion Stock",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+      "published_at": "2026-12-16T08:16:48Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Zara owner Inditex SA was set to overtake French luxury giant LVMH in market capitalization, making it Europe’s most valuable fashion stock as resilient demand for more affordable clothing contrasts with a slowdown in luxury spending.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
       "priority": "normal"
     },
     {
@@ -169,14 +268,14 @@
       "priority": "normal"
     },
     {
-      "title": "Guggenheim, Walter Insurers No Longer Subject of Probe",
+      "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
       "published_at": "2026-12-16T07:37:29Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "corporate",
-      "facts": "Guggenheim Partners and insurance companies controlled by Mark Walter are no longer the subject of an investigation by US prosecutors, who had been probing their failure to disclose billions of dollars of inter-company loans.",
+      "facts": "US prosecutors have dropped most of their investigation into Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter after months probing failures to disclose billions of dollars of inter-company loans.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -185,8 +284,6 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "facts_zh": "由Mark Walter控制的Guggenheim Partners和保险公司已不再是美国检察官调查的对象，他们一直在调查他们未能披露数十亿美元的公司间贷款。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -206,8 +303,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
@@ -569,13 +666,13 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
+      "facts_zh": "随着美元继续逆向攀升，黄金下降，投资者权衡了美联储进一步上扬利率的前景。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "high",
-      "facts_zh": "随着美元继续逆向攀升，黄金下降，投资者权衡了美联储进一步上扬利率的前景。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
@@ -605,7 +702,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil steadied near a four-month low on signs that Persian Gulf exports remain intact despite ongoing attacks on tankers.",
+      "facts": "Oil ticked higher from a four-month low amid continuing threats to energy infrastructure in the Middle East and Russia, even as key physical benchmarks eased and Persian Gulf exports showed resilience in the face of ongoing attacks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -614,7 +711,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "尽管油轮不断受到攻击，但波斯湾的出口仍然完好无损，石油在接近四个月的低地上稳定下来。",
       "priority": "normal"
     },
     {
@@ -5054,110 +5150,6 @@
         "basis": "供需传导"
       },
       "facts_zh": "一些独立的中国炼油厂正在将伊拉克的原油换成保证在年底前到货的货物，希望即使在油轮袭击中断了过境时也能使用进口配额。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
-      "published_at": "2026-12-10T10:19:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "China signaled a focus on risk prevention at the Communist Party’s top meeting on the economy, pledging greater efforts to improve employment and AI governance as it clings to a growth model centered around manufacturing and technology.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "中国在中共关于经济的高层会议上表示要重视风险预防，承诺将加大改善就业和AI治理的力度，因为它坚持以制造业和技术为中心的增长模式。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
-      "published_at": "2026-12-10T10:18:59Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "厄瓜多尔政府在谋杀率飙升后，发起了针对帮派的长期安全行动.",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Peru Central Bank’s Second Straight Rate Hike Looms",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-s-second-straight-rate-hike-looms",
-      "published_at": "2026-12-10T10:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Peru’s central bank will likely raise its benchmark interest rate for the second straight meeting on Thursday as inflation accelerates further above target.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "秘鲁央行可能会在星期四的第二次直会中提高基准利率，因为通货膨胀会进一步加速超过目标.",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Treasury Rally Fizzles, Fed’s Inflation Fight Faces CPI Test",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
-      "published_at": "2026-12-10T09:04:25Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "A rally in US Treasuries stalled as investors were split over whether Federal Reserve Chair Kevin Warsh’s hawkish message went far enough, with Thursday’s inflation data set to offer fresh clues on the path of interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
-      "published_at": "2026-12-10T09:00:18Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Inside the Bloomberg Price Project.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "彭博物价项目内部.",
       "translation_version": 2,
       "priority": "normal"
     },
