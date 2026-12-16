@@ -81,7 +81,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Ardian SAS正致力于将49.9%的股份出售给法国的一条管道，该管道从马赛和里昂附近的炼油厂运送汽油、柴油、暖气和喷气燃料到该国东南部的仓库。",
+      "translation_version": 3
     },
     {
       "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
@@ -141,7 +143,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
