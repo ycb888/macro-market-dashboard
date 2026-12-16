@@ -81,7 +81,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -100,7 +101,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "巴勃罗·赫南德斯·德·科斯(英语:Pablo Hernandez de Cos)获得欧洲领导人的最终点头，明年接任欧洲央行行长.",
+      "translation_version": 3
     },
     {
       "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
