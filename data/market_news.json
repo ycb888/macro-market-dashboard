@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-16T13:50:37Z",
-  "collected_at": "2026-12-16T13:50:37Z",
+  "checked_at": "2026-12-16T14:50:16Z",
+  "collected_at": "2026-12-16T14:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
-      "latest_published_at": "2026-12-16T13:19:54Z"
+      "last_success_at": "2026-12-16T14:50:16Z",
+      "latest_published_at": "2026-12-16T14:26:13Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
-      "latest_published_at": "2026-12-16T13:32:22Z"
+      "last_success_at": "2026-12-16T14:50:16Z",
+      "latest_published_at": "2026-12-16T14:27:16Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
-      "latest_published_at": "2026-12-16T12:44:35Z"
+      "last_success_at": "2026-12-16T14:50:16Z",
+      "latest_published_at": "2026-12-16T14:14:28Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
-      "latest_published_at": "2026-12-16T13:25:40Z"
+      "last_success_at": "2026-12-16T14:50:16Z",
+      "latest_published_at": "2026-12-16T14:30:12Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
-      "latest_published_at": "2026-12-16T13:27:46Z"
+      "last_success_at": "2026-12-16T14:50:16Z",
+      "latest_published_at": "2026-12-16T14:22:58Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
+      "last_success_at": "2026-12-16T14:50:16Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
+      "last_success_at": "2026-12-16T14:50:16Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
+      "last_success_at": "2026-12-16T14:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
+      "last_success_at": "2026-12-16T14:50:16Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T13:50:37Z",
+      "last_success_at": "2026-12-16T14:50:16Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -81,37 +81,31 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "一名法官昨天驳回了对波罗的海交易所的索赔要求，但几个世纪以来的伦敦机构却被擦伤。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
+      "title": "Tech Stocks Lead US Market Rebound as Anthropic Shares Rally",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
       "published_at": "2026-12-16T12:57:58Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity futures rose as technology stocks advanced in overnight trading, buoyed by speculation over Anthropic PBC’s next artificial intelligence model.",
+      "facts": "US stocks rose on Wednesday as a rally in Anthropic PBC helped boost the artificial intelligence trade following a sharp selloff.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
+        "market": "科技股",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "美股股指期货"
-      },
-      "priority": "normal",
-      "facts_zh": "美国的股权期货随着技术储备在一夜之间交易的推进而上升，对Anthropic PBC的下一个人工智能模型的猜测使股权繁荣起来。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "Rolex and Gold Gifts for Trump Prompt Rebuke by Swiss Lawmakers",
+      "title": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/rolex-and-gold-gifts-for-trump-prompt-rebuke-by-swiss-lawmakers",
       "published_at": "2026-12-16T12:30:00Z",
       "feed": "bloomberg-markets",
@@ -242,7 +236,7 @@
       "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-pmi-trade-deals-give-rbi-room-to-tackle-high-inflation",
       "published_at": "2026-12-16T10:12:17Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -359,9 +353,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "卡加梅解除了制裁，称制裁是\"藐视\"行为，是惩罚卢旺达的企图.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
@@ -405,7 +399,7 @@
       "priority": "normal"
     },
     {
-      "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+      "title": "French Stocks, Bonds Lure Bargain Hunters Looking for Bounce",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
       "published_at": "2026-12-16T07:00:00Z",
       "feed": "bloomberg-markets",
@@ -799,7 +793,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil ticked higher from a four-month low amid continuing threats to energy infrastructure in the Middle East and Russia, even as key physical benchmarks eased and Persian Gulf exports showed resilience in the face of ongoing attacks.",
+      "facts": "Oil climbed after a slide to a four-month low that appeared oversold, as Persian Gulf shipping faces fresh attacks even as flows prove resilient.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -808,8 +802,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "在中东和俄罗斯能源基础设施持续受到威胁的情况下，石油从四个月的低点上升，即使关键物质基准有所缓解，波斯湾的出口也显示出面对持续袭击的韧性。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -820,7 +812,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Technology stocks drove US equity futures higher in the latest attempt at a recovery after strong early gains gave way to losses in each of the past two sessions.",
+      "facts": "US stocks rose on Wednesday, pushed higher by technology shares on speculation about Anthropic PBC’s next artificial intelligence model.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -829,8 +821,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "技术储备促使美国股权期货上升，这是在最近两届会议中，美国股权的回升都因损失而提前获得巨大收益之后的最新尝试。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -870,8 +860,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
