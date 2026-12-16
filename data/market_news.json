@@ -143,7 +143,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
@@ -187,7 +188,8 @@
         "direction": "up",
         "market": "美元"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
@@ -231,7 +233,8 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
@@ -1078,7 +1081,8 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
