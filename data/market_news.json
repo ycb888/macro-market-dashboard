@@ -81,7 +81,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "一名法官昨天驳回了对波罗的海交易所的索赔要求，但几个世纪以来的伦敦机构却被擦伤。",
+      "translation_version": 3
     },
     {
       "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
@@ -104,7 +106,9 @@
         "direction": "up",
         "market": "美股股指期货"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股权期货随着技术储备在一夜之间交易的推进而上升，对Anthropic PBC的下一个人工智能模型的猜测使股权繁荣起来。",
+      "translation_version": 3
     },
     {
       "title": "Rolex and Gold Gifts for Trump Prompt Rebuke by Swiss Lawmakers",
@@ -355,7 +359,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "卡加梅解除了制裁，称制裁是\"藐视\"行为，是惩罚卢旺达的企图.",
+      "translation_version": 3
     },
     {
       "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
@@ -864,7 +870,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
