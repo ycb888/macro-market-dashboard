@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "国家统计局说，柴油和汽油价格的降低有助于抵消食品和服装方面较高的通货膨胀。",
+      "translation_version": 3
     },
     {
       "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
@@ -100,7 +102,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "另外，据说帝国品牌公司拒绝了竞争对手的收购标书",
+      "translation_version": 3
     },
     {
       "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
@@ -119,7 +123,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "由Mark Walter控制的Guggenheim Partners和保险公司已不再是美国检察官调查的对象，他们一直在调查他们未能披露数十亿美元的公司间贷款。",
+      "translation_version": 3
     },
     {
       "title": "UK Inflation Unexpectedly Holds Steady, Clouding BOE Path",
@@ -138,7 +144,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
@@ -157,7 +164,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "法国的被打倒的股票和债券正在掀起一场关于投机的年终集会，法国也许能够避免投资者最害怕的一些情景。",
+      "translation_version": 3
     },
     {
       "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
@@ -176,7 +185,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live: 英镑打出20-Month Low作为交易员Trim BOE Hike Bets",
+      "translation_version": 3
     },
     {
       "title": "BOK Governor Warns Relocation Risks Central Bank’s Independence",
@@ -195,7 +206,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "韩国银行行长申贤松警告说，将央行总部迁出首尔会破坏对该机构独立性的信任并损害国家的国际信誉.",
+      "translation_version": 3
     },
     {
       "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
@@ -256,7 +269,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
@@ -275,7 +289,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全球股票正面临抹去今年所有收益的危机，因为对人工智能贸易和经济增长的担忧使金融市场从美国到欧洲和亚洲。",
+      "translation_version": 3
     },
     {
       "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -298,7 +314,9 @@
         "direction": "up",
         "market": "铜"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "铜从一年的低潮中反弹，因为投资者权衡了对中国的供应中断情况，而技术份额的汇聚增强了对电力基础设施和数据中心所使用的金属的需求前景。",
+      "translation_version": 3
     },
     {
       "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
@@ -553,7 +571,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "技术储备促使美国股权期货上升，这是在早期收益让位于过去两届会议的每一次会议的损失之后，重新争取恢复。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
