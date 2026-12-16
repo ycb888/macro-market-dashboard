@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全球股票将落到底端，几乎没有任何迹象可以证明曾经是一次大罢工，人工智能贸易的崩溃将主要市场推向严峻的里程碑。",
+      "translation_version": 3
     },
     {
       "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -360,7 +362,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
