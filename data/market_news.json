@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-16T09:50:20Z",
-  "collected_at": "2026-12-16T09:50:20Z",
+  "checked_at": "2026-12-16T10:50:24Z",
+  "collected_at": "2026-12-16T10:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
-      "latest_published_at": "2026-12-16T09:20:23Z"
+      "last_success_at": "2026-12-16T10:50:24Z",
+      "latest_published_at": "2026-12-16T10:29:07Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
+      "last_success_at": "2026-12-16T10:50:24Z",
       "latest_published_at": "2026-12-16T09:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
-      "latest_published_at": "2026-12-16T09:37:53Z"
+      "last_success_at": "2026-12-16T10:50:24Z",
+      "latest_published_at": "2026-12-16T10:00:13Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
-      "latest_published_at": "2026-12-16T09:11:30Z"
+      "last_success_at": "2026-12-16T10:50:24Z",
+      "latest_published_at": "2026-12-16T10:44:59Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
-      "latest_published_at": "2026-12-16T09:49:23Z"
+      "last_success_at": "2026-12-16T10:50:24Z",
+      "latest_published_at": "2026-12-16T10:02:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
+      "last_success_at": "2026-12-16T10:50:24Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
+      "last_success_at": "2026-12-16T10:50:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
+      "last_success_at": "2026-12-16T10:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
+      "last_success_at": "2026-12-16T10:50:24Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T09:50:20Z",
+      "last_success_at": "2026-12-16T10:50:24Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
+      "published_at": "2026-12-16T10:29:07Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Investors will get a “pretty attractive opportunity” to re-enter the AI trade, particularly in semiconductors, once algorithmic momentum selling ends in a matter of weeks, according to Bhanu Baweja, chief strategist at UBS Group AG.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-pmi-trade-deals-give-rbi-room-to-tackle-high-inflation",
+      "published_at": "2026-12-16T10:12:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "India’s robust manufacturing activity and a flurry of trade agreements with some of the world’s largest economies this week have eased concerns about its growth outlook at a time when the central bank is poised to raise interest rates further, economists say.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers",
@@ -81,8 +119,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "UK inflation rate remains at 3.6%",
@@ -127,7 +165,7 @@
       "priority": "normal"
     },
     {
-      "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+      "title": "Guggenheim, Walter Insurers No Longer Subject of Probe",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
       "published_at": "2026-12-16T07:37:29Z",
       "feed": "bloomberg-markets",
@@ -148,14 +186,14 @@
       "priority": "normal"
     },
     {
-      "title": "UK Inflation Unexpectedly Holds Steady, Clouding BOE Path",
+      "title": "Steady Inflation and Weak Growth Cloud the Path to a BOE Hike",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/uk-inflation-stands-still-for-the-first-time-in-six-months",
       "published_at": "2026-12-16T07:04:57Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "UK inflation unexpectedly held steady in November, complicating the case for back-to-back interest-rate hikes on the eve of the Bank of England’s decision.",
+      "facts": "UK inflation unexpectedly held steady in November, adding to a raft of weak data that complicates the case for a Bank of England interest rate hike tomorrow.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -164,7 +202,6 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -309,9 +346,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "全球股票正面临抹去今年所有收益的危机，因为对人工智能贸易和经济增长的担忧使金融市场从美国流向亚洲和欧洲。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -511,14 +548,14 @@
       "priority": "normal"
     },
     {
-      "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
+      "title": "Gold Falls on Dollar Rally as Investors Weigh Fed Outlook",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
       "published_at": "2026-12-15T23:44:58Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold fell as persistent US inflation and the prospect of further interest-rate hikes by the Federal Reserve weighed on the metal.",
+      "facts": "Gold fell as the US dollar continued to climb against its peers and investors weighed the prospect of further interest-rate hikes by the Federal Reserve.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -527,7 +564,6 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "随着美国的持续通货膨胀和美联储进一步提高利率的前景，黄金下降对金属造成了压力。",
       "reported_move": {
         "direction": "down",
         "market": "黄金"
@@ -575,7 +611,7 @@
       "priority": "normal"
     },
     {
-      "title": "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap",
+      "title": "Stock Market Today: Dow, S&P Live Updates for December 16",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-15T22:06:31Z",
       "feed": "bloomberg-markets",
@@ -586,14 +622,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "技术储备促使美国股权期货上升，这是在最近两届会议中，美国股权的首次尝试，在强劲的早期收益让位于损失之后。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -5115,48 +5151,6 @@
         "basis": "通胀预期"
       },
       "facts_zh": "彭博物价项目内部.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/snb-keeps-rate-at-zero-while-stepping-up-vigilance-on-inflation",
-      "published_at": "2026-12-10T08:36:43Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Swiss National Bank held off on an increase in borrowing costs for now, but signaled that officials are intensifying their focus on inflation risks.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "瑞士国家银行目前对借贷成本的增长持搁置态度，但表示官员们正在加紧关注通货膨胀风险。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
-      "url": "https://www.bloomberg.com/sessions/2026-12-11/live-q-amp-a-how-was-asia-s-first-week-trading-us-stocks-overnight",
-      "published_at": "2026-12-10T08:33:47Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Bloomberg journalists answer your questions on how Wall Street’s extended trading hours for US stocks are reshaping Asian investor behavior, liquidity, and competition with local exchanges on December 11, 2026 at 3 p.m. HKT / 12:30 p.m.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "Bloomberg记者回答你的问题:华尔街延长美国股票交易时间如何改变亚洲投资者的行为、流动性以及2026年12月11日下午3时/中午12时30分与当地交易所的竞争。",
       "translation_version": 2,
       "priority": "normal"
     },
