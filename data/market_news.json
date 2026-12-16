@@ -121,7 +121,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "上海期货交易所在大雾提前关键合同交付日期推迟发货后，第二次采取措施缓解铜市场历史性的挤压.",
+      "translation_version": 3
     },
     {
       "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
@@ -140,7 +142,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call",
@@ -159,7 +162,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全球投资者退出台湾科技重股市场，让其央行在星期四政策会议之前陷入了令人不快的两难境地:提高利率以支撑货币或冒台湾元更深的滑坡风险。",
+      "translation_version": 3
     },
     {
       "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
@@ -202,7 +207,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
@@ -309,7 +315,7 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -329,7 +335,7 @@
         "watch": "2 年期美债收益率、VIX、高收益债 OAS",
         "basis": "情景研判"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美债价格"
@@ -353,7 +359,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
@@ -433,7 +440,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -453,7 +460,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "天然气期货"
@@ -644,12 +651,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国股票在星期二滑落，因为对顽固通胀的担忧超过了软件和云计算巨型甲骨文公司的强效结果."
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -668,7 +676,7 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -729,7 +737,7 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -791,7 +799,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -1168,7 +1176,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1213,7 +1221,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1320,7 +1328,7 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -1382,7 +1390,7 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
@@ -1515,7 +1523,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1535,7 +1543,7 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美债价格"
@@ -1664,7 +1672,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1705,7 +1713,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1788,7 +1796,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1829,7 +1837,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1849,7 +1857,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -1890,7 +1898,7 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1931,7 +1939,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2077,7 +2085,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -2097,7 +2105,7 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2138,7 +2146,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2158,7 +2166,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2178,8 +2186,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
-      "priority": "normal"
+      "translation_version": 3,
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live:1.29美元以下的英镑滑动，联合王国股票和吉尔茨公司"
     },
     {
       "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
@@ -2198,7 +2207,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2285,7 +2294,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2326,7 +2335,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2514,8 +2523,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "translation_version": 2,
-      "priority": "normal"
+      "translation_version": 3,
+      "priority": "normal",
+      "facts_zh": "美国国债前景正日益与投资者对人工智能投资繁荣的可持续性的忧虑交织在一起。"
     },
     {
       "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
@@ -2643,7 +2653,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -2768,7 +2778,7 @@
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -2851,7 +2861,7 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -2892,7 +2902,7 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -2933,8 +2943,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2,
-      "priority": "normal"
+      "translation_version": 3,
+      "priority": "normal",
+      "facts_zh": "在基辅的汽车爆炸中，三名乌克兰高级军事人物丧生，至少25人在袭击一个城市的公共汽车时丧生。"
     },
     {
       "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
@@ -2953,7 +2964,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -2994,7 +3005,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3014,7 +3025,7 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3118,7 +3129,7 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3159,7 +3170,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -3200,8 +3211,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
-      "priority": "normal"
+      "translation_version": 3,
+      "priority": "normal",
+      "facts_zh": "如果哈维尔·米莱总统能克服经济下滑，赢得明年的选举，阿根廷受打击的股市将开始吸引交易猎人。"
     },
     {
       "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
@@ -3220,7 +3232,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3357,7 +3369,7 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3377,7 +3389,7 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3397,7 +3409,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3417,7 +3429,7 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3479,7 +3491,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3545,7 +3557,7 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3611,7 +3623,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3656,7 +3668,7 @@
         "direction": "down",
         "market": "英国股市"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3676,7 +3688,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3738,7 +3750,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3804,7 +3816,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3824,7 +3836,7 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3844,7 +3856,7 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3864,7 +3876,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3884,7 +3896,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3904,7 +3916,7 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -3995,7 +4007,7 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "黄金"
@@ -4019,7 +4031,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4102,7 +4114,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4122,7 +4134,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4142,7 +4154,7 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4162,7 +4174,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4182,7 +4194,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4202,7 +4214,7 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4264,12 +4276,13 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "卡特彼勒公司(Caterpiller Inc.)在一家数据中心开发商暂停西弗吉尼亚项目建设后，周四股暴跌，令人对人工智能支出繁荣的耐久性产生新的怀疑，这种繁荣有助于今年早些时候将工业库存推向高点。"
     },
     {
       "title": "Big US Bank Stocks Fall Into Bear Market as Fed Hikes Loom",
@@ -4313,7 +4326,7 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4333,7 +4346,7 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4374,7 +4387,7 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4394,7 +4407,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4414,7 +4427,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4476,7 +4489,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4496,7 +4509,7 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4537,7 +4550,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4557,7 +4570,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "CPI for all items decreases 0.1% in November; gasoline falls",
@@ -4576,7 +4590,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
@@ -4595,7 +4610,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4678,7 +4693,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4782,7 +4797,7 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4865,7 +4880,7 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -4906,7 +4921,7 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4968,7 +4983,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -4988,7 +5003,7 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5075,7 +5090,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5095,7 +5110,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5136,7 +5151,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 2,
+      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -5156,7 +5171,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美联储发布FOMC声明",
+      "translation_version": 3
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -5175,7 +5192,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -5194,7 +5212,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "阿拉斯加的运输燃料市场受到其广阔的地理，亚北极气候和崎岖的地形的严重影响. 喷气燃料需求在阿拉斯加尤其强劲，因为空中旅行是连接边远社区的必要条件.",
+      "translation_version": 3
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
@@ -5213,7 +5233,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "亚利桑那州是该国人口增长最快的州之一，导致对运输燃料的需求不断增长。它也是PADD 5中唯一一个没有任何石油炼油厂运营的州，通过管道从南加利福尼亚州，新墨西哥州和德克萨斯州接收炼油产品.",
+      "translation_version": 3
     },
     {
       "title": "U.S. International Trade in Goods and Services, October 2026",
@@ -5232,7 +5254,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
@@ -5251,7 +5274,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
@@ -5270,7 +5294,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share",
@@ -5289,7 +5314,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "GDP by County and Personal Income by County, 2025",
@@ -5308,7 +5334,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
@@ -5327,7 +5354,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
@@ -5346,7 +5374,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Personal Income and Outlays, October 2026",
@@ -5365,7 +5394,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -5384,7 +5414,8 @@
         "watch": "会议纪要、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Activities of U.S. Multinational Enterprises, 2024",
@@ -5403,7 +5434,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Oil flows through Middle East chokepoints increased in the third quarter",
@@ -5422,7 +5454,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "根据我们最近发表的《全球能源安全数据》,2026年第三季度，通过中东主要阻塞点的集体石油运输量增加了19%(3Q26)。",
+      "translation_version": 3
     },
     {
       "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -5441,7 +5475,8 @@
         "watch": "政策措辞、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
@@ -5460,7 +5495,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "U.S. natural gas inventories end injection season above normal levels",
@@ -5479,7 +5515,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
@@ -5498,7 +5535,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美联储公布2027年联邦公开市场委员会会议订正暂定时间表.",
+      "translation_version": 3
     },
     {
       "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
@@ -5517,7 +5556,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "CPI for all items increases 0.4% in October; shelter rises",
@@ -5536,7 +5576,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
@@ -5555,7 +5596,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
@@ -5574,7 +5616,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Refineries have shifted production away from gasoline to middle distillates",
@@ -5593,7 +5636,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
@@ -5612,7 +5656,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Personal Income and Outlays, September 2026",
@@ -5631,7 +5676,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -5650,7 +5696,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美联储发布FOMC声明",
+      "translation_version": 3
     },
     {
       "title": "CPI for all items increases 0.6% in September; gasoline rises",
@@ -5669,7 +5717,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
@@ -5688,7 +5737,8 @@
         "watch": "会议纪要、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
@@ -5707,7 +5757,8 @@
         "watch": "政策措辞、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Both payroll employment (+29,000) and unemployment rate (4.2%) change little in September",
@@ -5726,7 +5777,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "U.S. International Transactions and Investment Position, 2nd Quarter 2026",
@@ -5745,7 +5797,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -5764,7 +5817,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美联储发布FOMC声明",
+      "translation_version": 3
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
@@ -5783,7 +5838,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     }
   ]
 }
