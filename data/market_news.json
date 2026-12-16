@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "投资者将获得“极具吸引力的机会”重新进入AI贸易，特别是半导体贸易，根据UBS集团AG首席战略家Bhanu Baweja的说法，一旦算法动力的销售在几周内结束。",
+      "translation_version": 3
     },
     {
       "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
@@ -100,7 +102,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "经济学家们说，印度本周强劲的制造业活动和与世界一些最大经济体的贸易协定缓解了人们对印度增长前景的担忧，而此时央行正准备进一步提高利率。",
+      "translation_version": 3
     },
     {
       "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
@@ -202,7 +206,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
@@ -568,7 +573,9 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "随着美元继续逆向攀升，黄金下降，投资者权衡了美联储进一步上扬利率的前景。",
+      "translation_version": 3
     },
     {
       "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
