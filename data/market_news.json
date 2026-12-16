@@ -1,73 +1,92 @@
 {
-  "checked_at": "2026-12-16T08:50:18Z",
-  "collected_at": "2026-12-16T08:50:18Z",
+  "checked_at": "2026-12-16T09:50:20Z",
+  "collected_at": "2026-12-16T09:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
-      "latest_published_at": "2026-12-16T08:36:39Z"
+      "last_success_at": "2026-12-16T09:50:20Z",
+      "latest_published_at": "2026-12-16T09:20:23Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
-      "latest_published_at": "2026-12-16T08:15:00Z"
+      "last_success_at": "2026-12-16T09:50:20Z",
+      "latest_published_at": "2026-12-16T09:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
-      "latest_published_at": "2026-12-16T07:54:01Z"
+      "last_success_at": "2026-12-16T09:50:20Z",
+      "latest_published_at": "2026-12-16T09:37:53Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
-      "latest_published_at": "2026-12-16T08:32:32Z"
+      "last_success_at": "2026-12-16T09:50:20Z",
+      "latest_published_at": "2026-12-16T09:11:30Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
-      "latest_published_at": "2026-12-16T05:53:15Z"
+      "last_success_at": "2026-12-16T09:50:20Z",
+      "latest_published_at": "2026-12-16T09:49:23Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
+      "last_success_at": "2026-12-16T09:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
+      "last_success_at": "2026-12-16T09:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
+      "last_success_at": "2026-12-16T09:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
+      "last_success_at": "2026-12-16T09:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T08:50:18Z",
+      "last_success_at": "2026-12-16T09:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
+      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers",
+      "published_at": "2026-12-16T09:20:23Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted vessels to…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
       "title": "UK inflation rate remains at 3.6%",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-      "published_at": "2026-12-16T08:32:32Z",
+      "published_at": "2026-12-16T09:11:30Z",
       "feed": "bbc-business",
       "source": "BBC News",
       "group": "bbc",
@@ -81,9 +100,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "国家统计局说，柴油和汽油价格的降低有助于抵消食品和服装方面较高的通货膨胀。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
@@ -102,9 +121,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "另外，据说帝国品牌公司拒绝了竞争对手的收购标书",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
@@ -123,9 +142,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "由Mark Walter控制的Guggenheim Partners和保险公司已不再是美国检察官调查的对象，他们一直在调查他们未能披露数十亿美元的公司间贷款。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "UK Inflation Unexpectedly Holds Steady, Clouding BOE Path",
@@ -144,8 +163,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
@@ -164,9 +183,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "法国的被打倒的股票和债券正在掀起一场关于投机的年终集会，法国也许能够避免投资者最害怕的一些情景。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
@@ -185,9 +204,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "FTSE 100 Live: 英镑打出20-Month Low作为交易员Trim BOE Hike Bets",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "BOK Governor Warns Relocation Risks Central Bank’s Independence",
@@ -206,9 +225,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "韩国银行行长申贤松警告说，将央行总部迁出首尔会破坏对该机构独立性的信任并损害国家的国际信誉.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
@@ -253,7 +272,7 @@
       "priority": "normal"
     },
     {
-      "title": "Burnham’s Efforts to Placate Bond Market Are Running Out of Road",
+      "title": "Burnham Effort to Placate Bond Market Is Running Out of Road",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-s-go-slow-double-act-with-healey-is-running-out-of-road",
       "published_at": "2026-12-16T05:00:00Z",
       "feed": "bloomberg-economics",
@@ -269,8 +288,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
@@ -280,7 +299,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Global stocks are on the cusp of erasing all their gains for the year as worries about the artificial intelligence trade and economic growth jolt financial markets from the US to Europe and Asia.",
+      "facts": "Global stocks are on the cusp of erasing all their gains for the year as worries about the artificial intelligence trade and economic growth jolt financial markets from the US to Asia and Europe.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -289,9 +308,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "全球股票正面临抹去今年所有收益的危机，因为对人工智能贸易和经济增长的担忧使金融市场从美国到欧洲和亚洲。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -310,13 +327,13 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
+      "facts_zh": "铜从一年的低潮中反弹，因为投资者权衡了对中国的供应中断情况，而技术份额的汇聚增强了对电力基础设施和数据中心所使用的金属的需求前景。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "铜"
       },
-      "priority": "normal",
-      "facts_zh": "铜从一年的低潮中反弹，因为投资者权衡了对中国的供应中断情况，而技术份额的汇聚增强了对电力基础设施和数据中心所使用的金属的需求前景。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
@@ -562,7 +579,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Technology stocks drove US equity futures higher in a fresh bid to mount a recovery after early gains gave way to losses in each of the past two sessions.",
+      "facts": "Technology stocks drove US equity futures higher in the latest attempt to mount a recovery after strong early gains gave way to losses in each of the past two sessions.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -571,9 +588,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "facts_zh": "技术储备促使美国股权期货上升，这是在早期收益让位于过去两届会议的每一次会议的损失之后，重新争取恢复。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -5139,26 +5154,6 @@
       "facts_zh": "Bloomberg记者回答你的问题:华尔街延长美国股票交易时间如何改变亚洲投资者的行为、流动性以及2026年12月11日下午3时/中午12时30分与当地交易所的竞争。",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
-      "published_at": "2026-12-10T08:06:57Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "US stocks retreated Thursday as jitters over AI resurfaced and an inflation report reinforced expectations the Federal Reserve will keep raising interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
