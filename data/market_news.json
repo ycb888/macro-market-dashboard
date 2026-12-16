@@ -81,7 +81,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "沙特阿拉伯在波斯湾的石油装载量在三周内似乎达到最高水平，这表明尽管伊朗对油轮的袭击激增，但区域流动仍具有弹性。",
+      "translation_version": 3
     },
     {
       "title": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
@@ -843,7 +845,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股票在短暂摇摆后恢复上升，在对Anthropic PBC的下一个人工智能模型的猜测中，技术股权上升。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -882,7 +886,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
