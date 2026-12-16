@@ -81,7 +81,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "UK inflation rate remains at 3.6%",
@@ -308,7 +309,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全球股票正面临抹去今年所有收益的危机，因为对人工智能贸易和经济增长的担忧使金融市场从美国流向亚洲和欧洲。",
+      "translation_version": 3
     },
     {
       "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -588,7 +591,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "技术储备促使美国股权期货上升，这是在最近两届会议中，美国股权的首次尝试，在强劲的早期收益让位于损失之后。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
