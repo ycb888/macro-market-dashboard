@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-16T17:50:16Z",
-  "collected_at": "2026-12-16T17:50:16Z",
+  "checked_at": "2026-12-16T18:50:20Z",
+  "collected_at": "2026-12-16T18:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
-      "latest_published_at": "2026-12-16T17:46:07Z"
+      "last_success_at": "2026-12-16T18:50:20Z",
+      "latest_published_at": "2026-12-16T18:14:15Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
+      "last_success_at": "2026-12-16T18:50:20Z",
       "latest_published_at": "2026-12-16T16:08:42Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
-      "latest_published_at": "2026-12-16T17:24:04Z"
+      "last_success_at": "2026-12-16T18:50:20Z",
+      "latest_published_at": "2026-12-16T18:21:55Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
-      "latest_published_at": "2026-12-16T14:30:12Z"
+      "last_success_at": "2026-12-16T18:50:20Z",
+      "latest_published_at": "2026-12-16T18:25:15Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
-      "latest_published_at": "2026-12-16T17:46:06Z"
+      "last_success_at": "2026-12-16T18:50:20Z",
+      "latest_published_at": "2026-12-16T18:10:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
+      "last_success_at": "2026-12-16T18:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
+      "last_success_at": "2026-12-16T18:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
+      "last_success_at": "2026-12-16T18:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
+      "last_success_at": "2026-12-16T18:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T17:50:16Z",
+      "last_success_at": "2026-12-16T18:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Ardian Said to Get Bids for 49.9% Stake in French Oil Pipeline",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ardian-said-to-get-bids-for-49-9-stake-in-french-oil-pipeline",
+      "published_at": "2026-12-16T18:14:15Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Ardian SAS is working on the sale of its 49.9% stake in a French pipeline that transports gasoline, diesel, heating and jet fuel from refineries located near Marseille and Lyon to depots in the southeast of the country, people familiar with the matter said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
@@ -81,8 +100,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
@@ -101,9 +120,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "伊朗对中东的商船航运发动了广泛的攻击，尽管该区域石油流量仍然强劲，尽管针对重要船舶对船舶转让的目标有所增加。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Chile Taps Chicago Boy Fontaine for Central Bank Governor",
@@ -113,7 +132,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Chile President José Antonio Kast tapped University of Chicago-trained economist Juan Andrés Fontaine as the next central bank governor, Diario Financiero reported, as policymakers grapple with a combination of above-target inflation and a shrinking economy.",
+      "facts": "Chile President José Antonio Kast tapped University of Chicago-trained economist Juan Andrés Fontaine as the next central bank governor, as policymakers grapple with a combination of above-target inflation and a shrinking economy.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -122,8 +141,7 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
@@ -142,9 +160,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
       "facts_zh": "卡塔尔希望租赁老旧的液化天然气油轮，以保持出口通过霍尔木兹海峡，尽管离开波斯湾的船只仍然受到攻击。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
@@ -306,13 +324,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "美国的股票在损益之间摇摆不定后就更高了，投资者在面对对经济和人工智能贸易之路的担忧时要小心谨慎.",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "facts_zh": "美国的股票在损益之间摇摆不定后就更高了，投资者在面对对经济和人工智能贸易之路的担忧时要小心谨慎.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
@@ -1016,7 +1034,7 @@
       "translation_version": 3
     },
     {
-      "title": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap",
+      "title": "US Stocks Rise on Tech Gains as Treasuries Decline: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-15T22:06:31Z",
       "feed": "bloomberg-markets",
@@ -1027,17 +1045,17 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -5108,27 +5126,6 @@
         "basis": "待确认"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Dutch Treasury Warns Hedge Funds Holding More Government Bonds Risk Stability",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/dutch-treasury-warns-hedge-funds-holding-more-government-bonds-risk-stability",
-      "published_at": "2026-12-10T15:09:17Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The increasing activity of hedge funds in government bond markets poses broader risks to financial stability and could amplify volatility at times of stress, the Dutch treasury warned.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "荷兰财政部警告说，政府债券市场上对冲基金的活动日益增加，对金融稳定构成更广泛的风险，并可能在压力下扩大波动。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
