@@ -1,69 +1,164 @@
 {
-  "checked_at": "2026-12-16T16:50:47Z",
-  "collected_at": "2026-12-16T16:50:47Z",
+  "checked_at": "2026-12-16T17:50:16Z",
+  "collected_at": "2026-12-16T17:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
-      "latest_published_at": "2026-12-16T16:41:51Z"
+      "last_success_at": "2026-12-16T17:50:16Z",
+      "latest_published_at": "2026-12-16T17:46:07Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-16T16:08:42Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
-      "latest_published_at": "2026-12-16T16:41:58Z"
+      "last_success_at": "2026-12-16T17:50:16Z",
+      "latest_published_at": "2026-12-16T17:24:04Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-16T14:30:12Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
-      "latest_published_at": "2026-12-16T16:46:13Z"
+      "last_success_at": "2026-12-16T17:50:16Z",
+      "latest_published_at": "2026-12-16T17:46:06Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T16:50:47Z",
+      "last_success_at": "2026-12-16T17:50:16Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
+      "published_at": "2026-12-16T17:36:35Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A billion dollars worth of gold bars sent from Buenos Aires to London have become an unlikely political headache for President Javier Milei just as he prepares for a contentious reelection bid next year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+      "published_at": "2026-12-16T17:26:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Chile Taps Chicago Boy Fontaine for Central Bank Governor",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/chile-s-kast-taps-chicago-boy-fontaine-for-central-bank-governor",
+      "published_at": "2026-12-16T17:14:07Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Chile President José Antonio Kast tapped University of Chicago-trained economist Juan Andrés Fontaine as the next central bank governor, Diario Financiero reported, as policymakers grapple with a combination of above-target inflation and a shrinking economy.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz",
+      "published_at": "2026-12-16T17:08:23Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Qatar is looking to lease older liquefied natural gas tankers in a bid to keep exports flowing through the Strait of Hormuz, even as attacks persist on vessels exiting the Persian Gulf.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+      "published_at": "2026-12-16T16:44:53Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "OPEC’s top official said the group is “absolutely not” expecting a global oil surplus despite widespread forecasts that markets will be oversupplied.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
     {
       "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening",
@@ -81,8 +176,8 @@
         "watch": "长短期收益率、信用利差、就业数据",
         "basis": "期限结构"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
@@ -101,8 +196,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
@@ -187,23 +282,26 @@
       "priority": "normal"
     },
     {
-      "title": "Tech Stocks Lead US Market Rebound as Anthropic Shares Rally",
+      "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
       "published_at": "2026-12-16T12:57:58Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks rose on Wednesday as a rally in Anthropic PBC helped boost the artificial intelligence trade following a sharp selloff.",
+      "facts": "US stocks were higher after shuffling between gains and losses, with investors cautious in the face of worries over the economy and the path of the artificial intelligence trade.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "科技股",
+        "market": "美股",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "up",
+        "market": "美股"
+      },
       "priority": "normal"
     },
     {
@@ -413,8 +511,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
@@ -908,14 +1006,14 @@
       "translation_version": 3
     },
     {
-      "title": "US Stocks Waver as Recovery Looks Tentative: Markets Wrap",
+      "title": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-15T22:06:31Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks pared earlier gains, with concerns about AI spending and Federal Reserve interest-rate hikes still weighing on investors.",
+      "facts": "US stocks rose, pushed higher by gains in the tech sector. Treasuries sold off while the dollar strengthened.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -924,9 +1022,11 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "美国股票平分了早先的收益，对AI支出和美联储利率上扬的担忧仍然对投资者造成压力。",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "up",
+        "market": "美股"
+      },
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -5017,108 +5117,6 @@
         "basis": "需核对预期"
       },
       "facts_zh": "荷兰财政部警告说，政府债券市场上对冲基金的活动日益增加，对金融稳定构成更广泛的风险，并可能在压力下扩大波动。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Wall Street Split on Fed Restarting Reserve Management Purchases",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-split-on-fed-restarting-reserve-management-purchases",
-      "published_at": "2026-12-10T14:38:48Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Funding market pressures that surfaced at the end of November are rekindling the debate on Wall Street over whether the Federal Reserve will resume purchases of Treasury bills this month.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "US inflation steady at 3.7% - here's what is happening with prices",
-      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-      "published_at": "2026-12-10T14:37:50Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "US inflation eased slightly in November due to lower petrol prices.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "CPI Report November 2026: Key Takeaways on Inflation, Consumer Price Index",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/cpi-report-november-2026-key-takeaways-on-inflation-consumer-price-index",
-      "published_at": "2026-12-10T14:35:57Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Here are the key takeaways for the US CPI report for November, released Thursday:",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-warsh-doesn-t-want-to-take-on-fed-board-over-rates",
-      "published_at": "2026-12-10T14:25:49Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "President Donald Trump criticized his handpicked Federal Reserve Chairman Kevin Warsh, accusing the central bank head of not being willing to challenge other policymakers to lower interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "唐纳德·特朗普总统批评他亲手挑选出联邦储备委员会主席凯文·沃什(Kevin Warsh)，指责央行行长不愿挑战其他决策者降低利率.",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal",
-      "published_at": "2026-12-10T14:23:22Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Repsol SA of Spain and India’s Reliance Industries Ltd. and ONGC Videsh Ltd. are close to signing a joint oil deal in Venezuela, according to people familiar with the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "西班牙的Repsol SA和印度的Reliance Industries有限公司以及ONGC Videsh Ltd.据熟悉此事的人说，即将在委内瑞拉签署一项联合石油交易。",
       "translation_version": 2,
       "priority": "normal"
     },
