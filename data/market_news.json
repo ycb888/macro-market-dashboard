@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-16T02:52:30Z",
-  "collected_at": "2026-12-16T02:52:30Z",
+  "checked_at": "2026-12-16T02:56:37Z",
+  "collected_at": "2026-12-16T02:56:37Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-16T02:33:16Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-16T01:11:43Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-16T02:17:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-16T00:16:03Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-16T02:34:59Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:52:30Z",
+      "last_success_at": "2026-12-16T02:56:37Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -76,13 +76,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "中国债券 / 人民币",
+        "summary": "若宽松预期带动债券收益率下行，需结合汇率和信贷增速区分政策变化与需求走弱。",
+        "watch": "央行公开市场操作、人民币汇率、信贷数据",
+        "basis": "货币政策"
       },
       "facts_zh": "中国基准10年债券收益率在本周首次创纪录地低于1.5% 的关键水平，因为新的经济疲软迹象促使投资者加大对货币宽松的赌注。",
-      "translation_version": 2
+      "priority": "high"
     },
     {
       "title": "Indonesia Amends US Trade Deal to Ensure Tariffs Don’t Go Higher",
@@ -102,7 +102,26 @@
         "basis": "待确认"
       },
       "facts_zh": "印度尼西亚修正了与美国的贸易交易，试图保护出口免受美国单独贸易调查威胁的额外关税的威胁。",
-      "translation_version": 2
+      "priority": "high"
+    },
+    {
+      "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/shfe-intervenes-in-copper-again-as-shanghai-fog-disrupts-imports",
+      "published_at": "2026-12-16T01:50:37Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The Shanghai Futures Exchange has taken steps to alleviate a historic squeeze in the copper market for a second time, after heavy fog delayed shipments ahead of key contract delivery dates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "工业金属",
+        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
+        "watch": "铜期货、制造业 PMI、库存",
+        "basis": "需求验证"
+      },
+      "priority": "normal"
     },
     {
       "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
@@ -116,13 +135,12 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "facts_zh": "世界上最大的衍生品市场之一的吸引力鼓励了象Citadel证券有限责任公司和Optiver控股BV这样的国际市场制造者，以及像Graviton Research Capital这样的自生自长的夸克近年来在印度扩张。",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call",
@@ -136,13 +154,12 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "facts_zh": "全球投资者退出台湾的技术重股市场，让其央行在星期四政策会议前陷入了令人不舒服的两难境地:提高利率来支撑货币或冒着台湾元更深层次滑坡的风险.",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
@@ -161,12 +178,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "facts_zh": "日本烟草股份有限公司在\"金融时报\"报道帝国品牌普尔克已经拒绝了由日本制烟商和阿尔特里亚集团公司提出的初步收购出价后，股票下跌了高达4.9%.",
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
       },
-      "facts_zh": "日本烟草股份有限公司在\"金融时报\"报道帝国品牌普尔克已经拒绝了由日本制烟商和阿尔特里亚集团公司提出的初步收购出价后，股票下跌了高达4.9%.",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks",
@@ -180,12 +197,12 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
@@ -194,18 +211,22 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "Gold fell as persistent US inflation and the prospect of further interest-rate hikes by the Federal Reserve weighed on the metal.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "随着美国的持续通货膨胀和美联储进一步提高利率的前景，黄金下降对金属造成了压力。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "down",
+        "market": "黄金"
+      },
+      "priority": "high"
     },
     {
       "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
@@ -219,13 +240,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "债券期限结构",
+        "summary": "收益率曲线倒挂可能反映短期政策偏紧或长期增长预期走弱。两者对股票估值的影响不同。",
+        "watch": "长短期收益率、信用利差、就业数据",
+        "basis": "期限结构"
       },
       "facts_zh": "在大约两年的时间里，债券市场最喜爱的衰退指标首次接近于闪出一个警告信号——除了这次，它并没有真正吓到任何人。",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 16",
@@ -239,13 +260,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "尽管油轮不断受到攻击，但波斯湾的出口仍然完好无损，石油在接近四个月的低地上稳定下来。",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Asian Stocks Slide to 8-Month Low, Bitcoin Falls: Markets Wrap",
@@ -260,16 +281,16 @@
       "impact": {
         "direction": "watch",
         "market": "亚太股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
+      "facts_zh": "随着美联储利率进一步上扬的前景，亚洲股票的售出进一步加深，增加了人们对建设人为智能繁荣所需的基础设施费用不断增加的关切。",
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
       },
-      "facts_zh": "随着美联储利率进一步上扬的前景，亚洲股票的售出进一步加深，增加了人们对建设人为智能繁荣所需的基础设施费用不断增加的关切。",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -283,12 +304,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
@@ -297,18 +319,22 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance.",
       "facts_basis": "publisher",
       "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "direction": "mixed",
+        "market": "美债 / 美股",
+        "summary": "避险买盘可能推升国债价格、压低收益率。若信用利差同步扩大，股市仍面临风险。",
+        "watch": "2 年期美债收益率、VIX、高收益债 OAS",
+        "basis": "情景研判"
       },
-      "facts_zh": "美国的国库就像股票滑动一样，对避风港资产的需求再次上升，领先的是时间较短的到期日。",
-      "translation_version": 2
+      "translation_version": 2,
+      "reported_move": {
+        "direction": "up",
+        "market": "美债价格"
+      },
+      "priority": "high"
     },
     {
       "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
@@ -322,12 +348,12 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
@@ -341,13 +367,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "阿根廷国家能源公司YPF SA正在考虑恢复原油进口，以弥补该国重油产量的下降，该国重油生产最近至少20年来达到最低水平。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Colombia Raises 2027 Minimum Wage 10.1%, Pressuring Central Bank",
@@ -361,13 +388,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "哥伦比亚将在明年将最低工资提高10.1%，这可能会给中央银行带来压力，使其利率长期保持较高水平。",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
@@ -381,13 +408,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "利率敏感股 / 美债",
+        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
+        "watch": "2 年期收益率、实际利率、纳斯达克",
+        "basis": "政策预期"
       },
       "facts_zh": "纽约联邦储备银行行长约翰·威廉姆斯(John Williams)说，美国央行需要进一步提高利率，以控制过高的通货膨胀。",
-      "translation_version": 2
+      "priority": "high"
     },
     {
       "title": "IMF Says Egypt Should Focus on Taming Inflation as Program Ends",
@@ -401,12 +428,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
@@ -420,13 +448,17 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "facts_zh": "美国天然气期货在中午的预测转向显示整个东方更温暖的天气后终止。 米尔德冬季的天气表明，随着消费者拨回暖气需求，对炉子燃料的需求降低。",
-      "translation_version": 2
+      "translation_version": 2,
+      "reported_move": {
+        "direction": "down",
+        "market": "天然气期货"
+      },
+      "priority": "normal"
     },
     {
       "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
@@ -440,13 +472,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "JPMorgan Chase& Co. 战略家以紧缩金融条件和人工智能周期的风险为由，将2027年底美国股票的预测推向华尔街各大公司的最低水平。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
@@ -466,7 +499,8 @@
         "basis": "情景研判"
       },
       "facts_zh": "美国直接贷款的压力将随着美联储利率的上涨而形成，这些借款人近年来以宽松的条件获得信贷，据资产管理人ZCG说，预期利率会下降。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
@@ -480,13 +514,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "丹麦最大的养老基金加大了对当地股票的投资，主要通过出售美国股票来为购买提供资金，因为基金试图利用国内廉价估值并减少集中风险。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
@@ -506,7 +541,8 @@
         "basis": "待确认"
       },
       "facts_zh": "石油贸易商Mercuria Energy Group输掉了一场针对世界主要油轮价格的关键性法律战，尽管一位伦敦法官也在波罗的海交易所斥责高层高管处理伊朗战争后他们知道与市场现实脱节的量表。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
@@ -520,13 +556,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "四艘运莫斯科石油的油轮最近几周出现在地中海国家之外。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Investors Stick to ‘America First’ Trade as Global Stocks Rally",
@@ -540,13 +577,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "全球股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "今年华尔街的投资者几乎还没有超越美国海岸，即使全球股票已经与美国同行串联起来，而且经常表现优于美国同行。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Stock Futures Today: AbSci, Cloudflare, Kestra, Oracle, Tesla",
@@ -566,7 +604,8 @@
         "basis": "待确认"
       },
       "facts_zh": "纽约的S&P 500指数期货从早上7:49上升了0.8% 。 Oracle的优于预期的结果为投资者提供了一些解脱，他们担心人工智能繁荣的可持续性。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Hungary Boosts Monetary Policy Caution as Inflation Quickens",
@@ -580,13 +619,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "匈牙利央行在大幅取消明年通货膨胀预测后，表示货币政策更加谨慎。",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
@@ -601,16 +640,16 @@
       "impact": {
         "direction": "watch",
         "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "facts_zh": "美国股票在星期二滑落，因为对粘滞通货膨胀的担忧超过了软件和云计算巨型甲骨文公司的强效结果.",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "priority": "high"
     },
     {
       "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
@@ -629,7 +668,8 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "De Cos Backed by European Parliament to Become ECB President",
@@ -643,13 +683,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "巴勃罗·赫尔南德斯·德·科斯赢得了欧洲立法者对明年欧洲中央银行主席的广泛支持.",
-      "translation_version": 2
+      "priority": "high"
     },
     {
       "title": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
@@ -663,13 +703,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "官员们可能不愿意在领导人交接之前发出进一步升迁的信号。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Kazakh Central Bank to Deploy Up to $3 Billion for Growth Plan",
@@ -683,12 +724,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BofA Survey Shows Sentiment Nowhere Near Bear Level for Stocks",
@@ -702,13 +744,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "尽管最近市场发生了剧烈波动，但全球投资者仍然胆大妄为，美国银行的一项调查显示，如果情绪恶化，还有进一步出售的余地。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks",
@@ -728,7 +771,8 @@
         "basis": "待确认"
       },
       "facts_zh": "一条主要航线的原油运价跌至三个月的低点，因为早先的收入激增吸引了更多的船只进入市场，尽管霍尔木兹海峡周围的攻击不断升级，但现有吨位却有所上升。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Riksbank Set to Keep February Rate Hike in Play: Decision Guide",
@@ -747,7 +791,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Wall Street’s New Problem Is Too Much Stock",
@@ -761,13 +806,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "新股暴涨冲击市场.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
@@ -781,13 +827,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "由于佩尔米安盆地的顶层钻井点逐渐减少，生产商在地表以下更远处探险",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
@@ -801,13 +848,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "自美国劝说地中海国家“戏剧性”减少进口以来，俄罗斯首次恢复向叙利亚运送原油。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
@@ -827,7 +875,8 @@
         "basis": "待确认"
       },
       "facts_zh": "印度与美国的贸易协定仍在等待最终文本和国内批准，但当地毒品制造者、炼油厂、纺织出口商、珠宝制造商和玻璃制造者已经从更大的市场准入和贸易确定性中成为可能的赢家。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
@@ -841,13 +890,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "伦敦的股权市场已经从今年的由能源驱动的通货膨胀压力和对AI支出的日益焦虑中崛起出来，而AI支出则是对技术部门动荡的最终对冲.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "South Africa Rate-Hike Bets Cut After Mixed Inflation Data",
@@ -861,13 +911,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "南非储备银行下个月在通货膨胀加速与预测相符而预期喜忧参半后, 交易商对利率上涨投下赌注。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
@@ -881,13 +932,14 @@
       "facts_basis": "headline",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "英国股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "FTSE 100 Live:英国和欧洲的股票给Oracle-Driven小姐",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
@@ -901,13 +953,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "韩国股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "韩国的股权, 并赢得周二的暴跌, 外国投资者在日益担心全球货币进一步收紧的情况下, 削减了在芯片制造商和银行的地位。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
@@ -921,13 +974,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "根据世界黄金理事会和帕赫勒印度基金会的一份报告，印度在过去十年中拍卖了几十个街区后，尚未开出一个新的金矿.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Qatari LNG Tanker Damaged After Attack in Strait of Hormuz",
@@ -947,7 +1001,8 @@
         "basis": "情景研判"
       },
       "facts_zh": "另一艘卡塔尔液化天然气油轮在本月从霍尔木兹海峡过境时被不明物体损坏，因为中东对船只的袭击不断升级。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Angola Fails to Maximize Oil Boon With Vote Looming, Citi Says",
@@ -961,13 +1016,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "安哥拉明年的选举可能标志着非洲第三大石油生产国的转折点，因为根据花旗集团公司的说法，它浪费了来自高原油价格的暴利来重塑其经济。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
@@ -981,13 +1037,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "印度急于在可能存在的与厄尔尼诺有关的短缺之前储存可食用油，这给世界上最大的进口商造成了过剩，后者拥有压倒性的储油罐，并使数十艘船只被困入港口。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "South African Investment Hurt by Public Debt, Central Bank Says",
@@ -1001,13 +1058,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "南非的高额公债使私人投资对紧缩的货币政策更加敏感，根据中央银行的一项新研究，这凸显了财政纪律在促进经济增长方面的重要性。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz",
@@ -1027,7 +1085,8 @@
         "basis": "待确认"
       },
       "facts_zh": "为了保持原油流经危险的霍尔穆兹海峡，伊拉克降低了出口价格，为愿意冒险旅行的公司提供了巨额利润。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "BOK Warns Late Response to Inflation Could Raise Economic Costs",
@@ -1041,13 +1100,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "韩国银行警告说，推迟对新出现的通货膨胀风险采取行动可能使恢复价格稳定的成本更高，因为半导体繁荣有可能延长中东战争产生的价格压力。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "India’s IPO Stocks Outshine Market, Fueling Optimism for 2027",
@@ -1067,7 +1127,8 @@
         "basis": "待确认"
       },
       "facts_zh": "在创纪录的这一年中上市的多数印度公司，其业绩远远超过了更广泛的市场，刺激了投资者对新报价的需求，并为2027年的又一个强劲年份创造了条件。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BOK Taps LS Unit For First Homegrown Gold Purchase in Decades",
@@ -1081,13 +1142,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "韩国LS公司的一个金属炼制单位提供了韩国银行购买的350公斤国内出产的黄金，因为中央银行寻求使其外汇储备多样化。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure",
@@ -1101,12 +1163,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes",
@@ -1115,18 +1178,23 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "Copper extended declines to the lowest level in a year as concerns over artificial intelligence spending and Federal Reserve tightening pressured industrial metals.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "工业金属",
+        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
+        "watch": "铜期货、制造业 PMI、库存",
+        "basis": "需求验证"
       },
       "facts_zh": "铜在一年中下降到最低水平，因为人们担心人工智能开支和联邦储备局收紧工业金属的压力。",
-      "translation_version": 2
+      "translation_version": 2,
+      "reported_move": {
+        "direction": "down",
+        "market": "铜"
+      },
+      "priority": "high"
     },
     {
       "title": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
@@ -1145,7 +1213,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Will the Nvidia scandal help rival chip makers?",
@@ -1165,7 +1234,7 @@
         "basis": "待确认"
       },
       "facts_zh": "随着Nvidia的CEO陷入丑闻中，竞争的芯片制造者能从自己的市场份额中吃一口吗?.",
-      "translation_version": 2
+      "priority": "normal"
     },
     {
       "title": "Gold Rises as Oil Retreats and Traders Weigh Rate-Hike Outlook",
@@ -1174,18 +1243,23 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "Gold advanced as traders weighed a retreat in oil prices against persistent US inflation and concerns over more interest-rate hikes, while a selloff in equities and cryptocurrencies revealed fragile risk appetite.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "黄金在贸易商权衡油价回落与美国持续通货膨胀和对利率上升的担忧，而股票和密码的出售则暴露出脆弱的风险胃口。",
-      "translation_version": 2
+      "translation_version": 2,
+      "reported_move": {
+        "direction": "up",
+        "market": "黄金"
+      },
+      "priority": "high"
     },
     {
       "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
@@ -1199,13 +1273,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "分析家们说，香港的股权集团面临一条更艰难的下一年收益之路，此前，在资产销售和增加股东收益的计划的推动下，股权大涨。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Ireland’s Martin Calls for a More Lasting Ceasefire in Ukraine",
@@ -1225,7 +1300,8 @@
         "basis": "待确认"
       },
       "facts_zh": "爱尔兰总理塔瓦塞克·米歇尔·马丁(Taoiseach Micheal Martin)是20国集团领导人之一，他们斥责俄罗斯总统普京通过视频链接在峰会讲话时入侵乌克兰的理由。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BOJ Set to Cap Historic Year of Rate Hikes With More to Come",
@@ -1239,12 +1315,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 15",
@@ -1258,13 +1335,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "尽管油轮不断受到攻击，但经过霍尔木兹海峡的原油流动仍有恢复力的迹象，石油下降到四个月的低点。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
@@ -1278,13 +1356,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "澳大利亚中央银行最近几个月卸下约36公吨黄金，略低于其控股的一半，标志着近30年来首次发售.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
@@ -1307,7 +1386,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
@@ -1321,17 +1401,18 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "美国股票下跌，因为投资者仍然担心，在最新数据显示通货膨胀持续之后，美联储将进一步增加利率。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "美股"
-      }
+      },
+      "priority": "high"
     },
     {
       "title": "US, Vietnam Reach Trade Deal With Key Tariff Rate Missing",
@@ -1351,7 +1432,8 @@
         "basis": "待确认"
       },
       "facts_zh": "唐纳德·特朗普总统宣布与越南达成贸易协议，将取消几乎所有美国工农业出口的关税，并包括越南主要购买美国商品，但关键细节，包括美国对越南产品的最后关税税率，仍不清楚.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "US, India Sign Trade Deal But Offer Scant Details on Terms",
@@ -1371,7 +1453,8 @@
         "basis": "待确认"
       },
       "facts_zh": "美国和印度签署了一份贸易协定，承诺促进双边贸易，但就其确切条件提供的细节不多，使各方都对获得和牺牲什么而产生尚未解决的广泛问题。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
@@ -1391,7 +1474,8 @@
         "basis": "待确认"
       },
       "facts_zh": "Trump Media& Technology Group Corp的股东星期一批准了一份协议，将该公司与一家核聚变公司合并，据一位知道投票情况的人称，他要求在公开宣布之前匿名披露结果.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
@@ -1405,13 +1489,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "加拿大皇家银行的资本市场司预测，明年该国基准股票指数将出现低于共识的先行情况，预计波动和资金流量会减少以压入股票。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
@@ -1425,12 +1510,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
@@ -1439,18 +1525,22 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "Treasuries rose as US stocks and oil prices failed to hold early gains, reviving demand for bonds as a risk-hedge.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
       },
-      "facts_zh": "随着美国股票和石油价格未能保持早期收益，对债券的需求再度上升，成为了风险的隐患。",
-      "translation_version": 2
+      "translation_version": 2,
+      "reported_move": {
+        "direction": "up",
+        "market": "美债价格"
+      },
+      "priority": "normal"
     },
     {
       "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
@@ -1464,13 +1554,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "一个英印联合企业正与委内瑞拉进行谈判，以获得该国一些最贪婪的黄金矿藏，因为政府加速了重新向外商投资开采的努力。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
@@ -1484,13 +1575,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "欧洲央行的下一代纸币会以鸟类和河流为特色，由壁画家和王渔取而代之的是通名门和桥梁.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Trump Eyes US Oil Exports to China for First Time in Two Years",
@@ -1504,13 +1596,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "唐纳德·特朗普总统表示，他正在与中国达成协议，将美国石油送到那里进行提炼，这一举动将标志着近两年来第一次这样的出货.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
@@ -1530,7 +1623,8 @@
         "basis": "待确认"
       },
       "facts_zh": "欧洲联盟将审查更多的俄罗斯签证限制措施，以便有可能将这些措施纳入今后的一揽子制裁措施。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
@@ -1544,13 +1638,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "加拿大元在通货膨胀减速后对美元贬值到21个月内的最低水平，给货币增加了更大的压力.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Indian Inflation, Record Trade Gap Keep RBI Under Pressure",
@@ -1564,12 +1659,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Kazakh Central Bank to Slow Gold Sales Pace as Rebound Forecast",
@@ -1583,13 +1679,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "哈萨克斯坦央行将放慢黄金销售速度，决策者担心在价格可能回升前卸下过多的贵重金属。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Oil Tanker Hit for Second Time in Weeks in Latest Iranian Salvo",
@@ -1603,12 +1700,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
@@ -1622,13 +1720,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "欧洲中央银行认可任命巴勃罗·赫尔南德斯·德科斯为下任行长，管理委员会说.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
@@ -1648,7 +1747,8 @@
         "basis": "情景研判"
       },
       "facts_zh": "俄罗斯表示，在双方早些时候支持暂时停止战斗以纪念冬季节日后，它将与乌克兰就天主教圣诞节停火.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Musalem Says ‘a Few’ More Rate Hikes Needed",
@@ -1662,13 +1762,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "利率敏感股 / 美债",
+        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
+        "watch": "2 年期收益率、实际利率、纳斯达克",
+        "basis": "政策预期"
       },
       "facts_zh": "圣路易斯联邦储备银行(Federal Reserve Bank of St. Louis President Alberto Musalem)表示，利率仍在刺激经济，需要提高利率才能及时使通胀回到央行2%的目标.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Loonie Hits Lowest in 21 Months as Canada Inflation Decelerates",
@@ -1682,12 +1783,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
@@ -1701,13 +1803,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "白宫和美联储州长利萨·库克的律师在星期一诉讼前的换文中发生冲突，这些换文与对她抵押合同的指控有关—— 民主党资深参议员称之为“展示审判 ” 。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
@@ -1721,12 +1824,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
@@ -1740,12 +1844,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
@@ -1759,13 +1864,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "之前两个熊熊的年终展望最终都错过了这个标记.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
@@ -1784,7 +1890,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
@@ -1798,13 +1905,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "据欧洲最大资产管理人Amundi SA的固定收入负责人说，市场对中央银行控制价格压力的能力过于信任，从而激发了与通货膨胀挂钩的债券的吸引力。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Serica to Become a Top-3 UK Oil Producer After BP Deal, CEO Says",
@@ -1818,12 +1926,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
@@ -1837,13 +1946,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "据高盛集团公司(Goldmansachs Group Inc.)的沙龙·贝尔(Sharon Bell)说，通胀下降是欧洲股票和债券市场进入2027年的最重要驱动力之一，他看到了整个地区的零星机会。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
@@ -1857,13 +1967,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "Oracle公司今天下午的收入报告预计会显示强劲的收入增长，然而，单靠这一点不可能加速25年来最糟糕的年业绩。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "India’s Top Aluminum Maker Tells Court Refinery Is Low on Ore",
@@ -1883,7 +1994,8 @@
         "basis": "待确认"
       },
       "facts_zh": "Vedanta Ltd星期一告诉印度的最高法院，它唯一的铝矿炼油厂可能在两天内耗尽原材料，因为它在与州政府拥有的矿工的定价纠纷中寻求紧急听证。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Can Trump Fire Fed Governor Lisa Cook? What to Know About the Hearing",
@@ -1897,13 +2009,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "一年多来，唐纳德·特朗普一直试图解雇美联储州长丽莎·库克(Lisa Cook)，这是美国总统为赢得更多对央行的影响力而做出的多方努力之一.今年秋天，白宫宣布成立一个委员会来评价未经证实的抵押贷款欺诈指控. .",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Iran Targets US Center at Kuwait Base for Aiding ‘Oil Smuggling’",
@@ -1917,13 +2030,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "伊朗表示，它在科威特空军基地的美国无人机通信中心发动袭击，在海湾国家遭到类似袭击数周后，两名意大利人丧生.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Pakistan Holds Rates, Sees Inflation Returning to Target",
@@ -1937,13 +2051,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "巴基斯坦保持其基准利率稳定，因为决策者认为借贷成本高得足以使通货膨胀回到中央银行的目标范围，即使波动的能源和粮食价格掩盖了前景。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "India’s Higher November CPI Cements Case for Further Hikes",
@@ -1957,12 +2072,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
@@ -1976,12 +2092,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks",
@@ -1995,13 +2112,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "在一场出乎意料的中东战争、一次石油冲击和人工智能繁荣的一年里，美国股市的飙升和反弹，这是最灵巧的华尔街预报员登顶。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
@@ -2020,7 +2138,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
@@ -2034,12 +2153,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "FTSE 100 Live: Pound Slips Below $1.29, UK Stocks and Gilts Muted",
@@ -2053,12 +2173,13 @@
       "facts_basis": "headline",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "英国股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
@@ -2072,12 +2193,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model",
@@ -2101,7 +2223,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
@@ -2115,13 +2238,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "大多数新兴市场货币对美元贬值，因为美联储将继续提高风险资产利率。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
@@ -2135,13 +2259,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "台湾美元与美国货币之间长达十年的贸易关系呈现出紧张迹象，凸显出人工智能带动的外国股权外流如何侵蚀了该岛货币的传统宏观驱动力。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Takaichi Vows to Ensure Bond Market ‘Trust’ as Sales Tax Passed",
@@ -2160,7 +2285,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
@@ -2180,7 +2306,8 @@
         "basis": "待确认"
       },
       "facts_zh": "美国和越南将在华盛顿威胁对全国征收更高关税数周后签署一份贸易协议。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
@@ -2194,12 +2321,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals",
@@ -2219,7 +2347,8 @@
         "basis": "待确认"
       },
       "facts_zh": "小麦期货波动不一，因为市场权衡了需求迹象与阿根廷主要生产者的丰收估计值以及俄罗斯和乌克兰之间“全天停火”的前景。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
@@ -2239,7 +2368,8 @@
         "basis": "需核对预期"
       },
       "facts_zh": "英格兰银行自其最后的利率决定以来，有五个星期的时间来逆向扩张。 市场认为州长安德鲁·贝利和他的同事已经坚定地选择了不这样做。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies",
@@ -2253,13 +2383,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "中国电动车辆股权因猜测交易补贴将延长至2027年而上升，长城汽车公司在接到海外退税的消息后领先收益.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "India Stocks in Focus as Canada Trade Pact, US Talks Fuel Optimism",
@@ -2273,13 +2404,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "与此同时,IPO在印度的筹款创下了连续第三年的纪录.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Tankan Rises to Highest Since 1991, Bolsters Case for BOJ Hike",
@@ -2293,13 +2425,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "日本大制造商的信心上升到了1991年以来的最高水平，这加强了日本银行本周晚些时候将提高利率的预期，明年将增加利率。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 14",
@@ -2313,13 +2446,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "由于贸易商提前到年底就退出市场，而霍尔木兹海峡的持续袭击增加了预计供过于求的不确定性。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Mexico Echoes US in Playing Down Prospects for Trade Deal at G20",
@@ -2339,7 +2473,8 @@
         "basis": "待确认"
       },
       "facts_zh": "墨西哥官员与美国一样，对在佛罗里达州举行的20国集团首脑会议上签署贸易协议的前景表示失望。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Stocks End Day Lower With Oracle Report in Focus: Markets Wrap",
@@ -2353,13 +2488,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "美国的股票在星期一下跌，因为投资者本周等待更多的通货膨胀数据。他们还分析了Oracle公司在现金交易结束后的收入报告。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
@@ -2373,13 +2509,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
       },
-      "facts_zh": "美国的国库前景正日益与投资者对人工智能投资繁荣的可持续性的忧虑交织在一起。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
@@ -2393,13 +2529,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "伊拉克正与欧佩克就其扩大生产和提高出口配额的愿望举行更多的谈判，重申它不会因为在这个问题上的长期僵局而与石油卡特尔断绝关系。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided",
@@ -2419,7 +2556,8 @@
         "basis": "待确认"
       },
       "facts_zh": "以色列总理加迪·艾森科特敦促欧洲联盟搁置对犹太国家实施制裁的动议，因为他承诺恢复与该集团的关系。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
@@ -2439,7 +2577,8 @@
         "basis": "待确认"
       },
       "facts_zh": "特朗普总统的顶级贸易官员抹去中国对更强硬的美国芯片出口管制的报复威胁，坚持美国不会牺牲国家安全，即使它试图稳定与北京的关系。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
@@ -2453,13 +2592,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "明尼阿波利斯联邦储备银行(Federal Reserve Bank of Minneapolis)总裁尼尔·卡什卡里(Neel Kashkari)表示，美国中央银行致力于冷却通货膨胀的工作.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
@@ -2474,16 +2614,17 @@
       "impact": {
         "direction": "watch",
         "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "数月来，投资者对一系列关键事件视而不见，他们希望这些事件能唤起华尔街的动物精神，并引发年终股票反弹。",
       "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
@@ -2502,7 +2643,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
@@ -2522,7 +2664,8 @@
         "basis": "待确认"
       },
       "facts_zh": "两国领导人表示，他们成功完成了关于贸易协定的谈判。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
@@ -2536,13 +2679,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "伦敦、法兰克福和东京预计的利率将在未来一周内上涨，这可能会再次证实富裕经济体一致推动恢复对通货膨胀的控制。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Argentina Recalls Top Chile Diplomat Amid Shipping Spat",
@@ -2562,7 +2706,8 @@
         "basis": "待确认"
       },
       "facts_zh": "在南美国家之间因一家私营航运公司计划向有争议的福克兰群岛运送货物而日益紧张的情况下，阿根廷取代其驻智利大使。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
@@ -2576,13 +2721,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "美国银行在金融系统中占据着独特的位置，向消费者、企业和华盛顿政策机构伸出援手。因此，当股票充斥时，这对市场和更广泛的经济来说往往是一个令人担忧的征兆。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
@@ -2602,7 +2748,8 @@
         "basis": "待确认"
       },
       "facts_zh": "最近的袭击打破了对以色列新任总理加迪·艾森科特的到来的一种谨慎的乐观情绪。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
@@ -2621,7 +2768,8 @@
         "watch": "2 年期美债、利率期货、政策声明",
         "basis": "情景研判"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
@@ -2635,13 +2783,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "欧洲股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "欧洲作为AI波动的对冲作用——这一波动导致全球市场动荡—— 有助于地区股票今年的成败。 世界上一些最大的资产管理者对2027年的复发持怀疑态度。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
@@ -2655,13 +2804,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "2026年华尔街的兴起 正在让位给更黑暗的事物",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
@@ -2675,13 +2825,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "一个拥有委内瑞拉一些最古老油田股份的鳍技术公司计划明年立即进行首次股份销售，以资助钻井、开采和输油管升级。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Fed Restarts Reserve Management Buying With Eye on Year-End",
@@ -2695,12 +2846,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Fed’s Waller Says He Read Trump’s Email and Then Deleted It",
@@ -2714,13 +2866,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "美联储行长克里斯托弗·沃勒(Christopher Waller)承认他在周末收到了唐纳德·特朗普总统的一封电子邮件，敦促央行降低利率——但他很快就予以驳回.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Fed to Host Financial Stability Conference on May 21, Cook Says",
@@ -2734,12 +2887,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
@@ -2753,13 +2907,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "美国官员要求船主和商品商在伦敦召开的一次关于加强中东能源流动的会议期间，通过霍尔木兹海峡派出更多的油轮，能源部长克丽斯·赖特说，周五会增加攻击。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
@@ -2778,7 +2933,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
@@ -2792,12 +2948,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Healey Tells UK Petrol Pumps to Lower Their Prices as Oil Falls",
@@ -2811,13 +2968,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "英国财政大臣John Healey在竞争主管部门说前庭过于缓慢，无法将近期油价跌落给机动车手之后，命令汽油零售商“降低价格”。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
@@ -2836,7 +2994,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Spain Balks at EU Bid to Lift Sanctions on Venezuela’s Rodriguez",
@@ -2855,7 +3014,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Putin, Zelenskyy Back Trump ‘Holiday Ceasefire’ Plan After Calls",
@@ -2875,7 +3035,8 @@
         "basis": "待确认"
       },
       "facts_zh": "俄罗斯的弗拉基米尔·普京和乌克兰的沃洛德米尔·泽连斯基在即将到来的节日期间表示支持短期停火建议，并和唐纳德·特朗普通电话后同意进行战争中最大的囚犯交换.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
@@ -2889,13 +3050,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "美国各大证券交易所的连夜交易在没有任何烟火或疯狂交易的情况下展开，市场专家说这很好。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation",
@@ -2909,13 +3071,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "芝加哥联邦储备银行(Federal Reserve Bank)总裁奥斯坦·高尔斯比(Austan Goolsbee)表示，他担心通货膨胀升高, 认为美国央行推迟支付降息压力所需的利率上调风险。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
@@ -2935,7 +3098,8 @@
         "basis": "待确认"
       },
       "facts_zh": "欧洲联盟将禁止俄罗斯前战斗人员进入该集团，以限制其领土上的秘密行动。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
@@ -2949,12 +3113,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Healey Open to Diverse Views on New Bank of England Rate-Setters",
@@ -2974,7 +3139,8 @@
         "basis": "需核对预期"
       },
       "facts_zh": "财政大臣约翰·海利(John Healey)建议明年在任命三名新入选英格兰银行确定利率委员会的成员时, 考虑来自非常规背景的人士。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
@@ -2988,12 +3154,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -3007,13 +3174,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "在美国和以色列发生事件后，基准油价下跌，这促使人们对中东的敌对行动有所缓和抱有希望。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Argentina’s Battered Stocks Get Second Look From Investors",
@@ -3027,12 +3195,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
@@ -3046,12 +3215,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll",
@@ -3066,16 +3236,17 @@
       "impact": {
         "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "星期四，人们没有看到以前股市下架几天的痛苦——向防御性股票相对安全方向的飞行，这表明对经济前景的怀疑正在增加。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
@@ -3089,17 +3260,18 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "石油价格的滑坡在星期五引发了一家航空公司的股票和游轮运营商的集会，希望他们能看到较低的燃料账单，而能源生产商却退缩了。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
@@ -3113,13 +3285,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "巴西的通货膨胀进一步超过目标，因为中央银行继续维持两位数的利率和经济降温。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BlackRock Sees ‘Buyers’ Strike’ Not Panic Behind Stock Selloff",
@@ -3134,16 +3307,17 @@
       "impact": {
         "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "BlackRock公司认为，星期四的市场销售更多地是投资者不愿购买而不是急于出售的反映，而流动性微薄则加剧了这一下降。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Trump’s Tariffs Undermine US Standing in the Global South",
@@ -3163,7 +3337,8 @@
         "basis": "待确认"
       },
       "facts_zh": "新兴国家的政治和商界领袖说，美国失去了领导和伙伴的地位。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -3182,7 +3357,8 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
@@ -3201,7 +3377,8 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
@@ -3215,12 +3392,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief",
@@ -3239,7 +3417,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BOJ Is Said to See Conditions for More Hikes After December Move",
@@ -3253,13 +3432,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "日本银行认为，据熟悉此事的人说，金融条件可能允许它在下星期预期增长之后继续提高利率。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
@@ -3273,13 +3453,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "英国雇主预计明年工资增长幅度会较小，尽管面临生活费用危机，但家庭的通胀预期仍然微乎其微地上升，这令人怀疑英格兰银行是否会在下星期再次提高利率.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Russia’s Budget Gap Reaches 2% of GDP as Putin Plays Down Risks",
@@ -3298,7 +3479,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
@@ -3312,17 +3494,18 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "美国的股票在周四的受罚日之后于星期五上升了。 油价的下调提供了一些缓解，而技术股票却在回扣。",
       "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "美股"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
@@ -3336,13 +3519,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "国际能源机构削减了对全球石油供应的估计，因为中东和俄罗斯目前的冲突使产量再次减少。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Chip Curbs Put Malaysia Stocks on Longest Losing Run Since 2020",
@@ -3361,7 +3545,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
@@ -3381,7 +3566,8 @@
         "basis": "待确认"
       },
       "facts_zh": "TNG Digital Sdn.)是马来西亚一家由Ant International Co.和CIMB Group Holdings Bhd.支持的Fintech公司，据了解此事的人称，该公司在马来西亚选取了银行进行首次公开报价.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "European Stocks Decline as Lower Oil Prices Hit Energy Shares",
@@ -3395,17 +3581,18 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "欧洲股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "欧洲股票下跌了第二天，因为油价下跌冲击了能源储备，人们对围绕一个鹰式联邦储备的担忧也心存不满，大赦国际的资金压力也越来越大。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "欧洲股市"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
@@ -3424,7 +3611,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
@@ -3444,7 +3632,8 @@
         "basis": "待确认"
       },
       "facts_zh": "根据对约1900名商界、政府和民间社会领袖的调查, 唐纳德·特朗普总统的关税和外援削减被认为损害了美国在整个发展中世界的地位。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
@@ -3459,15 +3648,16 @@
       "impact": {
         "direction": "watch",
         "market": "英国股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "reported_move": {
         "direction": "down",
         "market": "英国股市"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Global Bond Rally Rolls on With Help From Oil Price Slump",
@@ -3481,12 +3671,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
@@ -3500,13 +3691,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "欧洲央行将其利率上扬延长到2027年，因为经济学家预测，不断上升的通货膨胀风险会促使货币政策的前景更加渺茫。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Dangote Kenya Oil Refinery Project Faces Legal Challenges From Lamu Farmers",
@@ -3520,13 +3712,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "肯尼亚拉穆港的混凝土园是一片充满生机的橙色海。 全新的重型机械，包括起塔式挖土机、明快的倾卸卡车和滚筒等，排成一行地坐以待毙，并伸向通向黄道印度洋水域。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
@@ -3540,12 +3733,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
@@ -3559,13 +3753,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "日本银行表示，明年大幅提高工资的势头正在扩展到连大城市以外的公司，这为进一步提高利率提供了支持。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "EM Stocks Slump on AI Fears; Currencies Pare Losses",
@@ -3580,16 +3775,17 @@
       "impact": {
         "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "新兴市场货币随着美元疲软而减少损失，即使对人工智能融资的担忧和美国利率上升的前景也引发了发展中国家股票的销售。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
@@ -3603,12 +3799,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
@@ -3622,12 +3819,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Texas Buys $500 Million of Gold Bars in Five Armored Shipments",
@@ -3641,12 +3839,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
@@ -3660,13 +3859,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "facts_zh": "澳大利亚债券作为技术驱动的股票滑动和广泛的网络攻击，扩大了对避风港资产的需求。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
@@ -3680,12 +3879,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Saudi Crown Prince MBS to Skip G20 as Houthi Threat Escalates",
@@ -3704,7 +3904,8 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
@@ -3728,7 +3929,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Japan Stocks Sink as AI Shares Drop on Rising Rate Worries",
@@ -3743,16 +3945,17 @@
       "impact": {
         "direction": "watch",
         "market": "日本股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "reported_move": {
         "direction": "down",
         "market": "日本股市"
       },
       "facts_zh": "日本的股票随着对AI buil-dout融资成本上升以及美联储进一步收紧的前景的日益担忧而减少，助长了芯片股票的出售。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
@@ -3772,7 +3975,8 @@
         "basis": "待确认"
       },
       "facts_zh": "日本的药品储备正逐渐成为替代疲软的人工智能贸易的最有希望的替代品之一，因为放松美国药品价格压力和加强新疗法管道的希望增加了它们的吸引力。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Gold Rebounds as Oil Plunge Sends Bond Yields, Dollar Lower",
@@ -3781,17 +3985,22 @@
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "Gold rebounded from its biggest one-day drop since September, as a plunge in oil prices eased inflationary pressure and sent Treasury yields and the dollar lower, which is a tailwind for the precious metal.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "reported_move": {
+        "direction": "up",
+        "market": "黄金"
+      },
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 11",
@@ -3805,12 +4014,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
@@ -3824,13 +4034,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "秘鲁央行在星期四意外地将基准利率维持在4.50% , 并打赌通货膨胀的暴涨将证明是暂时的。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
@@ -3844,13 +4055,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "华尔街结束一个动荡的星期，随着人工智能股票的回升和石油价格的下跌，股票收益增加。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -3864,13 +4076,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "利率敏感股 / 美债",
+        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
+        "watch": "2 年期收益率、实际利率、纳斯达克",
+        "basis": "政策预期"
       },
       "facts_zh": "央行行长们曾认为收紧信贷对战争和混乱驱动的通货膨胀没有作用。随着物价上涨的持续，他们正在提高利率。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Venezuela Earmarks 41% More Spending in 2027 on Higher Oil Flow",
@@ -3884,12 +4097,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Australia Unveils $8.5 Billion of Savings to Fight Inflation",
@@ -3903,12 +4117,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
@@ -3922,12 +4137,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Ukraine Central Banker Resigns Citing Tension With Zelenskyy",
@@ -3946,7 +4162,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "What Wall Street Is Saying About the US Stocks Rout",
@@ -3960,12 +4177,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Nvidia Shares Close Pennies From Wiping Out Their Huang Bounce",
@@ -3984,7 +4202,8 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "White House Keeps Hearing on Fed’s Cook Despite Her Rebuff",
@@ -3998,13 +4217,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "白宫正在周一举行听证会, 调查对美联储州长丽莎·库克的无证抵押贷款欺诈的指控, 甚至在她拒绝参与之后。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push",
@@ -4024,7 +4244,8 @@
         "basis": "待确认"
       },
       "facts_zh": "联合王国已开始一项新倡议，打击犯罪分子使用秘密资产的行为，并努力加大对俄罗斯和其他国家实施制裁的力度。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
@@ -4047,7 +4268,8 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "Big US Bank Stocks Fall Into Bear Market as Fed Hikes Loom",
@@ -4061,17 +4283,18 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "美国大放款人的股份进入熊市，因为通货膨胀数据加强了对美联储利率上升和财政状况更紧的预期。",
       "translation_version": 2,
       "reported_move": {
         "direction": "down",
         "market": "报道所涉股市"
-      }
+      },
+      "priority": "high"
     },
     {
       "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
@@ -4085,12 +4308,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader",
@@ -4109,7 +4333,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Dutch Treasury Warns Hedge Funds Holding More Government Bonds Risk Stability",
@@ -4129,7 +4354,8 @@
         "basis": "需核对预期"
       },
       "facts_zh": "荷兰财政部警告说，政府债券市场上对冲基金的活动日益增加，对金融稳定构成更广泛的风险，并可能在压力下扩大波动。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Wall Street Split on Fed Restarting Reserve Management Purchases",
@@ -4143,12 +4369,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -4162,12 +4389,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "CPI Report November 2026: Key Takeaways on Inflation, Consumer Price Index",
@@ -4181,12 +4409,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates",
@@ -4200,13 +4429,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "唐纳德·特朗普总统批评他亲手挑选出联邦储备委员会主席凯文·沃什(Kevin Warsh)，指责央行行长不愿挑战其他决策者降低利率.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal",
@@ -4220,13 +4450,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "西班牙的Repsol SA和印度的Reliance Industries有限公司以及ONGC Videsh Ltd.据熟悉此事的人说，即将在委内瑞拉签署一项联合石油交易。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
@@ -4245,7 +4476,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks",
@@ -4259,13 +4491,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
       },
-      "facts_zh": "股市下跌凸显了美联储为平息通货膨胀而提高利率对美国经济的风险。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "It’s Never Mattered More That Gold Can’t Be Hacked",
@@ -4279,13 +4511,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
       "facts_zh": "随着加密破解技术的加速发展，对实物黄金的需求正在增加。 这使得贵金属和其他实物资产处于一种独特的地位，可以超过诸如股票、债券和加密货币等网络易变资产。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "US Consumer Prices Fall as Cheaper Gas Masks Ongoing Pressures",
@@ -4299,12 +4532,32 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "translation_version": 2,
+      "priority": "normal"
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "published_at": "2026-12-10T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and remained unchanged in South Dakota. Real PCE for the nation increased 2.6 percent…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
         "market": "相关股市",
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "priority": "high"
     },
     {
       "title": "CPI for all items decreases 0.1% in November; gasoline falls",
@@ -4318,12 +4571,12 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "priority": "high"
     },
     {
       "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
@@ -4337,12 +4590,13 @@
       "facts_basis": "headline",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
@@ -4356,13 +4610,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "美国货币政策收紧时，主席说，他并不`完全专注于'股票市场。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
@@ -4376,13 +4631,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "欧洲央行工作人员想知道即将离任的总统克里斯蒂娜·拉加德是否披露了她计划在国内参加世界经济论坛的情况，并说她似乎已经在指定为公务的会议中谈判过这一转变。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
@@ -4396,13 +4652,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "欧洲央行正在加紧努力，评估银行对人工智能行业的暴露程度，因为人们担心现有数据不能反映繁荣部门的所有风险。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Don’t Count on Kevin Warsh to Stop This Selloff in Stocks",
@@ -4416,12 +4673,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff",
@@ -4435,13 +4693,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "一些独立的中国炼油厂正在将伊拉克的原油换成保证在年底前到货的货物，希望即使在油轮袭击中断了过境时也能使用进口配额。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "China Reaffirms Pledges to Cut Interest Rates, Maintain Fiscal Deficit",
@@ -4455,13 +4714,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "中国在中共关于经济的高层会议上表示要重视风险预防，承诺将加大改善就业和AI治理的力度，因为它坚持以制造业和技术为中心的增长模式。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
@@ -4475,13 +4735,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
       "facts_zh": "厄瓜多尔政府在谋杀率飙升后，发起了针对帮派的长期安全行动.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Peru Central Bank’s Second Straight Rate Hike Looms",
@@ -4495,13 +4756,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "秘鲁央行可能会在星期四的第二次直会中提高基准利率，因为通货膨胀会进一步加速超过目标.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Treasury Rally Fizzles, Fed’s Inflation Fight Faces CPI Test",
@@ -4515,12 +4777,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
@@ -4534,13 +4797,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "彭博物价项目内部.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
@@ -4554,13 +4818,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
       "facts_zh": "瑞士国家银行目前对借贷成本的增长持搁置态度，但表示官员们正在加紧关注通货膨胀风险。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
@@ -4574,13 +4839,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "Bloomberg记者回答你的问题:华尔街延长美国股票交易时间如何改变亚洲投资者的行为、流动性以及2026年12月11日下午3时/中午12时30分与当地交易所的竞争。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
@@ -4594,12 +4860,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
@@ -4613,13 +4880,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "计划从霍尔穆兹海峡外取油的油轮正在远离该地区，这表明在袭击船只时的上升可能使船主大发雷霆，扰乱了航天飞机贸易。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "India Gold ETF Flows at 10-Month High as Price Rout Lures Buyers",
@@ -4633,12 +4901,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop",
@@ -4652,13 +4921,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
       "facts_zh": "分析家们在油价下跌和创纪录的外国资本流入当地股票后, 提高了对印度卢比的近期估计。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
@@ -4672,13 +4942,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "印度尼西亚将发表一份白皮书，概述加强受益所有人披露和资本市场执法的计划，并补充包括最近推出的双语透明度门户在内的措施，因为监管者力求避免MSCI Inc.提出的国家分两步降级.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year",
@@ -4692,12 +4963,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Egypt Inflation Quickens for First Time Since July on War Impact",
@@ -4711,12 +4983,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "FTSE 100 Live: Consumer Stocks Help Index Hold Up as Europe Falls",
@@ -4730,13 +5003,14 @@
       "facts_basis": "headline",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "英国股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "FTSE 100 Live: 消费股票帮助指数 持之以恒的欧洲瀑布",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
@@ -4756,7 +5030,8 @@
         "basis": "待确认"
       },
       "facts_zh": "一架无人机坠入总统阿贝拉尔多·德拉埃斯普列拉所称\"恐怖袭击\"的一所房屋后，一名妇女被炸死.",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Europe’s Faltering Defense Stocks Rally Needs a New Year Spark",
@@ -4771,16 +5046,17 @@
       "impact": {
         "direction": "watch",
         "market": "报道所涉股市",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "facts_zh": "欧洲的国防储备在2026年的大部分时间里都蒸蒸日上，因为一项大型政府合同的取消动摇了投资者的信心，而伊朗的战争强化了对现代战争不断变化的观念，使该部门处于十字路口。",
       "translation_version": 2,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
-      }
+      },
+      "priority": "normal"
     },
     {
       "title": "India Stock Fund Inflows Sink to Multi-Year Low in November",
@@ -4794,12 +5070,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
@@ -4813,12 +5090,13 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "normal"
     },
     {
       "title": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
@@ -4832,13 +5110,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
       "facts_zh": "日本五年的政府债券拍卖吸引了恐慌的需求，因为投资者评估了日本银行进一步提高利率的前景。",
-      "translation_version": 2
+      "translation_version": 2,
+      "priority": "high"
     },
     {
       "title": "Asia’s Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI",
@@ -4852,12 +5131,659 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "translation_version": 2,
+      "priority": "high"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T19:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Federal Reserve issues FOMC statement",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "published_at": "2026-12-09T19:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "published_at": "2026-12-09T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "published_at": "2026-12-08T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "published_at": "2026-12-08T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "The U.S. goods and services trade deficit increased in October 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit increased from $104.5 billion in September (revised) to $120.3 billion in October, as imports increased more than exports.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
         "market": "相关股市",
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
+      "priority": "high"
+    },
+    {
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "published_at": "2026-12-07T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "published_at": "2026-12-04T12:57:35Z",
+      "feed": "bls-jobs",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "就业 / 利率",
+        "summary": "就业放缓可能压低短端收益率。若失业率同时走高，需留意消费与盈利风险。",
+        "watch": "新增就业、工资、失业率及前值修订",
+        "basis": "增长预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "published_at": "2026-12-03T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "GDP by County and Personal Income by County, 2025",
+      "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "published_at": "2026-12-02T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "Real gross domestic product (GDP) increased in 2,131 counties, decreased in 947 counties, and was unchanged in 37 counties in 2025. County-level changes ranged from a 127.2 percent increase in Esmeralda County, NV, to a 32.4 percent decline in Haskell County, KS.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Hawaii imports fuel to supplement its lone oil refinery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "published_at": "2026-12-01T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "published_at": "2026-11-25T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Analysis (BEA). In the second quarter, real GDP increased 2.2 percent.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Personal Income and Outlays, October 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "published_at": "2026-11-25T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $200.5 billion (0.8 percent), and…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "published_at": "2026-11-24T19:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股利率敏感板块",
+        "summary": "贴现率会议纪要反映各地区联储的利率建议。可用于观察政策分歧，接下来关注联邦基金利率指引。",
+        "watch": "会议纪要、利率期货、2 年期美债",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Activities of U.S. Multinational Enterprises, 2024",
+      "url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+      "published_at": "2026-11-20T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "Worldwide employment by U.S. multinational enterprises increased 0.9 percent to 44.2 million workers in 2024 (preliminary) from 43.8 million workers in 2023 (revised), according to statistics released today by the U.S. Bureau of Economic Analysis on the operations and finances of U.S. parent…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Oil flows through Middle East chokepoints increased in the third quarter",
+      "url": "https://www.eia.gov/todayinenergy/detail.php",
+      "published_at": "2026-11-19T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26), according to our recently published Global Energy Security Data.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "published_at": "2026-11-18T19:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股利率敏感板块",
+        "summary": "FOMC 会议纪要披露此前讨论和分歧。若市场重新定价利率路径，成长股与利率敏感板块更容易波动。",
+        "watch": "政策措辞、利率期货、2 年期美债",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
+      "url": "https://www.bea.gov/news/2026/outdoor-recreation-economic-statistics-us-and-states-2025",
+      "published_at": "2026-11-18T15:00:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "The value added of the outdoor recreation economy accounted for 2.3 percent ($704.2 billion) of current-dollar gross domestic product (GDP) for the nation in 2025. Across states and the District of Columbia, value added for outdoor recreation as a share of state GDP ranged from 6.1 percent in…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "U.S. natural gas inventories end injection season above normal levels",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+      "published_at": "2026-11-18T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Working natural gas in storage in the Lower 48 states ended the natural gas injection season at 3,810 billion cubic feet (Bcf), exceeding the five-year average by almost 2%, according to estimates based on data from our Weekly Natural Gas Storage Report released on November 12. Injection season…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "published_at": "2026-11-12T17:45:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
+      "published_at": "2026-11-12T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "After decades of decline, crude oil production in Alaska is growing, driven by two projects on Alaska's North Slope. In our latest Short-Term Energy Outlook, we expect a 23,000 barrels per day (b/d) (6%) increase in 2026, followed by a 60,000 b/d (13%) rise in 2027.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "CPI for all items increases 0.4% in October; shelter rises",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "published_at": "2026-11-10T12:55:47Z",
+      "feed": "bls-cpi",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "In October, the Consumer Price Index for All Urban Consumers rose 0.4 percent, seasonally adjusted (SA). The index for all items less food and energy rose 0.3 percent in October (SA).",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+      "published_at": "2026-11-06T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "In July 2026, U.S. imports of crude oil from Venezuela averaged 701,000 barrels per day (b/d), the most since May 2017, before decreasing to 655,000 b/d in August, according to data published in our Petroleum Supply Monthly",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+      "published_at": "2026-11-06T12:50:31Z",
+      "feed": "bls-jobs",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "Total nonfarm payroll employment rose by 165,000 in October, and the unemployment rate changed little at 4.1 percent. Employment increased in professional and business services, in health care, and in transportation and warehousing.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "就业 / 利率",
+        "summary": "就业放缓可能压低短端收益率。若失业率同时走高，需留意消费与盈利风险。",
+        "watch": "新增就业、工资、失业率及前值修订",
+        "basis": "增长预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Refineries have shifted production away from gasoline to middle distillates",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
+      "published_at": "2026-11-05T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Particularly high refinery margins for distillate fuel oil and jet fuel have contributed to shifts in the refinery yields of major products in 2026. Data from our latest Petroleum Supply Monthly—which includes data through August 2026—indicate refinery yields of gasoline have decreased…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
+      "published_at": "2026-11-03T14:00:00Z",
+      "feed": "eia-energy",
+      "source": "U.S. Energy Information Administration",
+      "group": "eia",
+      "category": "markets",
+      "facts": "Global crude oil refinery inputs fell by 4.8 million barrels per day (b/d) in the second quarter of 2026 (2Q26), or 6%, following the start of conflict in late February in the Middle East, according to data from Kpler. Throughput then increased by 1.8 million b/d in the third quarter, primarily as…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Personal Income and Outlays, September 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+      "published_at": "2026-10-29T12:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "Personal income increased $54.5 billion (0.2 percent at a monthly rate) in September, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)–personal income less personal current taxes–increased $52.7 billion (0.2 percent), and…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "published_at": "2026-10-28T18:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Federal Reserve issues FOMC statement",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "CPI for all items increases 0.6% in September; gasoline rises",
+      "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+      "published_at": "2026-10-14T11:50:31Z",
+      "feed": "bls-cpi",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "In September, the Consumer Price Index for All Urban Consumers rose 0.6 percent, seasonally adjusted (SA), and rose 3.7 percent over the year, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.3 percent in September (SA), up 2.6 percent over the year (NSA).",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+      "published_at": "2026-10-13T18:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股利率敏感板块",
+        "summary": "贴现率会议纪要反映各地区联储的利率建议。可用于观察政策分歧，接下来关注联邦基金利率指引。",
+        "watch": "会议纪要、利率期货、2 年期美债",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+      "published_at": "2026-10-07T18:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股利率敏感板块",
+        "summary": "FOMC 会议纪要披露此前讨论和分歧。若市场重新定价利率路径，成长股与利率敏感板块更容易波动。",
+        "watch": "政策措辞、利率期货、2 年期美债",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Both payroll employment (+29,000) and unemployment rate (4.2%) change little in September",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+      "published_at": "2026-10-02T11:51:08Z",
+      "feed": "bls-jobs",
+      "source": "U.S. Bureau of Labor Statistics",
+      "group": "bls",
+      "category": "macro",
+      "facts": "Both nonfarm payroll employment (+29,000) and the unemployment rate (4.2 percent) changed little in September. Employment in all major industries changed little over the month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "就业 / 利率",
+        "summary": "就业放缓可能压低短端收益率。若失业率同时走高，需留意消费与盈利风险。",
+        "watch": "新增就业、工资、失业率及前值修订",
+        "basis": "增长预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 2nd Quarter 2026",
+      "url": "https://bea.gov/news/2026/us-international-transactions-and-investment-position-2nd-quarter-2026",
+      "published_at": "2026-09-24T12:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "The U.S. current-account deficit resulting from international economic transactions widened by $33.4 billion, or 15.7 percent, to $246.0 billion in the second quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised first-quarter deficit was…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "published_at": "2026-09-16T18:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Federal Reserve issues FOMC statement",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
+      "published_at": "2026-09-16T18:00:00Z",
+      "feed": "fed-monetary",
+      "source": "Federal Reserve",
+      "group": "fed",
+      "category": "macro",
+      "facts": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
     }
   ]
 }
