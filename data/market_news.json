@@ -1,88 +1,144 @@
 {
-  "checked_at": "2026-12-16T22:37:49Z",
-  "collected_at": "2026-12-16T22:37:49Z",
+  "checked_at": "2026-12-16T23:57:50Z",
+  "collected_at": "2026-12-16T23:57:50Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
-      "latest_published_at": "2026-12-16T22:16:43Z"
+      "last_success_at": "2026-12-16T23:57:50Z",
+      "latest_published_at": "2026-12-16T23:36:41Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-16T21:51:37Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
-      "latest_published_at": "2026-12-16T22:16:21Z"
+      "last_success_at": "2026-12-16T23:57:50Z",
+      "latest_published_at": "2026-12-16T23:53:58Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-16T22:33:13Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-16T22:15:30Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T22:37:49Z",
+      "last_success_at": "2026-12-16T23:57:50Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap",
+      "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-lifts-tariffs-on-colombian-goods-as-ties-with-trump-deepen",
+      "published_at": "2026-12-16T23:03:18Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The US will scrap a 12.5% tariff on some Colombian exports in a sign of warming ties between President Donald Trump and his counterpart, Abelardo de la Espriella.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 17",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+      "published_at": "2026-12-16T23:01:30Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied after jumping on Wednesday, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
+      "published_at": "2026-12-16T23:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Philippine central bank is set to raise the key rate for a fifth consecutive meeting to tame sticky core inflation, despite slowing economic growth and political uncertainty as the impeachment trial of the vice president draws to a close.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Stocks to Climb on AI Trade Bets, Oil Gains: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks were poised to open higher on Thursday as a rally in US chipmakers revived optimism over the artificial intelligence trade, outweighing concerns over further Federal Reserve interest-rate hikes.",
+      "facts": "Asian stocks were poised for broad gains on Thursday as a rally in US chipmakers revived optimism over the artificial intelligence trade, outweighing concerns over further Federal Reserve interest-rate hikes. Oil advanced.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "亚太股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -101,9 +157,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "巴勃罗·赫南德斯·德·科斯(英语:Pablo Hernandez de Cos)获得欧洲领导人的最终点头，明年接任欧洲央行行长.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
@@ -5063,66 +5119,6 @@
       },
       "translation_version": 3,
       "priority": "high"
-    },
-    {
-      "title": "Ukraine Central Banker Resigns Citing Tension With Zelenskyy",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
-      "published_at": "2026-12-10T20:24:37Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Ukraine’s central bank governor will step down later this month following a series of anti-graft raids and amid growing signs that President Volodymyr Zelenskyy was unhappy with him.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "What Wall Street Is Saying About the US Stocks Rout",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts",
-      "published_at": "2026-12-10T19:49:55Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks tumbled Thursday as sticky inflation reinforced expectations the Federal Reserve will keep raising interest rates while fears about artificial intelligence financing weighed on technology high-flyers.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Nvidia Shares Close Pennies From Wiping Out Their Huang Bounce",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
-      "published_at": "2026-12-10T18:47:43Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Nvidia Corp. shares came inches from wiping out the $952 billion rally that followed the chipmaker’s shocking decision to reinstate Jensen Huang as chief executive officer a few weeks ago.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
