@@ -85,7 +85,9 @@
         "direction": "up",
         "market": "铜"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "铜从一年的低点反弹，因为投资者权衡了对中国的供应中断，同时担心人工智能支出和美联储紧缩。",
+      "translation_version": 3
     },
     {
       "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
@@ -108,7 +110,9 @@
         "direction": "down",
         "market": "报道所涉个股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "能源公司说该公司及其董事长朱贡山正在接受中国证券监管机构的调查之后,GCL集团的子公司的股份在星期三暴跌.",
+      "translation_version": 3
     },
     {
       "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
@@ -337,7 +341,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
