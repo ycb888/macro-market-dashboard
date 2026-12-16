@@ -81,7 +81,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国将对哥伦比亚的一些出口品取消12.5%的关税，以示唐纳德·特朗普总统与其对手阿贝拉尔多·德拉埃斯普列拉(Abelardo de la Espriella)之间的暖化关系.",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 17",
@@ -100,7 +102,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油在星期三跳跃后稳定下来，因为中东日益加剧的敌对行动威胁着有弹性地流出该地区。",
+      "translation_version": 3
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
@@ -119,7 +123,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "菲律宾中央银行计划连续第五次会议提高关键利率来控制粘滞的核心通胀，尽管随着副总统被弹劾审判即将结束，经济增长放缓和政治不确定性。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks to Climb on AI Trade Bets, Oil Gains: Markets Wrap",
@@ -138,7 +144,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲的股票在周四的美国芯片制造者集会时，已经准备好获得广泛收益，对人工智能贸易重新恢复了乐观，超过了对美联储利率进一步上涨的担忧。 石油进步。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
