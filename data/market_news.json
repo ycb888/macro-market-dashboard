@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-16T19:50:22Z",
-  "collected_at": "2026-12-16T19:50:22Z",
+  "checked_at": "2026-12-16T20:50:19Z",
+  "collected_at": "2026-12-16T20:50:19Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
-      "latest_published_at": "2026-12-16T19:42:36Z"
+      "last_success_at": "2026-12-16T20:50:19Z",
+      "latest_published_at": "2026-12-16T20:29:12Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
-      "latest_published_at": "2026-12-16T19:20:57Z"
+      "last_success_at": "2026-12-16T20:50:19Z",
+      "latest_published_at": "2026-12-16T20:16:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
-      "latest_published_at": "2026-12-16T19:12:10Z"
+      "last_success_at": "2026-12-16T20:50:19Z",
+      "latest_published_at": "2026-12-16T20:22:50Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
-      "latest_published_at": "2026-12-16T19:05:16Z"
+      "last_success_at": "2026-12-16T20:50:19Z",
+      "latest_published_at": "2026-12-16T20:13:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
-      "latest_published_at": "2026-12-16T19:26:16Z"
+      "last_success_at": "2026-12-16T20:50:19Z",
+      "latest_published_at": "2026-12-16T20:46:34Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
+      "last_success_at": "2026-12-16T20:50:19Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
+      "last_success_at": "2026-12-16T20:50:19Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
+      "last_success_at": "2026-12-16T20:50:19Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
+      "last_success_at": "2026-12-16T20:50:19Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T19:50:22Z",
+      "last_success_at": "2026-12-16T20:50:19Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
+      "published_at": "2026-12-16T20:29:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "New York Attorney General Letitia James has launched an investigation into what Nvidia Corp.’s board knew about Chief Executive Officer Jensen Huang’s relationship with a woman reportedly suspected of being a Chinese intelligence asset, according to a person familiar with the matter.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks",
+      "published_at": "2026-12-16T20:16:47Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Treasury Secretary Scott Bessent said that the Federal Reserve isn’t applying a forward-looking approach toward setting interest rates, and that concerns about hiking too much have contributed to the recent stock market selloff.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
     {
       "title": "Ardian Said to Get Bids for 49.9% Stake in French Oil Pipeline",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/ardian-said-to-get-bids-for-49-9-stake-in-french-oil-pipeline",
@@ -143,8 +181,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
@@ -184,12 +222,12 @@
         "watch": "对应指数、板块广度与收盘表现",
         "basis": "后续方向待确认"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美元"
       },
-      "priority": "high",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
@@ -229,12 +267,12 @@
         "watch": "长短期收益率、信用利差、就业数据",
         "basis": "期限结构"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
@@ -257,20 +295,20 @@
       "priority": "normal"
     },
     {
-      "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
+      "title": "Lutnick Strikes Combative Tone Ahead of Hearing on Nvidia Chips",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/lutnick-lfg-hearing-to-amplify-calls-for-tougher-us-chip-curbs",
       "published_at": "2026-12-16T16:00:00Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "geopolitics",
+      "category": "corporate",
       "facts": "Commerce Secretary Howard Lutnick lashed out at critics and defended his actions ahead of a congressional hearing Thursday where he’s expected to face tough bipartisan questioning about how Nvidia Corp.’s advanced microchips reached China on his watch.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
       "translation_version": 3,
@@ -339,14 +377,14 @@
       "priority": "normal"
     },
     {
-      "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
+      "title": "US Stocks Climb as Improved AI Sentiment Boosts Tech Shares",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
       "published_at": "2026-12-16T12:57:58Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks were higher after shuffling between gains and losses, with investors cautious in the face of worries over the economy and the path of the artificial intelligence trade.",
+      "facts": "US stocks ripped higher on Wednesday, as sentiment around the artificial intelligence trade recovered following a weeks-long selloff.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -355,8 +393,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "美国的股票在损益之间摇摆不定后就更高了，投资者在面对对经济和人工智能贸易之路的担忧时要小心谨慎.",
-      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
@@ -616,14 +652,14 @@
       "priority": "normal"
     },
     {
-      "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+      "title": "Mark Walter Probe Narrows as Insurers, Guggenheim Win Reprieve",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
       "published_at": "2026-12-16T07:37:29Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "corporate",
-      "facts": "US prosecutors have dropped most of their investigation into Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter after months probing failures to disclose billions of dollars of inter-company loans.",
+      "facts": "Federal prosecutors are narrowing their investigation into sports mogul Mark Walter’s empire, curtailing immediate legal threats against several of his businesses while leaving the billionaire’s holding company in the government’s crosshairs.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -632,8 +668,6 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "facts_zh": "美国检察官已经放弃了对Guggenheim Partners和由体育巨头Mark Walter控制的保险公司的大部分调查。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1060,9 +1094,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "在技术测量显示最近出现下降之后，石油流失率更高，而中东日益加剧的敌对行动威胁着迄今具有复原力的流出该区域。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "US Stocks Extend Gains; Treasuries Decline: Markets Wrap",
@@ -1072,7 +1106,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "US stocks rose, driven higher by gains in the tech sector. Treasuries sold off while the dollar strengthened.",
+      "facts": "Chipmakers propelled US stocks higher on Wednesday, with a spate of updates boosting faith in the artificial intelligence trade after two consecutive gloomy sessions.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1081,8 +1115,7 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -5089,51 +5122,6 @@
       },
       "priority": "normal",
       "facts_zh": "卡特彼勒公司(Caterpiller Inc.)在一家数据中心开发商暂停西弗吉尼亚项目建设后，周四股暴跌，令人对人工智能支出繁荣的耐久性产生新的怀疑，这种繁荣有助于今年早些时候将工业库存推向高点。"
-    },
-    {
-      "title": "Big US Bank Stocks Fall Into Bear Market as Fed Hikes Loom",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
-      "published_at": "2026-12-10T15:39:03Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Shares of large US lenders entered a bear market after inflation data reinforced expectations for more Federal Reserve interest-rate hikes and tighter financial conditions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "美国大放款人的股份进入熊市，因为通货膨胀数据加强了对美联储利率上升和财政状况更紧的预期。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
-      },
-      "priority": "high"
-    },
-    {
-      "title": "Dollar Posts Biggest Jump of 2026 on Fed Rate Bets, Haven Demand",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
-      "published_at": "2026-12-10T15:36:41Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The dollar posted its biggest one-day jump since May 2025 as investors bet the currency stands to benefit from a mix of haven demand and higher US interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
