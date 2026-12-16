@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-16T04:50:30Z",
-  "collected_at": "2026-12-16T04:50:30Z",
+  "checked_at": "2026-12-16T05:50:24Z",
+  "collected_at": "2026-12-16T05:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
-      "latest_published_at": "2026-12-16T04:35:33Z"
+      "last_success_at": "2026-12-16T05:50:24Z",
+      "latest_published_at": "2026-12-16T05:30:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
-      "latest_published_at": "2026-12-16T01:11:43Z"
+      "last_success_at": "2026-12-16T05:50:24Z",
+      "latest_published_at": "2026-12-16T05:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
-      "latest_published_at": "2026-12-16T02:17:00Z"
+      "last_success_at": "2026-12-16T05:50:24Z",
+      "latest_published_at": "2026-12-16T04:40:40Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
+      "last_success_at": "2026-12-16T05:50:24Z",
       "latest_published_at": "2026-12-16T03:00:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
-      "latest_published_at": "2026-12-16T04:49:00Z"
+      "last_success_at": "2026-12-16T05:50:24Z",
+      "latest_published_at": "2026-12-16T04:54:22Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
+      "last_success_at": "2026-12-16T05:50:24Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
+      "last_success_at": "2026-12-16T05:50:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
+      "last_success_at": "2026-12-16T05:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
+      "last_success_at": "2026-12-16T05:50:24Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T04:50:30Z",
+      "last_success_at": "2026-12-16T05:50:24Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Poland’s Stock Boom Set to Cool as Election Risk Clouds Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook",
+      "published_at": "2026-12-16T05:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The rally in Polish stocks that doubled valuations since a late 2023 election is set to moderate, according to brokers, as next year’s parliamentary ballot emerges as a key risk for investors.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
@@ -81,9 +100,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "全球股票将落到底端，几乎没有任何迹象可以证明曾经是一次大罢工，人工智能贸易的崩溃将主要市场推向严峻的里程碑。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -353,7 +372,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks pared losses after touching an eight-month low, helped by a rebound in heavyweight technology shares amid speculation that local authorities stepped in to support markets.",
+      "facts": "Asian stocks erased losses after touching an eight-month low, helped by a rebound in heavyweight technology shares amid speculation that local authorities stepped in to support markets.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -362,8 +381,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -5138,26 +5156,6 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
-    },
-    {
-      "title": "India Stock Fund Inflows Sink to Multi-Year Low in November",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-stock-fund-inflows-sink-to-multi-year-low-in-november",
-      "published_at": "2026-12-10T05:11:15Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Indian investors sharply curtailed investments in equity mutual funds in November, driving net inflows to their lowest since July 2023 as a stock-market rally spurred profit-taking.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
