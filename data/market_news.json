@@ -1,78 +1,78 @@
 {
-  "checked_at": "2026-12-15T22:50:13Z",
-  "collected_at": "2026-12-15T22:50:13Z",
+  "checked_at": "2026-12-16T02:52:30Z",
+  "collected_at": "2026-12-16T02:52:30Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
-      "latest_published_at": "2026-12-15T22:27:28Z"
+      "last_success_at": "2026-12-16T02:52:30Z",
+      "latest_published_at": "2026-12-16T02:33:16Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
-      "latest_published_at": "2026-12-15T21:00:31Z"
+      "last_success_at": "2026-12-16T02:52:30Z",
+      "latest_published_at": "2026-12-16T01:11:43Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
-      "latest_published_at": "2026-12-15T22:38:37Z"
+      "last_success_at": "2026-12-16T02:52:30Z",
+      "latest_published_at": "2026-12-16T02:17:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
-      "latest_published_at": "2026-12-15T20:12:06Z"
+      "last_success_at": "2026-12-16T02:52:30Z",
+      "latest_published_at": "2026-12-16T00:16:03Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
-      "latest_published_at": "2026-12-15T21:32:38Z"
+      "last_success_at": "2026-12-16T02:52:30Z",
+      "latest_published_at": "2026-12-16T02:34:59Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
+      "last_success_at": "2026-12-16T02:52:30Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
+      "last_success_at": "2026-12-16T02:52:30Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
+      "last_success_at": "2026-12-16T02:52:30Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
+      "last_success_at": "2026-12-16T02:52:30Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-15T22:50:13Z",
+      "last_success_at": "2026-12-16T02:52:30Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-15T22:06:31Z",
+      "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
+      "published_at": "2026-12-16T02:19:30Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Asian stocks were poised to decline after data pointing to persistent US inflation reinforced expectations for further interest-rate increases by the Federal Reserve.",
+      "facts": "China’s benchmark 10-year bond yield fell below the key 1.5% level for the first time on record this week, as fresh signs of economic weakness prompted investors to raise bets on monetary easing.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -80,9 +80,177 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Indonesia Amends US Trade Deal to Ensure Tariffs Don’t Go Higher",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-amends-us-trade-deal-to-ensure-tariffs-don-t-go-higher",
+      "published_at": "2026-12-16T02:17:00Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Indonesia amended its trade deal with the US as it seeks to protect exports from additional tariffs threatened under a separate American trade investigation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-tax-squeezes-traders-in-world-s-costliest-stock-futures-market",
+      "published_at": "2026-12-16T01:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The allure of one of the world’s largest derivatives markets encouraged international market makers like Citadel Securities LLC and Optiver Holding BV as well as homegrown quants like Graviton Research Capital to expand in India over recent years.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-stock-exodus-turns-taiwan-s-next-rate-move-into-tough-call",
+      "published_at": "2026-12-16T01:11:43Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Global investors’ retreat from Taiwan’s tech-heavy stock market is leaving its central bank with an uncomfortable dilemma ahead of Thursday’s policy meeting: raise interest rates to prop up the currency or risk a deeper slide in the Taiwan dollar.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
+      "published_at": "2026-12-16T00:50:24Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Japan Tobacco Inc. shares fell as much as 4.9% after the Financial Times reported that Imperial Brands Plc had rejected an initial takeover bid from the Japanese cigarette maker and Altria Group Inc.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉个股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
-      "facts_zh": "在数据表明美国持续通货膨胀使美联储进一步增加利率的预期值增加之后，亚洲的股票准备下降。",
-      "translation_version": 2
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉个股"
+      }
+    },
+    {
+      "title": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/south-korean-won-falls-1-as-investors-sell-tech-bank-stocks",
+      "published_at": "2026-12-16T00:45:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The South Korean won weakens as much as 1.1% as the nation’s stock index drops for a second day on US interest rate hike concerns and foreign selling.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+      "published_at": "2026-12-15T23:44:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold fell as persistent US inflation and the prospect of further interest-rate hikes by the Federal Reserve weighed on the metal.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      }
+    },
+    {
+      "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
+      "published_at": "2026-12-15T23:30:11Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "For the first time in about two years, the bond market’s favorite recession indicator is close to flashing a warning sign — except this time, it’s not really scaring anybody.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 16",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+      "published_at": "2026-12-15T23:01:19Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied near a four-month low on signs that Persian Gulf exports remain intact despite ongoing attacks on tankers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      }
+    },
+    {
+      "title": "Asian Stocks Slide to 8-Month Low, Bitcoin Falls: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-15T22:06:31Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A selloff in Asian equities deepened as the prospect of further Federal Reserve interest-rate hikes compounded concerns over the mounting costs of building the infrastructure needed to power the artificial-intelligence boom.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "亚太股市",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "亚太股市"
+      }
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
@@ -4670,185 +4838,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 2
-    },
-    {
-      "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
-      "published_at": "2026-12-10T02:20:16Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Copper dropped after the Federal Reserve hiked interest rates by a quarter point and forecast further increases next year, raising more uncertainty about the outlook for metals demand.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "铜在美联储将利率提高四分之一后下降，并预测明年将进一步上升，这增加了金属需求前景的不确定性。",
-      "translation_version": 2
-    },
-    {
-      "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
-      "published_at": "2026-12-10T01:53:46Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The yen risks weakening further against the dollar if the Bank of Japan fails to deliver a hawkish outlook next week, raising the prospect of renewed currency intervention.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "如果日本银行下星期不提供雄厚的前景，日元对美元会进一步疲软，从而增加货币干预的希望。",
-      "translation_version": 2
-    },
-    {
-      "title": "Extended Tokyo Stock Trading May Thin Liquidity, Strategists Say",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/extended-tokyo-stock-trading-may-thin-liquidity-strategists-say",
-      "published_at": "2026-12-10T01:21:04Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Japanese stocks will likely face thinner liquidity and increased volatility should the Tokyo Stock Exchange extend its trading hours, strategists warn, ahead of the bourse’s reported plans to establish a working group next year to discuss the potential lengthening.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "战略家警告说，如果东京证券交易所延长交易时间，日本股票很可能面临流动性更弱和波动性更大的问题，而在此之前，据报导，明年将成立一个工作组来讨论可能的延长期限问题。",
-      "translation_version": 2
-    },
-    {
-      "title": "Fed Raises Rates, Warsh Downplays Stock Market Focus in Policy Shift",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
-      "published_at": "2026-12-10T01:14:46Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "When Kevin Warsh, the chairman of the Federal Reserve, declared Wednesday that he isn’t all that focused on swings in the stock market, it sent a clear message to many on Wall Street: Don’t count on the Fed to prop up share prices.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "mixed",
-        "market": "美股",
-        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
-        "watch": "2 年期美债、利率期货、政策声明",
-        "basis": "情景研判"
-      },
-      "facts_zh": "当美联储主席凯文·沃什(Kevin Warsh)星期三宣布他并非全部专注于股市的摇摆时，它向华尔街的许多人发出了一个明确的信息:不要指望美联储支持股价。",
-      "translation_version": 2
-    },
-    {
-      "title": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-shrugs-off-trump-and-delivers-strong-message-on-inflation",
-      "published_at": "2026-12-10T01:12:48Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The man handpicked by Donald Trump to steer the Federal Reserve showed on Wednesday he can tune the president out.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "唐纳德·特朗普(英语:DonaldTrump)亲自挑选来指导美联储周三展示的人物可以调侃总统.",
-      "translation_version": 2
-    },
-    {
-      "title": "Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending",
-      "published_at": "2026-12-09T23:50:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Japanese defense stocks are poised for a potential comeback in 2027 as Prime Minister Sanae Takaichi prepares to ramp up military spending, offering a fresh boost to orders and earnings for the country’s biggest weapons makers.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_version": 2
-    },
-    {
-      "title": "Hong Kong Follows Fed Rate Hike, Testing Property Rebound",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate",
-      "published_at": "2026-12-09T23:48:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Hong Kong Monetary Authority followed the US Federal Reserve in raising interest rates for the second time in three months, a move that adds pressure on banks and a property market recovery.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "香港货币管理局跟随美联储在三个月内第二次提高利率，此举增加了银行的压力，也增加了物业市场复苏.",
-      "translation_version": 2
-    },
-    {
-      "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
-      "published_at": "2026-12-09T23:33:29Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "A less hawkish tone adopted by Federal Reserve Chair Kevin Warsh after the central bank raised its policy rate as expected removes a key risk for markets and could be favorable for Asian assets, according to market watchers.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "mixed",
-        "market": "美股",
-        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
-        "watch": "2 年期美债、利率期货、政策声明",
-        "basis": "情景研判"
-      },
-      "facts_zh": "美联储主席凯文·沃什(Kevin Warsh)在央行按预期提高政策利率后，采取了一种不那么老套的语气，这消除了市场的关键风险，对市场观察者认为，这有利于亚洲资产。",
-      "translation_version": 2
-    },
-    {
-      "title": "Gold Falls as US Inflation Fuels Bets on Higher Rates for Longer",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
-      "published_at": "2026-12-09T23:33:11Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold tumbled the most in two weeks as the latest US inflation print fueled bets that interest rates will remain higher for longer as the Federal Reserve continues to face sticky price pressures.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "美联储持续面临粘滞价格压力, 利率将持续较高。",
       "translation_version": 2
     }
   ]
