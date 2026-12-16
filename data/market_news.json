@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行计划完成2026年，在1989年以后的日历年里，它实现了利率最高的提高，因为它试图防止通胀过度达到目标。 在未来一年里，人们广泛预期会有更多的涨幅。",
+      "translation_version": 3
     },
     {
       "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
@@ -294,7 +296,8 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
@@ -415,7 +418,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "周三美国股票暴跌, 围绕人工智能交易的情绪在长达数周的科技名下出售后恢复。",
+      "translation_version": 3
     },
     {
       "title": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
@@ -1073,7 +1078,9 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着美国消费支出的凝聚和弹性，美联储对利率进一步攀升的预期进一步增加，黄金下降。",
+      "translation_version": 3
     },
     {
       "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
@@ -1133,7 +1140,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "科技股票在星期三提升了美国股票, 一系列更新提升了对人工智能交易的信心，在连续两次阴暗的会议之后。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
