@@ -80,7 +80,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "中国基准10年债券收益率在本周首次创纪录地低于1.5% 的关键水平，因为新的经济疲软迹象促使投资者加大对货币宽松的赌注。",
+      "translation_version": 2
     },
     {
       "title": "Indonesia Amends US Trade Deal to Ensure Tariffs Don’t Go Higher",
@@ -98,7 +100,9 @@
         "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "印度尼西亚修正了与美国的贸易交易，试图保护出口免受美国单独贸易调查威胁的额外关税的威胁。",
+      "translation_version": 2
     },
     {
       "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
@@ -116,7 +120,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "世界上最大的衍生品市场之一的吸引力鼓励了象Citadel证券有限责任公司和Optiver控股BV这样的国际市场制造者，以及像Graviton Research Capital这样的自生自长的夸克近年来在印度扩张。",
+      "translation_version": 2
     },
     {
       "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call",
@@ -134,7 +140,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "全球投资者退出台湾的技术重股市场，让其央行在星期四政策会议前陷入了令人不舒服的两难境地:提高利率来支撑货币或冒着台湾元更深层次滑坡的风险.",
+      "translation_version": 2
     },
     {
       "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
@@ -156,7 +164,9 @@
       "reported_move": {
         "direction": "down",
         "market": "报道所涉个股"
-      }
+      },
+      "facts_zh": "日本烟草股份有限公司在\"金融时报\"报道帝国品牌普尔克已经拒绝了由日本制烟商和阿尔特里亚集团公司提出的初步收购出价后，股票下跌了高达4.9%.",
+      "translation_version": 2
     },
     {
       "title": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks",
@@ -174,7 +184,8 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "translation_version": 2
     },
     {
       "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
@@ -192,7 +203,9 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      }
+      },
+      "facts_zh": "随着美国的持续通货膨胀和美联储进一步提高利率的前景，黄金下降对金属造成了压力。",
+      "translation_version": 2
     },
     {
       "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
@@ -210,7 +223,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "在大约两年的时间里，债券市场最喜爱的衰退指标首次接近于闪出一个警告信号——除了这次，它并没有真正吓到任何人。",
+      "translation_version": 2
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 16",
@@ -228,7 +243,9 @@
         "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
-      }
+      },
+      "facts_zh": "尽管油轮不断受到攻击，但波斯湾的出口仍然完好无损，石油在接近四个月的低地上稳定下来。",
+      "translation_version": 2
     },
     {
       "title": "Asian Stocks Slide to 8-Month Low, Bitcoin Falls: Markets Wrap",
@@ -250,7 +267,9 @@
       "reported_move": {
         "direction": "down",
         "market": "亚太股市"
-      }
+      },
+      "facts_zh": "随着美联储利率进一步上扬的前景，亚洲股票的售出进一步加深，增加了人们对建设人为智能繁荣所需的基础设施费用不断增加的关切。",
+      "translation_version": 2
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
