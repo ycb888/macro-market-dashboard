@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-16T18:50:20Z",
-  "collected_at": "2026-12-16T18:50:20Z",
+  "checked_at": "2026-12-16T19:50:22Z",
+  "collected_at": "2026-12-16T19:50:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
-      "latest_published_at": "2026-12-16T18:14:15Z"
+      "last_success_at": "2026-12-16T19:50:22Z",
+      "latest_published_at": "2026-12-16T19:42:36Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
-      "latest_published_at": "2026-12-16T16:08:42Z"
+      "last_success_at": "2026-12-16T19:50:22Z",
+      "latest_published_at": "2026-12-16T19:20:57Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
-      "latest_published_at": "2026-12-16T18:21:55Z"
+      "last_success_at": "2026-12-16T19:50:22Z",
+      "latest_published_at": "2026-12-16T19:12:10Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
-      "latest_published_at": "2026-12-16T18:25:15Z"
+      "last_success_at": "2026-12-16T19:50:22Z",
+      "latest_published_at": "2026-12-16T19:05:16Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
-      "latest_published_at": "2026-12-16T18:10:29Z"
+      "last_success_at": "2026-12-16T19:50:22Z",
+      "latest_published_at": "2026-12-16T19:26:16Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
+      "last_success_at": "2026-12-16T19:50:22Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
+      "last_success_at": "2026-12-16T19:50:22Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
+      "last_success_at": "2026-12-16T19:50:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
+      "last_success_at": "2026-12-16T19:50:22Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T18:50:20Z",
+      "last_success_at": "2026-12-16T19:50:22Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
@@ -89,7 +89,7 @@
       "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
       "published_at": "2026-12-16T17:36:35Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
@@ -127,14 +127,14 @@
       "priority": "normal"
     },
     {
-      "title": "Chile Taps Chicago Boy Fontaine for Central Bank Governor",
+      "title": "Chile Taps ‘Chicago Boy’ Fontaine for Central Bank Board",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/chile-s-kast-taps-chicago-boy-fontaine-for-central-bank-governor",
       "published_at": "2026-12-16T17:14:07Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Chile President José Antonio Kast tapped University of Chicago-trained economist Juan Andrés Fontaine as the next central bank governor, as policymakers grapple with a combination of above-target inflation and a shrinking economy.",
+      "facts": "Chile President José Antonio Kast tapped University of Chicago-trained economist Juan Andrés Fontaine as a member of the central bank board, likely lining him up to become the next governor of the institution.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -143,8 +143,7 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
@@ -165,6 +164,29 @@
       },
       "facts_zh": "卡塔尔希望租赁老旧的液化天然气油轮，以保持出口通过霍尔木兹海峡，尽管离开波斯湾的船只仍然受到攻击。",
       "translation_version": 3,
+      "priority": "high"
+    },
+    {
+      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
+      "published_at": "2026-12-16T17:00:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The dollar touched the highest level since April 2, 2025, when President Donald Trump unveiled tariffs.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美元",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "美元"
+      },
       "priority": "high"
     },
     {
@@ -189,14 +211,14 @@
       "translation_version": 3
     },
     {
-      "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
+      "title": "Treasuries Slide on Data as Yield Curve Extends Steepening",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening",
       "published_at": "2026-12-16T16:08:42Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "US Treasuries mostly fell as investors weighed conflicting signals on the economy, with longer-dated maturities underperforming as the yield curve continued to steepen.",
+      "category": "markets",
+      "facts": "US Treasuries extended losses as stocks regained momentum, with longer-dated maturities underperforming and the yield curve steepening further.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -205,7 +227,10 @@
         "watch": "长短期收益率、信用利差、就业数据",
         "basis": "期限结构"
       },
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "down",
+        "market": "美债价格"
+      },
       "priority": "normal"
     },
     {
@@ -232,7 +257,7 @@
       "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/lutnick-lfg-hearing-to-amplify-calls-for-tougher-us-chip-curbs",
       "published_at": "2026-12-16T16:00:00Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
@@ -245,8 +270,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "S&P 500 Will Fall Short of Reclaiming Its Record High in 2027: Markets Pulse",
@@ -1037,14 +1062,14 @@
       "translation_version": 3
     },
     {
-      "title": "US Stocks Rise on Tech Gains as Treasuries Decline: Markets Wrap",
+      "title": "US Stocks Extend Gains; Treasuries Decline: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-15T22:06:31Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks rose, pushed higher by gains in the tech sector. Treasuries sold off while the dollar strengthened.",
+      "category": "macro",
+      "facts": "US stocks rose, driven higher by gains in the tech sector. Treasuries sold off while the dollar strengthened.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1052,11 +1077,6 @@
         "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
-      },
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
       },
       "priority": "normal"
     },
@@ -5110,26 +5130,6 @@
       },
       "translation_version": 3,
       "priority": "high"
-    },
-    {
-      "title": "Colombia, US Seek Closer Ties After Drone Attack on Leader",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/colombia-us-seek-closer-ties-after-drone-attack-on-president",
-      "published_at": "2026-12-10T15:35:51Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Colombia and the US discussed strengthening security ties after a deadly drone attack that apparently targeted President Abelardo de la Espriella, the Colombian presidency said Thursday.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
