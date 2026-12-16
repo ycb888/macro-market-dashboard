@@ -1,69 +1,115 @@
 {
-  "checked_at": "2026-12-16T02:59:22Z",
-  "collected_at": "2026-12-16T02:59:22Z",
+  "checked_at": "2026-12-16T03:43:43Z",
+  "collected_at": "2026-12-16T03:43:43Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
-      "latest_published_at": "2026-12-16T02:33:16Z"
+      "last_success_at": "2026-12-16T03:43:43Z",
+      "latest_published_at": "2026-12-16T03:33:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-16T01:11:43Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-16T02:17:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
-      "latest_published_at": "2026-12-16T00:16:03Z"
+      "last_success_at": "2026-12-16T03:43:43Z",
+      "latest_published_at": "2026-12-16T03:00:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-16T02:34:59Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T02:59:22Z",
+      "last_success_at": "2026-12-16T03:43:43Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+      "published_at": "2026-12-16T03:22:41Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Copper rebounded from a one-year low as investors weighed supply disruptions to China, while concerns lingered over artificial intelligence spending and Federal Reserve tightening.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "工业金属",
+        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
+        "watch": "铜期货、制造业 PMI、库存",
+        "basis": "需求验证"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "铜"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/solar-group-gcl-shares-tumble-on-probe-by-chinese-regulator",
+      "published_at": "2026-12-16T03:08:27Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The shares of subsidiaries of GCL Group plunged on Wednesday, after the energy company said the firm and its chairman Zhu Gongshan were under investigation by China’s securities regulator.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉个股",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉个股"
+      },
+      "priority": "normal"
+    },
     {
       "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
@@ -121,9 +167,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal",
       "facts_zh": "上海期货交易所在大雾提前关键合同交付日期推迟发货后，第二次采取措施缓解铜市场历史性的挤压.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
@@ -142,8 +188,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call",
@@ -162,9 +208,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "全球投资者退出台湾科技重股市场，让其央行在星期四政策会议之前陷入了令人不快的两难境地:提高利率以支撑货币或冒台湾元更深的滑坡风险。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
@@ -207,8 +253,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
@@ -275,14 +321,14 @@
       "priority": "normal"
     },
     {
-      "title": "Asian Stocks Slide to 8-Month Low, Bitcoin Falls: Markets Wrap",
+      "title": "Asian Stocks Pare Losses After Hitting 8-Month Low: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-15T22:06:31Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "A selloff in Asian equities deepened as the prospect of further Federal Reserve interest-rate hikes compounded concerns over the mounting costs of building the infrastructure needed to power the artificial-intelligence boom.",
+      "facts": "Asian stocks pared losses after touching an eight-month low, helped by a rebound in heavyweight technology shares. Oil prices rose.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -290,11 +336,6 @@
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
-      },
-      "facts_zh": "随着美联储利率进一步上扬的前景，亚洲股票的售出进一步加深，增加了人们对建设人为智能繁荣所需的基础设施费用不断增加的关切。",
-      "reported_move": {
-        "direction": "down",
-        "market": "亚太股市"
       },
       "priority": "normal"
     },
@@ -359,8 +400,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
@@ -4570,8 +4611,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "CPI for all items decreases 0.1% in November; gasoline falls",
@@ -4590,8 +4631,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
@@ -5114,47 +5155,6 @@
       "priority": "normal"
     },
     {
-      "title": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-five-year-bond-sale-demand-in-line-with-12-month-average-mxh0bg3b",
-      "published_at": "2026-12-10T03:38:05Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Japan’s five-year government bond auction drew tepid demand as investors assessed the prospect of further interest-rate hikes by the Bank of Japan.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "日本五年的政府债券拍卖吸引了恐慌的需求，因为投资者评估了日本银行进一步提高利率的前景。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Asia’s Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/asia-s-rate-hike-cycle-nears-peak-on-receding-risk-of-inflation-from-oil-ai",
-      "published_at": "2026-12-10T03:23:14Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Asia was first mover in the global rate-hiking cycle of 2026, and now it’s approaching the exit.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
       "title": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_at": "2026-12-09T19:00:00Z",
@@ -5171,9 +5171,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "美联储发布FOMC声明",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -5192,8 +5192,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -5212,9 +5212,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high",
       "facts_zh": "阿拉斯加的运输燃料市场受到其广阔的地理，亚北极气候和崎岖的地形的严重影响. 喷气燃料需求在阿拉斯加尤其强劲，因为空中旅行是连接边远社区的必要条件.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
@@ -5233,9 +5233,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high",
       "facts_zh": "亚利桑那州是该国人口增长最快的州之一，导致对运输燃料的需求不断增长。它也是PADD 5中唯一一个没有任何石油炼油厂运营的州，通过管道从南加利福尼亚州，新墨西哥州和德克萨斯州接收炼油产品.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "U.S. International Trade in Goods and Services, October 2026",
@@ -5254,8 +5254,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
@@ -5274,8 +5274,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
@@ -5294,8 +5294,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share",
@@ -5314,8 +5314,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "GDP by County and Personal Income by County, 2025",
@@ -5334,8 +5334,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
@@ -5354,8 +5354,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
@@ -5374,8 +5374,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Personal Income and Outlays, October 2026",
@@ -5394,8 +5394,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -5414,8 +5414,8 @@
         "watch": "会议纪要、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Activities of U.S. Multinational Enterprises, 2024",
@@ -5434,8 +5434,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Oil flows through Middle East chokepoints increased in the third quarter",
@@ -5454,9 +5454,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
       "facts_zh": "根据我们最近发表的《全球能源安全数据》,2026年第三季度，通过中东主要阻塞点的集体石油运输量增加了19%(3Q26)。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -5475,8 +5475,8 @@
         "watch": "政策措辞、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
@@ -5495,8 +5495,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "U.S. natural gas inventories end injection season above normal levels",
@@ -5515,8 +5515,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
@@ -5535,9 +5535,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "美联储公布2027年联邦公开市场委员会会议订正暂定时间表.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
@@ -5556,8 +5556,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "CPI for all items increases 0.4% in October; shelter rises",
@@ -5576,8 +5576,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
@@ -5596,8 +5596,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
@@ -5616,8 +5616,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Refineries have shifted production away from gasoline to middle distillates",
@@ -5636,8 +5636,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
@@ -5656,8 +5656,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Personal Income and Outlays, September 2026",
@@ -5676,8 +5676,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -5696,9 +5696,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "美联储发布FOMC声明",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "CPI for all items increases 0.6% in September; gasoline rises",
@@ -5717,8 +5717,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
@@ -5737,8 +5737,8 @@
         "watch": "会议纪要、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
@@ -5757,8 +5757,8 @@
         "watch": "政策措辞、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Both payroll employment (+29,000) and unemployment rate (4.2%) change little in September",
@@ -5777,8 +5777,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "U.S. International Transactions and Investment Position, 2nd Quarter 2026",
@@ -5797,8 +5797,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -5817,9 +5817,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "美联储发布FOMC声明",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
@@ -5838,8 +5838,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     }
   ]
 }
