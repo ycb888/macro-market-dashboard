@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "2023年末选举以来，波兰股票的估值翻了一番，但据经纪人说，这一集会将适得其反，因为明年的议会投票成为投资者的一个主要风险。",
+      "translation_version": 3
     },
     {
       "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
@@ -381,7 +383,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲股票在跌入八个月的低点之后，在地方当局介入支持市场的投机中，重量级技术份额出现反弹，从而消除了损失。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
