@@ -102,7 +102,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
@@ -802,7 +803,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "由于波斯湾航运面临新一轮袭击，即使流动证明具有弹性，石油在滑行后攀升到四个月的低地，似乎售出过度.",
+      "translation_version": 3
     },
     {
       "title": "Stock Market Today: Dow, S&P Live Updates for December 16",
@@ -821,7 +824,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
