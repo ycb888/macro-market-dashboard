@@ -81,7 +81,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Fed Chairman Warsh’s Favorite US Job Market Gauge Raises Eyebrows",
@@ -503,7 +504,8 @@
         "direction": "up",
         "market": "铜"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
@@ -760,7 +762,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "技术储备促使美国股权期货上升，这是在最近两届会议中，美国股权的回升都因损失而提前获得巨大收益之后的最新尝试。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
