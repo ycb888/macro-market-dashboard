@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "台湾的股票从早期的出售中急剧回升，贸易商指出，该岛政府支持的稳定基金可能会进行干预。",
+      "translation_version": 3
     },
     {
       "title": "Poland’s Stock Boom Set to Cool as Election Risk Clouds Outlook",
@@ -212,7 +214,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "印尼表示, 修正与美国的贸易协定, 将把商品关税从19%降低到18%，同时让东南亚国家更有能力接受美国正在进行的工业过剩调查。",
+      "translation_version": 3
     },
     {
       "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports",
@@ -401,7 +405,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国期货攀升，亚洲股票从八个月的低点恢复过来，而重量级技术股份的聚集和某些市场当局介入支持股票的猜测则支持了这一点。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
