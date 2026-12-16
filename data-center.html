@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b111b">
+  <meta name="description" content="核对风险评分及历史收益，查看观测期、采集时间和数据来源，导出指标历史。">
+  <title>数据中心 · 宏观市场看板</title>
+  <link rel="stylesheet" href="css/market-news.css?v=261215">
+  <link rel="stylesheet" href="css/dashboard.css?v=261215">
+  <script src="js/market-data.js?v=261215" defer></script>
+  <script src="js/analytics.js?v=261215" defer></script>
+  <script src="js/data-center.js?v=261215" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <nav class="wrap site-nav" aria-label="站点导航">
+      <a class="site-name" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>宏观市场看板</a>
+      <div class="nav-items">
+        <a href="./#overview">市场总览</a>
+        <a href="./#policy">政策与流动性</a>
+        <a href="./#macro">宏观日历</a>
+        <a href="market-news.html">市场新闻</a>
+        <a class="current" aria-current="page" href="data-center.html">数据中心</a>
+      </div>
+      <label class="zone"><span aria-hidden="true"></span><select id="time-zone" aria-label="显示时区">
+        <option value="America/Chicago">芝加哥时间</option>
+        <option value="Asia/Shanghai">北京时间</option>
+      </select></label>
+    </nav>
+  </header>
+  <main class="wrap dashboard">
+    <div class="page-heading">
+      <h1>数据中心</h1>
+      <p class="data-status" id="stamp" role="status">正在读取快照…</p>
+    </div>
+    <div class="dashboard-columns signal-grid" id="signals">
+      <section class="panel" aria-label="历史风险回测">
+        <div class="section-heading">
+          <h2>风险信号回测</h2>
+          <div class="segments" id="horizon">
+            <button data-days="5" aria-pressed="false">5 日</button>
+            <button data-days="20" aria-pressed="true">20 日</button>
+            <button data-days="60" aria-pressed="false">60 日</button>
+          </div>
+        </div>
+        <p class="panel-note" id="sample"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>风险等级</th><th>样本数</th><th>平均涨跌</th><th>中位数</th><th>上涨比例</th></tr></thead>
+            <tbody id="returns"></tbody>
+          </table>
+        </div>
+        <p class="panel-note">按共同观测日的风险分组，从下一交易日收盘起计算标普 500 价格回报。样本区间重叠，未扣费用和税费。历史数据可能经过修订，信用利差有发布时差，结果仅供复盘。</p>
+      </section>
+      <section class="panel">
+        <h2>评分规则</h2>
+        <p class="panel-note" id="reading"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>分项</th><th>0 分</th><th>1 分</th><th>2 分</th></tr></thead>
+            <tbody>
+              <tr><td>63 日高点回撤幅度</td><td>&lt; 5%</td><td>5% 至 &lt;10%</td><td>≥ 10%</td></tr>
+              <tr><td>VIX</td><td>&lt; 20</td><td>20 至 &lt;30</td><td>≥ 30</td></tr>
+              <tr><td>高收益债利差变化</td><td>&lt; 25 bp</td><td>25 至 &lt;50 bp</td><td>≥ 50 bp</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="panel-note">取三项都有观测的日期，利差对比此前第 20 个美股交易日。三项等权相加，0–1 平稳，2–3 关注，4–5 偏高，6 高压。阈值为经验设定，分数衡量市场压力。</p>
+      </section>
+    </div>
+
+    <section class="panel topic" id="history">
+      <div class="section-heading">
+        <h2>历史数据</h2>
+        <div class="chart-options">
+          <select id="series" aria-label="历史指标"></select>
+          <button class="refresh" id="export">导出 CSV</button>
+        </div>
+      </div>
+      <p class="panel-note" id="history-note"></p>
+      <div class="table-wrap history-table">
+        <table>
+          <thead><tr><th>观测日期</th><th>数值</th><th>较前值</th></tr></thead>
+          <tbody id="history-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="topic" id="health">
+      <div class="section-heading">
+        <h2>指标与数据源</h2>
+        <div class="segments" id="filter">
+          <button data-filter="all" aria-pressed="true">全部</button>
+          <button data-filter="warning" aria-pressed="false">需留意</button>
+        </div>
+      </div>
+      <div class="panel">
+        <p class="panel-note" id="health-note"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>指标</th><th>最新值</th><th>一年分位</th><th>观测日期</th><th>成功采集</th><th>状态</th><th>来源</th></tr></thead>
+            <tbody id="health-rows"></tbody>
+          </table>
+        </div>
+        <details class="methodology">
+          <summary>数据口径与时效</summary>
+          <p>一天按 UTC 自然日计。观测滞后与采集时间分开判断，油价现货允许 4 天发布时差。超 13 小时未成功采集、沿用旧值或超过序列时限的项目列入「需留意」。</p>
+          <p>一年分位按最近 365 天的观测值排序，相等值计半权。少于 10 个观测或覆盖不足 300 天时留空。等权相对强弱取 RSP 与 SPY 的复权价格比，计算过去 20 个共同交易日的变化。</p>
+          <p>美元净流动性代理按美联储总资产 WALCL 减财政部账户 WDTGAL，再减隔夜逆回购 RRPONTSYD。余额统一为亿美元，仅取三项重合的日期，反映部分流动性变化。</p>
+          <p>美国 CPI 与核心 CPI 同比采用未季调指数，环比采用季调指数。非农新增为季调就业人数的月差。远期市盈率取 State Street 公布的标普 500 指数 FY1 估值，历史从本站开始采集之日积累。</p>
+        </details>
+      </div>
+    </section>
+    <footer class="dashboard-footer">
+      <a href="./">← 返回市场总览</a><a href="market-news.html#news-sources">新闻来源状态 ↗</a>
+    </footer>
+  </main>
+</body>
+</html>

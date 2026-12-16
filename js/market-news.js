@@ -9,10 +9,9 @@
   };
   const directions = { bullish: "利好", bearish: "利空", mixed: "分化", watch: "待确认" };
   const marketData = window.marketData;
-  const dateTime = new Intl.DateTimeFormat("zh-CN", {
-    timeZone: "Asia/Shanghai", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
-    hourCycle: "h23",
-  });
+  const { dateTime, zoneName } = marketData;
+  const search = byId("search");
+  let mode = "all";
   const number = new Intl.NumberFormat("zh-CN", { maximumFractionDigits: 2 });
   const signed = new Intl.NumberFormat("zh-CN", { maximumFractionDigits: 2, signDisplay: "exceptZero" });
 
@@ -58,7 +57,28 @@
     facts.lang = item.facts_zh ? "zh-CN" : "en";
     const basis = item.facts_basis === "headline" ? "依据标题" : item.facts_zh ? "" : "来源英文";
     set(".event-facts-label", basis ? `内容摘要 · ${basis}` : "内容摘要");
+    if (item.facts_zh && item.facts) {
+      const source = document.createElement("details");
+      source.className = "source-text";
+      const summary = document.createElement("summary");
+      summary.textContent = "查看英文原文";
+      const body = document.createElement("p");
+      body.lang = "en";
+      body.textContent = item.facts;
+      source.append(summary, body);
+      facts.after(source);
+    }
 
+    row.querySelector(".priority-tag").hidden = item.priority !== "high";
+    for (const related of item.related || []) {
+      if (!related.url?.startsWith("https://")) continue;
+      const a = document.createElement("a");
+      a.href = related.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = "同题报道 · " + related.source + " ↗";
+      row.querySelector(".related").append(a);
+    }
     const movement = marketData.reportedMove(item);
     row.querySelector(".event-observed").hidden = !movement;
     if (movement) set(".event-move", movement);
@@ -66,9 +86,9 @@
     const impact = item.impact;
     const tag = row.querySelector(".tag");
     tag.dataset.direction = impact.direction;
-    tag.textContent = directions[impact.direction];
+    tag.textContent = impact.direction === "watch" && impact.basis !== "待确认" ? "跟踪" : directions[impact.direction];
     set(".event-market", impact.market);
-    set(".event-basis", impact.basis);
+    set(".event-basis", impact.basis === "待确认" ? "" : impact.basis);
     set(".event-summary", impact.summary);
     set(".event-watch", `关注 ${impact.watch}`);
     return row;
@@ -79,8 +99,12 @@
     const [hours, category, direction, publisher] = controls.map((control) => control.value);
     const now = Date.now();
     const cutoff = now - Number(hours) * hour;
+    const query = search.value.trim().toLocaleLowerCase();
     const items = snapshot.items.filter((item) => {
+      if (mode === "important" && item.priority !== "high") return false;
       if (!safeArticle(item)) return false;
+      if (query && ![item.title, item.facts, item.facts_zh, item.impact.market, item.impact.watch, item.source]
+        .some((part) => part?.toLocaleLowerCase().includes(query))) return false;
       const published = Date.parse(item.published_at);
       const groupMatches = publisher === "official"
         ? !["bloomberg", "bbc"].includes(item.group)
@@ -93,12 +117,41 @@
 
     const limit = Math.min(visibleLimit, items.length);
     events.replaceChildren(...items.slice(0, limit).map(createEvent));
-    itemCount.textContent = items.length ? `${limit} / ${items.length} 条 · 北京时间` : "";
+    itemCount.textContent = items.length ? `${limit} / ${items.length} 条 · ${zoneName}` : "";
     streamStatus.hidden = items.length > 0;
     streamStatus.textContent = now - Date.parse(snapshot.collected_at) > 168 * hour
-      ? "快照已超过 7 天。可以从右侧链接查看来源的最新发布。"
+      ? "快照已超过 7 天。可通过来源链接查阅最新发布。"
       : "这个时间范围内没有匹配事件。可以延长时间范围或清除筛选。";
     more.hidden = items.length <= visibleLimit;
+  }
+
+  function renderOfficial() {
+    const list = byId("notice-list");
+    list.replaceChildren();
+    const official = snapshot.items.filter((item) => safeArticle(item) && Date.now() - Date.parse(item.published_at) <= 95 * 24 * hour);
+    const notices = [
+      ["美联储议息声明", official.find((item) => item.group === "fed" && /issues FOMC statement/i.test(item.title))],
+      ["美联储经济预测", official.find((item) => item.group === "fed" && /economic projections/i.test(item.title))],
+      ["美国劳工统计局", official.find((item) => item.group === "bls")],
+      ["美国经济分析局", official.find((item) => item.group === "bea")],
+    ];
+    for (const [label, item] of notices) {
+      if (!item) continue;
+      const anchor = document.createElement("a");
+      anchor.href = item.url;
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+      const heading = document.createElement("strong");
+      heading.textContent = label + " ↗";
+      const date = document.createElement("time");
+      date.dateTime = item.published_at;
+      date.textContent = dateTime.format(new Date(item.published_at));
+      const title = document.createElement("span");
+      title.textContent = item.title;
+      anchor.append(heading, date, title);
+      list.append(anchor);
+    }
+    if (!list.children.length) list.textContent = "暂缺近期官方发布，请查看消息源。";
   }
 
   function renderFeedStatus() {
@@ -107,7 +160,7 @@
     const late = age > marketData.NEWS_MAX_AGE;
     const qualifiers = [retainedFrom, late ? "超过 90 分钟未更新" : ""].filter(Boolean);
     feedStatus.dataset.state = late ? "warning" : "ok";
-    feedStatus.textContent = `上次成功采集 ${stamp} 北京时间${qualifiers.length ? ` · ${qualifiers.join(" · ")}` : ""}`;
+    feedStatus.textContent = `上次成功采集 ${stamp} ${zoneName}${qualifiers.length ? ` · ${qualifiers.join(" · ")}` : ""}`;
 
     const feeds = Object.values(snapshot.feeds);
     for (const label of document.querySelectorAll("[data-feed-state]")) {
@@ -119,7 +172,7 @@
       if (!working) label.textContent = "暂不可用";
       else if (working < group.length) label.textContent = "部分可用";
       else label.textContent = late ? "采集延迟" : "已同步";
-      label.title = latest ? `来源最新发布 ${dateTime.format(new Date(latest))} 北京时间` : "";
+      label.title = latest ? `来源最新发布 ${dateTime.format(new Date(latest))} ${zoneName}` : "";
     }
   }
 
@@ -149,6 +202,7 @@
       loading = false;
     }
     if (snapshot) {
+      renderOfficial();
       renderFeedStatus();
       renderEvents();
     }
@@ -157,9 +211,10 @@
   const metrics = [
     { key: "sp500", label: "标普 500", unit: "", change: "%" },
     { key: "vix", label: "VIX 波动率", unit: "", change: "点" },
-    { key: "ust2y", label: "美国 2 年期国债", unit: "%", change: "bp" },
+    { key: "ust2y", label: "2 年期美债收益率", unit: "%", change: "bp" },
+    { key: "ust10y", label: "10 年期美债收益率", unit: "%", change: "bp" },
     { key: "hy_oas", label: "美国高收益债 OAS", unit: "%", change: "bp" },
-    { key: "wti", label: "WTI 现货", unit: "美元", change: "%" },
+    { key: "wti_future", label: "WTI 期货 · 美元/桶", unit: "", change: "%" },
   ];
 
   function changeText(metric, current, previous) {
@@ -182,7 +237,7 @@
     const article = document.createElement("article");
     article.className = "metric";
     const title = document.createElement("h3");
-    if (series) {
+    if (series?.url?.startsWith("https://")) {
       const link = document.createElement("a");
       link.href = series.url;
       link.target = "_blank";
@@ -197,7 +252,7 @@
     row.className = "metric-data";
     const value = document.createElement("span");
     value.className = "metric-value";
-    value.textContent = current ? `${number.format(current.value)}${metric.unit === "美元" ? " 美元" : metric.unit}` : "—";
+    value.textContent = current ? `${number.format(current.value)}${metric.unit}` : "—";
     row.append(value);
     if (current && previous) {
       const delta = document.createElement("span");
@@ -212,7 +267,7 @@
     if (current) date.dateTime = current.date;
     date.textContent = current ? current.date : "暂无数据";
     if (series?.last_success_at) {
-      date.title = `上次成功采集 ${dateTime.format(new Date(series.last_success_at))} 北京时间 · ${series.source}`;
+      date.title = `上次成功采集 ${dateTime.format(new Date(series.last_success_at))} ${zoneName} · ${series.source}`;
     }
     article.append(title, row, date);
     const status = marketData.indicatorHealth(series, current?.date);
@@ -230,13 +285,18 @@
     let series = {};
     try {
       const { data } = await window.marketData.load(
-        "market_dashboard.json", 18 * hour, window.marketData.validDashboard
+        "market_dashboard.json", 13 * hour, window.marketData.validDashboard
       );
       series = data.series;
     } catch {
       // The article list remains available when the market snapshot cannot be read.
     }
-    byId("metrics").replaceChildren(...metrics.map((metric) => metricCard(metric, series[metric.key])));
+    byId("metrics").replaceChildren(...metrics.map((metric) => {
+      if (metric.key === "wti_future" && !series.wti_future && series.wti) {
+        return metricCard({ ...metric, label: "WTI 现货 · 美元/桶" }, series.wti);
+      }
+      return metricCard(metric, series[metric.key]);
+    }));
   }
 
   const social = byId("social-news");
@@ -261,6 +321,33 @@
     document.head.append(script);
   });
 
+  function setMode(value) {
+    mode = value;
+    for (const button of byId("priority").querySelectorAll("button")) {
+      button.setAttribute("aria-pressed", String(mode === button.dataset.mode));
+    }
+    const archive = mode === "official";
+    controls[0].value = archive ? "2280" : "48";
+    controls[0].disabled = archive;
+    controls[0].lastElementChild.hidden = !archive;
+    controls[3].value = archive ? "official" : "";
+    controls[3].disabled = archive;
+    controls[1].value = controls[2].value = search.value = "";
+    visibleLimit = pageSize;
+    renderEvents();
+  }
+  byId("show-official").addEventListener("click", () => {
+    setMode("official");
+    byId("stream-heading").scrollIntoView();
+  });
+  byId("priority").addEventListener("click", (event) => {
+    if (event.target.dataset.mode) setMode(event.target.dataset.mode);
+  });
+  search.addEventListener("input", () => {
+    visibleLimit = pageSize;
+    renderEvents();
+  });
+
   for (const control of controls) {
     control.addEventListener("change", () => {
       visibleLimit = pageSize;
@@ -278,6 +365,9 @@
   loadNews();
   loadMetrics();
   window.setInterval(() => {
-    if (!document.hidden) loadNews();
+    if (!document.hidden) {
+      loadNews();
+      loadMetrics();
+    }
   }, 5 * 60_000);
 })();

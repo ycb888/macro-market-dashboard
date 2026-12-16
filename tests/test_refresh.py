@@ -7,8 +7,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from fetch_dashboard import due, fetch_fred, read_fred, record, update_series
-from fetch_market_news import build_snapshot, updated_item
+from economic_calendar import refresh_calendar
+from fetch_dashboard import due, fetch_fred, read_fred, record, transform, update_series
+from fetch_market_news import build_snapshot, select_items, updated_item
 from market_news_rules import classify, reported_move
 from news_quality import acceptable_translation
 
@@ -17,6 +18,25 @@ NOW = datetime(2026, 12, 8, 20, tzinfo=UTC)
 
 
 class MarketDataTests(unittest.TestCase):
+    def test_transform_compares_calendar_months_and_scales_payroll(self):
+        levels = {"2025-12-01": 100, "2026-09-01": 100, "2026-11-01": 102, "2026-12-01": 103}
+        self.assertEqual(transform("cpi", levels), {"2026-12-01": 3.0})
+        self.assertEqual(transform("core_cpi_mom", levels), {"2026-12-01": .9804})
+        self.assertEqual(transform("payroll", levels), {"2026-12-01": 1000})
+        self.assertEqual(transform("payroll", {"2025-12-01": 102, "2026-01-01": 100}), {"2026-01-01": -2000})
+
+    def test_liquidity_inputs_share_units(self):
+        day = "2026-11-25"
+        for key, amount in [("fed_assets", 1200), ("tga", 1200), ("rrp", 1.2)]:
+            self.assertEqual(transform(key, {day: amount}), {day: 12})
+
+    def test_different_cpi_methods_are_not_spliced(self):
+        old = record("cpi", "CPI", "growth", "monthly", "FRED", "https://fred.stlouisfed.org/series/CPIAUCSL",
+                     {"2026-10-01": 4.1})
+        new = {**old, "url": "https://fred.stlouisfed.org/series/CPIAUCNS", "history": [["2026-11-01", 3.7]]}
+        updated, _ = update_series({"cpi": old}, ["cpi"], {"cpi": new}, NOW)
+        self.assertEqual(updated["cpi"]["history"], [["2026-11-01", 3.7]])
+
     def test_success_and_retry_clocks_are_independent(self):
         accepted = {"fetch_status": "ok", "last_success_at": (NOW - timedelta(minutes=30)).isoformat()}
         failed = {**accepted, "fetch_status": "retained", "last_attempt_at": accepted["last_success_at"]}
@@ -56,7 +76,44 @@ class MarketDataTests(unittest.TestCase):
         self.assertIn("https://alfred.stlouisfed.org", download.call_args.args[0])
 
 
+class CalendarTests(unittest.TestCase):
+    def calendar(self, previous, now, **data):
+        event = dict(id="1", source="MarketWatch", at="2026-12-08T19:00:00Z", **data)
+        with patch("economic_calendar.SOURCES", {"MarketWatch": ("test", lambda _: [event])}):
+            return refresh_calendar(previous, now, lambda _: b"payload")
+
+    def test_preserve_forecast_captured_before_release(self):
+        first = self.calendar({}, NOW - timedelta(hours=2), forecast="0.4%")
+        missing = self.calendar(first, NOW - timedelta(minutes=75))
+        final = self.calendar(missing, NOW, forecast="0.2%", actual="0.3%")
+        event = final["events"][0]
+        self.assertEqual(event["forecast"], "0.4%")
+        self.assertEqual(event["forecast_at"], "2026-12-08T18:00:00Z")
+        self.assertEqual(event["actual"], "0.3%")
+
+    def test_post_release_forecast_is_not_backdated(self):
+        final = self.calendar({}, NOW, forecast="0.2%", actual="0.3%")
+        self.assertNotIn("forecast_at", final["events"][0])
+
+
 class NewsTests(unittest.TestCase):
+    def test_official_releases_have_their_own_retention_window(self):
+        items = [{"group": "fed", "url": f"https://www.federalreserve.gov/{days}", "title": "Federal Reserve issues FOMC statement",
+                  "published_at": (NOW - timedelta(days=days)).isoformat()} for days in (10, 58, 96)]
+        with patch("fetch_market_news.fetch", return_value=None):
+            result = build_snapshot({"items": items}, NOW)
+        self.assertEqual(len(result["items"]), 2)
+        self.assertTrue(all(item["priority"] == "high" for item in result["items"]))
+
+    def test_same_headline_links_sources_and_does_not_predict_a_move(self):
+        event = {"title": "Gold Falls as Markets Await Fed Decision", "published_at": "2026-12-07T13:00:00Z"}
+        merged = select_items([{**event, "url": "https://" + group + ".com", "group": group, "source": group}
+                               for group in ("bloomberg", "bbc")])
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["related"][0]["source"], "bbc")
+        self.assertEqual(merged[0]["reported_move"]["direction"], "down")
+        self.assertEqual(classify(event["title"])[1]["direction"], "watch")
+
     def test_reported_futures_are_not_a_forward_market_signal(self):
         title = "US Stock Futures Rise as Nvidia Gains After Four-Day Rout"
         self.assertEqual(reported_move(title), {"direction": "up", "market": "美股股指期货"})
@@ -73,6 +130,9 @@ class NewsTests(unittest.TestCase):
         self.assertFalse(acceptable_translation(source, "美联储加息25%，利率升至4.75个基点。"))
         self.assertFalse(acceptable_translation(source, "美联储加息25个基点，利率升至4.57%。"))
         self.assertFalse(acceptable_translation("Nvidia stock rose.", "股价上涨，"))
+        self.assertFalse(acceptable_translation("US Treasuries rallied.", "美国的国库就像股票滑动一样。"))
+        self.assertFalse(acceptable_translation("Gold fell.", "黄金上涨。"))
+        self.assertTrue(acceptable_translation("Treasuries rallied.", "美债上涨。"))
 
     def test_old_corrupt_translation_is_removed_before_publication(self):
         item = {"title": "US Stocks Rise", "facts": "US stocks rose.", "facts_zh": "美股上涨。 தமிழ்",

@@ -10,6 +10,7 @@ import io
 import json
 import math
 from pathlib import Path
+import re
 import sys
 from time import sleep
 from urllib.error import HTTPError
@@ -18,6 +19,8 @@ from urllib.request import Request, urlopen
 from zipfile import BadZipFile, ZipFile
 from zoneinfo import ZoneInfo
 
+from economic_calendar import refresh_calendar
+
 
 OUTPUT = Path(__file__).resolve().parents[1] / "data" / "market_dashboard.json"
 FRED = {
@@ -25,14 +28,27 @@ FRED = {
     "nasdaq": ("NASDAQCOM", "纳斯达克综合", "index", "daily"),
     "vix": ("VIXCLS", "VIX 波动率", "points", "daily"),
     "ust2y": ("DGS2", "美国 2 年期国债收益率", "rate", "daily"),
+    "ust10y": ("DGS10", "10 年期美债收益率", "rate", "daily"),
+    "breakeven": ("T10YIE", "10 年期盈亏平衡通胀率", "rate", "daily"),
     "real10y": ("DFII10", "美国 10 年期实际收益率", "rate", "daily"),
     "yield_curve": ("T10Y2Y", "美债 10 年－2 年利差", "rate", "daily"),
+    "ig_oas": ("BAMLC0A0CM", "投资级债 OAS", "rate", "daily"),
+    "fed_lower": ("DFEDTARL", "联邦基金目标下限", "rate", "daily"),
+    "fed_upper": ("DFEDTARU", "联邦基金目标上限", "rate", "daily"),
+    "fed_assets": ("WALCL", "美联储总资产", "balance", "weekly"),
+    "tga": ("WDTGAL", "财政部一般账户 TGA", "balance", "weekly"),
+    "rrp": ("RRPONTSYD", "隔夜逆回购 ON RRP", "balance", "daily"),
     "hy_oas": ("BAMLH0A0HYM2", "美国高收益债 OAS", "rate", "daily"),
     "brent": ("DCOILBRENTEU", "布伦特现货", "oil", "daily"),
     "wti": ("DCOILWTICO", "WTI 现货", "oil", "daily"),
     "dollar": ("DTWEXBGS", "美联储广义美元指数", "index", "daily"),
     "nfci": ("NFCI", "芝加哥联储金融状况指数", "decimal", "weekly"),
-    "cpi": ("CPIAUCSL", "美国 CPI 同比", "growth", "monthly"),
+    "cpi": ("CPIAUCNS", "CPI 同比 · 未季调", "growth", "monthly"),
+    "cpi_mom": ("CPIAUCSL", "CPI 环比 · 季调", "growth", "monthly"),
+    "core_cpi": ("CPILFENS", "核心 CPI 同比 · 未季调", "growth", "monthly"),
+    "core_cpi_mom": ("CPILFESL", "核心 CPI 环比 · 季调", "growth", "monthly"),
+    "ppi": ("PPIFIS", "最终需求 PPI 环比 · 季调", "growth", "monthly"),
+    "payroll": ("PAYEMS", "新增非农就业 · 季调", "people", "monthly"),
     "core_pce": ("PCEPILFE", "美国核心 PCE 同比", "growth", "monthly"),
     "unemployment": ("UNRATE", "美国失业率", "growth", "monthly"),
     "claims": ("ICSA", "美国初请失业金人数", "people", "weekly"),
@@ -41,20 +57,31 @@ FRED = {
     "japan_cli": ("JPNLOLITOAASTSAM", "日本 OECD 领先指标", "points", "monthly"),
 }
 QUOTES = {
+    "gold": ("GC=F", "黄金期货"),
+    "copper": ("HG=F", "铜期货"),
+    "wti_future": ("CL=F", "WTI 原油期货"),
+    "brent_future": ("BZ=F", "布伦特期货"),
+    "move": ("^MOVE", "MOVE 美债波动率"),
+    "jpy": ("JPY=X", "美元兑日元"),
+    "cny": ("CNY=X", "美元兑人民币"),
     "shanghai": ("000001.SS", "上证综指"),
     "hang_seng": ("^HSI", "恒生指数"),
     "nikkei": ("^N225", "日经 225"),
     "eurostoxx": ("^STOXX50E", "欧洲斯托克 50"),
 }
 QUOTE_FALLBACKS = {"sp500": "^GSPC", "nasdaq": "^IXIC", "vix": "^VIX"}
-TREASURY_FALLBACKS = ("ust2y", "real10y", "yield_curve")
+QUOTE_KINDS = {"gold": "gold", "copper": "copper", "wti_future": "oil", "brent_future": "oil",
+               "move": "points", "jpy": "fx", "cny": "fx"}
+TREASURY_FALLBACKS = ("ust2y", "ust10y", "real10y", "yield_curve")
+STATE_STREET = "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy"
+MAX_HISTORY = 650
 MAX_BYTES = 2_000_000
 
 
 def observation_limit(key, frequency):
     if key in ("brent", "wti"):
-        return 10
-    return {"daily": 5, "weekly": 16, "monthly": 85}[frequency]
+        return 4
+    return {"daily": 4, "weekly": 14, "monthly": 85}[frequency]
 
 
 def download(url, *, attempts=1, timeout=12):
@@ -109,7 +136,7 @@ def read_fred(series, start, *, attempts=1, archive=False):
 
 
 def read_quote(code, adjusted, now):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(code, safe='')}?range=1y&interval=1d"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(code, safe='')}?range=2y&interval=1d"
     entry = json.loads(download(url, attempts=2))["chart"]["result"][0]
     meta = entry["meta"]
     zone = ZoneInfo(meta["exchangeTimezoneName"])
@@ -118,16 +145,24 @@ def read_quote(code, adjusted, now):
     cutoff = periods.get("start", 0) if now.timestamp() < periods.get("end", 0) else float("inf")
     indicators = entry["indicators"]
     values = indicators["adjclose"][0]["adjclose"] if adjusted else indicators["quote"][0]["close"]
-    return {
+    history = {
         datetime.fromtimestamp(stamp, zone).date().isoformat(): round(value, 6)
         for stamp, value in zip(entry["timestamp"], values)
         if stamp < cutoff and isinstance(value, (int, float)) and math.isfinite(value)
     }
 
+    # Some markets publish the final regular quote before filling the daily bar.
+    last_trade = meta.get("regularMarketTime")
+    last_price = meta.get("regularMarketPrice")
+    if (not adjusted and meta.get("instrumentType") == "INDEX" and last_trade
+            and last_trade < cutoff and isinstance(last_price, (float, int)) and math.isfinite(last_price)):
+        history.setdefault(datetime.fromtimestamp(last_trade, zone).date().isoformat(), round(last_price, 6))
+    return history
+
 
 def read_treasury(now, real=False):
     rate_type = "daily_treasury_real_yield_curve" if real else "daily_treasury_yield_curve"
-    data = {"ust2y": {}, "yield_curve": {}, "real10y": {}}
+    data = {key: {} for key in TREASURY_FALLBACKS}
     paths = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
     for year in (now.year, now.year - 1):
         url = f"{paths}/daily-treasury-rates.csv/{year}/all?" + urlencode({
@@ -148,6 +183,7 @@ def read_treasury(now, real=False):
                 else:
                     two_year = float(row["2 Yr"])
                     data["ust2y"][day] = two_year
+                    data["ust10y"][day] = ten_year
                     data["yield_curve"][day] = round(ten_year - two_year, 2)
             except (KeyError, ValueError, TypeError):
                 continue
@@ -163,6 +199,37 @@ def yoy(history):
     return result
 
 
+def transform(key, history):
+    if key in ("cpi", "core_cpi", "core_pce"):
+        return yoy(history)
+    if key in ("cpi_mom", "core_cpi_mom", "ppi", "payroll"):
+        changes = {}
+        for day, value in history.items():
+            prior_day = (datetime.fromisoformat(day) - timedelta(days=1)).replace(day=1)
+            prior = history.get(prior_day.date().isoformat())
+            if prior:
+                change = (value - prior) * 1000 if key == "payroll" else (value / prior - 1) * 100
+                changes[day] = round(change, 4)
+        return changes
+    # All balance sheet amounts are displayed in hundreds of millions of USD.
+    if key in ("fed_assets", "tga", "rrp"):
+        scale = 10 if key == "rrp" else .01
+        return {day: round(value * scale, 4) for day, value in history.items()}
+    return history
+
+
+def read_forward_pe():
+    page = download(STATE_STREET).decode("utf-8")
+    block = page.partition("Index Characteristics")[2].partition("</table>")[0]
+    text = " ".join(re.sub(r"<[^>]*>", " ", block).split())
+    stamp = re.search(r"as of ([A-Za-z]{3} \d{1,2} \d{4})", text)
+    price = re.search(r"Price/Earnings Ratio FY1 ([\d.]+)", text)
+    if not stamp or not price:
+        return {}
+    day = datetime.strptime(stamp[1], "%b %d %Y").date().isoformat()
+    return {day: float(price[1])}
+
+
 def breadth(rsp, spy):
     ratios = [(day, rsp[day] / spy[day]) for day in sorted(rsp.keys() & spy.keys()) if rsp[day] > 0 and spy[day] > 0]
     return {day: round((value / ratios[index - 20][1] - 1) * 100, 4)
@@ -173,7 +240,7 @@ def record(key, label, kind, frequency, source, url, history):
     observations = [[day, value] for day, value in sorted(history.items())]
     return {
         "label": label, "kind": kind, "frequency": frequency, "source": source,
-        "url": url, "stale_after_days": observation_limit(key, frequency), "history": observations[-300:],
+        "url": url, "stale_after_days": observation_limit(key, frequency), "history": observations[-MAX_HISTORY:],
     }
 
 
@@ -232,15 +299,14 @@ def collect_series(keys, previous, now):
         quote_jobs = {key: pool.submit(read_quote, QUOTES[key][0], False, now) for key in keys if key in QUOTES}
         if "breadth" in keys:
             quote_jobs.update({key: pool.submit(read_quote, key.upper(), True, now) for key in ("rsp", "spy")})
+        valuation = pool.submit(read_forward_pe) if "forward_pe" in keys else None
         histories = fetch_fred(fred_keys, previous, now, pool)
         quotes = {key: safe_get(future, key) for key, future in quote_jobs.items()}
 
         failed = []
         for key in fred_keys:
             code, label, kind, frequency = FRED[key]
-            history = histories.get(code, {})
-            if key in ("cpi", "core_pce"):
-                history = yoy(history)
+            history = transform(key, histories.get(code, {}))
             old = previous.get(key, {}).get("history", [])
             old_day = old[-1][0] if old else ""
             max_age = observation_limit(key, frequency)
@@ -250,16 +316,17 @@ def collect_series(keys, previous, now):
                 failed.append(key)
         fallback_quote_jobs = {key: pool.submit(read_quote, QUOTE_FALLBACKS[key], False, now)
                                for key in failed if key in QUOTE_FALLBACKS}
-        treasury = pool.submit(read_treasury, now) if any(key in failed for key in ("ust2y", "yield_curve")) else None
-        treasury_real = pool.submit(read_treasury, now, True) if "real10y" in failed else None
+        # Treasury can publish a new close before FRED, even for a current series.
+        treasury_keys = set(fred_keys).intersection(TREASURY_FALLBACKS)
+        treasury = pool.submit(read_treasury, now) if treasury_keys - {"real10y"} else None
+        treasury_real = pool.submit(read_treasury, now, True) if "real10y" in treasury_keys else None
         archived = {key: pool.submit(read_fred, [FRED[key][0]], now.date() - timedelta(days=820), archive=True)
                     for key in failed if key not in QUOTE_FALLBACKS}
 
         for key, future in archived.items():
             code, label, kind, frequency = FRED[key]
             history = safe_get(future, f"ALFRED fallback {code}").get(code, {})
-            if key in ("cpi", "core_pce"):
-                history = yoy(history)
+            history = transform(key, history)
             if history and max(history) > result.get(key, {}).get("history", [["", 0]])[-1][0]:
                 result[key] = record(key, label, kind, frequency, "ALFRED · St. Louis Fed",
                                      f"https://alfred.stlouisfed.org/series?seid={code}", history)
@@ -273,17 +340,22 @@ def collect_series(keys, previous, now):
 
         rates = safe_get(treasury, "U.S. Treasury") if treasury else {}
         real_rates = safe_get(treasury_real, "U.S. Treasury real yields") if treasury_real else {}
-        for key in failed:
+        for key in treasury_keys:
             data = real_rates if key == "real10y" else rates
             history = data.get(key, {})
-            if key in TREASURY_FALLBACKS and history and max(history) > result.get(key, {}).get("history", [["", 0]])[-1][0]:
+            if history and max(history) > result.get(key, {}).get("history", [["", 0]])[-1][0]:
                 _, label, kind, frequency = FRED[key]
                 url = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
                 result[key] = record(key, label, kind, frequency, "U.S. Treasury", url, history)
 
+    if valuation:
+        history = safe_get(valuation, "State Street")
+        if history:
+            result["forward_pe"] = record("forward_pe", "标普 500 远期市盈率 · FY1", "pe", "daily",
+                                          "State Street · S&P 500 Index", STATE_STREET, history)
     for key, (code, label) in QUOTES.items():
         if quotes.get(key):
-            result[key] = record(key, label, "index", "daily", "Yahoo Finance",
+            result[key] = record(key, label, QUOTE_KINDS.get(key, "index"), "daily", "Yahoo Finance",
                                  f"https://finance.yahoo.com/quote/{quote(code, safe='')}/", quotes[key])
     relative = breadth(quotes.get("rsp", {}), quotes.get("spy", {}))
     if relative:
@@ -307,8 +379,8 @@ def update_series(previous, keys, fetched, now):
             continue
 
         primary = key not in FRED or candidate["source"] == "FRED"
-        if candidate["source"] == prior.get("source"):
-            candidate["history"] = sorted((dict(old) | dict(incoming)).items())[-300:]
+        if candidate["source"] == prior.get("source") and candidate["url"] == prior.get("url"):
+            candidate["history"] = sorted((dict(old) | dict(incoming)).items())[-MAX_HISTORY:]
         series[key] = {
             **candidate, "fetch_status": "ok" if primary else "fallback", "last_attempt_at": stamp,
             "last_success_at": stamp,
@@ -325,9 +397,14 @@ def main():
     previous = json.loads(args.output.read_text(encoding="utf-8")) if args.output.is_file() else {}
     known = previous.get("series", {})
     now = datetime.now(UTC)
-    keys = [key for key in (*FRED, *QUOTES, "breadth") if due(known.get(key, {}), now, args.min_hours)]
-    if not keys:
-        print("Each series is within its own refresh interval.")
+    keys = []
+    for key in (*FRED, *QUOTES, "breadth", "forward_pe"):
+        prior = known.get(key, {})
+        interval = min(args.min_hours, 2) if key in QUOTES or key == "breadth" else args.min_hours
+        if due(prior, now, interval) or (key == "cpi" and "CPIAUCNS" not in prior.get("url", "")):
+            keys.append(key)
+    calendar = refresh_calendar(previous.get("calendar", {}), now, download)
+    if not keys and calendar == previous.get("calendar"):
         return 0
 
     fetched = collect_series(keys, known, now)
@@ -341,13 +418,14 @@ def main():
         "collected_at": stamp if accepted else previous["collected_at"],
         "checked_at": stamp,
         "series": series,
+        "calendar": calendar,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temp = args.output.with_suffix(".tmp")
     temp.write_text(json.dumps(snapshot, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     temp.replace(args.output)
     print(f"Refreshed {accepted}/{len(keys)} due series; retained {len(keys) - accepted} after a failed or older response.")
-    return 0 if accepted else 1
+    return 0 if accepted or not keys else 1
 
 
 if __name__ == "__main__":

@@ -3,19 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1628">
+  <meta name="theme-color" content="#0b111b">
   <meta name="description" content="追踪海外市场新闻、宏观数据与地缘事件，查看短期股市影响及验证指标。">
   <title>市场新闻 | 宏观市场看板</title>
-  <link rel="stylesheet" href="css/market-news.css?v=20261208">
-  <script src="js/market-data.js?v=20261208" defer></script>
-  <script src="js/market-news.js?v=20261208" defer></script>
+  <link rel="stylesheet" href="css/market-news.css?v=261215">
+  <link rel="stylesheet" href="css/dashboard.css?v=261215">
+  <script src="js/market-data.js?v=261215" defer></script>
+  <script src="js/market-news.js?v=261215" defer></script>
 </head>
 <body>
   <header class="masthead">
     <nav class="wrap site-nav" aria-label="站点导航">
-      <a class="site-name" href="./">宏观市场看板</a>
-      <a class="current" href="#news" aria-current="page">市场新闻</a>
-      <a class="source-jump" href="#news-sources">消息源</a>
+      <a class="site-name" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>宏观市场看板</a>
+      <div class="nav-items">
+        <a href="./#overview">市场总览</a>
+        <a href="./#policy">政策与流动性</a>
+        <a href="./#macro">宏观日历</a>
+        <a class="current" aria-current="page" href="market-news.html">市场新闻</a>
+        <a href="data-center.html">数据中心</a>
+      </div>
+      <label class="zone"><span aria-hidden="true"></span><select id="time-zone" aria-label="显示时区">
+        <option value="America/Chicago">芝加哥时间</option>
+        <option value="Asia/Shanghai">北京时间</option>
+      </select></label>
     </nav>
   </header>
 
@@ -23,11 +33,11 @@
     <div class="page-heading">
       <div>
         <h1>市场新闻</h1>
-        <p>海外股市、经济发布与影响市场的政治军事事件</p>
+
       </div>
       <div class="feed-update">
-        <button class="refresh" id="refresh-news" type="button">刷新资讯</button>
         <p id="feed-status" role="status">正在读取新闻快照…</p>
+        <button class="refresh" id="refresh-news" type="button">刷新资讯</button>
       </div>
     </div>
 
@@ -39,6 +49,13 @@
       <div class="metrics" id="metrics" aria-label="市场指标"></div>
     </section>
 
+    <section class="panel announcements" aria-label="官方发布">
+      <div class="section-heading">
+        <h2>官方发布</h2>
+        <button class="action" id="show-official">全部公告 · 95 天 →</button>
+      </div>
+      <div id="notice-list"></div>
+    </section>
     <div class="columns">
       <section class="news-stream" aria-labelledby="stream-heading">
         <div class="section-heading">
@@ -46,12 +63,21 @@
           <span id="item-count" role="status"></span>
         </div>
 
+        <div class="news-tools">
+          <div class="segments" id="priority">
+            <button aria-pressed="true" data-mode="all">全部</button>
+            <button aria-pressed="false" data-mode="important">重点</button>
+            <button aria-pressed="false" data-mode="official">官方存档</button>
+          </div>
+          <input type="search" id="search" placeholder="搜索标题、摘要或资产" aria-label="搜索新闻">
+        </div>
         <div class="filters">
           <label>时间
             <select id="period">
               <option value="24">最近 24 小时</option>
               <option value="48" selected>最近 48 小时</option>
               <option value="168">最近 7 天</option>
+              <option value="2280" hidden>官方近 95 天</option>
             </select>
           </label>
           <label>主题
@@ -70,7 +96,7 @@
               <option value="bullish">利好</option>
               <option value="bearish">利空</option>
               <option value="mixed">分化</option>
-              <option value="watch">待确认</option>
+              <option value="watch">跟踪与待确认</option>
             </select>
           </label>
           <label>来源
@@ -148,8 +174,8 @@
         <details class="side-panel methodology">
           <summary>影响标签与更新说明</summary>
           <p>内容摘要依据公开报道简介或机构公告。中文译文核验数字、单位和常见实体，英文摘要保留来源原文。</p>
-          <p>利好与利空针对卡片所列市场或板块，按短期传导研判。分化表示不同板块方向可能相反，或同一事件存在相反的作用渠道。待确认表示条件、预期差或方向仍待核实。</p>
-          <p>「已报道走势」描述报道中的市场变化。「情景研判」是按公开标题推断的影响。日期时间统一为北京时间。公开订阅源计划每 30 分钟检查一次，实际到达时间取决于来源与任务运行。</p>
+          <p>利好与利空针对卡片所列市场或板块，按短期（约 1 至 5 个交易日）的条件情景研判。分化表示不同板块方向可能相反，或同一事件存在相反的作用渠道。待确认表示条件、预期差或方向仍待核实。</p>
+          <p>「已报道走势」描述报道中的市场变化。「情景研判」是按公开标题推断的影响。可切换芝加哥时间和北京时间。重点标签依据官方来源和宏观关键词标记。公开订阅源计划每 30 分钟检查一次，实际到达时间取决于来源与任务运行。</p>
         </details>
       </aside>
     </div>
@@ -159,6 +185,7 @@
     <li class="event">
       <article>
         <div class="event-meta">
+          <span class="priority-tag" hidden>重点</span>
           <span class="event-source"></span>
           <time class="event-date"></time>
           <span class="event-category"></span>
@@ -176,6 +203,7 @@
         </div>
         <p class="event-summary"></p>
         <p class="event-watch"></p>
+        <div class="related"></div>
       </article>
     </li>
   </template>

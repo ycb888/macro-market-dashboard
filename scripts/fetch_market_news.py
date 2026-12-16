@@ -47,6 +47,8 @@ PUBLISHERS = {
     "eia": "U.S. Energy Information Administration",
 }
 WINDOW = timedelta(days=7)
+OFFICIAL_WINDOW = timedelta(days=95)
+OFFICIAL = {"fed", "bls", "bea", "eia"}
 MAX_BYTES = 2_000_000
 OUTPUT = Path(__file__).resolve().parents[1] / "data" / "market_news.json"
 FEED_CATEGORIES = {feed.id: feed.default_category for feed in FEEDS}
@@ -126,7 +128,8 @@ def parse_feed(payload, feed, now):
             continue
         parsed_entries += 1
         latest = max(latest, date) if latest else date
-        if not title or date < now - WINDOW:
+        window = OFFICIAL_WINDOW if feed.group in OFFICIAL else WINDOW
+        if not title or date < now - window:
             continue
 
         links = entry.findall("{*}link")
@@ -144,7 +147,7 @@ def parse_feed(payload, feed, now):
 
         description = plain(entry.findtext("{*}description") or entry.findtext("{*}summary")
                             or entry.findtext("{*}content") or "")
-        result = classify(title, description, feed.default_category)
+        result = classify(title, description, feed.default_category or ("macro" if feed.group == "bea" else None))
         if result is None:
             continue
         category, impact = result
@@ -190,24 +193,48 @@ def updated_item(item):
         item["reported_move"] = move
     else:
         item.pop("reported_move", None)
+    important = item.get("group") in OFFICIAL or re.search(
+        r"\b(fed|fomc|cpi|payrolls?|opec|tariffs?|S&P 500|ECB|BOJ|PBOC|hormuz|nasdaq|rate[ -](hike|cut)s?)\b",
+        item["title"], re.I)
+    item["priority"] = "high" if important else "normal"
     return item
 
 
 def deduplicate(items):
-    urls, titles = set(), set()
+    urls, headlines = set(), {}
     for item in sorted(items, key=lambda item: item["published_at"], reverse=True):
-        headline = " ".join(re.findall(r"\w+", item["title"].casefold()))
-        if item["url"] in urls or headline in titles:
+        if item["url"] in urls:
             continue
         urls.add(item["url"])
-        titles.add(headline)
-        yield item
+        headline = " ".join(re.findall(r"\w+", item["title"].casefold()))
+        # Recurring official releases often have identical titles but different dates.
+        if item["group"] in OFFICIAL:
+            headline = item["url"]
+        if headline in headlines:
+            first = headlines[headline]
+            if item["group"] != first["group"]:
+                links = first.setdefault("related", [])
+                if not any(link["url"] == item["url"] for link in links):
+                    links.append({"source": item["source"], "url": item["url"]})
+            continue
+        headlines[headline] = item
+    return list(headlines.values())
+
+
+def select_items(items):
+    merged = deduplicate(items)
+    official = [item for item in merged if item["group"] in OFFICIAL]
+    media = [item for item in merged if item["group"] not in OFFICIAL][:240]
+    return [updated_item(item) for item in sorted(official + media, key=lambda item: item["published_at"], reverse=True)]
 
 
 def build_snapshot(previous, now):
     old_feeds = previous.get("feeds", {})
-    cutoff = iso(now - WINDOW)
-    recent = [updated_item(item) for item in previous.get("items", []) if item["published_at"] >= cutoff]
+    recent = []
+    for item in previous.get("items", []):
+        window = OFFICIAL_WINDOW if item.get("group") in OFFICIAL else WINDOW
+        if item["published_at"] >= iso(now - window):
+            recent.append(updated_item(item))
     for item in recent:
         result = classify(item["title"], item["facts"], FEED_CATEGORIES.get(item.get("feed")))
         if result:
@@ -228,6 +255,8 @@ def build_snapshot(previous, now):
             items, latest = result
             for item in items:
                 old = prior_by_url.get(item["url"], {})
+                if old.get("related"):
+                    item["related"] = old["related"]
                 if item["facts"] == old.get("facts"):
                     if old.get("facts_zh"):
                         item["facts_zh"] = old["facts_zh"]
@@ -247,7 +276,7 @@ def build_snapshot(previous, now):
         "checked_at": iso(now),
         "collected_at": iso(now) if working else previous.get("collected_at"),
         "feeds": statuses,
-        "items": [updated_item(item) for item in list(deduplicate(current + recent))[:240]],
+        "items": select_items(current + recent),
     }
 
 

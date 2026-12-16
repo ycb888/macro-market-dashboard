@@ -76,6 +76,17 @@ def reported_move(headline):
     lead = re.split(r"\b(?:as|after|amid|because|while|with)\b", title, maxsplit=1)[0]
     if lead.endswith("?") or has(lead, PROSPECTIVE):
         return None
+    asset_moves = (
+        (r"(?:us |u\.s\. )?treasury yields?", "美债收益率"),
+        (r"(?:short[- ]term |long[- ]term |us )?treasuries", "美债价格"),
+        (r"(?:crude |brent )?oil(?: futures)?", "原油"),
+        (r"gold(?: futures)?", "黄金"), (r"copper(?: futures)?", "铜"),
+        (r"natural gas futures", "天然气期货"), (r"(?:us )?dollar", "美元"),
+    )
+    for pattern, name in asset_moves:
+        match = re.match(rf"^(?:us )?{pattern}\s+({UP}|{DOWN})\b", lead)
+        if match:
+            return {"direction": "up" if re.fullmatch(UP, match[1]) else "down", "market": name}
     futures = r"(?:stock(?: index)? futures|(?:s&p 500|nasdaq(?: 100)?|dow(?: jones)?) futures)"
     asset = rf"(?:{futures}|{EQUITIES})"
     negative = re.search(rf"\b({asset})\s+{DOWN}\b", lead)
@@ -96,6 +107,54 @@ def reported_move(headline):
         company = re.search(COMPANY_TOKEN, lead[:movement.start()], re.I)
         market = f"{COMPANIES[company.group().lower()]}股价" if company else "报道所涉个股"
     return {"direction": "down" if negative else "up", "market": market}
+
+
+# Transmission channels describe conditional effects. A reported price move is
+# kept separately from the assessment, even when the two point different ways.
+def transmission(title):
+    if has(title, r"\b(?:pboc|people's bank of china|china(?:'s|’s)? (?:\d+-year )?(?:government )?bond yields?)\b"):
+        return Impact("watch", "中国债券 / 人民币", "若宽松预期带动债券收益率下行，需结合汇率和信贷增速区分政策变化与需求走弱。",
+                      "央行公开市场操作、人民币汇率、信贷数据", "货币政策")
+    if has(title, r"\byield curve\b"):
+        return Impact("watch", "债券期限结构", "收益率曲线倒挂可能反映短期政策偏紧或长期增长预期走弱。两者对股票估值的影响不同。",
+                      "长短期收益率、信用利差、就业数据", "期限结构")
+    if has(title, r"\b(?:direct lending|private credit|credit spreads?|junk bonds?)\b"):
+        return Impact("watch", "信用市场", "再融资成本上升时，浮息借款人的偿付压力可能先反映在低评级债券上。",
+                      "高收益债与投资级债利差、违约率", "信用传导")
+    if has(title, r"\b(?:treasuries|treasury yields?|treasury bonds?)\b"):
+        if has(title, r"\b(?:haven|flight to safety)\b"):
+            return Impact("mixed", "美债 / 美股", "避险买盘可能推升国债价格、压低收益率。若信用利差同步扩大，股市仍面临风险。",
+                          "2 年期美债收益率、VIX、高收益债 OAS")
+        return Impact("watch", "美债 / 美元", "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+                      "2 年及 10 年期美债收益率、期限利差", "利率传导")
+    if has(title, r"\b(?:gold|silver)\b"):
+        return Impact("watch", "贵金属", "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+                      "10 年期实际收益率、美元与黄金期货", "实际利率")
+    if has(title, r"\b(?:oil|opec|brent|crude|wti|natural gas|lng)\b"):
+        return Impact("watch", "能源 / 运输", "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+                      "对应能源期货、库存、运输成本", "供需传导")
+    if has(title, r"\b(?:copper|industrial metals)\b"):
+        return Impact("watch", "工业金属", "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
+                      "铜期货、制造业 PMI、库存", "需求验证")
+    if has(title, r"\b(?:fed|fomc|federal reserve)\b") and not has(title, r"\bminutes\b"):
+        if has(title, r"\b(?:rate[ -]hike|more hikes|hawkish|higher rates|tighten\w*)"):
+            return Impact("watch", "利率敏感股 / 美债", "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
+                          "2 年期收益率、实际利率、纳斯达克", "政策预期")
+        return Impact("watch", "美股 / 美债", "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+                      "政策声明、经济预测、2 年期美债", "政策预期")
+    if has(title, r"\b(?:inflation|cpi|pce|consumer prices|ppi)\b"):
+        return Impact("watch", "当地利率 / 汇率", "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+                      "核心环比、市场预期、当地短期利率", "通胀预期")
+    if has(title, r"\b(?:payrolls?|employment situation|jobless claims|unemployment|jobs report)\b"):
+        return Impact("watch", "就业 / 利率", "就业放缓可能压低短端收益率。若失业率同时走高，需留意消费与盈利风险。",
+                      "新增就业、工资、失业率及前值修订", "增长预期")
+    if has(title, r"\b(?:ecb|bo[jJe]|central bank|interest rates?|monetary policy)\b"):
+        return Impact("watch", "当地债券 / 汇率", "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+                      "央行声明、当地短债和汇率", "政策传导")
+    if has(title, r"\b(?:s&p 500|nasdaq|stocks?|equities|msci|index futures)\b"):
+        return Impact("watch", equity_market(title), "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+                      "等权相对强弱、VIX、信用利差", "市场广度")
+    return None
 
 
 def classify(headline, description="", default=None):
@@ -125,6 +184,9 @@ def classify(headline, description="", default=None):
         return "geopolitics", asdict(impact)
 
     observed = reported_move(headline)
+    channel = transmission(title)
+    if observed and channel:
+        return "markets", asdict(channel)
     if observed:
         impact = Impact("watch", observed["market"], "关注报道中的走势能否延续。",
                         "对应指数、板块广度与收盘表现", "后续方向待确认")
@@ -160,11 +222,13 @@ def classify(headline, description="", default=None):
         elif has(title, r"\bminutes\b") and has(title, r"\b(fomc|federal open market committee)\b"):
             impact = Impact("watch", "美股利率敏感板块", "FOMC 会议纪要披露此前讨论和分歧。若市场重新定价利率路径，成长股与利率敏感板块更容易波动。", "政策措辞、利率期货、2 年期美债", "需核对预期")
         else:
-            impact = FALLBACK["macro"]
+            impact = channel or FALLBACK["macro"]
         return "macro", asdict(impact)
 
     if default == "corporate" or has(title, CORPORATE) and (has(title, MARKETS) or has(context, r"\b(quarter|analysts|company)\b")):
         return "corporate", asdict(FALLBACK["corporate"])
+    if channel:
+        return "markets", asdict(channel)
     if has(title, MARKETS) or has(title, OIL):
         return "markets", asdict(FALLBACK["markets"])
     return None
