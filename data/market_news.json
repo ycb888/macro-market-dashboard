@@ -81,7 +81,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
@@ -100,7 +101,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "伊朗对中东的商船航运发动了广泛的攻击，尽管该区域石油流量仍然强劲，尽管针对重要船舶对船舶转让的目标有所增加。",
+      "translation_version": 3
     },
     {
       "title": "Chile Taps Chicago Boy Fontaine for Central Bank Governor",
@@ -119,7 +122,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
@@ -138,7 +142,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "卡塔尔希望租赁老旧的液化天然气油轮，以保持出口通过霍尔木兹海峡，尽管离开波斯湾的船只仍然受到攻击。",
+      "translation_version": 3
     },
     {
       "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
@@ -157,7 +163,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧佩克的顶级官员说，尽管广泛预测市场供应过剩，但该集团“绝对没有”期待全球石油盈余。",
+      "translation_version": 3
     },
     {
       "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
@@ -302,7 +310,9 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股票在损益之间摇摆不定后就更高了，投资者在面对对经济和人工智能贸易之路的担忧时要小心谨慎.",
+      "translation_version": 3
     },
     {
       "title": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
@@ -1026,7 +1036,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
