@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-16T14:53:52Z",
-  "collected_at": "2026-12-16T14:53:52Z",
+  "checked_at": "2026-12-16T15:50:15Z",
+  "collected_at": "2026-12-16T15:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
-      "latest_published_at": "2026-12-16T14:26:13Z"
+      "last_success_at": "2026-12-16T15:50:15Z",
+      "latest_published_at": "2026-12-16T15:24:03Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
-      "latest_published_at": "2026-12-16T14:27:16Z"
+      "last_success_at": "2026-12-16T15:50:15Z",
+      "latest_published_at": "2026-12-16T15:24:05Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
-      "latest_published_at": "2026-12-16T14:14:28Z"
+      "last_success_at": "2026-12-16T15:50:15Z",
+      "latest_published_at": "2026-12-16T15:36:27Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
+      "last_success_at": "2026-12-16T15:50:15Z",
       "latest_published_at": "2026-12-16T14:30:12Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
-      "latest_published_at": "2026-12-16T14:22:58Z"
+      "last_success_at": "2026-12-16T15:50:15Z",
+      "latest_published_at": "2026-12-16T15:24:44Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
+      "last_success_at": "2026-12-16T15:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
+      "last_success_at": "2026-12-16T15:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
+      "last_success_at": "2026-12-16T15:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
+      "last_success_at": "2026-12-16T15:50:15Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-16T14:53:52Z",
+      "last_success_at": "2026-12-16T15:50:15Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
+      "published_at": "2026-12-16T15:13:48Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Saudi Arabia’s oil loadings in the Persian Gulf appeared to reach the highest in three weeks, a demonstration of resilience in regional flows despite a surge of Iranian attacks on tankers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Landmark Legal Fight Over Oil Tanker Rates Ends With Few Winners",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/landmark-legal-fight-over-oil-tanker-rates-ends-with-few-winners",
@@ -808,23 +827,22 @@
       "priority": "normal"
     },
     {
-      "title": "Stock Market Today: Dow, S&P Live Updates for December 16",
+      "title": "Tech Propels US Stocks Higher; Dollar Advances: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-15T22:06:31Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks rose on Wednesday, pushed higher by technology shares on speculation about Anthropic PBC’s next artificial intelligence model.",
+      "facts": "US stocks resumed their ascent after briefly wavering, with technology shares rising on speculation about Anthropic PBC’s next artificial intelligence model.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
+        "market": "美股",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -848,14 +866,14 @@
       "priority": "normal"
     },
     {
-      "title": "Chile Central Bank Raises Rates, Then Forecasts GDP Contraction",
+      "title": "Chile Central Bank Hikes Rates Amid ‘Stagflationary’ Outlook",
       "url": "https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022",
       "published_at": "2026-12-15T21:00:31Z",
       "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Chile’s central bank forecast the economy will contract this year and lowered its growth estimate for 2027, one day after unexpectedly raising interest rates for the first time since 2022.",
+      "facts": "Chile’s central bank forecast the economy will contract this year and lowered its growth estimate for 2027, just one day after unexpectedly raising interest rates for the first time since 2022.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -864,7 +882,6 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5132,26 +5149,6 @@
       "category": "macro",
       "facts": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).",
       "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates",
-      "published_at": "2026-12-10T12:37:39Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
-      "facts_basis": "headline",
       "impact": {
         "direction": "watch",
         "market": "当地利率 / 汇率",
