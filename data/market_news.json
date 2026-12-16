@@ -81,7 +81,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "但美联储主席凯文·沃什(Kevin Warsh)上周的选择引起了一些关注。",
+      "translation_version": 3
     },
     {
       "title": "Stock Gains Are Evaporating as Concerns Mount on Economic Growth",
@@ -104,7 +106,8 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Pound Volatility Jumps as Inflation Complicates BOE Rate Path",
@@ -123,7 +126,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "英镑对美元创下20个月的新低点，对冲货币波动的成本在英国通货膨胀读数较软后猛增。",
+      "translation_version": 3
     },
     {
       "title": "Norway’s Inflation Worry to Keep Interest Rates on Hold",
@@ -142,7 +147,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "挪威官员担心通货膨胀，本周将重申发达经济体需要最高利率之一。",
+      "translation_version": 3
     },
     {
       "title": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
@@ -244,7 +251,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Zara业主Inditex SA被设定在市场资本化中超过法国豪华巨头LVMH，使其成为欧洲最有价值的时尚股票，因为对更廉价服装的需求与奢侈品支出放缓形成鲜明对比。",
+      "translation_version": 3
     },
     {
       "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
@@ -284,7 +293,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国检察官已经放弃了对Guggenheim Partners和由体育巨头Mark Walter控制的保险公司的大部分调查。",
+      "translation_version": 3
     },
     {
       "title": "Steady Inflation and Weak Growth Cloud the Path to a BOE Hike",
@@ -711,7 +722,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在中东和俄罗斯能源基础设施持续受到威胁的情况下，石油从四个月的低点上升，即使关键物质基准有所缓解，波斯湾的出口也显示出面对持续袭击的韧性。",
+      "translation_version": 3
     },
     {
       "title": "Stock Market Today: Dow, S&P Live Updates for December 16",
