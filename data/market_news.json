@@ -81,7 +81,8 @@
         "watch": "长短期收益率、信用利差、就业数据",
         "basis": "期限结构"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
@@ -100,7 +101,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
@@ -119,7 +121,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Will Fall Short of Reclaiming Its Record High in 2027: Markets Pulse",
@@ -138,7 +141,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
@@ -409,7 +413,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
@@ -857,7 +862,9 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金损失扩大，因为美国消费支出凝聚起来，具有弹性，加强了人们对美联储利率进一步上扬的期望。",
+      "translation_version": 3
     },
     {
       "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
@@ -896,7 +903,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在技术测量显示最近出现下降之后，石油流失率更高，而中东日益加剧的敌对行动威胁着迄今具有复原力的流出该区域。",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Waver as Recovery Looks Tentative: Markets Wrap",
@@ -915,7 +924,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股票平分了早先的收益，对AI支出和美联储利率上扬的担忧仍然对投资者造成压力。",
+      "translation_version": 3
     },
     {
       "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
