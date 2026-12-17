@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "英格兰银行在星期四保持了利率，尽管九强货币政策委员会的大多数成员都表示可能需要提高利率。 四名成员投票赞成立即提高利率，另外两名成员在下次会议上使用了“可能”一词的变体。",
+      "translation_version": 3
     },
     {
       "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
@@ -1179,7 +1181,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
