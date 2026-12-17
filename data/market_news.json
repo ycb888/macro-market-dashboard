@@ -81,7 +81,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Nidec Rises on Profit Outlook Despite Lack of Auditor Sign-Off",
@@ -100,7 +101,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Nedec Corp.的股票在公司提高利润指导并报告上半期情况后上升了，即使该公司未能获得审计师对其财务结果的签注。",
+      "translation_version": 3
     },
     {
       "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI",
@@ -119,7 +122,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Interest rate vote on knife-edge ahead of decision",
@@ -138,7 +142,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "大多数分析家预计星期四的费率会从4%提高到4.25%，但涨幅没有固定下来。",
+      "translation_version": 3
     },
     {
       "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
@@ -157,7 +163,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
@@ -176,7 +183,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "黄金坚挺，在美元坚挺和预期之后，美联储将在星期三进一步提高利率，将贵重金属进一步推低.",
+      "translation_version": 3
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -262,7 +271,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着美国芯片制造商的集会，亚洲股票攀升，对人工智能贸易的乐观情绪再次抬头，超过了对美联储利率进一步上涨的担忧。 石油进步。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
