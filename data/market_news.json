@@ -1,69 +1,166 @@
 {
-  "checked_at": "2026-12-17T22:50:18Z",
-  "collected_at": "2026-12-17T22:50:18Z",
+  "checked_at": "2026-12-17T23:50:11Z",
+  "collected_at": "2026-12-17T23:50:11Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
-      "latest_published_at": "2026-12-17T22:19:55Z"
+      "last_success_at": "2026-12-17T23:50:11Z",
+      "latest_published_at": "2026-12-17T23:47:15Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
-      "latest_published_at": "2026-12-17T19:05:57Z"
+      "last_success_at": "2026-12-17T23:50:11Z",
+      "latest_published_at": "2026-12-17T23:05:29Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
-      "latest_published_at": "2026-12-17T22:28:07Z"
+      "last_success_at": "2026-12-17T23:50:11Z",
+      "latest_published_at": "2026-12-17T23:28:51Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
-      "latest_published_at": "2026-12-17T21:20:29Z"
+      "last_success_at": "2026-12-17T23:50:11Z",
+      "latest_published_at": "2026-12-17T23:22:33Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
-      "latest_published_at": "2026-12-17T22:21:37Z"
+      "last_success_at": "2026-12-17T23:50:11Z",
+      "latest_published_at": "2026-12-17T23:45:51Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
+      "last_success_at": "2026-12-17T23:50:11Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
+      "last_success_at": "2026-12-17T23:50:11Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
+      "last_success_at": "2026-12-17T23:50:11Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
+      "last_success_at": "2026-12-17T23:50:11Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T22:50:18Z",
+      "last_success_at": "2026-12-17T23:50:11Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+      "published_at": "2026-12-17T23:47:15Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+      "published_at": "2026-12-17T23:33:05Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in the day.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+      "published_at": "2026-12-17T23:22:33Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "facts_zh": "美国商务秘书说参议员们引用了\"假新闻\"，而一位共和党人告诉他:\"你在伤害你的国家\".",
+      "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+      "published_at": "2026-12-17T23:04:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Investors are confident they know what Bank of Japan Governor Kazuo Ueda will do. It’s what he says that will determine whether they rethink their positions across assets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 18",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+      "published_at": "2026-12-17T23:01:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil held its biggest two-day gain in more than three months, as attacks in the Middle East threaten flows out of the region.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
@@ -72,7 +169,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks were poised to climb after a blistering rally in US technology shares pointed to a resurgence in the artificial intelligence trade that has dominated the global markets for much of the year. Bonds declined.",
+      "facts": "Asian stocks were poised to climb after a blistering rally in US technology shares pointed to a resurgence in the artificial intelligence trade, even as chipmaker Micron Technology Inc.’s revenue guidance missed some estimates. Bonds slumped.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -81,9 +178,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "在美国技术股暴涨导致人工智能贸易死灰复燃之后，亚洲的股票也准备攀升。这一年的大部分时间一直占据着全球市场。 债券下跌了。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -102,29 +197,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-      "published_at": "2026-12-17T21:20:29Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "美国商务秘书说参议员们引用了\"假新闻\"，而一位共和党人告诉他:\"你在伤害你的国家\".",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Lutnick Warns Nvidia Faces Big Fines If Chip Vetting Falls Short",
@@ -449,7 +523,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "The yen strengthened against the US dollar, leaving traders on edge ahead of the Bank of Japan’s expected interest-rate increase as traders eye the risk of intervention.",
+      "facts": "The yen strengthened against the dollar overnight, leaving traders on edge ahead of the Bank of Japan’s expected interest-rate increase as traders eye the risk of intervention.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -458,8 +532,6 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "facts_zh": "日元对美元升值，使贸易商在日本银行预期的利率上升之前处于边缘地位，因为贸易商看到干预的风险。",
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -1330,9 +1402,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "整个金融市场的放荡情绪导致石油上升，对中东航运的新袭击威胁着有复原力的流出该区域。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
@@ -5041,88 +5113,6 @@
       "facts_zh": "一个拥有委内瑞拉一些最古老油田股份的鳍技术公司计划明年立即进行首次股份销售，以资助钻井、开采和输油管升级。",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Fed Restarts Reserve Management Buying With Eye on Year-End",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
-      "published_at": "2026-12-11T20:19:12Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Federal Reserve said it will buy about $10 billion of Treasury bills this period, the first purchases since early August, as policymakers seek to bolster reserves in anticipation of potential year-end dislocations.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Fed’s Waller Says He Read Trump’s Email and Then Deleted It",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it",
-      "published_at": "2026-12-11T19:35:49Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Governor Christopher Waller acknowledged he received an email from President Donald Trump over the weekend urging the central bank to lower rates — but he quickly dismissed it.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "美联储行长克里斯托弗·沃勒(Christopher Waller)承认他在周末收到了唐纳德·特朗普总统的一封电子邮件，敦促央行降低利率——但他很快就予以驳回.",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Fed to Host Financial Stability Conference on May 21, Cook Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-to-host-financial-stability-conference-on-may-21-cook-says",
-      "published_at": "2026-12-11T19:15:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Governor Lisa Cook announced that the central bank will hold a conference on May 21 in a bid to tackle issues tied to financial stability.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says",
-      "published_at": "2026-12-11T19:06:58Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting in London about bolstering energy flows in the Middle East amid increased attacks, Energy Secretary Chris Wright said Friday.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "美国官员要求船主和商品商在伦敦召开的一次关于加强中东能源流动的会议期间，通过霍尔木兹海峡派出更多的油轮，能源部长克丽斯·赖特说，周五会增加攻击。",
-      "translation_version": 2,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
