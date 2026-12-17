@@ -81,7 +81,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Australian Unemployment Unexpectedly Falls Despite RBA Hikes",
@@ -244,7 +245,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油上涨了第二天，因为中东日益加剧的敌对行动威胁着有复原力的流出该地区。",
+      "translation_version": 3
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
@@ -288,7 +291,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲的股票攀升成为主要技术公司之间人工智能合作和芯片融资交易的热潮，从而激发了对该部门的乐观。 石油上涨了第二天。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
