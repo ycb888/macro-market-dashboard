@@ -1,69 +1,130 @@
 {
-  "checked_at": "2026-12-17T05:50:13Z",
-  "collected_at": "2026-12-17T05:50:13Z",
+  "checked_at": "2026-12-17T06:50:36Z",
+  "collected_at": "2026-12-17T06:50:36Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
-      "latest_published_at": "2026-12-17T05:16:01Z"
+      "last_success_at": "2026-12-17T06:50:36Z",
+      "latest_published_at": "2026-12-17T06:31:26Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
-      "latest_published_at": "2026-12-17T05:30:00Z"
+      "last_success_at": "2026-12-17T06:50:36Z",
+      "latest_published_at": "2026-12-17T06:30:51Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
-      "latest_published_at": "2026-12-17T05:36:38Z"
+      "last_success_at": "2026-12-17T06:50:36Z",
+      "latest_published_at": "2026-12-17T06:10:39Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
-      "latest_published_at": "2026-12-17T03:28:01Z"
+      "last_success_at": "2026-12-17T06:50:36Z",
+      "latest_published_at": "2026-12-17T06:31:34Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
-      "latest_published_at": "2026-12-17T05:07:15Z"
+      "last_success_at": "2026-12-17T06:50:36Z",
+      "latest_published_at": "2026-12-17T06:10:50Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
+      "last_success_at": "2026-12-17T06:50:36Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
+      "last_success_at": "2026-12-17T06:50:36Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
+      "last_success_at": "2026-12-17T06:50:36Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
+      "last_success_at": "2026-12-17T06:50:36Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T05:50:13Z",
+      "last_success_at": "2026-12-17T06:50:36Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/philippines-hikes-key-rate-bangko-sentral-pilipinas-inflation-growth",
+      "published_at": "2026-12-17T06:30:51Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Philippine central bank raised its key interest rate for a fifth consecutive meeting, pressing ahead with its fight against stubborn inflation despite ongoing political uncertainty and a deepening economic slowdown.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/european-pharma-stock-patent-cliff-reality-check",
+      "published_at": "2026-12-17T06:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "European pharmaceutical stocks face headwinds in 2027 as a looming wave of patent expirations puts pressure on drugmakers to prove they can replace blockbusters with new treatments.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
+      "published_at": "2026-12-17T05:53:45Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "US Treasuries fell in Asian trading as oil rallied for a second day and improving risk appetite lifted equities, damping demand for haven assets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "mixed",
+        "market": "美债 / 美股",
+        "summary": "避险买盘可能推升国债价格、压低收益率。若信用利差同步扩大，股市仍面临风险。",
+        "watch": "2 年期美债收益率、VIX、高收益债 OAS",
+        "basis": "情景研判"
+      },
+      "priority": "normal"
+    },
     {
       "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide",
@@ -81,9 +142,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "欧洲央行准备在今年第三次提高利率，因为伊朗战争使通货膨胀远远高于其目标。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
@@ -102,12 +163,12 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
@@ -456,12 +517,12 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -527,29 +588,27 @@
       "priority": "normal"
     },
     {
-      "title": "Asian Stocks Rally on AI Deals, Bonds Decline: Markets Wrap",
+      "title": "Stocks Climb as AI Deals Lift Mood, Bonds Slide: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks climbed as a wave of partnerships and financing deals in the artificial intelligence industry helped revive investor enthusiasm for technology shares.",
+      "facts": "Stocks rallied as a flurry of artificial intelligence partnerships and financing deals rekindled investor appetite for technology shares. Bonds fell amid expectations of tighter global monetary policy and rising oil prices.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "亚太股市",
+        "market": "报道所涉股市",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
       "reported_move": {
         "direction": "up",
-        "market": "亚太股市"
+        "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "亚洲股票攀升，因为人工智能行业的一波伙伴关系和融资交易帮助投资者恢复了对技术股的热情。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5061,68 +5120,6 @@
         "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/economists-extend-ecb-hike-predictions-into-2027-on-price-risks",
-      "published_at": "2026-12-11T05:15:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank will extend its interest-rate increases into 2027 as mounting inflation risks prompt a more hawkish outlook for monetary policy, economists predict.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "欧洲央行将其利率上扬延长到2027年，因为经济学家预测，不断上升的通货膨胀风险会促使货币政策的前景更加渺茫。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Dangote Kenya Oil Refinery Project Faces Legal Challenges From Lamu Farmers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/dangote-kenya-oil-refinery-project-faces-legal-challenges-from-lamu-farmers",
-      "published_at": "2026-12-11T05:00:02Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The concrete yards of Kenya’s Lamu Port are a sea of vibrant orange. Brand-new heavy machinery, including towering excavators, articulated dump trucks and rollers, sit idly in rows upon rows that stretch toward the turquoise Indian Ocean water.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "肯尼亚拉穆港的混凝土园是一片充满生机的橙色海。 全新的重型机械，包括起塔式挖土机、明快的倾卸卡车和滚筒等，排成一行地坐以待毙，并伸向通向黄道印度洋水域。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand",
-      "published_at": "2026-12-11T04:03:50Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Japanese government bonds rallied Friday, tracking gains in US Treasuries, as a rout in technology shares fueled by concerns over the financing of the artificial intelligence boom drove investors toward havens.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
       },
       "translation_version": 3,
       "priority": "normal"
