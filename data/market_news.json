@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T07:50:19Z",
-  "collected_at": "2026-12-17T07:50:19Z",
+  "checked_at": "2026-12-17T08:50:19Z",
+  "collected_at": "2026-12-17T08:50:19Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
-      "latest_published_at": "2026-12-17T07:36:06Z"
+      "last_success_at": "2026-12-17T08:50:19Z",
+      "latest_published_at": "2026-12-17T08:13:09Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
-      "latest_published_at": "2026-12-17T07:24:52Z"
+      "last_success_at": "2026-12-17T08:50:19Z",
+      "latest_published_at": "2026-12-17T08:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
-      "latest_published_at": "2026-12-17T07:22:52Z"
+      "last_success_at": "2026-12-17T08:50:19Z",
+      "latest_published_at": "2026-12-17T08:08:35Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
-      "latest_published_at": "2026-12-17T07:10:05Z"
+      "last_success_at": "2026-12-17T08:50:19Z",
+      "latest_published_at": "2026-12-17T08:26:10Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
-      "latest_published_at": "2026-12-17T07:32:21Z"
+      "last_success_at": "2026-12-17T08:50:19Z",
+      "latest_published_at": "2026-12-17T08:39:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
+      "last_success_at": "2026-12-17T08:50:19Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
+      "last_success_at": "2026-12-17T08:50:19Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
+      "last_success_at": "2026-12-17T08:50:19Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
+      "last_success_at": "2026-12-17T08:50:19Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T07:50:19Z",
+      "last_success_at": "2026-12-17T08:50:19Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Swiss Government Lifts Inflation Forecast After SNB Warning",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/swiss-government-lifts-inflation-forecast-after-snb-warning",
+      "published_at": "2026-12-17T08:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Switzerland’s government raised its inflation forecast for this year and next after the central bank warned of “initial signs of broader inflation dynamics.”",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/uk-gilts-in-focus-ahead-of-bank-of-england-rate-decision",
@@ -81,9 +100,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "另外，银行股票和FTSE 100闪现了一个令人担忧的迹象",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Sweden’s Inflation Expectations Signal Fleeting Jump Next Year",
@@ -102,9 +121,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "瑞典的通货膨胀预期表明，伊朗战争对能源价格压力的担忧在中期内出现短暂的跳跃，价格发展有所缓和。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Italian Stocks Need New Drivers After Doubling in Four Years",
@@ -123,19 +142,19 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "意大利的股票在四年中翻了一番多，使欧洲的大部分地区都落在后面。现在的问题是，是否还剩足够的火力来延长2027年的这一胜利记录。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+      "title": "FTSE 100 Live: Gilt Yields Rise Ahead of Bank of England Meeting",
       "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today",
       "published_at": "2026-12-17T06:53:22Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+      "facts": "FTSE 100 Live: Gilt Yields Rise Ahead of Bank of England Meeting",
       "facts_basis": "headline",
       "impact": {
         "direction": "watch",
@@ -144,9 +163,7 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
-      "facts_zh": "FTSE 100 Live:英镑在英格兰银行领先的决定",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
@@ -234,6 +251,25 @@
       "facts_zh": "欧洲央行准备在今年第三次提高利率，因为伊朗战争使通货膨胀远远高于其目标。",
       "translation_version": 3,
       "priority": "high"
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+      "published_at": "2026-12-17T05:13:55Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
     },
     {
       "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
@@ -677,29 +713,23 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Rally on Wave of AI Deals, Bonds Slide: Markets Wrap",
+      "title": "US Futures Climb as Oil Rally Weighs on Treasuries: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "Stocks climbed as a flurry of artificial intelligence partnerships and financing deals rekindled investor appetite for technology shares. Bonds slumped amid expectations of tighter global monetary policy and rising oil prices.",
+      "category": "macro",
+      "facts": "A recovery in US stocks is carrying into a second day as investors look to Micron Technology Inc.’s earnings and fresh scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "报道所涉股市"
-      },
-      "priority": "normal",
-      "facts_zh": "随着人工智能伙伴关系和融资交易的涌现，股票攀升，重新激发了投资者对技术股的胃口。 债券在紧缩全球货币政策和油价上涨的预期中下降。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5082,52 +5112,6 @@
         "basis": "待确认"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo",
-      "published_at": "2026-12-11T08:29:33Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "TNG Digital Sdn., a Malaysian fintech company backed by Ant International Co. and CIMB Group Holdings Bhd., has picked banks for an initial public offering in Malaysia, according to people with knowledge of the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "TNG Digital Sdn.)是马来西亚一家由Ant International Co.和CIMB Group Holdings Bhd.支持的Fintech公司，据了解此事的人称，该公司在马来西亚选取了银行进行首次公开报价.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "European Stocks Decline as Lower Oil Prices Hit Energy Shares",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
-      "published_at": "2026-12-11T08:20:30Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "European equities fell for a second day as lower oil prices hit energy stocks, with sentiment also subdued on concerns around a hawkish Federal Reserve and mounting strains in AI funding.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "欧洲股票下跌了第二天，因为油价下跌冲击了能源储备，人们对围绕一个鹰式联邦储备的担忧也心存不满，大赦国际的资金压力也越来越大。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "欧洲股市"
-      },
       "priority": "normal"
     },
     {
