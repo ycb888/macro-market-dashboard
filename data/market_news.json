@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "吉布提说，油轮起火的原因不明，但印度说它被袭击了，两名印度海员也在失踪之列.",
+      "translation_version": 3
     },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -121,7 +123,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "芝加哥联邦储备银行(Federal Reserve Bank)行长奥斯坦·高斯比(Austan Goolsbee)表示，未来利率的走势将取决于通货膨胀是否向美国央行的目标降温。",
+      "translation_version": 3
     },
     {
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -182,7 +186,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行今年第三次提高利率，由于伊朗战争的后遗症，警告通货膨胀不太可能在2029年之前恢复到2%.",
+      "translation_version": 3
     },
     {
       "title": "Congo Tells Ivanhoe, Zijin Copper Mine to Cancel Open Pit Tender",
@@ -201,7 +207,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "刚果民主共和国已经进行干预，阻止世界上最大的铜矿业务之一雇用采矿分包商从事扩展项目，这有可能拖延矿场产出的激增。",
+      "translation_version": 3
     },
     {
       "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
@@ -325,7 +333,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
@@ -365,7 +374,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
@@ -1108,7 +1118,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股票在第二天开始复苏，因为投资者期待微信科技公司的收入和对美国芯片出口的新审查，以检验人工智能贸易是否正在转弯。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
