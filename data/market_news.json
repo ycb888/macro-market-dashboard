@@ -1,71 +1,90 @@
 {
-  "checked_at": "2026-12-17T00:50:15Z",
-  "collected_at": "2026-12-17T00:50:15Z",
+  "checked_at": "2026-12-17T01:50:20Z",
+  "collected_at": "2026-12-17T01:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
-      "latest_published_at": "2026-12-17T00:31:51Z"
+      "last_success_at": "2026-12-17T01:50:20Z",
+      "latest_published_at": "2026-12-17T01:04:13Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
-      "latest_published_at": "2026-12-17T00:31:51Z"
+      "last_success_at": "2026-12-17T01:50:20Z",
+      "latest_published_at": "2026-12-17T01:03:46Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
-      "latest_published_at": "2026-12-17T00:36:48Z"
+      "last_success_at": "2026-12-17T01:50:20Z",
+      "latest_published_at": "2026-12-17T00:54:40Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
-      "latest_published_at": "2026-12-17T00:18:13Z"
+      "last_success_at": "2026-12-17T01:50:20Z",
+      "latest_published_at": "2026-12-17T01:19:32Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
-      "latest_published_at": "2026-12-17T00:30:57Z"
+      "last_success_at": "2026-12-17T01:50:20Z",
+      "latest_published_at": "2026-12-17T01:42:43Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
+      "last_success_at": "2026-12-17T01:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
+      "last_success_at": "2026-12-17T01:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
+      "last_success_at": "2026-12-17T01:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
+      "last_success_at": "2026-12-17T01:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T00:50:15Z",
+      "last_success_at": "2026-12-17T01:50:20Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Australia Unemployment Unexpectedly Falls Despite Rate Hikes",
+      "title": "How Japan Plans to Unlock Investment With a Bigger Corporate Bond Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/how-japan-plans-to-unlock-investment-with-a-bigger-corporate-bond-market",
+      "published_at": "2026-12-17T01:03:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Japan’s government has outlined plans to attract ¥370 trillion ($2.3 trillion) in public and private investment across 17 strategic sectors – including artificial intelligence and semiconductors – by fiscal 2040.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Australian Unemployment Unexpectedly Falls Despite RBA Hikes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
       "published_at": "2026-12-17T00:31:51Z",
       "feed": "bloomberg-markets",
@@ -81,8 +100,8 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Nidec Rises on Profit Outlook Despite Lack of Auditor Sign-Off",
@@ -101,9 +120,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "Nedec Corp.的股票在公司提高利润指导并报告上半期情况后上升了，即使该公司未能获得审计师对其财务结果的签注。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI",
@@ -122,8 +141,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Interest rate vote on knife-edge ahead of decision",
@@ -142,9 +161,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "大多数分析家预计星期四的费率会从4%提高到4.25%，但涨幅没有固定下来。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
@@ -163,8 +182,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
@@ -183,9 +202,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high",
       "facts_zh": "黄金坚挺，在美元坚挺和预期之后，美联储将在星期三进一步提高利率，将贵重金属进一步推低.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -216,7 +235,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil steadied after jumping on Wednesday, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
+      "facts": "Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -225,8 +244,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "石油在星期三跳跃后稳定下来，因为中东日益加剧的敌对行动威胁着有弹性地流出该地区。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -251,14 +268,14 @@
       "priority": "normal"
     },
     {
-      "title": "Asian Stocks Rise as AI Optimism Builds, Oil Gains: Markets Wrap",
+      "title": "Wave of AI Deals Spark Asian Stocks Rally, Oil Up: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks climbed as a rally in US chipmakers revived optimism over the artificial intelligence trade, outweighing concerns over further Federal Reserve interest-rate hikes. Oil advanced.",
+      "facts": "Asian stocks climbed as a flurry of deals involving artificial intelligence collaboration and chip financing among major technology companies boosted optimism toward the sector. Oil rose for a second day.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -271,9 +288,7 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal",
-      "facts_zh": "随着美国芯片制造商的集会，亚洲股票攀升，对人工智能贸易的乐观情绪再次抬头，超过了对美联储利率进一步上涨的担忧。 石油进步。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5110,26 +5125,6 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "normal"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 11",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
-      "published_at": "2026-12-10T23:04:47Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil plummeted to the lowest since August in thin trading as a flight from risk swept through global markets and spurred algorithmic selling.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
