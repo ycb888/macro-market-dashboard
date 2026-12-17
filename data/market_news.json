@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-17T09:46:15Z",
-  "collected_at": "2026-12-17T09:46:15Z",
+  "checked_at": "2026-12-17T10:50:06Z",
+  "collected_at": "2026-12-17T10:50:06Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
-      "latest_published_at": "2026-12-17T09:14:25Z"
+      "last_success_at": "2026-12-17T10:50:06Z",
+      "latest_published_at": "2026-12-17T10:44:49Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
-      "latest_published_at": "2026-12-17T09:39:10Z"
+      "last_success_at": "2026-12-17T10:50:06Z",
+      "latest_published_at": "2026-12-17T10:00:05Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
-      "latest_published_at": "2026-12-17T08:59:10Z"
+      "last_success_at": "2026-12-17T10:50:06Z",
+      "latest_published_at": "2026-12-17T10:30:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
-      "latest_published_at": "2026-12-17T09:36:04Z"
+      "last_success_at": "2026-12-17T10:50:06Z",
+      "latest_published_at": "2026-12-17T10:47:52Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
+      "last_success_at": "2026-12-17T10:50:06Z",
       "latest_published_at": "2026-12-17T09:33:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
+      "last_success_at": "2026-12-17T10:50:06Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
+      "last_success_at": "2026-12-17T10:50:06Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
+      "last_success_at": "2026-12-17T10:50:06Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
+      "last_success_at": "2026-12-17T10:50:06Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T09:46:15Z",
+      "last_success_at": "2026-12-17T10:50:06Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "The Bond Market’s Long Winter May Be Ending",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending",
+      "published_at": "2026-12-17T10:44:49Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Money managers are wagering that a brutal run for US bonds may be inching toward an end.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/jpmorgan-strategists-see-140-billion-stock-buying-into-year-end",
+      "published_at": "2026-12-17T09:32:51Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Global stocks look set to receive a last-minute driver for a year-end rally as fund managers overhaul their portfolios in the final days of this quarter.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Norway Keeps Interest Rate Steady With Bias Toward Eventual Hike",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/norway-keeps-interest-rate-steady-with-bias-toward-eventual-hike",
@@ -236,14 +274,14 @@
       "priority": "normal"
     },
     {
-      "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
+      "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
       "published_at": "2026-12-17T05:53:45Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "US Treasuries fell in Asian trading as oil rallied for a second day and improving risk appetite lifted equities, damping demand for haven assets.",
+      "category": "markets",
+      "facts": "Treasuries extended losses as a recovery in risk appetite lifted stocks, while climbing oil prices rekindled inflation concerns.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "mixed",
@@ -252,8 +290,10 @@
         "watch": "2 年期美债收益率、VIX、高收益债 OAS",
         "basis": "情景研判"
       },
-      "facts_zh": "美国国债在亚洲贸易中跌落，因为石油聚集了第二天，而风险食欲的提高解除了股票，抑制了对避险资产的需求。",
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "down",
+        "market": "美债价格"
+      },
       "priority": "normal"
     },
     {
@@ -339,9 +379,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "美国的股票将在一连串人工智能交易使投资者对风险的胃口重新燃起，并刺激了技术股的反弹之后，将收益扩展到第二场交易。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
@@ -364,14 +404,14 @@
       "priority": "normal"
     },
     {
-      "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+      "title": "Copper Jumps as Bearish Traders Take Profit After Heavy Selloff",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
       "published_at": "2026-12-17T03:11:25Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Copper extended a rebound from a one-year low as a rally in technology stocks revived optimism over the artificial intelligence trade, brightening the demand outlook for the metal used for power infrastructure and data centers.",
+      "facts": "Copper extended a rebound from a one-year low as a rally in technology stocks and rising risks to spot supply in China spurred profit-taking by bearish traders who’ve fueled a heavy selloff.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -380,8 +420,10 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "facts_zh": "铜将反弹从一年的低点延伸开来，因为技术储备的凝聚使人们对人工智能贸易重新感到乐观，使电力基础设施和数据中心所用金属的需求前景更加明朗。",
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "up",
+        "market": "铜"
+      },
       "priority": "normal"
     },
     {
@@ -468,14 +510,14 @@
       "priority": "high"
     },
     {
-      "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+      "title": "Southeast Asia Stocks Enter Bear Market on Chip Curbs, Dollar",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
       "published_at": "2026-12-17T01:08:40Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "Southeast Asian stocks are set to enter a bear market as a strong dollar and uncertainty over US chip curbs cloud the region’s economic outlook.",
+      "facts": "Southeast Asian stocks entered a bear market as a strong dollar and uncertainty over US chip curbs cloud the region’s economic outlook.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -484,8 +526,6 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "facts_zh": "东南亚的股票将进入熊市市场，因为美元坚挺，而美国芯片的不确定性会抑制该地区的经济前景。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -653,14 +693,14 @@
       "priority": "normal"
     },
     {
-      "title": "Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets",
+      "title": "Gold Rises as Dollar’s Rally Stalls With Focus on Fed Rate Path",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
       "published_at": "2026-12-16T23:54:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold rose as a rally in equities fueled by renewed optimism in the tech sector countered concerns over the Federal Reserve’s interest rate path, which had pushed the precious metal lower on Wednesday.",
+      "facts": "Gold rose as a rally in the dollar stalled, with traders awaiting further clues on the strength of the US economy and the prospect of further Federal Reserve interest-rate hikes.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -669,7 +709,6 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "黄金"
@@ -714,9 +753,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "石油的反弹从四个月的低点扩大，因为中东的持续袭击威胁着有复原力的流出该区域。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
@@ -886,14 +925,14 @@
       "priority": "normal"
     },
     {
-      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
       "published_at": "2026-12-16T17:26:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers.",
+      "facts": "Iran launched its biggest attack yet on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -902,8 +941,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "伊朗对中东的商船航运发动了广泛的攻击，尽管该区域石油流量仍然强劲，尽管针对重要船舶对船舶转让的目标有所增加。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5075,52 +5112,6 @@
         "basis": "需核对预期"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
-      "published_at": "2026-12-11T09:11:18Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks rose on Friday after a punishing day for equities Thursday. Lower oil prices offered some relief, while tech stocks charged back.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "美国的股票在周四的受罚日之后于星期五上升了。 油价的下调提供了一些缓解，而技术股票却在回扣。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/iea-cuts-estimates-for-global-oil-supply-on-mideast-russia-wars",
-      "published_at": "2026-12-11T09:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The International Energy Agency slashed its estimates for global oil supply as ongoing conflicts in the Middle East and Russia take a renewed toll on production.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "国际能源机构削减了对全球石油供应的估计，因为中东和俄罗斯目前的冲突使产量再次减少。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
