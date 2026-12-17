@@ -81,7 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国商务部长霍华德·吕特尼克(Howard Lutnick)为他的部门辩护，声称在参议院作证期间未能阻止Nvidia AI芯片走私到中国.",
+      "translation_version": 3
     },
     {
       "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
@@ -121,7 +123,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "上月，全球原油进口猛增到创纪录的地步，因为来自中东的原油流继续复苏，而其他主要出口地区继续增加货运，据该行业的两家主要的石油和海运分析公司称。",
+      "translation_version": 3
     },
     {
       "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
@@ -438,7 +442,9 @@
         "direction": "up",
         "market": "科技股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股票在星期四攀升，因为技术股的回升获得了势头，一系列人工智能相关动态有助于恢复投资者的信心。",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
@@ -1158,7 +1164,9 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金攀升到3700美元以上，一盎司的美元拉力停滞，而技术库存的激增有助于恢复整个金融市场的投资者信心。",
+      "translation_version": 3
     },
     {
       "title": "Oil Pipeline Firms Push to Overhaul Contracting Rules",
@@ -1177,7 +1185,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -1259,7 +1268,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国的股本在星期四扩大了收益, 技术部门发动了第二次乐观的会议，作为一系列关于各种人工智能努力的更新 激起了人们的情绪。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
