@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T08:50:19Z",
-  "collected_at": "2026-12-17T08:50:19Z",
+  "checked_at": "2026-12-17T09:46:15Z",
+  "collected_at": "2026-12-17T09:46:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
-      "latest_published_at": "2026-12-17T08:13:09Z"
+      "last_success_at": "2026-12-17T09:46:15Z",
+      "latest_published_at": "2026-12-17T09:14:25Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
-      "latest_published_at": "2026-12-17T08:00:00Z"
+      "last_success_at": "2026-12-17T09:46:15Z",
+      "latest_published_at": "2026-12-17T09:39:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
-      "latest_published_at": "2026-12-17T08:08:35Z"
+      "last_success_at": "2026-12-17T09:46:15Z",
+      "latest_published_at": "2026-12-17T08:59:10Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
-      "latest_published_at": "2026-12-17T08:26:10Z"
+      "last_success_at": "2026-12-17T09:46:15Z",
+      "latest_published_at": "2026-12-17T09:36:04Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
-      "latest_published_at": "2026-12-17T08:39:29Z"
+      "last_success_at": "2026-12-17T09:46:15Z",
+      "latest_published_at": "2026-12-17T09:33:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
+      "last_success_at": "2026-12-17T09:46:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
+      "last_success_at": "2026-12-17T09:46:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
+      "last_success_at": "2026-12-17T09:46:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
+      "last_success_at": "2026-12-17T09:46:15Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T08:50:19Z",
+      "last_success_at": "2026-12-17T09:46:15Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Norway Keeps Interest Rate Steady With Bias Toward Eventual Hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/norway-keeps-interest-rate-steady-with-bias-toward-eventual-hike",
+      "published_at": "2026-12-17T09:10:34Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Norway’s central bank kept borrowing costs steady for a second meeting, but signaled it may have to hike them eventually amid rising concern about inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Swiss Government Lifts Inflation Forecast After SNB Warning",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/swiss-government-lifts-inflation-forecast-after-snb-warning",
@@ -81,9 +100,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "瑞士政府在今年和下一年都提出了通货膨胀预测，此前央行曾警告过“通货膨胀动态的最初迹象 ” 。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
@@ -165,9 +184,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "FTSE 100 Live:Gilt Yields 崛起前英格兰银行会议",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
@@ -273,9 +292,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "乌克兰总统说特朗普在迈阿密G20峰会上的讲话表明他\"站在俄罗斯一边\".",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
@@ -302,24 +321,22 @@
       "priority": "normal"
     },
     {
-      "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+      "title": "US Equities Set to Extend Gains as AI Deals Boost Sentiment",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
       "published_at": "2026-12-17T04:25:18Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity futures are extending gains for a second session as a string of artificial intelligence deals reignites investor appetite for risk and fuels a rebound in tech shares.",
+      "facts": "US equities are set to extend gains to a second session after a string of artificial intelligence deals reignited investor appetite for risk and fueled a rebound in tech shares.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "facts_zh": "随着一系列人工智能交易，美国股权期货正在扩大收益，重新激发投资者对风险的胃口，并刺激了技术股的回升。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -684,7 +701,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
+      "facts": "Oil extended a rebound from a four-month low as continued attacks in the Middle East threatened resilient flows out of the region.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -693,8 +710,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "石油上涨了第二天，因为中东日益加剧的敌对行动威胁着有复原力的流出该地区。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -719,25 +734,25 @@
       "priority": "normal"
     },
     {
-      "title": "US Futures Climb as Oil Rally Weighs on Treasuries: Markets Wrap",
+      "title": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
+      "category": "markets",
       "facts": "A recovery in US stocks is carrying into a second day as investors look to Micron Technology Inc.’s earnings and fresh scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美债 / 美元",
-        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
-        "watch": "2 年及 10 年期美债收益率、期限利差",
-        "basis": "利率传导"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "美国股票的回升正持续到第二天，投资者期待Micron Technology Inc. 的收入和对美国芯片出口的新审查来检验人工智能贸易是否正在转弯。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5100,26 +5115,6 @@
       },
       "facts_zh": "国际能源机构削减了对全球石油供应的估计，因为中东和俄罗斯目前的冲突使产量再次减少。",
       "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Chip Curbs Put Malaysia Stocks on Longest Losing Run Since 2020",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/chip-curbs-put-malaysia-stocks-on-longest-losing-run-since-2020",
-      "published_at": "2026-12-11T08:39:03Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Malaysian stocks are headed for their longest losing streak since the Covid-19 pandemic as growing unease over the artificial intelligence trade amid tighter chip curbs weigh on sentiment.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
