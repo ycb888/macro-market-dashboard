@@ -1,69 +1,183 @@
 {
-  "checked_at": "2026-12-17T11:50:14Z",
-  "collected_at": "2026-12-17T11:50:14Z",
+  "checked_at": "2026-12-17T12:50:15Z",
+  "collected_at": "2026-12-17T12:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
-      "latest_published_at": "2026-12-17T11:30:00Z"
+      "last_success_at": "2026-12-17T12:50:15Z",
+      "latest_published_at": "2026-12-17T12:29:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
-      "latest_published_at": "2026-12-17T10:50:51Z"
+      "last_success_at": "2026-12-17T12:50:15Z",
+      "latest_published_at": "2026-12-17T12:34:42Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
-      "latest_published_at": "2026-12-17T10:59:46Z"
+      "last_success_at": "2026-12-17T12:50:15Z",
+      "latest_published_at": "2026-12-17T12:39:42Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
-      "latest_published_at": "2026-12-17T11:38:23Z"
+      "last_success_at": "2026-12-17T12:50:15Z",
+      "latest_published_at": "2026-12-17T12:29:05Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
-      "latest_published_at": "2026-12-17T11:38:23Z"
+      "last_success_at": "2026-12-17T12:50:15Z",
+      "latest_published_at": "2026-12-17T12:29:05Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
+      "last_success_at": "2026-12-17T12:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
+      "last_success_at": "2026-12-17T12:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
+      "last_success_at": "2026-12-17T12:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
+      "last_success_at": "2026-12-17T12:50:15Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T11:50:14Z",
+      "last_success_at": "2026-12-17T12:50:15Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/uk-gilts-pare-drop-after-boe-surprises-market-with-rates-on-hold-mxrjki01",
+      "published_at": "2026-12-17T12:34:42Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "UK government bonds pared declines and the pound fell after the Bank of England defied market expectations by keeping interest rates steady.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
+      "published_at": "2026-12-17T12:20:07Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+      "published_at": "2026-12-17T12:18:37Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/ecb-rate-decision-and-lagarde-briefing",
+      "published_at": "2026-12-17T12:02:53Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
+      "published_at": "2026-12-17T12:00:04Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of England held interest rates at 4% in a close decision that defied market expectations while setting up a potential hike at its next meeting in February.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Brazil Central Bank Halves 2027 Growth Forecast as Rates Bite",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite",
+      "published_at": "2026-12-17T11:48:22Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Brazil’s central bank halved its economic growth forecast for next year as a sharper-than-expected slowdown strengthens the case for lowering double-digit interest rates, even as persistent inflation leaves little room for cuts.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
@@ -81,9 +195,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "吉布提表示，莱拉克号油轮失火原因不明，但英国一家海事机构报告称，该油轮被一枚抛射弹击中.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -656,27 +770,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Interest rate vote on knife-edge ahead of decision",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-      "published_at": "2026-12-17T00:07:29Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "大多数分析家预计星期四的费率会从4%提高到4.25%，但涨幅没有固定下来。",
       "translation_version": 3,
       "priority": "normal"
     },
@@ -5023,108 +5116,6 @@
         "basis": "待确认"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
-      "published_at": "2026-12-11T11:15:18Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Analysts at Anthropic PBC’s IPO underwriting banks will deliver their recommendations Monday, testing the investor enthusiasm that fueled the company’s record-setting debut after the stock was briefly caught up in the AI selloff.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout",
-      "published_at": "2026-12-11T10:56:17Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Brent oil sank below $85 a barrel for the first time since August as an earlier risk-off mood hit global markets, adding to pressure from a robust supply outlook despite escalating attacks on tankers in the Middle East.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/russian-tourist-visa-ban-is-floated-by-eu-s-new-sanctions-chief",
-      "published_at": "2026-12-11T10:30:27Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The European Union should ban tourist visas for all Russian passport holders to demonstrate its determination to pressure President Vladimir Putin over the war in Ukraine, according to the bloc’s incoming sanctions envoy, a proposal that would go further than anything the EU has imposed on…",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "BOJ Is Said to See Conditions for More Hikes After December Move",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-is-said-to-see-conditions-for-more-hikes-after-december-move",
-      "published_at": "2026-12-11T10:05:15Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Bank of Japan sees financial conditions that will likely allow it to keep raising interest rates after an expected increase next week, according to people familiar with the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "日本银行认为，据熟悉此事的人说，金融条件可能允许它在下星期预期增长之后继续提高利率。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows",
-      "published_at": "2026-12-11T09:59:12Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "British employers expect to offer smaller pay rises next year and households’ inflation expectations rose only modestly despite the cost-of-living crisis, raising doubts over whether the Bank of England will raise interest rates again next week.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "英国雇主预计明年工资增长幅度会较小，尽管面临生活费用危机，但家庭的通胀预期仍然微乎其微地上升，这令人怀疑英格兰银行是否会在下星期再次提高利率.",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
