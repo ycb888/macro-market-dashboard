@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-17T18:50:08Z",
-  "collected_at": "2026-12-17T18:50:08Z",
+  "checked_at": "2026-12-17T19:50:48Z",
+  "collected_at": "2026-12-17T19:50:48Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
-      "latest_published_at": "2026-12-17T18:45:28Z"
+      "last_success_at": "2026-12-17T19:50:48Z",
+      "latest_published_at": "2026-12-17T19:43:25Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
-      "latest_published_at": "2026-12-17T17:04:23Z"
+      "last_success_at": "2026-12-17T19:50:48Z",
+      "latest_published_at": "2026-12-17T19:05:57Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
-      "latest_published_at": "2026-12-17T18:38:38Z"
+      "last_success_at": "2026-12-17T19:50:48Z",
+      "latest_published_at": "2026-12-17T19:13:15Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
-      "latest_published_at": "2026-12-17T18:35:47Z"
+      "last_success_at": "2026-12-17T19:50:48Z",
+      "latest_published_at": "2026-12-17T19:29:17Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
-      "latest_published_at": "2026-12-17T18:36:14Z"
+      "last_success_at": "2026-12-17T19:50:48Z",
+      "latest_published_at": "2026-12-17T19:29:17Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
+      "last_success_at": "2026-12-17T19:50:48Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
+      "last_success_at": "2026-12-17T19:50:48Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
+      "last_success_at": "2026-12-17T19:50:48Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
+      "last_success_at": "2026-12-17T19:50:48Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T18:50:08Z",
+      "last_success_at": "2026-12-17T19:50:48Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+      "published_at": "2026-12-17T19:29:17Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut",
+      "published_at": "2026-12-17T19:00:51Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Mexico’s central bank kept borrowing costs steady, following through on guidance that last month’s surprise cut would lead to an extended pause.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
       "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
@@ -123,9 +161,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "上月，全球原油进口猛增到创纪录的地步，因为来自中东的原油流继续复苏，而其他主要出口地区继续增加货运，据该行业的两家主要的石油和海运分析公司称。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
@@ -429,7 +467,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks climbed on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence.",
+      "facts": "US stocks roared higher on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -442,9 +480,7 @@
         "direction": "up",
         "market": "科技股"
       },
-      "priority": "normal",
-      "facts_zh": "美国的股票在星期四攀升，因为技术股的回升获得了势头，一系列人工智能相关动态有助于恢复投资者的信心。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
@@ -1160,13 +1196,13 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
+      "facts_zh": "黄金攀升到3700美元以上，一盎司的美元拉力停滞，而技术库存的激增有助于恢复整个金融市场的投资者信心。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "normal",
-      "facts_zh": "黄金攀升到3700美元以上，一盎司的美元拉力停滞，而技术库存的激增有助于恢复整个金融市场的投资者信心。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Oil Pipeline Firms Push to Overhaul Contracting Rules",
@@ -1185,8 +1221,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -1268,9 +1304,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high",
       "facts_zh": "美国的股本在星期四扩大了收益, 技术部门发动了第二次乐观的会议，作为一系列关于各种人工智能努力的更新 激起了人们的情绪。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5081,46 +5117,6 @@
       },
       "facts_zh": "英国财政大臣John Healey在竞争主管部门说前庭过于缓慢，无法将近期油价跌落给机动车手之后，命令汽油零售商“降低价格”。",
       "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt",
-      "published_at": "2026-12-11T17:41:15Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The US Treasury provided a short-term loan to Venezuela Friday, enabling the country to pay nearly $3 billion in debt owed to the Inter-American Development Bank, according to people familiar with the matter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Spain Balks at EU Bid to Lift Sanctions on Venezuela’s Rodriguez",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-      "published_at": "2026-12-11T17:38:09Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "A European Union plan to drop sanctions on Venezuelan leader Delcy Rodríguez has run into opposition from Spain’s incoming government, complicating the latest move in her global normalization.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
