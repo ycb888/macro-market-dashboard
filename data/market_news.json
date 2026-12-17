@@ -102,7 +102,9 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "据报道，美国失业救济金的最初索赔在上周降至历史最低水平，因为网络攻击的浪潮促使几个州将其系统下线，中断了一些失业美国人的应用和支付。",
+      "translation_version": 3
     },
     {
       "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Prices",
@@ -121,7 +123,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行今年第三次提高利率，以平息中东持续冲突导致的远高于指标的通货膨胀。",
+      "translation_version": 3
     },
     {
       "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
@@ -140,7 +144,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日元对美元大幅升值，使贸易商在日本银行预期的利率上升之前处于边缘，因为贸易商看到干预的风险。",
+      "translation_version": 3
     },
     {
       "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
@@ -159,7 +165,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股权融资成本年终不寻常的下降，为受人工智能贸易动荡困扰的杠杆投资者提供了一些缓解。",
+      "translation_version": 3
     },
     {
       "title": "Outgoing Ukraine Central Banker Says He Was Pressured to Quit",
@@ -178,7 +186,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌克兰央行行长Andrii Pyshnyi说,“系统性压力”是他上周突然决定辞职的原因之一。",
+      "translation_version": 3
     },
     {
       "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
@@ -197,7 +207,9 @@
         "watch": "2 年期收益率、实际利率、纳斯达克",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "克里夫兰联邦储备银行行长贝丝·哈马克(Beth Hammack)表示，她期望决策者明年需要再提高几次利率，以缓解持续通货膨胀.",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
@@ -216,7 +228,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Lutnick 证词现场更新:Nvidia AI Chip Export in Focus for Senators",
+      "translation_version": 3
     },
     {
       "title": "UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold",
@@ -298,7 +312,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
