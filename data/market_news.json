@@ -1,69 +1,109 @@
 {
-  "checked_at": "2026-12-17T14:50:20Z",
-  "collected_at": "2026-12-17T14:50:20Z",
+  "checked_at": "2026-12-17T15:50:25Z",
+  "collected_at": "2026-12-17T15:50:25Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
-      "latest_published_at": "2026-12-17T14:30:00Z"
+      "last_success_at": "2026-12-17T15:50:25Z",
+      "latest_published_at": "2026-12-17T15:23:36Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
-      "latest_published_at": "2026-12-17T14:06:23Z"
+      "last_success_at": "2026-12-17T15:50:25Z",
+      "latest_published_at": "2026-12-17T15:23:56Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
-      "latest_published_at": "2026-12-17T14:36:20Z"
+      "last_success_at": "2026-12-17T15:50:25Z",
+      "latest_published_at": "2026-12-17T15:08:40Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
-      "latest_published_at": "2026-12-17T14:19:13Z"
+      "last_success_at": "2026-12-17T15:50:25Z",
+      "latest_published_at": "2026-12-17T15:34:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
-      "latest_published_at": "2026-12-17T14:42:20Z"
+      "last_success_at": "2026-12-17T15:50:25Z",
+      "latest_published_at": "2026-12-17T14:55:05Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
+      "last_success_at": "2026-12-17T15:50:25Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
+      "last_success_at": "2026-12-17T15:50:25Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
+      "last_success_at": "2026-12-17T15:50:25Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
+      "last_success_at": "2026-12-17T15:50:25Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T14:50:20Z",
+      "last_success_at": "2026-12-17T15:50:25Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+      "published_at": "2026-12-17T15:34:08Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+      "published_at": "2026-12-17T14:55:05Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "facts_zh": "乌克兰总统说特朗普在迈阿密G20峰会上的讲话表明他\"站在俄罗斯一边\".",
+      "translation_version": 3,
+      "priority": "normal"
+    },
     {
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
@@ -81,28 +121,7 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "吉布提说，油轮起火的原因不明，但印度说它被袭击了，两名印度海员也在失踪之列.",
-      "translation_version": 3
-    },
-    {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-      "published_at": "2026-12-17T14:19:13Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "这一决定违背了大多数分析家的期望，他们预测利率会上升，试图遏制价格上涨。",
       "translation_version": 3,
       "priority": "normal"
     },
@@ -123,9 +142,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "芝加哥联邦储备银行(Federal Reserve Bank)行长奥斯坦·高斯比(Austan Goolsbee)表示，未来利率的走势将取决于通货膨胀是否向美国央行的目标降温。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -186,9 +205,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "欧洲央行今年第三次提高利率，由于伊朗战争的后遗症，警告通货膨胀不太可能在2029年之前恢复到2%.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Congo Tells Ivanhoe, Zijin Copper Mine to Cancel Open Pit Tender",
@@ -207,9 +226,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal",
       "facts_zh": "刚果民主共和国已经进行干预，阻止世界上最大的铜矿业务之一雇用采矿分包商从事扩展项目，这有可能拖延矿场产出的激增。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
@@ -333,8 +352,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
@@ -374,8 +393,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
@@ -395,27 +414,6 @@
         "basis": "政策传导"
       },
       "facts_zh": "巴西央行将明年的经济增长预测减半，因为经济增长速度比预期的要快得多，这加强了降低两位数利率的理由，尽管持续的通货膨胀几乎没有削减的余地。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-      "published_at": "2026-12-17T10:58:14Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "乌克兰总统说特朗普在迈阿密G20峰会上的讲话表明他\"站在俄罗斯一边\".",
       "translation_version": 3,
       "priority": "normal"
     },
@@ -640,7 +638,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Treasuries extended losses as a recovery in risk appetite lifted stocks, while climbing oil prices rekindled inflation concerns.",
+      "facts": "Treasuries fell as a recovery in risk appetite lifted stocks and climbing oil prices rekindled inflation concerns.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "mixed",
@@ -649,7 +647,6 @@
         "watch": "2 年期美债收益率、VIX、高收益债 OAS",
         "basis": "情景研判"
       },
-      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "美债价格"
@@ -1109,7 +1106,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "US stocks are staging a recovery for a second day as investors look to Micron Technology Inc.’s earnings and fresh scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
+      "facts": "US stocks extended gains, staging a recovery for a second day as investors look to Micron Technology Inc.’s earnings and scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1118,9 +1115,7 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal",
-      "facts_zh": "美国股票在第二天开始复苏，因为投资者期待微信科技公司的收入和对美国芯片出口的新审查，以检验人工智能贸易是否正在转弯。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
