@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T17:50:20Z",
-  "collected_at": "2026-12-17T17:50:20Z",
+  "checked_at": "2026-12-17T18:50:08Z",
+  "collected_at": "2026-12-17T18:50:08Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
-      "latest_published_at": "2026-12-17T16:42:49Z"
+      "last_success_at": "2026-12-17T18:50:08Z",
+      "latest_published_at": "2026-12-17T18:45:28Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
+      "last_success_at": "2026-12-17T18:50:08Z",
       "latest_published_at": "2026-12-17T17:04:23Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
-      "latest_published_at": "2026-12-17T17:04:23Z"
+      "last_success_at": "2026-12-17T18:50:08Z",
+      "latest_published_at": "2026-12-17T18:38:38Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
-      "latest_published_at": "2026-12-17T16:30:26Z"
+      "last_success_at": "2026-12-17T18:50:08Z",
+      "latest_published_at": "2026-12-17T18:35:47Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
-      "latest_published_at": "2026-12-17T17:46:04Z"
+      "last_success_at": "2026-12-17T18:50:08Z",
+      "latest_published_at": "2026-12-17T18:36:14Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
+      "last_success_at": "2026-12-17T18:50:08Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
+      "last_success_at": "2026-12-17T18:50:08Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
+      "last_success_at": "2026-12-17T18:50:08Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
+      "last_success_at": "2026-12-17T18:50:08Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T17:50:20Z",
+      "last_success_at": "2026-12-17T18:50:08Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
+      "published_at": "2026-12-17T18:36:14Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
@@ -81,9 +100,28 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "英格兰银行在星期四保持了利率，尽管九强货币政策委员会的大多数成员都表示可能需要提高利率。 四名成员投票赞成立即提高利率，另外两名成员在下次会议上使用了“可能”一词的变体。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "World Imported Record Crude Last Month as Gulf Oil Gushed",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed",
+      "published_at": "2026-12-17T16:22:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Global imports of crude by sea surged to a record last month as flows from the Middle East continued a resurgence and other major exporting regions maintained heightened shipments, according to two of the industry’s leading oil-and-shipping analytics firms.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
     },
     {
       "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
@@ -378,6 +416,29 @@
       "facts_zh": "克里夫兰联邦储备银行行长贝丝·哈马克(Beth Hammack)表示，她期望决策者明年需要再提高几次利率，以缓解持续通货膨胀.",
       "translation_version": 3,
       "priority": "high"
+    },
+    {
+      "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
+      "published_at": "2026-12-17T12:46:48Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US stocks climbed on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "科技股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "科技股"
+      },
+      "priority": "normal"
     },
     {
       "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
@@ -1077,14 +1138,14 @@
       "priority": "normal"
     },
     {
-      "title": "Gold Rises as Dollar’s Rally Stalls With Focus on Fed Rate Path",
+      "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
       "published_at": "2026-12-16T23:54:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold rose as a rally in the dollar stalled, with traders awaiting further clues on the strength of the US economy and the prospect of further Federal Reserve interest-rate hikes.",
+      "facts": "Gold climbed above $3,700 an ounce as a rally in the dollar stalled and a surge in technology stocks helped revive investor confidence across financial markets.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1093,13 +1154,30 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "黄金随着美元集会而上升，贸易商等待关于美国经济实力和美联储利率进一步上涨前景的进一步线索。",
-      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "normal"
+    },
+    {
+      "title": "Oil Pipeline Firms Push to Overhaul Contracting Rules",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
+      "published_at": "2026-12-16T23:36:41Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Six of the largest US oil and fuel pipeline operators wrote to lawmakers saying they want federal regulators to change rules preventing the use of long-term shipping contracts on existing infrastructure, saying it would encourage investment in aging crude pipes.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -1165,24 +1243,23 @@
       "priority": "normal"
     },
     {
-      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+      "title": "Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks extended gains, with the technology sector driving a second upbeat session as a spate of updates on various artificial-intelligence endeavors boosted sentiment.",
+      "facts": "US stocks extended gains on Thursday, with the technology sector driving a second upbeat session as a spate of updates on various artificial intelligence endeavors boosted sentiment.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
+        "market": "纳斯达克",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5033,90 +5110,6 @@
         "basis": "待确认"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Putin, Zelenskyy Back Trump ‘Holiday Ceasefire’ Plan After Calls",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
-      "published_at": "2026-12-11T17:16:45Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Russia’s Vladimir Putin and Ukraine’s Volodymyr Zelenskyy offered support for a short-term ceasefire proposal during the upcoming holidays and agreed to the largest prisoner exchange of the war, following calls with Donald Trump.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "俄罗斯的弗拉基米尔·普京和乌克兰的沃洛德米尔·泽连斯基在即将到来的节日期间表示支持短期停火建议，并和唐纳德·特朗普通电话后同意进行战争中最大的囚犯交换.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/four-takeaways-from-23-5-overnight-stock-trading-s-first-week",
-      "published_at": "2026-12-11T16:29:45Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The launch of overnight trading by major US stock exchanges proceeded without any fireworks or frenzied trading — and market experts say that’s just fine.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "美国各大证券交易所的连夜交易在没有任何烟火或疯狂交易的情况下展开，市场专家说这很好。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-goolsbee-sees-risk-officials-are-behind-on-inflation",
-      "published_at": "2026-12-11T15:51:44Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Bank of Chicago President Austan Goolsbee said he’s concerned about elevated inflation and sees a risk the US central bank is late in delivering the interest-rate increases needed to cool price pressures.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "芝加哥联邦储备银行(Federal Reserve Bank)总裁奥斯坦·高尔斯比(Austan Goolsbee)表示，他担心通货膨胀升高, 认为美国央行推迟支付降息压力所需的利率上调风险。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/eu-agrees-to-ban-ex-russian-soldiers-in-new-sanctions-package",
-      "published_at": "2026-12-11T15:34:35Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The European Union will ban former Russian combatants from entering the bloc in a bid to constrain covert operations on its soil.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "欧洲联盟将禁止俄罗斯前战斗人员进入该集团，以限制其领土上的秘密行动。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
