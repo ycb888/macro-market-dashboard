@@ -1,69 +1,145 @@
 {
-  "checked_at": "2026-12-17T06:50:36Z",
-  "collected_at": "2026-12-17T06:50:36Z",
+  "checked_at": "2026-12-17T07:50:19Z",
+  "collected_at": "2026-12-17T07:50:19Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
-      "latest_published_at": "2026-12-17T06:31:26Z"
+      "last_success_at": "2026-12-17T07:50:19Z",
+      "latest_published_at": "2026-12-17T07:36:06Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
-      "latest_published_at": "2026-12-17T06:30:51Z"
+      "last_success_at": "2026-12-17T07:50:19Z",
+      "latest_published_at": "2026-12-17T07:24:52Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
-      "latest_published_at": "2026-12-17T06:10:39Z"
+      "last_success_at": "2026-12-17T07:50:19Z",
+      "latest_published_at": "2026-12-17T07:22:52Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
-      "latest_published_at": "2026-12-17T06:31:34Z"
+      "last_success_at": "2026-12-17T07:50:19Z",
+      "latest_published_at": "2026-12-17T07:10:05Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
-      "latest_published_at": "2026-12-17T06:10:50Z"
+      "last_success_at": "2026-12-17T07:50:19Z",
+      "latest_published_at": "2026-12-17T07:32:21Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
+      "last_success_at": "2026-12-17T07:50:19Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
+      "last_success_at": "2026-12-17T07:50:19Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
+      "last_success_at": "2026-12-17T07:50:19Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
+      "last_success_at": "2026-12-17T07:50:19Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T06:50:36Z",
+      "last_success_at": "2026-12-17T07:50:19Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/uk-gilts-in-focus-ahead-of-bank-of-england-rate-decision",
+      "published_at": "2026-12-17T07:30:49Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Plus, bank stocks and the FTSE 100 flash a worrying sign",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Sweden’s Inflation Expectations Signal Fleeting Jump Next Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/sweden-s-inflation-expectations-signal-fleeting-jump-next-year",
+      "published_at": "2026-12-17T07:24:52Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Inflation expectations in Sweden indicate a short-lived jump on concerns over energy price pressures stemming from the Iran war, with price development easing in the medium term.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Italian Stocks Need New Drivers After Doubling in Four Years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/italian-stocks-need-new-drivers-after-doubling-in-four-years",
+      "published_at": "2026-12-17T07:21:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Italian stocks have more than doubled in four years, leaving much of Europe behind. The question now is whether there is enough firepower left to extend that winning streak in 2027.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today",
+      "published_at": "2026-12-17T06:53:22Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/philippines-hikes-key-rate-bangko-sentral-pilipinas-inflation-growth",
@@ -81,8 +157,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
@@ -101,13 +177,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "2027年欧洲药品库存面临头风，因为专利到期的浪潮迫在眉睫，这给制药商带来了压力，要求他们证明能够用新疗法取代阻断剂。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "2027年欧洲药品库存面临头风，因为专利到期的浪潮迫在眉睫，这给制药商带来了压力，要求他们证明能够用新疗法取代阻断剂。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
@@ -126,9 +202,9 @@
         "watch": "2 年期美债收益率、VIX、高收益债 OAS",
         "basis": "情景研判"
       },
-      "priority": "normal",
       "facts_zh": "美国国债在亚洲贸易中跌落，因为石油聚集了第二天，而风险食欲的提高解除了股票，抑制了对避险资产的需求。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
@@ -593,14 +669,14 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Climb as AI Deals Lift Mood, Bonds Slide: Markets Wrap",
+      "title": "Stocks Rally on Wave of AI Deals, Bonds Slide: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Stocks rallied as a flurry of artificial intelligence partnerships and financing deals rekindled investor appetite for technology shares. Bonds fell amid expectations of tighter global monetary policy and rising oil prices.",
+      "facts": "Stocks climbed as a flurry of artificial intelligence partnerships and financing deals rekindled investor appetite for technology shares. Bonds slumped amid expectations of tighter global monetary policy and rising oil prices.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -613,9 +689,7 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "股票充斥着人工智能伙伴关系和融资交易，重新激发了投资者对技术股的胃口。 债券在紧缩全球货币政策和油价上涨的预期中跌落。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5044,91 +5118,6 @@
         "direction": "down",
         "market": "欧洲股市"
       },
-      "priority": "normal"
-    },
-    {
-      "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/uk-gilts-to-stay-under-pressure-despite-weak-gdp-data",
-      "published_at": "2026-12-11T08:07:39Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Plus, BAE Systems wins a £3.85 billion contract",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-tariffs-eroding-us-standing-in-global-south-survey-shows",
-      "published_at": "2026-12-11T07:51:57Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "President Donald Trump’s tariffs and foreign aid cuts are seen as damaging the US’s standing across the developing world, according to a survey of about 1,900 leaders in business, government and civil society.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "根据对约1900名商界、政府和民间社会领袖的调查, 唐纳德·特朗普总统的关税和外援削减被认为损害了美国在整个发展中世界的地位。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
-      "published_at": "2026-12-11T06:49:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "FTSE 100 Live Updates: Global Stock Selloff to Extend Into Europe and UK",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "英国股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "英国股市"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Global Bond Rally Rolls on With Help From Oil Price Slump",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
-      "published_at": "2026-12-11T06:29:47Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Treasuries added to their weekly gain and European government bond markets benefited as oil prices dropped to their lowest levels since August.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
