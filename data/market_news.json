@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "瑞士政府在今年和下一年都提出了通货膨胀预测，此前央行曾警告过“通货膨胀动态的最初迹象 ” 。",
+      "translation_version": 3
     },
     {
       "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
@@ -163,7 +165,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live:Gilt Yields 崛起前英格兰银行会议",
+      "translation_version": 3
     },
     {
       "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
@@ -269,7 +273,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌克兰总统说特朗普在迈阿密G20峰会上的讲话表明他\"站在俄罗斯一边\".",
+      "translation_version": 3
     },
     {
       "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
@@ -729,7 +735,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股票的回升正持续到第二天，投资者期待Micron Technology Inc. 的收入和对美国芯片出口的新审查来检验人工智能贸易是否正在转弯。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
