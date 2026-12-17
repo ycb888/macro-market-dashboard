@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-17T23:50:11Z",
-  "collected_at": "2026-12-17T23:50:11Z",
+  "checked_at": "2026-12-17T23:53:22Z",
+  "collected_at": "2026-12-17T23:53:22Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-17T23:47:15Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-17T23:05:29Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-17T23:28:51Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-17T23:22:33Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-17T23:45:51Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:50:11Z",
+      "last_success_at": "2026-12-17T23:53:22Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
@@ -81,9 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "东京市中心最昂贵街区的公寓价格正在下跌，打破了2024年开始的繁荣，因为日本银行增加利率的可能性在房地产市场中占据重要地位。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
@@ -102,9 +102,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "日本消费通胀在一年中加速到最快的速度，原因是电费暴涨，这进一步支持了日本银行在当天晚些时候提高基准利率的说法。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -144,9 +144,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "投资者们相信，他们知道日本银行行长上田和男会做什么。他的话将决定他们是否重新思考自己对资产的立场。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 18",
@@ -165,8 +165,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
@@ -185,9 +185,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "在美国技术股暴涨导致人工智能贸易死灰复燃之后，亚洲股票也准备攀升，即使芯片制造商Micron Technology Inc.的收入指南没有给出一些估计。 债券衰退了。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -541,9 +541,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "日元在一夜之间对美元升值，使贸易商在日本银行预期的利率上升之前处于边缘地位，因为贸易商看到了干预的风险。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
