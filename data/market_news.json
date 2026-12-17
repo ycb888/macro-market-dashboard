@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-17T19:50:48Z",
-  "collected_at": "2026-12-17T19:50:48Z",
+  "checked_at": "2026-12-17T20:33:48Z",
+  "collected_at": "2026-12-17T20:33:48Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
-      "latest_published_at": "2026-12-17T19:43:25Z"
+      "last_success_at": "2026-12-17T20:33:48Z",
+      "latest_published_at": "2026-12-17T20:02:41Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-17T19:05:57Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
-      "latest_published_at": "2026-12-17T19:13:15Z"
+      "last_success_at": "2026-12-17T20:33:48Z",
+      "latest_published_at": "2026-12-17T20:22:29Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-17T19:29:17Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-17T19:29:17Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T19:50:48Z",
+      "last_success_at": "2026-12-17T20:33:48Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
@@ -81,9 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "Lutnick在委员会听证会上经常显得焦躁不安，指责参议员引用\"假新闻\".",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
@@ -102,9 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "墨西哥央行继续维持借贷成本稳定，遵循上个月的意外削减将导致长期停顿的指引。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
@@ -387,7 +387,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "The yen strengthened sharply against the US dollar, leaving traders on edge ahead of the Bank of Japan’s expected interest-rate increase as traders eye the risk of intervention.",
+      "facts": "The yen strengthened against the US dollar, leaving traders on edge ahead of the Bank of Japan’s expected interest-rate increase as traders eye the risk of intervention.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -396,8 +396,6 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "facts_zh": "日元对美元大幅升值，使贸易商在日本银行预期的利率上升之前处于边缘，因为贸易商看到干预的风险。",
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -480,13 +478,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "美国的股票在星期四高涨，因为技术股的回升获得了势头，一系列人工智能相关发展有助于恢复投资者的信心。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "科技股"
       },
-      "priority": "normal",
-      "facts_zh": "美国的股票在星期四高涨，因为技术股的回升获得了势头，一系列人工智能相关发展有助于恢复投资者的信心。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
@@ -1294,7 +1292,7 @@
       "priority": "normal"
     },
     {
-      "title": "Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap",
+      "title": "Stocks Soar With Confidence in AI Trade Restored: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
@@ -1305,14 +1303,14 @@
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "纳斯达克",
+        "market": "报道所涉股市",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
       "facts_zh": "美国的股本在星期四扩大了收益, 技术部门发动了第二次乐观的会议，作为一系列关于各种人工智能努力的更新 激起了人们的情绪。",
       "translation_version": 3,
-      "priority": "high"
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
