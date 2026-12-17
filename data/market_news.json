@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行准备在今年第三次提高利率，因为伊朗战争使通货膨胀远远高于其目标。",
+      "translation_version": 3
     },
     {
       "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
@@ -104,7 +106,8 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
@@ -457,7 +460,8 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -543,7 +547,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲股票攀升，因为人工智能行业的一波伙伴关系和融资交易帮助投资者恢复了对技术股的热情。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
