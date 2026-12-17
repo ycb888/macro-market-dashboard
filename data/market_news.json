@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在美国技术股暴涨导致人工智能贸易死灰复燃之后，亚洲的股票也准备攀升。这一年的大部分时间一直占据着全球市场。 债券下跌了。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -100,7 +102,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -119,7 +122,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国商务秘书说参议员们引用了\"假新闻\"，而一位共和党人告诉他:\"你在伤害你的国家\".",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Warns Nvidia Faces Big Fines If Chip Vetting Falls Short",
@@ -1325,7 +1330,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "整个金融市场的放荡情绪导致石油上升，对中东航运的新袭击威胁着有复原力的流出该区域。",
+      "translation_version": 3
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
