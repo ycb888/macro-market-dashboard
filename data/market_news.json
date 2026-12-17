@@ -81,7 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Lutnick在委员会听证会上经常显得焦躁不安，指责参议员引用\"假新闻\".",
+      "translation_version": 3
     },
     {
       "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "墨西哥央行继续维持借贷成本稳定，遵循上个月的意外削减将导致长期停顿的指引。",
+      "translation_version": 3
     },
     {
       "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
@@ -480,7 +484,9 @@
         "direction": "up",
         "market": "科技股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股票在星期四高涨，因为技术股的回升获得了势头，一系列人工智能相关发展有助于恢复投资者的信心。",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
