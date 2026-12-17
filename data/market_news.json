@@ -81,7 +81,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
@@ -104,7 +105,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "2027年欧洲药品库存面临头风，因为专利到期的浪潮迫在眉睫，这给制药商带来了压力，要求他们证明能够用新疗法取代阻断剂。",
+      "translation_version": 3
     },
     {
       "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
@@ -123,7 +126,9 @@
         "watch": "2 年期美债收益率、VIX、高收益债 OAS",
         "basis": "情景研判"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国国债在亚洲贸易中跌落，因为石油聚集了第二天，而风险食欲的提高解除了股票，抑制了对避险资产的需求。",
+      "translation_version": 3
     },
     {
       "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
@@ -608,7 +613,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "股票充斥着人工智能伙伴关系和融资交易，重新激发了投资者对技术股的胃口。 债券在紧缩全球货币政策和油价上涨的预期中跌落。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
