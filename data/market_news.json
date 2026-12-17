@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "英国银行通过保持利率稳定来抵挡市场预期后，英国政府债券贬值，英镑贬值.",
+      "translation_version": 3
     },
     {
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "英格兰银行设定的利率影响了数百万人的抵押贷款，贷款和储蓄利率.",
+      "translation_version": 3
     },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
@@ -119,7 +123,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "这一决定违背了大多数分析家的期望，他们预测利率会上升，试图遏制价格上涨。",
+      "translation_version": 3
     },
     {
       "title": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
@@ -138,7 +144,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行利率决定，拉加德新闻发布会:现场更新",
+      "translation_version": 3
     },
     {
       "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
@@ -157,7 +165,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Central Bank Halves 2027 Growth Forecast as Rates Bite",
@@ -176,7 +185,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "巴西央行将明年的经济增长预测减半，因为经济增长速度比预期的要快得多，这加强了降低两位数利率的理由，尽管持续的通货膨胀几乎没有削减的余地。",
+      "translation_version": 3
     },
     {
       "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
