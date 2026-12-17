@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "作出维持的决定令人惊讶，因为许多分析家预测利率会上升，试图遏制价格上涨。",
+      "translation_version": 3
     },
     {
       "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
@@ -651,7 +653,8 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
@@ -1115,7 +1118,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股票扩大收益，在投资者期待Micron Technology Inc. 的收入和对美国芯片出口的审查以测试人工智能贸易是否正在转弯之际，实现第二天的复苏。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
