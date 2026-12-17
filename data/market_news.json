@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "吉布提表示，莱拉克号油轮失火原因不明，但英国一家海事机构报告称，该油轮被一枚抛射弹击中.",
+      "translation_version": 3
     },
     {
       "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
