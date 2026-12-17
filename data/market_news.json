@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "货币管理者们在打赌，美国债券的残酷运作可能正在逼近尾声。",
+      "translation_version": 3
     },
     {
       "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
@@ -100,7 +102,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全球股票似乎将在本季度最后几天接受年终集会的最后时刻的驱动。",
+      "translation_version": 3
     },
     {
       "title": "Norway Keeps Interest Rate Steady With Bias Toward Eventual Hike",
@@ -294,7 +298,8 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
@@ -424,7 +429,8 @@
         "direction": "up",
         "market": "铜"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
@@ -526,7 +532,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "东南亚股票进入熊市，成为美元坚挺的市场，而美国芯片的不确定性则制约了该地区的经济前景。",
+      "translation_version": 3
     },
     {
       "title": "How Japan Plans to Unlock Investment With a Bigger Corporate Bond Market",
@@ -713,7 +721,9 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "黄金随着美元集会而上升，贸易商等待关于美国经济实力和美联储利率进一步上涨前景的进一步线索。",
+      "translation_version": 3
     },
     {
       "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
@@ -941,7 +951,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "伊朗对中东的商船航运发动了迄今最大的攻击，但来自该区域的石油流量仍然强劲，尽管针对重要船舶对船舶转移的目标有所增加。",
+      "translation_version": 3
     },
     {
       "title": "Chile Taps ‘Chicago Boy’ Fontaine for Central Bank Board",
