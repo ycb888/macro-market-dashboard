@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T03:50:08Z",
-  "collected_at": "2026-12-17T03:50:08Z",
+  "checked_at": "2026-12-17T04:50:08Z",
+  "collected_at": "2026-12-17T04:50:08Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
-      "latest_published_at": "2026-12-17T03:39:48Z"
+      "last_success_at": "2026-12-17T04:50:08Z",
+      "latest_published_at": "2026-12-17T04:25:18Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-17T03:30:12Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
-      "latest_published_at": "2026-12-17T02:02:05Z"
+      "last_success_at": "2026-12-17T04:50:08Z",
+      "latest_published_at": "2026-12-17T04:36:53Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-17T03:28:01Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
-      "latest_published_at": "2026-12-17T01:51:07Z"
+      "last_success_at": "2026-12-17T04:50:08Z",
+      "latest_published_at": "2026-12-17T04:43:02Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T03:50:08Z",
+      "last_success_at": "2026-12-17T04:50:08Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
+      "published_at": "2026-12-17T04:25:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US equity futures are extending gains for a second session as a string of artificial intelligence deals reignites investor appetite for risk and fuels a rebound in tech shares.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/thailand-s-stocks-on-brink-of-fourth-year-of-foreign-outflows",
@@ -81,8 +100,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
@@ -101,9 +120,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal",
       "facts_zh": "铜将反弹从一年的低点延伸开来，因为技术储备的凝聚使人们对人工智能贸易重新感到乐观，使电力基础设施和数据中心所用金属的需求前景更加明朗。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
@@ -353,6 +372,25 @@
       "priority": "normal"
     },
     {
+      "title": "Bank of England Rates Decision Hangs in the Balance: Guide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-rates-decision-hangs-in-the-balance-guide",
+      "published_at": "2026-12-17T00:01:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of England decides today whether to raise interest rates above 4% for the first time in over a year, with the vote on a knife edge after a raft of weaker-than-expected data in recent days.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
       "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
       "published_at": "2026-12-16T23:54:50Z",
@@ -453,13 +491,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "亚洲的股票充斥着涉及人工智能合作和芯片融资的一股技术交易，使人们对该部门更加乐观。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal",
-      "facts_zh": "亚洲的股票充斥着涉及人工智能合作和芯片融资的一股技术交易，使人们对该部门更加乐观。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -1386,9 +1424,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal",
       "facts_zh": "上海期货交易所在大雾提前关键合同交货日期推迟发货后，第二次采取行动缓解铜市场历史性的挤压.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
@@ -5081,46 +5119,6 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
-    },
-    {
-      "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
-      "published_at": "2026-12-11T02:54:55Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Asian stocks tumbled, dragged lower largely by tech-heavy markets in Taiwan and South Korea on concerns over chip controls and AI-buildout financing.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
-      "published_at": "2026-12-11T02:30:52Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gold ETFs drew inflows of 90.76 billion rupees, the highest in 10 months.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
