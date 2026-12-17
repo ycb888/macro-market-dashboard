@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T15:50:25Z",
-  "collected_at": "2026-12-17T15:50:25Z",
+  "checked_at": "2026-12-17T16:06:06Z",
+  "collected_at": "2026-12-17T16:06:06Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
-      "latest_published_at": "2026-12-17T15:23:36Z"
+      "last_success_at": "2026-12-17T16:06:06Z",
+      "latest_published_at": "2026-12-17T15:40:31Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
-      "latest_published_at": "2026-12-17T15:23:56Z"
+      "last_success_at": "2026-12-17T16:06:06Z",
+      "latest_published_at": "2026-12-17T15:46:37Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
-      "latest_published_at": "2026-12-17T15:08:40Z"
+      "last_success_at": "2026-12-17T16:06:06Z",
+      "latest_published_at": "2026-12-17T16:02:37Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
+      "last_success_at": "2026-12-17T16:06:06Z",
       "latest_published_at": "2026-12-17T15:34:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
-      "latest_published_at": "2026-12-17T14:55:05Z"
+      "last_success_at": "2026-12-17T16:06:06Z",
+      "latest_published_at": "2026-12-17T15:55:52Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
+      "last_success_at": "2026-12-17T16:06:06Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
+      "last_success_at": "2026-12-17T16:06:06Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
+      "last_success_at": "2026-12-17T16:06:06Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
+      "last_success_at": "2026-12-17T16:06:06Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T15:50:25Z",
+      "last_success_at": "2026-12-17T16:06:06Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-officials-weigh-further-tightening-on-sticky-inflation",
+      "published_at": "2026-12-17T15:46:37Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "European Central Bank officials are leaving the door open to further monetary tightening after new projections pointed to lingering inflation effects from the Iran war, according to people familiar with the situation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "high"
+    },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
@@ -81,9 +100,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "作出维持的决定令人惊讶，因为许多分析家预测利率会上升，试图遏制价格上涨。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
@@ -275,24 +294,22 @@
       "priority": "normal"
     },
     {
-      "title": "Outgoing Ukraine Central Banker Says He Was Pressured to Quit",
+      "title": "Ukraine Central Bank Faces Growing Exodus After Governor Quits",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
       "published_at": "2026-12-17T13:00:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Ukrainian central bank governor Andrii Pyshnyi said “systematic pressure” was among the reasons for his abrupt decision last week to resign.",
+      "facts": "The exodus from the Ukrainian central bank gathered pace with a second board member likely to quit after the governor was forced out citing political pressure.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
       },
-      "facts_zh": "乌克兰央行行长Andrii Pyshnyi说,“系统性压力”是他上周突然决定辞职的原因之一。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -649,12 +666,12 @@
         "watch": "2 年期美债收益率、VIX、高收益债 OAS",
         "basis": "情景研判"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
@@ -1067,7 +1084,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil extended a rebound from a four-month low as continued attacks in the Middle East threatened resilient flows out of the region.",
+      "facts": "Oil edged higher as broader markets advanced and continued attacks in the Middle East threatened resilient flows out of the region.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1076,8 +1093,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "石油的反弹从四个月的低点扩大，因为中东的持续袭击威胁着有复原力的流出该区域。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1118,9 +1133,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal",
       "facts_zh": "美国股票扩大收益，在投资者期待Micron Technology Inc. 的收入和对美国芯片出口的审查以测试人工智能贸易是否正在转弯之际，实现第二天的复苏。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
@@ -5097,26 +5112,6 @@
       "facts_zh": "财政大臣约翰·海利(John Healey)建议明年在任命三名新入选英格兰银行确定利率委员会的成员时, 考虑来自非常规背景的人士。",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
-      "published_at": "2026-12-11T13:58:21Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Wells Fargo’s Ohsung Kwon sees more selling ahead for US stocks until the market turns bullish.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
