@@ -81,7 +81,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "另外，银行股票和FTSE 100闪现了一个令人担忧的迹象",
+      "translation_version": 3
     },
     {
       "title": "Sweden’s Inflation Expectations Signal Fleeting Jump Next Year",
@@ -100,7 +102,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "瑞典的通货膨胀预期表明，伊朗战争对能源价格压力的担忧在中期内出现短暂的跳跃，价格发展有所缓和。",
+      "translation_version": 3
     },
     {
       "title": "Italian Stocks Need New Drivers After Doubling in Four Years",
@@ -119,7 +123,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "意大利的股票在四年中翻了一番多，使欧洲的大部分地区都落在后面。现在的问题是，是否还剩足够的火力来延长2027年的这一胜利记录。",
+      "translation_version": 3
     },
     {
       "title": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
@@ -138,7 +144,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live:英镑在英格兰银行领先的决定",
+      "translation_version": 3
     },
     {
       "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
@@ -689,7 +697,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着人工智能伙伴关系和融资交易的涌现，股票攀升，重新激发了投资者对技术股的胃口。 债券在紧缩全球货币政策和油价上涨的预期中下降。",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
