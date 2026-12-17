@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着一系列人工智能交易，美国股权期货正在扩大收益，重新激发投资者对风险的胃口，并刺激了技术股的回升。",
+      "translation_version": 3
     },
     {
       "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
@@ -388,7 +390,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "英格兰银行今天决定是否将利率提升到4%以上，这是一年多来第一次，在最近几天里，在一筏弱于预期的数据之后，在刀边上投了票。",
+      "translation_version": 3
     },
     {
       "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
