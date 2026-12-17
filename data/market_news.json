@@ -81,7 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "吕特尼克说，参议员们引用了\"假新闻\"，而一位共和党人告诉他:\"你伤害了自己的国家\".",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Says Nvidia Risks Penalties, Huang Affair Merits Probe",
@@ -100,7 +102,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Nvidia Corp.如果美国政府发现它没有适当审查客户，将面临重大处罚的风险，商务部长霍华德·卢特尼克(Howard Lutnick)说，他补充说，首席执行官Jensen Huang与被怀疑非法挪用芯片的一家公司的前任执行官有染.",
+      "translation_version": 3
     },
     {
       "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
@@ -1223,7 +1227,9 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金在三天内第二次获得，因为美元集会停滞不前，而技术股票的激增有助于恢复整个金融市场的投资者信心。",
+      "translation_version": 3
     },
     {
       "title": "Oil Pipeline Companies Push to Overhaul Contracting Rules",
@@ -1325,7 +1331,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
