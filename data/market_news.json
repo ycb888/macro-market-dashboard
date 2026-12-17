@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "挪威央行在第二次会议上保持了借款成本稳定，但表示在对通货膨胀日益担心的情况下，它可能最终不得不增加借款成本。",
+      "translation_version": 3
     },
     {
       "title": "Swiss Government Lifts Inflation Forecast After SNB Warning",
@@ -337,7 +339,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股票将在一连串人工智能交易使投资者对风险的胃口重新燃起，并刺激了技术股的反弹之后，将收益扩展到第二场交易。",
+      "translation_version": 3
     },
     {
       "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
@@ -710,7 +714,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油的反弹从四个月的低点扩大，因为中东的持续袭击威胁着有复原力的流出该区域。",
+      "translation_version": 3
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
