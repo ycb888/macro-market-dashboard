@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "据熟悉情况的人说，在新的预测表明伊朗战争对通货膨胀的长期影响之后，欧洲中央银行官员正为进一步收紧货币敞开大门。",
+      "translation_version": 3
     },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -310,7 +312,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌克兰中央银行的外逃速度加快，在州长因政治压力被逼出后，第二个董事会成员可能辞职。",
+      "translation_version": 3
     },
     {
       "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
@@ -1093,7 +1097,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着更广泛市场的推进和中东的持续袭击，石油价格上升，威胁着有复原力的流出该区域。",
+      "translation_version": 3
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
