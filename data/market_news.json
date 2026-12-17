@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T16:06:06Z",
-  "collected_at": "2026-12-17T16:06:06Z",
+  "checked_at": "2026-12-17T16:50:18Z",
+  "collected_at": "2026-12-17T16:50:18Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
-      "latest_published_at": "2026-12-17T15:40:31Z"
+      "last_success_at": "2026-12-17T16:50:18Z",
+      "latest_published_at": "2026-12-17T16:42:27Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
-      "latest_published_at": "2026-12-17T15:46:37Z"
+      "last_success_at": "2026-12-17T16:50:18Z",
+      "latest_published_at": "2026-12-17T16:01:03Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
-      "latest_published_at": "2026-12-17T16:02:37Z"
+      "last_success_at": "2026-12-17T16:50:18Z",
+      "latest_published_at": "2026-12-17T16:43:53Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
-      "latest_published_at": "2026-12-17T15:34:08Z"
+      "last_success_at": "2026-12-17T16:50:18Z",
+      "latest_published_at": "2026-12-17T16:30:26Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
-      "latest_published_at": "2026-12-17T15:55:52Z"
+      "last_success_at": "2026-12-17T16:50:18Z",
+      "latest_published_at": "2026-12-17T16:49:08Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
+      "last_success_at": "2026-12-17T16:50:18Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
+      "last_success_at": "2026-12-17T16:50:18Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
+      "last_success_at": "2026-12-17T16:50:18Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
+      "last_success_at": "2026-12-17T16:50:18Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:06:06Z",
+      "last_success_at": "2026-12-17T16:50:18Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/danish-central-bank-matches-ecb-rate-hike-to-defend-krone-peg",
+      "published_at": "2026-12-17T16:01:03Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Denmark’s central bank raised borrowing costs by a quarter point, matching the European Central Bank to defend the krone’s peg to the euro.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
     {
       "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-officials-weigh-further-tightening-on-sticky-inflation",
@@ -81,9 +100,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "据熟悉情况的人说，在新的预测表明伊朗战争对通货膨胀的长期影响之后，欧洲中央银行官员正为进一步收紧货币敞开大门。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -312,9 +331,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "乌克兰中央银行的外逃速度加快，在州长因政治压力被逼出后，第二个董事会成员可能辞职。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
@@ -1097,9 +1116,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "随着更广泛市场的推进和中东的持续袭击，石油价格上升，威胁着有复原力的流出该区域。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
@@ -5096,27 +5115,6 @@
         "basis": "实际利率"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Healey Open to Diverse Views on New Bank of England Rate-Setters",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/healey-open-to-diverse-views-on-new-bank-of-england-rate-setters",
-      "published_at": "2026-12-11T14:42:24Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Chancellor of the Exchequer John Healey has suggested he’ll consider people from unconventional backgrounds next year when he appoints three new members to the Bank of England committee that sets interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "财政大臣约翰·海利(John Healey)建议明年在任命三名新入选英格兰银行确定利率委员会的成员时, 考虑来自非常规背景的人士。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
