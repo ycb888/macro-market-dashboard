@@ -1,69 +1,111 @@
 {
-  "checked_at": "2026-12-17T04:50:08Z",
-  "collected_at": "2026-12-17T04:50:08Z",
+  "checked_at": "2026-12-17T05:50:13Z",
+  "collected_at": "2026-12-17T05:50:13Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
-      "latest_published_at": "2026-12-17T04:25:18Z"
+      "last_success_at": "2026-12-17T05:50:13Z",
+      "latest_published_at": "2026-12-17T05:16:01Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
-      "latest_published_at": "2026-12-17T03:30:12Z"
+      "last_success_at": "2026-12-17T05:50:13Z",
+      "latest_published_at": "2026-12-17T05:30:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
-      "latest_published_at": "2026-12-17T04:36:53Z"
+      "last_success_at": "2026-12-17T05:50:13Z",
+      "latest_published_at": "2026-12-17T05:36:38Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
+      "last_success_at": "2026-12-17T05:50:13Z",
       "latest_published_at": "2026-12-17T03:28:01Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
-      "latest_published_at": "2026-12-17T04:43:02Z"
+      "last_success_at": "2026-12-17T05:50:13Z",
+      "latest_published_at": "2026-12-17T05:07:15Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
+      "last_success_at": "2026-12-17T05:50:13Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
+      "last_success_at": "2026-12-17T05:50:13Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
+      "last_success_at": "2026-12-17T05:50:13Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
+      "last_success_at": "2026-12-17T05:50:13Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T04:50:08Z",
+      "last_success_at": "2026-12-17T05:50:13Z",
       "latest_published_at": "2026-12-09T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide",
+      "published_at": "2026-12-17T05:15:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank is set to lift interest rates for the third time this year as the Iran war keeps inflation stuck far above its target.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery",
+      "published_at": "2026-12-17T05:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A sharp reversal in mining stocks has sent South Africa’s equities benchmark to its biggest annual decline in eight years. Some investors are banking on a rebound in precious-metal prices to turn the tide.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      },
+      "priority": "normal"
+    },
     {
       "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
@@ -81,9 +123,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "随着一系列人工智能交易，美国股权期货正在扩大收益，重新激发投资者对风险的胃口，并刺激了技术股的回升。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
@@ -390,19 +432,19 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "英格兰银行今天决定是否将利率提升到4%以上，这是一年多来第一次，在最近几天里，在一筏弱于预期的数据之后，在刀边上投了票。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
+      "title": "Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
       "published_at": "2026-12-16T23:54:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold steadied, after a strong dollar and expectations the Federal Reserve will hike interest rates further pushed the precious metal lower on Wednesday.",
+      "category": "markets",
+      "facts": "Gold rose as a rally in equities fueled by renewed optimism in the tech sector countered concerns over the Federal Reserve’s interest rate path, which had pushed the precious metal lower on Wednesday.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -411,8 +453,10 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "黄金坚挺，在美元坚挺和预期之后，美联储将在星期三进一步提高利率，将贵重金属进一步推低.",
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "up",
+        "market": "黄金"
+      },
       "priority": "high"
     },
     {
@@ -479,14 +523,14 @@
       "priority": "normal"
     },
     {
-      "title": "Asian Stocks Climb on Wave of AI Deals, Bonds Drop: Markets Wrap",
+      "title": "Asian Stocks Rally on AI Deals, Bonds Decline: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks rallied as a flurry of technology deals involving artificial intelligence collaboration and chip financing boosted optimism about the sector.",
+      "facts": "Asian stocks climbed as a wave of partnerships and financing deals in the artificial intelligence industry helped revive investor enthusiasm for technology shares.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -495,8 +539,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "亚洲的股票充斥着涉及人工智能合作和芯片融资的一股技术交易，使人们对该部门更加乐观。",
-      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "亚太股市"
@@ -5077,52 +5119,6 @@
         "basis": "市场广度"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes",
-      "published_at": "2026-12-11T03:38:07Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Bank of Japan said momentum for robust wage increases next year is extending to companies even outside major cities, bolstering the case for further interest rate hikes.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "日本银行表示，明年大幅提高工资的势头正在扩展到连大城市以外的公司，这为进一步提高利率提供了支持。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "EM Stocks Slump on AI Fears; Currencies Pare Losses",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
-      "published_at": "2026-12-11T03:31:14Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Emerging-market currencies pared losses as the dollar weakened, even as concerns over artificial intelligence financing and the prospect of more US interest-rate hikes triggered selling in developing-nation stocks.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "新兴市场货币随着美元疲软而减少损失，即使对人工智能融资的担忧和美国利率上升的前景也引发了发展中国家股票的销售。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
-      },
       "priority": "normal"
     },
     {
