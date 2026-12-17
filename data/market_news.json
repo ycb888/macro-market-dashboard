@@ -396,7 +396,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日元对美元升值，使贸易商在日本银行预期的利率上升之前处于边缘地位，因为贸易商看到干预的风险。",
+      "translation_version": 3
     },
     {
       "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
