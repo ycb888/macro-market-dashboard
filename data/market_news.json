@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "东京市中心最昂贵街区的公寓价格正在下跌，打破了2024年开始的繁荣，因为日本银行增加利率的可能性在房地产市场中占据重要地位。",
+      "translation_version": 3
     },
     {
       "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
@@ -100,7 +102,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本消费通胀在一年中加速到最快的速度，原因是电费暴涨，这进一步支持了日本银行在当天晚些时候提高基准利率的说法。",
+      "translation_version": 3
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -140,7 +144,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "投资者们相信，他们知道日本银行行长上田和男会做什么。他的话将决定他们是否重新思考自己对资产的立场。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 18",
@@ -159,7 +165,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
@@ -178,7 +185,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在美国技术股暴涨导致人工智能贸易死灰复燃之后，亚洲股票也准备攀升，即使芯片制造商Micron Technology Inc.的收入指南没有给出一些估计。 债券衰退了。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -532,7 +541,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日元在一夜之间对美元升值，使贸易商在日本银行预期的利率上升之前处于边缘地位，因为贸易商看到了干预的风险。",
+      "translation_version": 3
     },
     {
       "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
