@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-17T16:50:18Z",
-  "collected_at": "2026-12-17T16:50:18Z",
+  "checked_at": "2026-12-17T17:50:20Z",
+  "collected_at": "2026-12-17T17:50:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
-      "latest_published_at": "2026-12-17T16:42:27Z"
+      "last_success_at": "2026-12-17T17:50:20Z",
+      "latest_published_at": "2026-12-17T16:42:49Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
-      "latest_published_at": "2026-12-17T16:01:03Z"
+      "last_success_at": "2026-12-17T17:50:20Z",
+      "latest_published_at": "2026-12-17T17:04:23Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
-      "latest_published_at": "2026-12-17T16:43:53Z"
+      "last_success_at": "2026-12-17T17:50:20Z",
+      "latest_published_at": "2026-12-17T17:04:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
+      "last_success_at": "2026-12-17T17:50:20Z",
       "latest_published_at": "2026-12-17T16:30:26Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
-      "latest_published_at": "2026-12-17T16:49:08Z"
+      "last_success_at": "2026-12-17T17:50:20Z",
+      "latest_published_at": "2026-12-17T17:46:04Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
+      "last_success_at": "2026-12-17T17:50:20Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
+      "last_success_at": "2026-12-17T17:50:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
+      "last_success_at": "2026-12-17T17:50:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
+      "last_success_at": "2026-12-17T17:50:20Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T16:50:18Z",
+      "last_success_at": "2026-12-17T17:50:20Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
+      "published_at": "2026-12-17T17:04:23Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of England held interest rates on Thursday despite a majority of the nine-strong Monetary Policy Committee saying a hike is likely to be needed. Four members voted for an immediate increase and two others used a variation of the word “possible” about moving at the next meeting.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/danish-central-bank-matches-ecb-rate-hike-to-defend-krone-peg",
@@ -81,9 +100,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "丹麦央行将借款成本提高了四分之一分，与欧洲央行相匹配，以捍卫克朗与欧元的挂钩.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
@@ -317,7 +336,7 @@
       "priority": "normal"
     },
     {
-      "title": "Ukraine Central Bank Faces Growing Exodus After Governor Quits",
+      "title": "Ukraine Central Bank Faces Growing Exodus As Governor Quits",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
       "published_at": "2026-12-17T13:00:36Z",
       "feed": "bloomberg-markets",
@@ -1144,24 +1163,22 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Soar With Tech Higher as Treasuries Decline: Markets Wrap",
+      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
       "published_at": "2026-12-16T22:13:27Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "US stocks extended gains, staging a recovery for a second day as investors look to Micron Technology Inc.’s earnings and scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner.",
+      "category": "markets",
+      "facts": "US stocks extended gains, with the technology sector driving a second upbeat session as a spate of updates on various artificial-intelligence endeavors boosted sentiment.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美债 / 美元",
-        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
-        "watch": "2 年及 10 年期美债收益率、期限利差",
-        "basis": "利率传导"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "facts_zh": "美国股票扩大收益，在投资者期待Micron Technology Inc. 的收入和对美国芯片出口的审查以测试人工智能贸易是否正在转弯之际，实现第二天的复苏。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5097,26 +5114,6 @@
       },
       "facts_zh": "欧洲联盟将禁止俄罗斯前战斗人员进入该集团，以限制其领土上的秘密行动。",
       "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-      "published_at": "2026-12-11T15:11:21Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
