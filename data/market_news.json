@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "丹麦央行将借款成本提高了四分之一分，与欧洲央行相匹配，以捍卫克朗与欧元的挂钩.",
+      "translation_version": 3
     },
     {
       "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
