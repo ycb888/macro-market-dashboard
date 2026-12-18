@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国所谓的国家队在近几周内改变了支持股权市场的方式，根据Citic Security的说法，使得购买量更小，更频繁，并购买了更多的小资本化股票.",
+      "translation_version": 3
     },
     {
       "title": "China Lithium Futures Jump as Falling Stockpiles Improve Outlook",
@@ -100,7 +102,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国锂期货在四个月里获得了最大的每周收益，因为库存量的下降刺激了乐观的购买者需要补充电池金属的供应。",
+      "translation_version": 3
     },
     {
       "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
@@ -394,7 +398,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "早期的亚洲股票集会失去了蒸汽，美国期货在华尔街(Wall Street)星期四的盛会后下跌，因为Micron Technology Inc. 的收入前景未能给投资者留下深刻印象.",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
