@@ -251,7 +251,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着人工智能贸易的复苏，亚洲股票的上升势头不断增强，该地区的投资者基本上忽视了微信科技公司收入的下降前景。 日元在日本银行利率决定之前稍有增长。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
