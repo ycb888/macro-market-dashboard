@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-18T17:50:25Z",
-  "collected_at": "2026-12-18T17:50:25Z",
+  "checked_at": "2026-12-18T18:50:15Z",
+  "collected_at": "2026-12-18T18:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
-      "latest_published_at": "2026-12-18T17:39:27Z"
+      "last_success_at": "2026-12-18T18:50:15Z",
+      "latest_published_at": "2026-12-18T18:40:17Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
-      "latest_published_at": "2026-12-18T13:01:10Z"
+      "last_success_at": "2026-12-18T18:50:15Z",
+      "latest_published_at": "2026-12-18T18:26:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
-      "latest_published_at": "2026-12-18T17:43:39Z"
+      "last_success_at": "2026-12-18T18:50:15Z",
+      "latest_published_at": "2026-12-18T17:56:57Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
+      "last_success_at": "2026-12-18T18:50:15Z",
       "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
-      "latest_published_at": "2026-12-18T16:25:48Z"
+      "last_success_at": "2026-12-18T18:50:15Z",
+      "latest_published_at": "2026-12-18T18:22:59Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
+      "last_success_at": "2026-12-18T18:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
+      "last_success_at": "2026-12-18T18:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
+      "last_success_at": "2026-12-18T18:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
+      "last_success_at": "2026-12-18T18:50:15Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T17:50:25Z",
+      "last_success_at": "2026-12-18T18:50:15Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5",
+      "published_at": "2026-12-18T18:26:47Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Colombia’s central bank raised interest rates in a split decision, surprising most analysts, as policymakers put the fight against stubborn inflation ahead of concerns about slowing growth.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Turkey Central Bank to Continue Current Policy Framework in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/turkey-central-bank-to-continue-current-policy-framework-in-2027",
+      "published_at": "2026-12-18T18:25:40Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Turkey’s central bank will maintain the tenets of its policy framework in the year ahead, as it aims to kickstart a stalled disinflation process and reverse a sharp decline in foreign-exchange reserves.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/abu-dhabi-royal-s-firm-eyes-untapped-potential-in-venezuela-gold-mines",
+      "published_at": "2026-12-18T18:20:23Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A unit of Abu Dhabi-based International Holding Co. says there’s “significant untapped potential” in Venezuela’s mining sector.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals",
@@ -81,9 +138,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "魁北克要求定期出售其债务的银行审查其内部程序，以避免美国超规模公司一波融资打乱加拿大相对较小的市场后，在未来的债券交易中出现“潜在的碰撞”。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
@@ -216,7 +273,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equities were on track for a third day of gains, continuing a dramatic rebound following a weeks-long selloff.",
+      "facts": "US equities were headed for a third day of gains on Friday, extending their dramatic rebound as fears eased over the sustainability of the artificial intelligence trade.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -225,8 +282,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "美国的股票在第三天的收益上步入正轨，在长达数周的售出后继续大幅反弹。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1130,14 +1185,14 @@
       "priority": "normal"
     },
     {
-      "title": "US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap",
+      "title": "Stocks Rise With S&P 500 on Broadest Rally of 2026: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.",
+      "facts": "US stocks extended gains for a third day as traders brushed off Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1146,8 +1201,11 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
-      "priority": "normal"
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      },
+      "priority": "high"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5077,67 +5135,6 @@
         "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/russian-crude-oil-output-resumed-decline-in-november-opec-says",
-      "published_at": "2026-12-14T13:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Russian crude production resumed a decline in November, after a brief recovery the month before, as Ukrainian attacks limited the nation’s processing capacity.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Predictions of a Looming Oil Glut May Once Again Be Premature",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/predictions-of-a-looming-oil-glut-may-once-again-be-premature",
-      "published_at": "2026-12-14T12:45:02Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The two previous bearish year-end outlooks ended up missing the mark.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "之前两个熊熊的年终展望最终都错过了这个标记.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
-      "published_at": "2026-12-14T12:38:03Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
       },
       "translation_version": 3,
       "priority": "normal"
