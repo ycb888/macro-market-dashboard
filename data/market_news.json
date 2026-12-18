@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "泰国的库存在超过东南亚同行二十年之后，有可能出现更多的收益，因为美国更加严格的芯片出口管制和旅游业的缓慢复苏给收入前景蒙上了阴影。",
+      "translation_version": 3
     },
     {
       "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
@@ -100,7 +102,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
@@ -119,7 +122,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Gold持有收益，因为美元集会停滞不前，而技术库存的激增有助于恢复整个金融市场的投资者信心。",
+      "translation_version": 3
     },
     {
       "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
@@ -246,7 +251,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着人工智能贸易的复苏，亚洲股票也随之增加，尽管美国芯片制造商微信科技公司的收入前景暗淡，投资者仍然保持谨慎态度。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
