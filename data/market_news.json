@@ -81,7 +81,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Central Banks End 2026 Treading Carefully",
@@ -100,7 +101,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "决策者在他们需要走多远以及他们准备容忍多少经济痛苦的问题上，越来越有分歧。",
+      "translation_version": 3
     },
     {
       "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
@@ -119,7 +122,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "根据Commerzbank AG、Wells Fargo& Co.、ING Groep NV和汇丰控股公司Plc的说法，该英镑进入了四年中最糟糕的一年，并将在2027年继续承受压力，因为贸易商会拨回利率提高的预期。",
+      "translation_version": 3
     },
     {
       "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
@@ -138,7 +143,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行可能必须进一步提高利率，以便到2029年实现2%的通胀，理事会成员皮埃尔·温施(Pierre Wunsch)说.",
+      "translation_version": 3
     },
     {
       "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
@@ -157,7 +164,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
+      "translation_version": 3
     },
     {
       "title": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
@@ -935,7 +944,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
