@@ -81,7 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "魁北克要求定期出售其债务的银行审查其内部程序，以避免美国超规模公司一波融资打乱加拿大相对较小的市场后，在未来的债券交易中出现“潜在的碰撞”。",
+      "translation_version": 3
     },
     {
       "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
