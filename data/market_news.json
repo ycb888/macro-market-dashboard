@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "新兴市场股票将收益连续延长了第三天，在华尔街的一夜集会上浮现，因为投资者在微信科技公司的收入前景方面走过了令人失望的路程。",
+      "translation_version": 3
     },
     {
       "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
@@ -100,7 +102,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
@@ -119,7 +122,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "泰国铢跌至20个月中最低水平，因为外汇流出股票和旅游业减速对货币造成压力。",
+      "translation_version": 3
     },
     {
       "title": "China National Team Changes Stock-Buying Strategy, Citic Says",
@@ -326,7 +331,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "在日本银行今年第三次提高利率后，黄金下跌，增加了全球紧缩货币以遏制通货膨胀的浪潮。",
+      "translation_version": 3
     },
     {
       "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Outlook Weighs",
@@ -449,7 +456,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股本指数期货在华尔街周四的一次强劲的会话后下跌，因为微信科技公司的收入前景未能给投资者留下深刻印象.",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
