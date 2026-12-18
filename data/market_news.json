@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-18T19:50:14Z",
-  "collected_at": "2026-12-18T19:50:14Z",
+  "checked_at": "2026-12-18T20:50:14Z",
+  "collected_at": "2026-12-18T20:50:14Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
-      "latest_published_at": "2026-12-18T19:31:18Z"
+      "last_success_at": "2026-12-18T20:50:14Z",
+      "latest_published_at": "2026-12-18T20:39:53Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-18T18:26:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
-      "latest_published_at": "2026-12-18T19:23:02Z"
+      "last_success_at": "2026-12-18T20:50:14Z",
+      "latest_published_at": "2026-12-18T20:34:53Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
-      "latest_published_at": "2026-12-18T19:09:26Z"
+      "last_success_at": "2026-12-18T20:50:14Z",
+      "latest_published_at": "2026-12-18T20:23:54Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T19:50:14Z",
+      "last_success_at": "2026-12-18T20:50:14Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Lutnick Versus Bessent: Why the Commerce and Treasury Secretaries Are Feuding",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/lutnick-versus-bessent-why-the-commerce-and-treasury-secretaries-are-feuding",
+      "published_at": "2026-12-18T20:34:53Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Cabinet officials usually keep their knives hidden. Not US Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market",
@@ -81,9 +100,9 @@
         "watch": "高收益债与投资级债利差、违约率",
         "basis": "信用传导"
       },
-      "priority": "normal",
       "facts_zh": "美国第一个将私人贷款和广泛联合贷款混合在一起的抵押贷款义务被出售给投资者，这凸显出私人信贷繁荣如何重塑了债务市场。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels",
@@ -102,12 +121,12 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "总统特朗普(DonaldTrump)的政府正以新的制裁针对古巴的太阳能工业, 破坏了该岛在美国事实上的燃料封锁中能够保持灯光和工业运转的少数方法之一。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+      "title": "Popular Treasuries Trade Sees 10-Year Yield Under 4% Soon",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
       "published_at": "2026-12-18T18:45:28Z",
       "feed": "bloomberg-markets",
@@ -123,8 +142,8 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
@@ -239,7 +258,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US natural gas futures declined slightly after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
+      "facts": "US natural gas futures ended lower after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -248,7 +267,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -585,7 +603,7 @@
       "priority": "high"
     },
     {
-      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+      "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
       "published_at": "2026-12-18T10:16:01Z",
       "feed": "bloomberg-economics",
@@ -1038,13 +1056,13 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
+      "facts_zh": "铜币贬值，美元更坚挺，美国利率更高，对人工智能支出的担忧。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "铜"
       },
-      "priority": "normal",
-      "facts_zh": "铜币贬值，美元更坚挺，美国利率更高，对人工智能支出的担忧。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
@@ -1246,7 +1264,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil held its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
+      "facts": "Oil fluctuated, but still notched its biggest weekly gain in two months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1255,7 +1273,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -1275,13 +1292,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "贸易商欢呼他们整个星期收到的关于人工智能项目的大致正面消息, 并抹去微信科技公司深陷的前景。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "facts_zh": "贸易商欢呼他们整个星期收到的关于人工智能项目的大致正面消息, 并抹去微信科技公司深陷的前景。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5132,27 +5149,6 @@
       "facts_zh": "俄罗斯表示，在双方早些时候支持暂时停止战斗以纪念冬季节日后，它将与乌克兰就天主教圣诞节停火.",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Fed’s Musalem Says ‘a Few’ More Rate Hikes Needed",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
-      "published_at": "2026-12-14T13:40:30Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Bank of St. Louis President Alberto Musalem said interest rates are still stimulating the economy and more rate increases are necessary to bring inflation back to the central bank’s 2% target in a timely manner.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "利率敏感股 / 美债",
-        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
-        "watch": "2 年期收益率、实际利率、纳斯达克",
-        "basis": "政策预期"
-      },
-      "facts_zh": "圣路易斯联邦储备银行(Federal Reserve Bank of St. Louis President Alberto Musalem)表示，利率仍在刺激经济，需要提高利率才能及时使通胀回到央行2%的目标.",
-      "translation_version": 2,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
