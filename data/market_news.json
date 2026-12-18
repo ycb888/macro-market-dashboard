@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-18T14:50:45Z",
-  "collected_at": "2026-12-18T14:50:45Z",
+  "checked_at": "2026-12-18T15:50:14Z",
+  "collected_at": "2026-12-18T15:50:14Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
-      "latest_published_at": "2026-12-18T14:36:38Z"
+      "last_success_at": "2026-12-18T15:50:14Z",
+      "latest_published_at": "2026-12-18T15:32:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-18T13:01:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
-      "latest_published_at": "2026-12-18T14:16:57Z"
+      "last_success_at": "2026-12-18T15:50:14Z",
+      "latest_published_at": "2026-12-18T15:33:44Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-18T13:30:41Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
-      "latest_published_at": "2026-12-18T14:44:23Z"
+      "last_success_at": "2026-12-18T15:50:14Z",
+      "latest_published_at": "2026-12-18T15:16:26Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T14:50:45Z",
+      "last_success_at": "2026-12-18T15:50:14Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+      "published_at": "2026-12-18T15:32:29Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Goldman Sachs Group Inc.’s Robert Kaplan, a former president of the Dallas Federal Reserve, said the central bank must prioritize fighting inflation now because the productivity gains from artificial intelligence have yet to arrive.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
+      "published_at": "2026-12-18T14:42:58Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US natural gas futures declined slightly after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
@@ -81,9 +119,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "纽约联邦储备银行行长约翰·威廉姆斯(John Williams)说，为了保持美国经济的平衡，星期五的利率可能还要进一步攀升，这说明需求不断增长，继续助长通货膨胀。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
@@ -122,8 +160,8 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
@@ -142,19 +180,19 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "通常，一个公司越大，其股票波动性就越小。但以不断变化的AI叙事为主的一年却扭转了关系。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "US Stock Rally Stalls as Micron’s Outlook Cools AI Fervor",
+      "title": "US Stocks Rise as Bank Shares Rebound; Tech Takes a Breather",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
       "published_at": "2026-12-18T13:04:10Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equities wavered on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on the latest stock-market rebound.",
+      "facts": "US equities were mixed on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on tech stocks even as other areas of the market rose.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -167,8 +205,7 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -275,6 +312,27 @@
       "priority": "normal"
     },
     {
+      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
+      "published_at": "2026-12-18T12:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The search for a new president of the Federal Reserve Bank of Atlanta hit a fresh setback in recent weeks after a candidate backed by the bank’s board of directors withdrew from consideration over the job’s financial divestment requirements.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
+      "translation_version": 3,
+      "priority": "high"
+    },
+    {
       "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
       "published_at": "2026-12-18T12:00:00Z",
@@ -292,27 +350,6 @@
         "basis": "政策传导"
       },
       "facts_zh": "欧洲央行可能必须进一步提高利率，以便到2029年实现2%的通胀，理事会成员皮埃尔·温施(Pierre Wunsch)说.",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
-      "published_at": "2026-12-18T12:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The search for a new president of the Federal Reserve Bank of Atlanta hit a fresh setback in recent weeks after a candidate backed by the bank’s board of directors withdrew from consideration over the job’s financial divestment requirements.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
       "translation_version": 3,
       "priority": "high"
     },
@@ -1067,28 +1104,31 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "US Stocks Waver as Micron Dents AI Optimism: Markets Wrap",
+      "title": "Stocks Rise as Options Expiry Adds Volatility: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks fluctuated after an underwhelming outlook from Micron Technology Inc. dampened the latest bout of enthusiasm about the artificial intelligence trade that had sent equities on a rip-roaring rally.",
+      "facts": "US stocks rose, after kicking off the session struggling for direction as the largest ever options expiry on Friday adds volatility to the equities market following a rip-roaring rally.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
+        "market": "报道所涉股市",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "up",
+        "market": "报道所涉股市"
+      },
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5101,47 +5141,6 @@
         "basis": "通胀预期"
       },
       "facts_zh": "据欧洲最大资产管理人Amundi SA的固定收入负责人说，市场对中央银行控制价格压力的能力过于信任，从而激发了与通货膨胀挂钩的债券的吸引力。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Serica to Become a Top-3 UK Oil Producer After BP Deal, CEO Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/serica-to-become-a-top-3-uk-oil-producer-after-bp-deal-ceo-says",
-      "published_at": "2026-12-14T12:16:25Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Serica Energy Plc will become the UK’s third-largest oil and gas producer after acquisition of BP’s assets in the nation’s North Sea, according to Chief Executive Officer Chris Cox.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
-      "published_at": "2026-12-14T11:26:29Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Falling inflation is the single most important driver for European equities and bond markets heading into 2027, according to Goldman Sachs Group Inc.’s Sharon Bell, who sees pockets of opportunity across the region.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "据高盛集团公司(Goldmansachs Group Inc.)的沙龙·贝尔(Sharon Bell)说，通胀下降是欧洲股票和债券市场进入2027年的最重要驱动力之一，他看到了整个地区的零星机会。",
       "translation_version": 2,
       "priority": "normal"
     },
