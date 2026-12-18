@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-18T16:56:09Z",
-  "collected_at": "2026-12-18T16:56:09Z",
+  "checked_at": "2026-12-18T17:50:25Z",
+  "collected_at": "2026-12-18T17:50:25Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
-      "latest_published_at": "2026-12-18T16:43:08Z"
+      "last_success_at": "2026-12-18T17:50:25Z",
+      "latest_published_at": "2026-12-18T17:39:27Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-18T13:01:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
-      "latest_published_at": "2026-12-18T16:30:00Z"
+      "last_success_at": "2026-12-18T17:50:25Z",
+      "latest_published_at": "2026-12-18T17:43:39Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T16:56:09Z",
+      "last_success_at": "2026-12-18T17:50:25Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals",
+      "published_at": "2026-12-18T17:15:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Quebec has asked the banks that regularly sell its debt to review their internal processes to avoid “potential collision” on future bond deals after a wave of financing by US hyperscalers disrupted Canada’s relatively small market.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "Alphabet (GOOGL)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
@@ -313,27 +332,6 @@
       "priority": "normal"
     },
     {
-      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
-      "published_at": "2026-12-18T12:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The search for a new president of the Federal Reserve Bank of Atlanta hit a fresh setback in recent weeks after a candidate backed by the bank’s board of directors withdrew from consideration over the job’s financial divestment requirements.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
       "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
       "published_at": "2026-12-18T12:00:00Z",
@@ -351,6 +349,27 @@
         "basis": "政策传导"
       },
       "facts_zh": "欧洲央行可能必须进一步提高利率，以便到2029年实现2%的通胀，理事会成员皮埃尔·温施(Pierre Wunsch)说.",
+      "translation_version": 3,
+      "priority": "high"
+    },
+    {
+      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
+      "published_at": "2026-12-18T12:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The search for a new president of the Federal Reserve Bank of Atlanta hit a fresh setback in recent weeks after a candidate backed by the bank’s board of directors withdrew from consideration over the job’s financial divestment requirements.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
       "translation_version": 3,
       "priority": "high"
     },
@@ -5119,27 +5138,6 @@
         "basis": "待确认"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-bond-head-says-market-risks-getting-inflation-wrong-again",
-      "published_at": "2026-12-14T12:27:56Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The market is placing too much faith in central banks’ ability to get price pressures under control, burnishing the appeal of inflation-linked bonds, according to the head of fixed income at Amundi SA, Europe’s largest asset manager.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "据欧洲最大资产管理人Amundi SA的固定收入负责人说，市场对中央银行控制价格压力的能力过于信任，从而激发了与通货膨胀挂钩的债券的吸引力。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
