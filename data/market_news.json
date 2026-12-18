@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "根据央行的最新预测，随着2026年的收尾，明年西班牙的通货膨胀将明显减缓。",
+      "translation_version": 3
     },
     {
       "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
@@ -100,7 +102,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "欧盟海军在亚丁湾登上了一艘油轮，这艘油轮怀疑该集团与俄罗斯的影子舰队有关联，因为它正在加紧努力瞄准被制裁的船只，包括欧洲水域以外的船只。",
+      "translation_version": 3
     },
     {
       "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
@@ -119,7 +123,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "荷兰央行提升了2026年增长预测，作为人工智能的全球投资繁荣刺激了对该国半导体产品的需求.",
+      "translation_version": 3
     },
     {
       "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
@@ -138,7 +144,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "俄罗斯央行持有关键利率，尽管在普京总统批准遏制战争引发的通货膨胀之后，俄罗斯央行对货币紧缩持开放态度。",
+      "translation_version": 3
     },
     {
       "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
