@@ -1,69 +1,145 @@
 {
-  "checked_at": "2026-12-18T09:50:40Z",
-  "collected_at": "2026-12-18T09:50:40Z",
+  "checked_at": "2026-12-18T10:50:21Z",
+  "collected_at": "2026-12-18T10:50:21Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
-      "latest_published_at": "2026-12-18T09:30:30Z"
+      "last_success_at": "2026-12-18T10:50:21Z",
+      "latest_published_at": "2026-12-18T10:41:30Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
-      "latest_published_at": "2026-12-18T09:00:47Z"
+      "last_success_at": "2026-12-18T10:50:21Z",
+      "latest_published_at": "2026-12-18T10:38:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
-      "latest_published_at": "2026-12-18T09:07:40Z"
+      "last_success_at": "2026-12-18T10:50:21Z",
+      "latest_published_at": "2026-12-18T10:30:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
-      "latest_published_at": "2026-12-18T09:26:43Z"
+      "last_success_at": "2026-12-18T10:50:21Z",
+      "latest_published_at": "2026-12-18T10:28:56Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
-      "latest_published_at": "2026-12-18T09:47:36Z"
+      "last_success_at": "2026-12-18T10:50:21Z",
+      "latest_published_at": "2026-12-18T10:44:25Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
+      "last_success_at": "2026-12-18T10:50:21Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
+      "last_success_at": "2026-12-18T10:50:21Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
+      "last_success_at": "2026-12-18T10:50:21Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
+      "last_success_at": "2026-12-18T10:50:21Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T09:50:40Z",
+      "last_success_at": "2026-12-18T10:50:21Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Russia Holds Key Rate as Wartime Inflation Proves Stubborn",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
+      "published_at": "2026-12-18T10:38:38Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Russia’s central bank held interest rates unchanged for a third straight meeting after President Vladimir Putin endorsed policymakers’ recent moves to curtail inflation that the war continues to stoke.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
+      "published_at": "2026-12-18T10:16:01Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Decades before helming the Bank of Japan’s unprecedented campaign to normalize monetary policy, Kazuo Ueda studied the training regimens of gold-medal runners in the 1964 Tokyo Olympics.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "利率敏感股 / 美债",
+        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
+        "watch": "2 年期收益率、实际利率、纳斯达克",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
+      "published_at": "2026-12-18T10:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank may have to continue raising interest rates next year but options are open to react to incoming data, according to Governing Council member Peter Kazimir.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/german-recovery-robust-but-inflation-is-sticky-bundesbank-says",
+      "published_at": "2026-12-18T10:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Germany’s economy will expand faster than previously expected next year, before dwindling fiscal support damps momentum from 2028, according to the Bundesbank.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
@@ -81,8 +157,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
@@ -101,9 +177,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "两位顶尖战略家如何考虑下一年.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
@@ -439,14 +515,14 @@
       "priority": "high"
     },
     {
-      "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
+      "title": "Copper Erases Weekly Advance as Rebound in AI Stocks Cools",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
       "published_at": "2026-12-18T02:35:08Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Copper declined with most industrial metals, paring a weekly advance, as concerns around Federal Reserve tightening and artificial intelligence weighed on the demand outlook.",
+      "facts": "Copper declined with most industrial metals, as a rebound in stocks linked to artificial intelligence cooled.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -455,13 +531,7 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "facts_zh": "铜随着大多数工业金属的减少而下降，每周增加一笔预付款，因为围绕美联储收紧和人工智能的担忧会影响需求前景。",
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "down",
-        "market": "铜"
-      },
-      "priority": "high"
+      "priority": "normal"
     },
     {
       "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
@@ -547,14 +617,14 @@
       "priority": "normal"
     },
     {
-      "title": "Gold Slips as Japan’s Rate Hike Adds to Global Tightening Trend",
+      "title": "Gold Slides as Investors Eye Dollar Rally, Monetary Tightening",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
       "published_at": "2026-12-18T00:00:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold fell after the Bank of Japan raised interest rates for a third time this year, adding to a global wave of monetary tightening to combat inflation.",
+      "category": "markets",
+      "facts": "Gold declined as the dollar headed for an eighth consecutive weekly gain, with a global wave of monetary tightening weighing on precious metals.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -563,9 +633,11 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "在日本银行今年第三次提高利率后，黄金下跌，增加了全球紧缩货币以遏制通货膨胀的浪潮。",
-      "translation_version": 3,
-      "priority": "high"
+      "reported_move": {
+        "direction": "down",
+        "market": "黄金"
+      },
+      "priority": "normal"
     },
     {
       "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Outlook Weighs",
@@ -659,7 +731,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil held its biggest two-day gain in more than three months, as attacks in the Middle East threaten flows out of the region.",
+      "facts": "Oil edged down after its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -668,7 +740,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5042,88 +5113,6 @@
       "facts_zh": "大多数新兴市场货币对美元贬值，因为美联储将继续提高风险资产利率。",
       "translation_version": 2,
       "priority": "high"
-    },
-    {
-      "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/taiwan-dollar-tests-decade-long-link-to-greenback-on-stock-rout",
-      "published_at": "2026-12-14T05:44:36Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A decade-long trading relationship between the Taiwan dollar and the US currency is showing signs of strain, underscoring how artificial intelligence-led foreign equity outflows have eclipsed traditional macro drivers for the island’s currency.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "台湾美元与美国货币之间长达十年的贸易关系呈现出紧张迹象，凸显出人工智能带动的外国股权外流如何侵蚀了该岛货币的传统宏观驱动力。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Takaichi Vows to Ensure Bond Market ‘Trust’ as Sales Tax Passed",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
-      "published_at": "2026-12-14T05:16:28Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Japanese Prime Minister Sanae Takaichi said she’ll make sure next year’s bond issuance will be kept at a level that won’t disturb the markets, shortly after parliament approved a two-year sales tax cut on food and beverages.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-trade-deal-trump-washington-hanoi-aims-to-avert-tariff",
-      "published_at": "2026-12-14T05:06:38Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The US and Vietnam are set to sign a trade deal Monday, weeks after Washington threatened higher tariffs against the nation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国和越南将在华盛顿威胁对全国征收更高关税数周后签署一份贸易协议。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/bp-investors-set-out-wish-lists-before-oil-major-strategy-day",
-      "published_at": "2026-12-14T05:05:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "BP Plc will hold a strategy day for investors on Tuesday, eight months after Chief Executive Officer Meg O’Neill joined as the beleaguered company’s first-ever outsider CEO.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
