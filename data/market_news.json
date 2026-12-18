@@ -81,7 +81,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "高盛集团公司前达拉斯联邦储备银行总裁罗伯特·卡普兰(Robert Kaplan)表示，央行现在必须优先打击通货膨胀，因为人工智能带来的生产力收益尚未到来.",
+      "translation_version": 3
     },
     {
       "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
@@ -100,7 +102,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
@@ -205,7 +208,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -1128,7 +1132,8 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
