@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-18T05:19:18Z",
-  "collected_at": "2026-12-18T05:19:18Z",
+  "checked_at": "2026-12-18T06:50:14Z",
+  "collected_at": "2026-12-18T06:50:14Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
-      "latest_published_at": "2026-12-18T04:23:42Z"
+      "last_success_at": "2026-12-18T06:50:14Z",
+      "latest_published_at": "2026-12-18T06:21:31Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
-      "latest_published_at": "2026-12-18T04:40:25Z"
+      "last_success_at": "2026-12-18T06:50:14Z",
+      "latest_published_at": "2026-12-18T06:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
-      "latest_published_at": "2026-12-18T00:20:34Z"
+      "last_success_at": "2026-12-18T06:50:14Z",
+      "latest_published_at": "2026-12-18T06:09:25Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
-      "latest_published_at": "2026-12-18T02:13:28Z"
+      "last_success_at": "2026-12-18T06:50:14Z",
+      "latest_published_at": "2026-12-18T06:00:23Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
-      "latest_published_at": "2026-12-18T02:38:57Z"
+      "last_success_at": "2026-12-18T06:50:14Z",
+      "latest_published_at": "2026-12-18T05:44:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
+      "last_success_at": "2026-12-18T06:50:14Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
+      "last_success_at": "2026-12-18T06:50:14Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
+      "last_success_at": "2026-12-18T06:50:14Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
+      "last_success_at": "2026-12-18T06:50:14Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T05:19:18Z",
+      "last_success_at": "2026-12-18T06:50:14Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/emerging-market-stocks-rise-boosting-hopes-for-year-end-rally",
+      "published_at": "2026-12-18T06:07:35Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Emerging-market stocks extended gains for a third consecutive day, buoyed by an overnight rally on Wall Street as investors looked past a disappointing revenue outlook from Micron Technology Inc.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-bound-tankers-with-venezuelan-oil-southeast-asia-nicolas-maduro",
+      "published_at": "2026-12-18T05:58:45Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/usdd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks",
+      "published_at": "2026-12-18T05:27:46Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The Thai baht dropped to its lowest level in 20 months as foreign outflows from stocks and a slowdown in tourism weighed on the currency.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
     {
       "title": "China National Team Changes Stock-Buying Strategy, Citic Says",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-national-team-changes-stock-buying-strategy-citic-says",
@@ -253,14 +310,14 @@
       "priority": "normal"
     },
     {
-      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "title": "Gold Slips as Japan’s Rate Hike Adds to Global Tightening Trend",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
       "published_at": "2026-12-18T00:00:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gold held a gain, as a rally in the US dollar stalled and a surge in technology stocks helped to revive investor confidence across financial markets.",
+      "category": "macro",
+      "facts": "Gold fell after the Bank of Japan raised interest rates for a third time this year, adding to a global wave of monetary tightening to combat inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -269,12 +326,10 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "Gold持有收益，因为美元集会停滞不前，而技术库存的激增有助于恢复整个金融市场的投资者信心。",
-      "translation_version": 3,
-      "priority": "normal"
+      "priority": "high"
     },
     {
-      "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+      "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Outlook Weighs",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
       "published_at": "2026-12-17T23:47:15Z",
       "feed": "bloomberg-markets",
@@ -378,29 +433,23 @@
       "priority": "normal"
     },
     {
-      "title": "Asian Stock Rally Cools, Yen Holds Gains After BOJ: Markets Wrap",
+      "title": "US Futures Drop on Micron, Bitcoin Resumes Slide: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "An early rally in Asian stocks lost steam and US futures dropped after a strong session on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors.",
+      "facts": "US equity-index futures declined after a strong session on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
       },
-      "facts_zh": "早期的亚洲股票集会失去了蒸汽，美国期货在华尔街(Wall Street)星期四的盛会后下跌，因为Micron Technology Inc. 的收入前景未能给投资者留下深刻印象.",
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "up",
-        "market": "报道所涉股市"
-      },
-      "priority": "high"
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5061,73 +5110,6 @@
       },
       "facts_zh": "以色列总理加迪·艾森科特敦促欧洲联盟搁置对犹太国家实施制裁的动议，因为他承诺恢复与该集团的关系。",
       "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says",
-      "published_at": "2026-12-13T16:50:20Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "President Donald Trump’s top trade official brushed off the threat of Chinese retaliation against tougher American chip export controls, insisting the US won’t sacrifice national security even as it seeks to stabilize relations with Beijing.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "特朗普总统的顶级贸易官员抹去中国对更强硬的美国芯片出口管制的报复威胁，坚持美国不会牺牲国家安全，即使它试图稳定与北京的关系。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/fed-s-kashkari-says-officials-will-work-to-bring-down-inflation",
-      "published_at": "2026-12-13T16:38:49Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Bank of Minneapolis President Neel Kashkari said the US central bank is committed to the job of cooling inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "明尼阿波利斯联邦储备银行(Federal Reserve Bank of Minneapolis)总裁尼尔·卡什卡里(Neel Kashkari)表示，美国中央银行致力于冷却通货膨胀的工作.",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
-      "published_at": "2026-12-13T16:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "数月来，投资者对一系列关键事件视而不见，他们希望这些事件能唤起华尔街的动物精神，并引发年终股票反弹。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
       "priority": "normal"
     },
     {
