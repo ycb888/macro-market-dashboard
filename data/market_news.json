@@ -81,7 +81,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "一位贸易法官命令美国政府处理成千上万进口商的关税退税，这些进口商受到司法部反对的集团诉讼的覆盖，他们可能提起超过数十亿美元的新诉讼，最高法院认为这些诉讼是非法的。",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Versus Bessent: Why the Commerce and Treasury Secretaries Are Feuding",
