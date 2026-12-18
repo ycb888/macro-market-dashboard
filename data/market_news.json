@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-18T13:50:13Z",
-  "collected_at": "2026-12-18T13:50:13Z",
+  "checked_at": "2026-12-18T14:50:45Z",
+  "collected_at": "2026-12-18T14:50:45Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
-      "latest_published_at": "2026-12-18T13:40:29Z"
+      "last_success_at": "2026-12-18T14:50:45Z",
+      "latest_published_at": "2026-12-18T14:36:38Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
+      "last_success_at": "2026-12-18T14:50:45Z",
       "latest_published_at": "2026-12-18T13:01:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
-      "latest_published_at": "2026-12-18T13:11:52Z"
+      "last_success_at": "2026-12-18T14:50:45Z",
+      "latest_published_at": "2026-12-18T14:16:57Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
+      "last_success_at": "2026-12-18T14:50:45Z",
       "latest_published_at": "2026-12-18T13:30:41Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
-      "latest_published_at": "2026-12-18T13:12:29Z"
+      "last_success_at": "2026-12-18T14:50:45Z",
+      "latest_published_at": "2026-12-18T14:44:23Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
+      "last_success_at": "2026-12-18T14:50:45Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
+      "last_success_at": "2026-12-18T14:50:45Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
+      "last_success_at": "2026-12-18T14:50:45Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
+      "last_success_at": "2026-12-18T14:50:45Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T13:50:13Z",
-      "latest_published_at": "2026-12-17T14:00:00Z"
+      "last_success_at": "2026-12-18T14:50:45Z",
+      "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
+      "published_at": "2026-12-18T13:51:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Federal Reserve Bank of New York President John Williams said Friday interest rates will likely have to climb further to keep the US economy in balance, pointing to booming demand that continues to fuel inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
     {
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
       "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
@@ -81,18 +100,37 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
-      "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
-      "published_at": "2026-12-18T13:04:10Z",
+      "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades",
+      "published_at": "2026-12-18T13:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "US Treasuries are delivering worse returns to investors than cash once again this year, marking their worst multiyear underperformance in over four decades.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks",
+      "published_at": "2026-12-18T13:29:45Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity futures edged lower on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on the latest stock-market rebound.",
+      "facts": "Normally, the larger a company, the less volatile its stock is. But a year dominated by the ever-changing AI narrative has turned the relationship on its head.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -101,9 +139,30 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "美国股权期货在Micron Technology Inc. 疲软于预期的销售前景影响着最近的股市反弹之后, 于星期五暴涨了两天。",
-      "translation_version": 3
+      "priority": "normal"
+    },
+    {
+      "title": "US Stock Rally Stalls as Micron’s Outlook Cools AI Fervor",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "published_at": "2026-12-18T13:04:10Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US equities wavered on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on the latest stock-market rebound.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "美股"
+      },
+      "priority": "normal"
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -122,9 +181,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "全世界的中央银行正走向2027年，采取了更加困难的平衡行动——如何遏制顽固的通货膨胀，而不对其经济造成不必要的损害。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
@@ -331,9 +390,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "俄罗斯央行行长打开了紧缩货币政策的大门，以遏制有可能陷入战时经济的物价增长。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
@@ -731,7 +790,7 @@
       "priority": "normal"
     },
     {
-      "title": "Yen Pares Gains as BOJ’s Ueda Struggles to ‘Out-Hawk’ The Fed",
+      "title": "Yen Slips as BOJ’s Ueda Struggles to ‘Out-Hawk’ Fed",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
       "published_at": "2026-12-18T02:57:38Z",
       "feed": "bloomberg-markets",
@@ -993,7 +1052,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil edged down after its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
+      "facts": "Oil held its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1002,19 +1061,17 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "石油在三天多的时间里获得了最大的两天收益，因为贸易商在流动性不高的情况下，对具有复原力的海湾资金流动进行权衡，以抵御中东的袭击。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+      "title": "US Stocks Waver as Micron Dents AI Optimism: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
+      "facts": "US stocks fluctuated after an underwhelming outlook from Micron Technology Inc. dampened the latest bout of enthusiasm about the artificial intelligence trade that had sent equities on a rip-roaring rally.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1023,12 +1080,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5084,69 +5136,6 @@
       "facts_zh": "据高盛集团公司(Goldmansachs Group Inc.)的沙龙·贝尔(Sharon Bell)说，通胀下降是欧洲股票和债券市场进入2027年的最重要驱动力之一，他看到了整个地区的零星机会。",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-      "published_at": "2026-12-14T11:13:34Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oracle Corp.’s earnings report this afternoon is expected to show strong revenue growth, yet that alone is unlikely to boost a stock that’s on pace for its worst annual performance in 25 years.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "Oracle公司今天下午的收入报告预计会显示强劲的收入增长，然而，单靠这一点不可能加速25年来最糟糕的年业绩。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "India’s Top Aluminum Maker Tells Court Refinery Is Low on Ore",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-top-aluminum-maker-tells-court-refinery-is-low-on-ore",
-      "published_at": "2026-12-14T11:11:30Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Vedanta Ltd. told India’s top court on Monday that its only alumina refinery could run out of raw material within two days, as it sought an urgent hearing in a pricing dispute with a state government-owned miner.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "Vedanta Ltd星期一告诉印度的最高法院，它唯一的铝矿炼油厂可能在两天内耗尽原材料，因为它在与州政府拥有的矿工的定价纠纷中寻求紧急听证。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Can Trump Fire Fed Governor Lisa Cook? What to Know About the Hearing",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
-      "published_at": "2026-12-14T11:00:00Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "For more than a year, Donald Trump has sought to fire Federal Reserve Governor Lisa Cook, one of multiple efforts by the US president to gain more leverage over the central bank. This fall, the White House announced the formation of a committee to evaluate unproven mortgage fraud allegations…",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "一年多来，唐纳德·特朗普一直试图解雇美联储州长丽莎·库克(Lisa Cook)，这是美国总统为赢得更多对央行的影响力而做出的多方努力之一.今年秋天，白宫宣布成立一个委员会来评价未经证实的抵押贷款欺诈指控. .",
-      "translation_version": 2,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
