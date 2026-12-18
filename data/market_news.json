@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-17T23:53:22Z",
-  "collected_at": "2026-12-17T23:53:22Z",
+  "checked_at": "2026-12-18T00:50:24Z",
+  "collected_at": "2026-12-18T00:50:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
-      "latest_published_at": "2026-12-17T23:47:15Z"
+      "last_success_at": "2026-12-18T00:50:24Z",
+      "latest_published_at": "2026-12-18T00:37:51Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
-      "latest_published_at": "2026-12-17T23:05:29Z"
+      "last_success_at": "2026-12-18T00:50:24Z",
+      "latest_published_at": "2026-12-18T00:01:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
-      "latest_published_at": "2026-12-17T23:28:51Z"
+      "last_success_at": "2026-12-18T00:50:24Z",
+      "latest_published_at": "2026-12-18T00:20:34Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
-      "latest_published_at": "2026-12-17T23:22:33Z"
+      "last_success_at": "2026-12-18T00:50:24Z",
+      "latest_published_at": "2026-12-18T00:02:50Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
-      "latest_published_at": "2026-12-17T23:45:51Z"
+      "last_success_at": "2026-12-18T00:50:24Z",
+      "latest_published_at": "2026-12-18T00:42:48Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
+      "last_success_at": "2026-12-18T00:50:24Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
+      "last_success_at": "2026-12-18T00:50:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
+      "last_success_at": "2026-12-18T00:50:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
+      "last_success_at": "2026-12-18T00:50:24Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-17T23:53:22Z",
+      "last_success_at": "2026-12-18T00:50:24Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+      "published_at": "2026-12-18T00:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
+      "published_at": "2026-12-18T00:00:59Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Shorter-dated Philippine government bonds are primed to catch up with a rally in longer maturities in 2027 as cooling inflation sets the stage for interest-rate cuts, analysts say.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+      "published_at": "2026-12-18T00:00:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Gold held a gain, as a rally in the US dollar stalled and a surge in technology stocks helped to revive investor confidence across financial markets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
@@ -169,14 +226,14 @@
       "priority": "normal"
     },
     {
-      "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
+      "title": "Asian Stocks Gain on AI Trade Bounce, Bonds Drop: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks were poised to climb after a blistering rally in US technology shares pointed to a resurgence in the artificial intelligence trade, even as chipmaker Micron Technology Inc.’s revenue guidance missed some estimates. Bonds slumped.",
+      "facts": "Asian stocks rose as a revival in the artificial intelligence trade gained further momentum, even as investors remained cautious after an underwhelming revenue outlook from US chipmaker Micron Technology Inc. Bonds slumped.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -185,8 +242,10 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "在美国技术股暴涨导致人工智能贸易死灰复燃之后，亚洲股票也准备攀升，即使芯片制造商Micron Technology Inc.的收入指南没有给出一些估计。 债券衰退了。",
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "up",
+        "market": "亚太股市"
+      },
       "priority": "normal"
     },
     {
@@ -5061,69 +5120,6 @@
       },
       "translation_version": 3,
       "priority": "high"
-    },
-    {
-      "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
-      "published_at": "2026-12-12T09:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Europe’s role as a hedge against the AI volatility that’s roiling global markets helped regional stocks outperform this year. Some of the world’s biggest asset managers are skeptical of a repeat in 2027.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "欧洲股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "欧洲作为AI波动的对冲作用——这一波动导致全球市场动荡—— 有助于地区股票今年的成败。 世界上一些最大的资产管理者对2027年的复发持怀疑态度。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
-      "published_at": "2026-12-11T21:12:01Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "2026年华尔街的兴起 正在让位给更黑暗的事物",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
-      "published_at": "2026-12-11T21:03:43Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A fintech that owns stakes in some of Venezuela’s oldest oil fields is planning an initial share sale as soon as next year to fund drilling, extraction and pipeline upgrades.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "一个拥有委内瑞拉一些最古老油田股份的鳍技术公司计划明年立即进行首次股份销售，以资助钻井、开采和输油管升级。",
-      "translation_version": 2,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
