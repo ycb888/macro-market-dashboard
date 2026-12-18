@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-18T07:50:27Z",
-  "collected_at": "2026-12-18T07:50:27Z",
+  "checked_at": "2026-12-18T08:50:52Z",
+  "collected_at": "2026-12-18T08:50:52Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
-      "latest_published_at": "2026-12-18T07:15:00Z"
+      "last_success_at": "2026-12-18T08:50:52Z",
+      "latest_published_at": "2026-12-18T07:58:41Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
-      "latest_published_at": "2026-12-18T07:15:00Z"
+      "last_success_at": "2026-12-18T08:50:52Z",
+      "latest_published_at": "2026-12-18T08:16:34Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
-      "latest_published_at": "2026-12-18T07:42:50Z"
+      "last_success_at": "2026-12-18T08:50:52Z",
+      "latest_published_at": "2026-12-18T08:13:41Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
-      "latest_published_at": "2026-12-18T06:00:23Z"
+      "last_success_at": "2026-12-18T08:50:52Z",
+      "latest_published_at": "2026-12-18T08:45:54Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
-      "latest_published_at": "2026-12-18T07:06:04Z"
+      "last_success_at": "2026-12-18T08:50:52Z",
+      "latest_published_at": "2026-12-18T08:22:27Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
+      "last_success_at": "2026-12-18T08:50:52Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
+      "last_success_at": "2026-12-18T08:50:52Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
+      "last_success_at": "2026-12-18T08:50:52Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
+      "last_success_at": "2026-12-18T08:50:52Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T07:50:27Z",
+      "last_success_at": "2026-12-18T08:50:52Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/de-cos-steps-down-as-bis-chief-ahead-of-his-switch-to-lead-ecb",
+      "published_at": "2026-12-18T08:16:34Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Pablo Hernández de Cos is stepping down from the helm of the Bank for International Settlements ahead of his move to replace Christine Lagarde as European Central Bank president in February.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+      "published_at": "2026-12-18T08:12:12Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold",
+      "published_at": "2026-12-18T07:54:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Plus, strategist predictions for where the FTSE 100 goes next year",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide",
@@ -81,12 +138,12 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "欧洲的奢侈品制造者今年给投资者提供了一课:即使最糟糕的情况出现，仍然有跌倒的余地。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "ECB’s Moulin Says Rates Are Still ‘Very Moderate’ Despite Hike",
+      "title": "ECB’s Moulin Says Rates Are Still Very Moderate Despite Hike",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-moulin-says-rates-are-still-very-moderate-despite-hike",
       "published_at": "2026-12-18T07:15:00Z",
       "feed": "bloomberg-economics",
@@ -102,9 +159,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "欧洲中央银行理事会成员Emmanuel Moulin说，鉴于通货膨胀前景日益恶化，利率保持在非常低的水平上，这暗示着今后会更加收紧。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Citi and HSBC See Record Winning Streak for European Stocks",
@@ -123,9 +180,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "根据布隆伯格对战略家的调查，欧洲股票的赢取率将持续到创纪录的第五年,2027年投资者收益将超过10%。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
@@ -144,9 +201,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "俄罗斯说，乌克兰在临时节日停火一周前和再次袭击一个月后袭击了通往被占领的克里米亚半岛的一座关键桥梁，造成整个结构部分倒塌.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "ECB’s Kaasik Sees More Worrying Outlook as Inflation Worsens",
@@ -165,9 +222,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "欧洲中央银行管理理事会成员乌洛·卡西克说，随着中东冲突的持续，通货膨胀的前景正在恶化。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
@@ -294,24 +351,22 @@
       "priority": "normal"
     },
     {
-      "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
+      "title": "Yen Pares Gains as BOJ’s Ueda Struggles to ‘Out-Hawk’ The Fed",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
       "published_at": "2026-12-18T02:57:38Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "The yen held gains against the dollar after the Bank of Japan raised interest rates with two board members voting against the hike.",
+      "facts": "Not even a pledge from Bank of Japan Governor Kazuo Ueda to consider policy changes at every board meeting was enough to give the yen a sustained boost against the US dollar.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
       },
-      "facts_zh": "日元在日本银行提高利率后持有对美元的利得，两名董事会成员投票反对涨息.",
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -331,9 +386,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "日本银行提高了其基准利率，实现了2026年的第三次提振，并发出更多的信号，因为它在多年试图使通货膨胀上升之后，将专注于稳定其目标的通货膨胀。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
@@ -352,13 +407,13 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
+      "facts_zh": "铜随着大多数工业金属的减少而下降，每周增加一笔预付款，因为围绕美联储收紧和人工智能的担忧会影响需求前景。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "铜"
       },
-      "priority": "high",
-      "facts_zh": "铜随着大多数工业金属的减少而下降，每周增加一笔预付款，因为围绕美联储收紧和人工智能的担忧会影响需求前景。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
@@ -569,25 +624,27 @@
       "priority": "normal"
     },
     {
-      "title": "US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap",
+      "title": "US Stock Rally Fades as Micron Cools AI Optimism: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity-index futures retreated after a strong rally on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors.",
+      "facts": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "美国股权指数期货在华尔街周四的激烈集会后退缩了，因为Micron Technology Inc. 的收入前景未能给投资者留下深刻印象.",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "up",
+        "market": "美股"
+      },
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -673,7 +730,7 @@
       "translation_version": 3
     },
     {
-      "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
+      "title": "The BOE’s Next Move Hangs on Whether Inflation Hits Home",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
       "published_at": "2026-12-17T17:04:23Z",
       "feed": "bloomberg-economics",
@@ -5060,69 +5117,6 @@
       "facts_zh": "英格兰银行自其最后的利率决定以来，有五个星期的时间来逆向扩张。 市场认为州长安德鲁·贝利和他的同事已经坚定地选择了不这样做。",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies",
-      "published_at": "2026-12-14T03:13:40Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Chinese electric vehicle shares rose on speculation that trade-in subsidies will be extended into 2027, with Great Wall Motor Co. leading gains following news that it had received an overseas tax rebate.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "中国电动车辆股权因猜测交易补贴将延长至2027年而上升，长城汽车公司在接到海外退税的消息后领先收益.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "India Stocks in Focus as Canada Trade Pact, US Talks Fuel Optimism",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-stocks-in-focus-as-canada-trade-pact-us-talks-fuel-optimism",
-      "published_at": "2026-12-14T02:39:44Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Meanwhile, IPO fundraising in India has hit a record for the third straight year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "与此同时,IPO在印度的筹款创下了连续第三年的纪录.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Tankan Rises to Highest Since 1991, Bolsters Case for BOJ Hike",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/boj-s-key-business-sentiment-gauge-rises-supporting-rate-hike",
-      "published_at": "2026-12-13T23:57:31Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Confidence among Japan’s large manufacturers rose to the highest level since 1991, reinforcing expectations that the Bank of Japan will raise interest rates later this week, with more to come next year.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "日本大制造商的信心上升到了1991年以来的最高水平，这加强了日本银行本周晚些时候将提高利率的预期，明年将增加利率。",
-      "translation_version": 2,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
