@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-18T12:50:23Z",
-  "collected_at": "2026-12-18T12:50:23Z",
+  "checked_at": "2026-12-18T13:50:13Z",
+  "collected_at": "2026-12-18T13:50:13Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
-      "latest_published_at": "2026-12-18T12:29:29Z"
+      "last_success_at": "2026-12-18T13:50:13Z",
+      "latest_published_at": "2026-12-18T13:40:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
-      "latest_published_at": "2026-12-18T12:29:38Z"
+      "last_success_at": "2026-12-18T13:50:13Z",
+      "latest_published_at": "2026-12-18T13:01:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
-      "latest_published_at": "2026-12-18T12:33:28Z"
+      "last_success_at": "2026-12-18T13:50:13Z",
+      "latest_published_at": "2026-12-18T13:11:52Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
-      "latest_published_at": "2026-12-18T12:20:42Z"
+      "last_success_at": "2026-12-18T13:50:13Z",
+      "latest_published_at": "2026-12-18T13:30:41Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
-      "latest_published_at": "2026-12-18T12:44:35Z"
+      "last_success_at": "2026-12-18T13:50:13Z",
+      "latest_published_at": "2026-12-18T13:12:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
+      "last_success_at": "2026-12-18T13:50:13Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
+      "last_success_at": "2026-12-18T13:50:13Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
+      "last_success_at": "2026-12-18T13:50:13Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
-      "latest_published_at": "2026-12-10T13:30:00Z"
+      "last_success_at": "2026-12-18T13:50:13Z",
+      "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T12:50:23Z",
+      "last_success_at": "2026-12-18T13:50:13Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "published_at": "2026-12-18T13:30:00Z",
+      "feed": "bea-releases",
+      "source": "U.S. Bureau of Economic Analysis",
+      "group": "bea",
+      "category": "macro",
+      "facts": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "published_at": "2026-12-18T13:04:10Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US equity futures edged lower on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on the latest stock-market rebound.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up",
+      "published_at": "2026-12-18T12:43:13Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Central banks around the world are heading into 2027 with a more difficult balancing act — how to contain stubborn inflation without inflicting unnecessary damage on their economies.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/putin-s-central-banker-says-too-early-to-discuss-new-term",
@@ -81,8 +138,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Central Banks End 2026 Treading Carefully",
@@ -101,9 +158,28 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "决策者在他们需要走多远以及他们准备容忍多少经济痛苦的问题上，越来越有分歧。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "Belgian Coalition Collapse Risks Market Trust, Central Bank Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says",
+      "published_at": "2026-12-18T12:08:41Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The confidence of financial markets in Belgium is at risk following the fall of the government, according to the head of the country’s central bank, Pierre Wunsch.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
     },
     {
       "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
@@ -122,9 +198,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "根据Commerzbank AG、Wells Fargo& Co.、ING Groep NV和汇丰控股公司Plc的说法，该英镑进入了四年中最糟糕的一年，并将在2027年继续承受压力，因为贸易商会拨回利率提高的预期。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
@@ -143,9 +219,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "欧洲央行可能必须进一步提高利率，以便到2029年实现2%的通胀，理事会成员皮埃尔·温施(Pierre Wunsch)说.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
@@ -164,9 +240,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
@@ -239,7 +315,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Russia’s central bank held the key rate, though signaled it was open to monetary tightening after President Vladimir Putin endorsed moves to curtail war-driven inflation.",
+      "facts": "Russia’s central bank chief opened the door to tighter monetary policy to curtail price growth that risks becoming entrenched in the wartime economy.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -248,8 +324,6 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "facts_zh": "俄罗斯央行持有关键利率，尽管在普京总统批准遏制战争引发的通货膨胀之后，俄罗斯央行对货币紧缩持开放态度。",
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -274,27 +348,6 @@
       "priority": "high"
     },
     {
-      "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
-      "published_at": "2026-12-18T10:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank may have to continue raising interest rates next year but options are open to react to incoming data, according to Governing Council member Peter Kazimir.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "欧洲中央银行可能必须在明年继续提高利率，但据理事会成员Peter Kazimir说，对收到的数据可以随时作出反应。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
       "title": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/german-recovery-robust-but-inflation-is-sticky-bundesbank-says",
       "published_at": "2026-12-18T10:00:00Z",
@@ -314,6 +367,27 @@
       "facts_zh": "德国经济的扩张速度将快于去年的预期，而根据联邦银行的说法,2028年的金融支持势头将逐渐收缩。",
       "translation_version": 3,
       "priority": "normal"
+    },
+    {
+      "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
+      "published_at": "2026-12-18T10:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank may have to continue raising interest rates next year but options are open to react to incoming data, according to Governing Council member Peter Kazimir.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "facts_zh": "欧洲中央银行可能必须在明年继续提高利率，但据理事会成员Peter Kazimir说，对收到的数据可以随时作出反应。",
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
@@ -924,14 +998,14 @@
       "priority": "normal"
     },
     {
-      "title": "US Stock Rally Stalls as Micron Dents AI Optimism: Markets Wrap",
+      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "An extraordinary rally in US equities is pausing after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
+      "facts": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -944,8 +1018,7 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5063,68 +5136,6 @@
       },
       "facts_zh": "一年多来，唐纳德·特朗普一直试图解雇美联储州长丽莎·库克(Lisa Cook)，这是美国总统为赢得更多对央行的影响力而做出的多方努力之一.今年秋天，白宫宣布成立一个委员会来评价未经证实的抵押贷款欺诈指控. .",
       "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Iran Targets US Center at Kuwait Base for Aiding ‘Oil Smuggling’",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/iran-targets-us-center-at-kuwait-base-for-aiding-oil-smuggling",
-      "published_at": "2026-12-14T10:41:21Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Iran said it launched attacks on a US drone communications center at a Kuwaiti air base, a few weeks after a similar strike on the Gulf state killed two Italians.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "伊朗表示，它在科威特空军基地的美国无人机通信中心发动袭击，在海湾国家遭到类似袭击数周后，两名意大利人丧生.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Pakistan Holds Rates, Sees Inflation Returning to Target",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists",
-      "published_at": "2026-12-14T10:37:05Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Pakistan kept its benchmark interest rate steady as policymakers judged borrowing costs were high enough to bring inflation back within the central bank’s target range, even as volatile energy and food prices cloud the outlook.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "巴基斯坦保持其基准利率稳定，因为决策者认为借贷成本高得足以使通货膨胀回到中央银行的目标范围，即使波动的能源和粮食价格掩盖了前景。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "India’s Higher November CPI Cements Case for Further Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
-      "published_at": "2026-12-14T10:34:04Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "India’s inflation breached the upper limit of the Reserve Bank of India’s 2%-6% tolerance band for a second consecutive month in November, reinforcing the case for further monetary tightening.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
       "priority": "high"
     },
     {
