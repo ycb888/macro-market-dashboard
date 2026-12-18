@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-18T15:50:14Z",
-  "collected_at": "2026-12-18T15:50:14Z",
+  "checked_at": "2026-12-18T16:50:12Z",
+  "collected_at": "2026-12-18T16:50:12Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
-      "latest_published_at": "2026-12-18T15:32:29Z"
+      "last_success_at": "2026-12-18T16:50:12Z",
+      "latest_published_at": "2026-12-18T16:43:08Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
+      "last_success_at": "2026-12-18T16:50:12Z",
       "latest_published_at": "2026-12-18T13:01:10Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
-      "latest_published_at": "2026-12-18T15:33:44Z"
+      "last_success_at": "2026-12-18T16:50:12Z",
+      "latest_published_at": "2026-12-18T16:30:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
-      "latest_published_at": "2026-12-18T13:30:41Z"
+      "last_success_at": "2026-12-18T16:50:12Z",
+      "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
-      "latest_published_at": "2026-12-18T15:16:26Z"
+      "last_success_at": "2026-12-18T16:50:12Z",
+      "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
+      "last_success_at": "2026-12-18T16:50:12Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
+      "last_success_at": "2026-12-18T16:50:12Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
+      "last_success_at": "2026-12-18T16:50:12Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
+      "last_success_at": "2026-12-18T16:50:12Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T15:50:14Z",
+      "last_success_at": "2026-12-18T16:50:12Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,9 +81,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "高盛集团公司前达拉斯联邦储备银行总裁罗伯特·卡普兰(Robert Kaplan)表示，央行现在必须优先打击通货膨胀，因为人工智能带来的生产力收益尚未到来.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
@@ -102,8 +102,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
@@ -188,14 +188,14 @@
       "priority": "normal"
     },
     {
-      "title": "US Stocks Rise as Bank Shares Rebound; Tech Takes a Breather",
+      "title": "Tech Drives Broad Rally in US Stocks as Rebound Powers Ahead",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
       "published_at": "2026-12-18T13:04:10Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equities were mixed on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on tech stocks even as other areas of the market rose.",
+      "facts": "US equities were on track for a third day of gains, continuing a dramatic rebound following a weeks-long selloff.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -204,12 +204,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -1112,28 +1107,23 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Rise as Options Expiry Adds Volatility: Markets Wrap",
+      "title": "US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks rose, after kicking off the session struggling for direction as the largest ever options expiry on Friday adds volatility to the equities market following a rip-roaring rally.",
+      "facts": "US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
+        "market": "美股",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "报道所涉股市"
-      },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
