@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日元在日本银行提高利率后持有对美元的利得，两名董事会成员投票反对涨息.",
+      "translation_version": 3
     },
     {
       "title": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行提高了其基准利率，实现了2026年的第三次提振，因为它在多年试图提高通胀率之后，重点围绕目标稳定通货膨胀。",
+      "translation_version": 3
     },
     {
       "title": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking",
@@ -119,7 +123,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着人工智能贸易的复苏，铜在周收益方面走在正轨上，使工业金属的需求前景更加明朗，并抵消了对货币紧缩的担忧。",
+      "translation_version": 3
     },
     {
       "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
@@ -159,7 +165,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "BOJ现场新闻:日本自1989年以来的提升率，大多数hikes",
+      "translation_version": 3
     },
     {
       "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
@@ -348,7 +356,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "亚洲的股票上涨了第二天，因为该地区的投资者基本上忽略了微信科技公司收入低迷的前景。美国的期货在华尔街的一次强烈集会之后下跌了。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
