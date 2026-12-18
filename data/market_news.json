@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "欧洲的奢侈品制造者今年给投资者提供了一课:即使最糟糕的情况出现，仍然有跌倒的余地。",
+      "translation_version": 3
     },
     {
       "title": "ECB’s Moulin Says Rates Are Still ‘Very Moderate’ Despite Hike",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲中央银行理事会成员Emmanuel Moulin说，鉴于通货膨胀前景日益恶化，利率保持在非常低的水平上，这暗示着今后会更加收紧。",
+      "translation_version": 3
     },
     {
       "title": "Citi and HSBC See Record Winning Streak for European Stocks",
@@ -119,7 +123,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "根据布隆伯格对战略家的调查，欧洲股票的赢取率将持续到创纪录的第五年,2027年投资者收益将超过10%。",
+      "translation_version": 3
     },
     {
       "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
@@ -138,7 +144,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "俄罗斯说，乌克兰在临时节日停火一周前和再次袭击一个月后袭击了通往被占领的克里米亚半岛的一座关键桥梁，造成整个结构部分倒塌.",
+      "translation_version": 3
     },
     {
       "title": "ECB’s Kaasik Sees More Worrying Outlook as Inflation Worsens",
@@ -157,7 +165,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲中央银行管理理事会成员乌洛·卡西克说，随着中东冲突的持续，通货膨胀的前景正在恶化。",
+      "translation_version": 3
     },
     {
       "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
@@ -217,7 +227,8 @@
         "watch": "高收益债与投资级债利差、违约率",
         "basis": "信用传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
@@ -320,7 +331,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行提高了其基准利率，实现了2026年的第三次提振，并发出更多的信号，因为它在多年试图使通货膨胀上升之后，将专注于稳定其目标的通货膨胀。",
+      "translation_version": 3
     },
     {
       "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
@@ -343,7 +356,9 @@
         "direction": "down",
         "market": "铜"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "铜随着大多数工业金属的减少而下降，每周增加一笔预付款，因为围绕美联储收紧和人工智能的担忧会影响需求前景。",
+      "translation_version": 3
     },
     {
       "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
@@ -570,7 +585,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股权指数期货在华尔街周四的激烈集会后退缩了，因为Micron Technology Inc. 的收入前景未能给投资者留下深刻印象.",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
