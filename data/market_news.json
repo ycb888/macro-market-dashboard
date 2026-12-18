@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-18T21:50:48Z",
-  "collected_at": "2026-12-18T21:50:48Z",
+  "checked_at": "2026-12-18T22:50:15Z",
+  "collected_at": "2026-12-18T22:50:15Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
-      "latest_published_at": "2026-12-18T21:42:43Z"
+      "last_success_at": "2026-12-18T22:50:15Z",
+      "latest_published_at": "2026-12-18T22:25:39Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-18T18:26:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
-      "latest_published_at": "2026-12-18T21:23:19Z"
+      "last_success_at": "2026-12-18T22:50:15Z",
+      "latest_published_at": "2026-12-18T22:19:43Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-18T21:26:25Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
-      "latest_published_at": "2026-12-18T21:45:15Z"
+      "last_success_at": "2026-12-18T22:50:15Z",
+      "latest_published_at": "2026-12-18T22:41:40Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T21:50:48Z",
+      "last_success_at": "2026-12-18T22:50:15Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+      "published_at": "2026-12-18T22:02:06Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "A trade judge ordered the US government to process tariff refunds for tens of thousands of importers covered by a class action opposed by the Justice Department, teeing up potential new litigation over billions of dollars in levies that the Supreme Court found unlawful.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "受影响进出口板块",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "high"
+    },
     {
       "title": "Lutnick Versus Bessent: Why the Commerce and Treasury Secretaries Are Feuding",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/lutnick-versus-bessent-why-the-commerce-and-treasury-secretaries-are-feuding",
@@ -355,7 +374,7 @@
       "priority": "normal"
     },
     {
-      "title": "US Stocks Surge For Third Day As Confidence in AI Trade Returns",
+      "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
       "published_at": "2026-12-18T13:04:10Z",
       "feed": "bloomberg-markets",
@@ -371,13 +390,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "normal",
       "facts_zh": "随着对人工智能贸易可持续性的担忧的缓解，美国股票上升了三天，并扩大了其急剧反弹。",
-      "translation_version": 3
+      "translation_version": 3,
+      "reported_move": {
+        "direction": "down",
+        "market": "美股股指期货"
+      },
+      "priority": "normal"
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -1301,13 +1320,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "美国的股票连续第三次飙升，因为贸易商欢呼着他们整个星期收到的关于人工智能项目的大致正面的更新，并刷新了Micron Technology Inc.的暗淡前景。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "facts_zh": "美国的股票连续第三次飙升，因为贸易商欢呼着他们整个星期收到的关于人工智能项目的大致正面的更新，并刷新了Micron Technology Inc.的暗淡前景。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5137,27 +5156,6 @@
       "facts_zh": "欧洲中央银行认可任命巴勃罗·赫尔南德斯·德科斯为下任行长，管理委员会说.",
       "translation_version": 2,
       "priority": "high"
-    },
-    {
-      "title": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-christmas",
-      "published_at": "2026-12-14T13:57:09Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Russia said it would observe a ceasefire with Ukraine over Catholic Christmas after both sides earlier supported temporarily halting the fighting to observe the winter holidays.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "bullish",
-        "market": "受冲突影响的地区股市",
-        "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
-        "watch": "执行进展、航线恢复、布伦特油价",
-        "basis": "情景研判"
-      },
-      "facts_zh": "俄罗斯表示，在双方早些时候支持暂时停止战斗以纪念冬季节日后，它将与乌克兰就天主教圣诞节停火.",
-      "translation_version": 2,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
