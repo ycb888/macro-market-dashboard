@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-18T01:50:10Z",
-  "collected_at": "2026-12-18T01:50:10Z",
+  "checked_at": "2026-12-18T02:50:27Z",
+  "collected_at": "2026-12-18T02:50:27Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
-      "latest_published_at": "2026-12-18T00:45:22Z"
+      "last_success_at": "2026-12-18T02:50:27Z",
+      "latest_published_at": "2026-12-18T02:32:47Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
-      "latest_published_at": "2026-12-18T00:01:00Z"
+      "last_success_at": "2026-12-18T02:50:27Z",
+      "latest_published_at": "2026-12-18T02:26:42Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
+      "last_success_at": "2026-12-18T02:50:27Z",
       "latest_published_at": "2026-12-18T00:20:34Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
-      "latest_published_at": "2026-12-18T00:02:50Z"
+      "last_success_at": "2026-12-18T02:50:27Z",
+      "latest_published_at": "2026-12-18T02:13:28Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
-      "latest_published_at": "2026-12-18T00:42:48Z"
+      "last_success_at": "2026-12-18T02:50:27Z",
+      "latest_published_at": "2026-12-18T02:38:57Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
+      "last_success_at": "2026-12-18T02:50:27Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
+      "last_success_at": "2026-12-18T02:50:27Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
+      "last_success_at": "2026-12-18T02:50:27Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
+      "last_success_at": "2026-12-18T02:50:27Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T01:50:10Z",
+      "last_success_at": "2026-12-18T02:50:27Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/india-pharma-stocks-outshine-market-in-2026-on-weight-loss-drug-boom",
+      "published_at": "2026-12-18T02:30:02Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The Nifty Pharma Index has emerged as the best-performing sectoral gauge, surging 37% even as the benchmark Nifty 50 has slipped 2%.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "BOJ Live News: Japan Set for Most Interest Rate Hikes Since 1989",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
+      "published_at": "2026-12-18T02:17:19Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "BOJ Live News: Japan Set for Most Interest Rate Hikes Since 1989",
+      "facts_basis": "headline",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
     {
       "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
@@ -238,7 +276,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks rose as a revival in the artificial intelligence trade gathered momentum, with investors in the region largely overlooking an underwhelming revenue outlook from Micron Technology Inc. The yen strengthened slightly ahead of the Bank of Japan’s interest-rate decision.",
+      "facts": "Asian stocks rose as a revival in the artificial intelligence trade gathered momentum, with investors in the region largely overlooking an underwhelming revenue outlook from Micron Technology Inc. The yen strengthened ahead of the Bank of Japan’s interest-rate decision.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -251,9 +289,7 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal",
-      "facts_zh": "随着人工智能贸易的复苏，亚洲股票的上升势头不断增强，该地区的投资者基本上忽视了微信科技公司收入的下降前景。 日元在日本银行利率决定之前稍有增长。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5086,47 +5122,6 @@
       "facts_zh": "美国银行在金融系统中占据着独特的位置，向消费者、企业和华盛顿政策机构伸出援手。因此，当股票充斥时，这对市场和更广泛的经济来说往往是一个令人担忧的征兆。",
       "translation_version": 2,
       "priority": "normal"
-    },
-    {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-      "published_at": "2026-12-12T12:44:39Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "最近的袭击打破了对以色列新任总理加迪·艾森科特的到来的一种谨慎的乐观情绪。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
-      "published_at": "2026-12-12T10:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve officials voted unanimously to nudge up interest rates and signaled more hikes are likely next year to combat persistent inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "mixed",
-        "market": "美股",
-        "summary": "政策利率变动同时反映金融条件和央行对经济的判断，股市反应取决于变动幅度和前瞻指引相对预期的差异。",
-        "watch": "2 年期美债、利率期货、政策声明",
-        "basis": "情景研判"
-      },
-      "translation_version": 3,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
