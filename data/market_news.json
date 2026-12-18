@@ -375,7 +375,9 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着对人工智能贸易可持续性的担忧的缓解，美国股票上升了三天，并扩大了其急剧反弹。",
+      "translation_version": 3
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -1303,7 +1305,9 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股票连续第三次飙升，因为贸易商欢呼着他们整个星期收到的关于人工智能项目的大致正面的更新，并刷新了Micron Technology Inc.的暗淡前景。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
