@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-18T08:50:52Z",
-  "collected_at": "2026-12-18T08:50:52Z",
+  "checked_at": "2026-12-18T09:50:40Z",
+  "collected_at": "2026-12-18T09:50:40Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
-      "latest_published_at": "2026-12-18T07:58:41Z"
+      "last_success_at": "2026-12-18T09:50:40Z",
+      "latest_published_at": "2026-12-18T09:30:30Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
-      "latest_published_at": "2026-12-18T08:16:34Z"
+      "last_success_at": "2026-12-18T09:50:40Z",
+      "latest_published_at": "2026-12-18T09:00:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
-      "latest_published_at": "2026-12-18T08:13:41Z"
+      "last_success_at": "2026-12-18T09:50:40Z",
+      "latest_published_at": "2026-12-18T09:07:40Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
-      "latest_published_at": "2026-12-18T08:45:54Z"
+      "last_success_at": "2026-12-18T09:50:40Z",
+      "latest_published_at": "2026-12-18T09:26:43Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
-      "latest_published_at": "2026-12-18T08:22:27Z"
+      "last_success_at": "2026-12-18T09:50:40Z",
+      "latest_published_at": "2026-12-18T09:47:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
+      "last_success_at": "2026-12-18T09:50:40Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
+      "last_success_at": "2026-12-18T09:50:40Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
+      "last_success_at": "2026-12-18T09:50:40Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
+      "last_success_at": "2026-12-18T09:50:40Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T08:50:52Z",
+      "last_success_at": "2026-12-18T09:50:40Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
+      "published_at": "2026-12-18T09:02:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
+      "published_at": "2026-12-18T09:00:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "How two top strategists are thinking about the next year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
     {
       "title": "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/de-cos-steps-down-as-bis-chief-ahead-of-his-switch-to-lead-ecb",
@@ -81,14 +119,14 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
       "published_at": "2026-12-18T08:12:12Z",
-      "feed": "bbc-world",
+      "feed": "bbc-business",
       "source": "BBC News",
       "group": "bbc",
       "category": "macro",
@@ -101,9 +139,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "此次行动是BOJ今年第三次在控制通货膨胀时取消借款成本。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
@@ -122,28 +160,7 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "此外，战略家预测FTSE 100明年会到哪里去",
-      "translation_version": 3
-    },
-    {
-      "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide",
-      "published_at": "2026-12-18T07:15:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Europe’s luxury-goods makers taught investors one lesson this year: Even when the worst appears over, there’s still room to fall.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "欧洲的奢侈品制造者今年给投资者提供了一课:即使最糟糕的情况出现，仍然有跌倒的余地。",
       "translation_version": 3,
       "priority": "normal"
     },
@@ -167,6 +184,27 @@
       "facts_zh": "欧洲中央银行理事会成员Emmanuel Moulin说，鉴于通货膨胀前景日益恶化，利率保持在非常低的水平上，这暗示着今后会更加收紧。",
       "translation_version": 3,
       "priority": "high"
+    },
+    {
+      "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide",
+      "published_at": "2026-12-18T07:15:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Europe’s luxury-goods makers taught investors one lesson this year: Even when the worst appears over, there’s still room to fall.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "facts_zh": "欧洲的奢侈品制造者今年给投资者提供了一课:即使最糟糕的情况出现，仍然有跌倒的余地。",
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Citi and HSBC See Record Winning Streak for European Stocks",
@@ -372,9 +410,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "日本银行行长上田和男行长在每届董事会会议上承诺考虑政策变化都不足以使日元对美元持续升值。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
@@ -631,7 +669,7 @@
       "priority": "normal"
     },
     {
-      "title": "US Stock Rally Fades as Micron Cools AI Optimism: Markets Wrap",
+      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
@@ -647,12 +685,12 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5082,48 +5120,6 @@
         "basis": "供需传导"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
-      "published_at": "2026-12-14T05:03:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Wheat futures fluctuated as the market weighed signs of demand against upbeat harvest estimates from major producer Argentina and the prospect of a “holiday ceasefire” between Russia and Ukraine.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "小麦期货波动不一，因为市场权衡了需求迹象与阿根廷主要生产者的丰收估计值以及俄罗斯和乌克兰之间“全天停火”的前景。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/bank-of-england-boe-fuels-expectation-interest-rate-hikes",
-      "published_at": "2026-12-14T05:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Bank of England had five weeks, since its last interest rates decision, to push back against the prospect of back-to-back hikes. Markets think that Governor Andrew Bailey and his colleagues have chosen firmly not to do so.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "facts_zh": "英格兰银行自其最后的利率决定以来，有五个星期的时间来逆向扩张。 市场认为州长安德鲁·贝利和他的同事已经坚定地选择了不这样做。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
