@@ -81,7 +81,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -100,7 +101,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "此次行动是BOJ今年第三次在控制通货膨胀时取消借款成本。",
+      "translation_version": 3
     },
     {
       "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
@@ -119,7 +122,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "此外，战略家预测FTSE 100明年会到哪里去",
+      "translation_version": 3
     },
     {
       "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
@@ -367,7 +372,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行行长上田和男行长在每届董事会会议上承诺考虑政策变化都不足以使日元对美元持续升值。",
+      "translation_version": 3
     },
     {
       "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
@@ -644,7 +651,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
