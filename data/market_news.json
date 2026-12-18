@@ -1,69 +1,164 @@
 {
-  "checked_at": "2026-12-18T11:37:36Z",
-  "collected_at": "2026-12-18T11:37:36Z",
+  "checked_at": "2026-12-18T12:50:23Z",
+  "collected_at": "2026-12-18T12:50:23Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
-      "latest_published_at": "2026-12-18T11:31:55Z"
+      "last_success_at": "2026-12-18T12:50:23Z",
+      "latest_published_at": "2026-12-18T12:29:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
-      "latest_published_at": "2026-12-18T11:05:23Z"
+      "last_success_at": "2026-12-18T12:50:23Z",
+      "latest_published_at": "2026-12-18T12:29:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
-      "latest_published_at": "2026-12-18T10:59:06Z"
+      "last_success_at": "2026-12-18T12:50:23Z",
+      "latest_published_at": "2026-12-18T12:33:28Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
-      "latest_published_at": "2026-12-18T10:28:56Z"
+      "last_success_at": "2026-12-18T12:50:23Z",
+      "latest_published_at": "2026-12-18T12:20:42Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
-      "latest_published_at": "2026-12-18T10:55:10Z"
+      "last_success_at": "2026-12-18T12:50:23Z",
+      "latest_published_at": "2026-12-18T12:44:35Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
+      "last_success_at": "2026-12-18T12:50:23Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
+      "last_success_at": "2026-12-18T12:50:23Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
+      "last_success_at": "2026-12-18T12:50:23Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
+      "last_success_at": "2026-12-18T12:50:23Z",
       "latest_published_at": "2026-12-10T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T11:37:36Z",
+      "last_success_at": "2026-12-18T12:50:23Z",
       "latest_published_at": "2026-12-17T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/putin-s-central-banker-says-too-early-to-discuss-new-term",
+      "published_at": "2026-12-18T12:29:38Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Governor Elvira Nabiullina left open her future at the helm of the Bank of Russia, declining to say whether she’d serve a fourth term after Vladimir Putin said he’d support extending her tenure.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Central Banks End 2026 Treading Carefully",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/central-banks-end-2026-treading-carefully",
+      "published_at": "2026-12-18T12:18:03Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Policymakers are increasingly divided over how much further they need to go and how much economic pain they are prepared to tolerate.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/pound-faces-tough-2027-as-traders-bet-on-lower-uk-interest-rates",
+      "published_at": "2026-12-18T12:05:16Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The pound is on track for its worst year in four and will remain under pressure in 2027 as traders dial back expectations for interest-rate hikes, according to Commerzbank AG, Wells Fargo & Co., ING Groep NV, and HSBC Holdings Plc.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+      "published_at": "2026-12-18T12:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
+      "published_at": "2026-12-18T12:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The search for a new president of the Federal Reserve Bank of Atlanta hit a fresh setback in recent weeks after a candidate backed by the bank’s board of directors withdrew from consideration over the job’s financial divestment requirements.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股 / 美债",
+        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
+        "watch": "政策声明、经济预测、2 年期美债",
+        "basis": "政策预期"
+      },
+      "priority": "high"
+    },
     {
       "title": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-spain-sees-inflation-easing-sharply-next-year-on-energy",
@@ -81,9 +176,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "根据央行的最新预测，随着2026年的收尾，明年西班牙的通货膨胀将明显减缓。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
@@ -102,9 +197,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "欧盟海军在亚丁湾登上了一艘油轮，这艘油轮怀疑该集团与俄罗斯的影子舰队有关联，因为它正在加紧努力瞄准被制裁的船只，包括欧洲水域以外的船只。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
@@ -123,9 +218,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "荷兰央行提升了2026年增长预测，作为人工智能的全球投资繁荣刺激了对该国半导体产品的需求.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
@@ -144,9 +239,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high",
       "facts_zh": "俄罗斯央行持有关键利率，尽管在普京总统批准遏制战争引发的通货膨胀之后，俄罗斯央行对货币紧缩持开放态度。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
@@ -820,14 +915,14 @@
       "priority": "normal"
     },
     {
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+      "title": "US Stock Rally Stalls as Micron Dents AI Optimism: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
+      "facts": "An extraordinary rally in US equities is pausing after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -836,7 +931,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "美股"
@@ -5022,108 +5116,6 @@
       },
       "translation_version": 3,
       "priority": "high"
-    },
-    {
-      "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge",
-      "published_at": "2026-12-14T10:03:05Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "India’s trade deficit hit a record high in November as gold imports surged during the country’s main religious festival and wedding season, keeping the rupee under pressure.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "The Wall Street Strategists Who Called a Chaotic Year in Stocks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/the-wall-street-strategists-who-called-a-chaotic-year-in-stocks",
-      "published_at": "2026-12-14T10:00:01Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "In a year when an unexpected Middle East war, an oil shock and the artificial intelligence boom sent routs and rebounds racing through the US stock market, it was the most nimble Wall Street forecasters who came out on top.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "在一场出乎意料的中东战争、一次石油冲击和人工智能繁荣的一年里，美国股市的飙升和反弹，这是最灵巧的华尔街预报员登顶。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hong-kong-bourse-to-launch-local-dollar-yuan-futures-in-march",
-      "published_at": "2026-12-14T09:53:49Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Hong Kong plans to introduce futures contracts on the local dollar against the offshore yuan from March 1, expanding its currency hedging products as the city seek to strengthen its role as an offshore yuan hub.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
-      "published_at": "2026-12-14T07:33:20Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The resolutely hawkish Federal Reserve and a relentless technology selloff are threatening to undo what’s left of the rally and leave investors with few appealing equity choices.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "FTSE 100 Live: Pound Slips Below $1.29, UK Stocks and Gilts Muted",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-14/ftse-100-live-updates-pound-gbp-g20-ai-stocks-oil-prices-eu-bp-astrazeneca-what-s-moving-uk-markets-right-now-markets-today",
-      "published_at": "2026-12-14T06:56:27Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "FTSE 100 Live: Pound Slips Below $1.29, UK Stocks and Gilts Muted",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "英国股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal",
-      "facts_zh": "FTSE 100 Live:1.29美元以下的英镑滑动，联合王国股票和吉尔茨公司"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
