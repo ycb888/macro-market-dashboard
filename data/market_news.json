@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "俄罗斯央行在弗拉基米尔·普京总统认可决策者最近遏制通货膨胀的举动之后的第三次直接会谈中保持了不变的利率，而这一举动正是战争继续激起的。",
+      "translation_version": 3
     },
     {
       "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
@@ -100,7 +102,9 @@
         "watch": "2 年期收益率、实际利率、纳斯达克",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "在领导日本银行前所未有的货币政策正常化运动前几十年，上田和男研究了1964年东京奥运会金 Medal跑者的培训方案。",
+      "translation_version": 3
     },
     {
       "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
@@ -119,7 +123,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲中央银行可能必须在明年继续提高利率，但据理事会成员Peter Kazimir说，对收到的数据可以随时作出反应。",
+      "translation_version": 3
     },
     {
       "title": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says",
@@ -138,7 +144,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "德国经济的扩张速度将快于去年的预期，而根据联邦银行的说法,2028年的金融支持势头将逐渐收缩。",
+      "translation_version": 3
     },
     {
       "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
@@ -531,7 +539,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "铜随着大多数工业金属的出现下降，因为与人工智能有关的库存出现回升。",
+      "translation_version": 3
     },
     {
       "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
@@ -637,7 +647,9 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着美元连续八周增收，全球货币紧缩浪潮对贵金属的影响，黄金下降。",
+      "translation_version": 3
     },
     {
       "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Outlook Weighs",
@@ -740,7 +752,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油在三天多的时间里获得了最大的两天收益，因为贸易商在流动性不高的情况下，对具有复原力的海湾资金流动进行权衡，以抵御中东的袭击。",
+      "translation_version": 3
     },
     {
       "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
