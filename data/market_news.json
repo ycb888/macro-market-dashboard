@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "令大多数分析家感到惊讶的是，哥伦比亚央行在一项分裂决定中提高了利率，因为决策者将打击顽固的通货膨胀置于对增长放缓的担忧之上。",
+      "translation_version": 3
     },
     {
       "title": "Turkey Central Bank to Continue Current Policy Framework in 2027",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "土耳其中央银行将在未来一年中坚持其政策框架的原则，因为它旨在启动停滞的去通货膨胀进程并扭转外汇储备的急剧下降。",
+      "translation_version": 3
     },
     {
       "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
@@ -119,7 +123,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "以阿布扎比为基地的一家国际控股公司说，委内瑞拉的采矿部门有“巨大的未开发潜力”。",
+      "translation_version": 3
     },
     {
       "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
@@ -282,7 +288,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股票在星期五迎来了第三天的收益，随着对人工智能贸易可持续性的担忧的缓解，股票的大幅回升得以扩大。",
+      "translation_version": 3
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -1205,7 +1213,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国的股票将收益延长了第三天，因为贸易商刷新了Micron Technology Inc.的暗淡前景，并欢欣鼓舞地看到他们在整个星期里收到的关于人工智能项目大体上是正面的最新消息。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
