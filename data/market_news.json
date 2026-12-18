@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-18T20:50:14Z",
-  "collected_at": "2026-12-18T20:50:14Z",
+  "checked_at": "2026-12-18T21:08:33Z",
+  "collected_at": "2026-12-18T21:08:33Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
-      "latest_published_at": "2026-12-18T20:39:53Z"
+      "last_success_at": "2026-12-18T21:08:33Z",
+      "latest_published_at": "2026-12-18T20:50:25Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-18T18:26:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-18T20:34:53Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-18T20:23:54Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T20:50:14Z",
+      "last_success_at": "2026-12-18T21:08:33Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,9 +81,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "内阁官员通常把刀藏起来，不是美国商务部长霍华德·吕特尼克和财政部长斯科特·贝森特.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
@@ -269,8 +269,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
@@ -1276,9 +1276,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "石油波动不定，但仍在两个月内将其最大的每周收益记在账上，因为贸易商在流动性微薄的情况下，权衡了具有复原力的海湾资金流动与中东袭击。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "US Stocks Rally on AI Ebullience; Dollar Advances: Markets Wrap",
