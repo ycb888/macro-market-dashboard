@@ -81,7 +81,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "纽约联邦储备银行行长约翰·威廉姆斯(John Williams)说，为了保持美国经济的平衡，星期五的利率可能还要进一步攀升，这说明需求不断增长，继续助长通货膨胀。",
+      "translation_version": 3
     },
     {
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
@@ -120,7 +122,8 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
@@ -139,7 +142,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "通常，一个公司越大，其股票波动性就越小。但以不断变化的AI叙事为主的一年却扭转了关系。",
+      "translation_version": 3
     },
     {
       "title": "US Stock Rally Stalls as Micron’s Outlook Cools AI Fervor",
@@ -162,7 +167,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -1061,7 +1067,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Waver as Micron Dents AI Optimism: Markets Wrap",
@@ -1080,7 +1087,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
