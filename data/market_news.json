@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-18T18:50:15Z",
-  "collected_at": "2026-12-18T18:50:15Z",
+  "checked_at": "2026-12-18T19:50:14Z",
+  "collected_at": "2026-12-18T19:50:14Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
-      "latest_published_at": "2026-12-18T18:40:17Z"
+      "last_success_at": "2026-12-18T19:50:14Z",
+      "latest_published_at": "2026-12-18T19:31:18Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-18T18:26:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
-      "latest_published_at": "2026-12-18T17:56:57Z"
+      "last_success_at": "2026-12-18T19:50:14Z",
+      "latest_published_at": "2026-12-18T19:23:02Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-18T16:25:48Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
-      "latest_published_at": "2026-12-18T18:22:59Z"
+      "last_success_at": "2026-12-18T19:50:14Z",
+      "latest_published_at": "2026-12-18T19:09:26Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T18:50:15Z",
+      "last_success_at": "2026-12-18T19:50:14Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market",
+      "published_at": "2026-12-18T19:31:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The first US collateralized loan obligation to blend private and broadly syndicated loans was sold to investors Friday, underscoring how the private credit boom is reshaping debt markets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "信用市场",
+        "summary": "再融资成本上升时，浮息借款人的偿付压力可能先反映在低评级债券上。",
+        "watch": "高收益债与投资级债利差、违约率",
+        "basis": "信用传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels",
+      "published_at": "2026-12-18T18:59:40Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "President Donald Trump’s administration is targeting Cuba’s solar industry with fresh sanctions, undermining one of the few ways the island has been able to keep its lights on and industry functioning amid a de facto US fuel blockade.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
+      "published_at": "2026-12-18T18:45:28Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "A bullish trade targeting the 10-year Treasury yield falling below 4% by January’s Federal Reserve policy meeting vaulted to one of the market’s most popular bets this week.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Colombia Unexpectedly Increases Key Interest Rate to 12.5%",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-unexpectedly-increases-key-interest-rate-to-12-5",
@@ -81,9 +138,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "令大多数分析家感到惊讶的是，哥伦比亚央行在一项分裂决定中提高了利率，因为决策者将打击顽固的通货膨胀置于对增长放缓的担忧之上。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Turkey Central Bank to Continue Current Policy Framework in 2027",
@@ -102,9 +159,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "土耳其中央银行将在未来一年中坚持其政策框架的原则，因为它旨在启动停滞的去通货膨胀进程并扭转外汇储备的急剧下降。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
@@ -123,9 +180,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal",
       "facts_zh": "以阿布扎比为基地的一家国际控股公司说，委内瑞拉的采矿部门有“巨大的未开发潜力”。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
@@ -288,9 +345,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "美国股票在星期五迎来了第三天的收益，随着对人工智能贸易可持续性的担忧的缓解，股票的大幅回升得以扩大。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -397,27 +454,6 @@
       "priority": "normal"
     },
     {
-      "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
-      "published_at": "2026-12-18T12:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "欧洲央行可能必须进一步提高利率，以便到2029年实现2%的通胀，理事会成员皮埃尔·温施(Pierre Wunsch)说.",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
       "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote",
       "published_at": "2026-12-18T12:00:00Z",
@@ -435,6 +471,27 @@
         "basis": "政策预期"
       },
       "facts_zh": "最近几周，在亚特兰大联邦储备银行董事会的支持下，一名候选人退出了对该职位财务撤资要求的考虑，此后，寻找亚特兰大的联邦储备银行新行长的工作再次受到挫折。",
+      "translation_version": 3,
+      "priority": "high"
+    },
+    {
+      "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+      "published_at": "2026-12-18T12:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "facts_zh": "欧洲央行可能必须进一步提高利率，以便到2029年实现2%的通胀，理事会成员皮埃尔·温施(Pierre Wunsch)说.",
       "translation_version": 3,
       "priority": "high"
     },
@@ -960,14 +1017,14 @@
       "priority": "high"
     },
     {
-      "title": "Copper Erases Weekly Advance as Rebound in AI Stocks Cools",
+      "title": "Copper Retreats After Rally as Demand Concerns Persist",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
       "published_at": "2026-12-18T02:35:08Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Copper declined with most industrial metals, as a rebound in stocks linked to artificial intelligence cooled.",
+      "facts": "Copper edged lower, weighed down by a stronger dollar, expectations of higher US interest rates and concerns over spending on artificial intelligence.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -976,8 +1033,10 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "facts_zh": "铜随着大多数工业金属的出现下降，因为与人工智能有关的库存出现回升。",
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "down",
+        "market": "铜"
+      },
       "priority": "normal"
     },
     {
@@ -1193,14 +1252,14 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Rise With S&P 500 on Broadest Rally of 2026: Markets Wrap",
+      "title": "US Stocks Rally on AI Ebullience; Dollar Advances: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-17T22:19:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks extended gains for a third day as traders brushed off Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week.",
+      "facts": "US stocks rallied for a third day as traders cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week and brushed off Micron Technology Inc.’s underwhelming outlook.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1211,11 +1270,9 @@
       },
       "reported_move": {
         "direction": "up",
-        "market": "报道所涉股市"
+        "market": "美股"
       },
-      "priority": "high",
-      "facts_zh": "美国的股票将收益延长了第三天，因为贸易商刷新了Micron Technology Inc.的暗淡前景，并欢欣鼓舞地看到他们在整个星期里收到的关于人工智能项目大体上是正面的最新消息。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
@@ -5087,67 +5144,6 @@
       "facts_zh": "圣路易斯联邦储备银行(Federal Reserve Bank of St. Louis President Alberto Musalem)表示，利率仍在刺激经济，需要提高利率才能及时使通胀回到央行2%的目标.",
       "translation_version": 2,
       "priority": "high"
-    },
-    {
-      "title": "Loonie Hits Lowest in 21 Months as Canada Inflation Decelerates",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
-      "published_at": "2026-12-14T13:30:03Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Inflation slowed in Canada by more than expected in November as gasoline prices fell on the month, bringing yearly price pressures into the Bank of Canada’s target range.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
-      "published_at": "2026-12-14T13:17:07Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters ahead of a Monday proceeding tied to allegations over her mortgage contracts — in what a senior Democratic senator dubbed a “show trial.”",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "白宫和美联储州长利萨·库克的律师在星期一诉讼前的换文中发生冲突，这些换文与对她抵押合同的指控有关—— 民主党资深参议员称之为“展示审判 ” 。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
-      "published_at": "2026-12-14T13:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Saudi Arabia said its crude production retreated 12% last month from the wartime peak reached in October amid a resurgence in Iranian attacks on tankers in the Persian Gulf.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
