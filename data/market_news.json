@@ -81,7 +81,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
@@ -100,7 +101,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国证券交易委员会周五敲定了一项措施，废除了一条长达数十年之久的规则，确保投资者能为其交易获得尽可能高的价格。",
+      "translation_version": 3
     },
     {
       "title": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
@@ -119,7 +122,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "总理马克·卡尼告诉加拿大公共广播公司，他的政府正日益接近与美国达成降低关税的协议。",
+      "translation_version": 3
     },
     {
       "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
