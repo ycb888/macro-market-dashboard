@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Nifty Pharma指数已成为业绩最好的部门衡量标准，即使基准Nifty 50跌了2%，这一指数也超过了37%。",
+      "translation_version": 3
     },
     {
       "title": "BOJ Live News: Japan Set for Most Interest Rate Hikes Since 1989",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "BOJ现场新闻:日本自1989年以来的利率高居不下",
+      "translation_version": 3
     },
     {
       "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
@@ -289,7 +293,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着人工智能贸易的复苏，亚洲股票的上升势头不断增强，该地区的投资者基本上忽视了微信科技公司收入前景的下滑。 日元在日本银行利率决定之前就有所增强。",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
