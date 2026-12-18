@@ -81,7 +81,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
@@ -100,7 +101,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股权期货在Micron Technology Inc. 疲软于预期的销售前景影响着最近的股市反弹之后, 于星期五暴涨了两天。",
+      "translation_version": 3
     },
     {
       "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -119,7 +122,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全世界的中央银行正走向2027年，采取了更加困难的平衡行动——如何遏制顽固的通货膨胀，而不对其经济造成不必要的损害。",
+      "translation_version": 3
     },
     {
       "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
@@ -179,7 +184,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "比利时央行行长皮埃尔·温施(Pierre Wunsch)表示，在政府倒台后，比利时金融市场的信心面临风险.",
+      "translation_version": 3
     },
     {
       "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
@@ -324,7 +331,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "俄罗斯央行行长打开了紧缩货币政策的大门，以遏制有可能陷入战时经济的物价增长。",
+      "translation_version": 3
     },
     {
       "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
@@ -1018,7 +1027,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
