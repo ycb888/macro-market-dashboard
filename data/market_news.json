@@ -81,7 +81,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美联储对基本通胀的偏好可能上个月有所缓和，但可能不足以让决策者考虑偏离利率上升的道路。",
+      "translation_version": 3
     },
     {
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
