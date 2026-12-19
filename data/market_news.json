@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-19T22:51:28Z",
-  "collected_at": "2026-12-19T22:51:28Z",
+  "checked_at": "2026-12-19T23:00:01Z",
+  "collected_at": "2026-12-19T23:00:01Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-19T20:00:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-19T21:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-19T21:34:56Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-19T09:01:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-19T20:38:17Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-19T22:51:28Z",
+      "last_success_at": "2026-12-19T23:00:01Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,9 +81,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "美联储对基本通胀的偏好可能上个月有所缓和，但可能不足以让决策者考虑偏离利率上升的道路。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
