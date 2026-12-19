@@ -81,7 +81,8 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
