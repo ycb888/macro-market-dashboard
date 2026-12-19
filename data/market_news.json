@@ -81,7 +81,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
@@ -100,7 +101,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "伊拉克正在提供有利可图的新合同，引诱美国石油公司返回其广阔的原油田地，其领导人说此举将增加收入，帮助资助输油管绕过霍尔木兹海峡。它还可能加剧与欧佩克的紧张关系。",
+      "translation_version": 3
     },
     {
       "title": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile",
