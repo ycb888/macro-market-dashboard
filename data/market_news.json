@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-19T11:00:54Z",
-  "collected_at": "2026-12-19T11:00:54Z",
+  "checked_at": "2026-12-19T11:50:07Z",
+  "collected_at": "2026-12-19T11:50:07Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
-      "latest_published_at": "2026-12-19T09:53:24Z"
+      "last_success_at": "2026-12-19T11:50:07Z",
+      "latest_published_at": "2026-12-19T10:57:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
-      "latest_published_at": "2026-12-19T10:00:00Z"
+      "last_success_at": "2026-12-19T11:50:07Z",
+      "latest_published_at": "2026-12-19T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
-      "latest_published_at": "2026-12-19T08:08:54Z"
+      "last_success_at": "2026-12-19T11:50:07Z",
+      "latest_published_at": "2026-12-19T11:21:49Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-19T09:01:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-19T08:04:25Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-19T11:00:54Z",
+      "last_success_at": "2026-12-19T11:50:07Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Ilsky Refinery in Southern Russia May Be on Fire, NASA Data Show",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ilsky-refinery-in-southern-russia-may-be-on-fire-nasa-data-show",
+      "published_at": "2026-12-19T11:12:01Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The Ilsky refinery in Russia’s southern Krasnodar region may be on fire, according to satellite imagery from NASA, as local authorities report a blaze at an unspecified industrial facility in the area following a drone attack.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
@@ -5136,27 +5155,6 @@
         "basis": "待确认"
       },
       "facts_zh": "欧洲联盟将审查更多的俄罗斯签证限制措施，以便有可能将这些措施纳入今后的一揽子制裁措施。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation",
-      "published_at": "2026-12-14T15:47:54Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Canadian dollar weakened to its lowest level in 21 months against the US dollar after the country’s inflation decelerated, adding more pressure on the currency.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "加拿大元在通货膨胀减速后对美元贬值到21个月内的最低水平，给货币增加了更大的压力.",
       "translation_version": 2,
       "priority": "normal"
     },
