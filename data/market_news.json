@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行和日本银行(Bank of Japan)在美联储采取类似行动一周后提高了利率，因为世界顶级经济体的货币官员都以遏制通货膨胀为目标。",
+      "translation_version": 3
     },
     {
       "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
