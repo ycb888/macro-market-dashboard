@@ -1,69 +1,107 @@
 {
-  "checked_at": "2026-12-19T14:50:42Z",
-  "collected_at": "2026-12-19T14:50:42Z",
+  "checked_at": "2026-12-19T15:50:16Z",
+  "collected_at": "2026-12-19T15:50:16Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
-      "latest_published_at": "2026-12-19T14:17:35Z"
+      "last_success_at": "2026-12-19T15:50:16Z",
+      "latest_published_at": "2026-12-19T15:04:35Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-19T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-19T14:05:28Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-19T09:01:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
-      "latest_published_at": "2026-12-19T13:01:23Z"
+      "last_success_at": "2026-12-19T15:50:16Z",
+      "latest_published_at": "2026-12-19T15:05:05Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-19T14:50:42Z",
+      "last_success_at": "2026-12-19T15:50:16Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+      "published_at": "2026-12-19T15:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+      "published_at": "2026-12-19T14:56:56Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "high"
+    },
     {
       "title": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
@@ -101,9 +139,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "乌克兰说，其武装部队在俄罗斯南部克拉斯诺达尔地区的伊尔斯基炼油厂遭到无人机袭击后，在地方当局报告该地区一个未具体说明的工业设施发生大火之后，一夜之间遭到袭击。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
@@ -5114,48 +5152,6 @@
         "basis": "实际利率"
       },
       "facts_zh": "一个英印联合企业正与委内瑞拉进行谈判，以获得该国一些最贪婪的黄金矿藏，因为政府加速了重新向外商投资开采的努力。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/ecb-picks-bird-and-river-design-for-new-euro-area-banknotes",
-      "published_at": "2026-12-14T16:40:24Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank’s next generation of banknotes will feature birds and rivers, with wallcreepers and kingfishers replacing generic gates and bridges.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "欧洲央行的下一代纸币会以鸟类和河流为特色，由壁画家和王渔取而代之的是通名门和桥梁.",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "Trump Eyes US Oil Exports to China for First Time in Two Years",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3",
-      "published_at": "2026-12-14T16:33:24Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "President Donald Trump said he is working on a deal with China to send US oil there for refining, a move that would mark the first such shipment in nearly two years.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "唐纳德·特朗普总统表示，他正在与中国达成协议，将美国石油送到那里进行提炼，这一举动将标志着近两年来第一次这样的出货.",
       "translation_version": 2,
       "priority": "normal"
     },
