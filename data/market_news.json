@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-18T23:50:14Z",
-  "collected_at": "2026-12-18T23:50:14Z",
+  "checked_at": "2026-12-19T00:28:50Z",
+  "collected_at": "2026-12-19T00:28:50Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
-      "latest_published_at": "2026-12-18T23:28:20Z"
+      "last_success_at": "2026-12-19T00:28:50Z",
+      "latest_published_at": "2026-12-18T23:56:31Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-18T18:26:47Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
-      "latest_published_at": "2026-12-18T23:33:20Z"
+      "last_success_at": "2026-12-19T00:28:50Z",
+      "latest_published_at": "2026-12-18T23:36:05Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-18T23:01:42Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
-      "latest_published_at": "2026-12-18T23:17:49Z"
+      "last_success_at": "2026-12-19T00:28:50Z",
+      "latest_published_at": "2026-12-19T00:25:50Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-18T23:50:14Z",
+      "last_success_at": "2026-12-19T00:28:50Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,8 +81,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
@@ -101,9 +101,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "美国证券交易委员会周五敲定了一项措施，废除了一条长达数十年之久的规则，确保投资者能为其交易获得尽可能高的价格。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
@@ -122,9 +122,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high",
       "facts_zh": "总理马克·卡尼告诉加拿大公共广播公司，他的政府正日益接近与美国达成降低关税的协议。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
