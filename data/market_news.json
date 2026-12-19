@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "根据美国航天局的卫星图像，俄罗斯南部克拉斯诺达尔地区的伊尔斯基炼油厂可能着火，因为地方当局报告说，无人机袭击后，该地区一个未具体说明的工业设施发生大火。",
+      "translation_version": 3
     },
     {
       "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
