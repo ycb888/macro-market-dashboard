@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-19T16:50:43Z",
-  "collected_at": "2026-12-19T16:50:43Z",
+  "checked_at": "2026-12-19T19:50:11Z",
+  "collected_at": "2026-12-19T19:50:11Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
-      "latest_published_at": "2026-12-19T15:04:35Z"
+      "last_success_at": "2026-12-19T19:50:11Z",
+      "latest_published_at": "2026-12-19T18:33:05Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-19T11:45:01Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-19T14:05:28Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-19T09:01:46Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
-      "latest_published_at": "2026-12-19T16:20:25Z"
+      "last_success_at": "2026-12-19T19:50:11Z",
+      "latest_published_at": "2026-12-19T19:12:38Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-19T16:50:43Z",
+      "last_success_at": "2026-12-19T19:50:11Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
-      "status": "ok",
+      "status": "unavailable",
       "last_success_at": "2026-12-19T16:50:43Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+      "published_at": "2026-12-19T19:07:20Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "markets",
+      "facts": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "工业金属",
+        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
+        "watch": "铜期货、制造业 PMI、库存",
+        "basis": "需求验证"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
@@ -5135,27 +5154,6 @@
         "direction": "up",
         "market": "美债价格"
       },
-      "priority": "normal"
-    },
-    {
-      "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/venezuela-s-gold-mines-draw-uk-indian-group-to-the-table",
-      "published_at": "2026-12-14T17:04:47Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A British-Indian conglomerate is in talks with Venezuela to gain access to some of the country’s most coveted gold deposits, as the government accelerates efforts to reopen mining to foreign investment.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "facts_zh": "一个英印联合企业正与委内瑞拉进行谈判，以获得该国一些最贪婪的黄金矿藏，因为政府加速了重新向外商投资开采的努力。",
-      "translation_version": 2,
       "priority": "normal"
     },
     {
