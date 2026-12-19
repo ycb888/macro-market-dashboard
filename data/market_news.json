@@ -81,7 +81,8 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Ukraine Says It Struck Ilsky Refinery in Southern Russia",
@@ -100,7 +101,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌克兰说，其武装部队在俄罗斯南部克拉斯诺达尔地区的伊尔斯基炼油厂遭到无人机袭击后，在地方当局报告该地区一个未具体说明的工业设施发生大火之后，一夜之间遭到袭击。",
+      "translation_version": 3
     },
     {
       "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
