@@ -81,7 +81,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
