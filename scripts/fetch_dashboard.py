@@ -11,6 +11,7 @@ import json
 import math
 from pathlib import Path
 import re
+import subprocess
 import sys
 from time import sleep
 from urllib.error import HTTPError
@@ -133,6 +134,53 @@ def read_fred(series, start, *, attempts=1, archive=False):
                 if math.isfinite(value):
                     histories[key][day] = value
     return histories
+
+
+def read_fred_table(code, start):
+    """FRED also publishes observations independently of the graph CSV endpoint."""
+    url = f"https://fred.stlouisfed.org/data/{code}"
+    # curl supports HTTP/2 on the hosted runners. Keep the same size and time bounds.
+    response = subprocess.run(
+        ["curl", "--disable", "--fail", "--silent", "--show-error", "--proto", "=https",
+         "--connect-timeout", "5", "--max-time", "12", "--max-filesize", str(MAX_BYTES), url],
+        capture_output=True, timeout=15, check=True,
+    )
+    if len(response.stdout) > MAX_BYTES:
+        raise ValueError("oversize FRED table")
+    page = response.stdout.decode("utf-8")
+    header, _, table = page.partition('<table id="data-table-observations"')
+    if not table or not re.search(r"Series ID</th>\s*<td>" + re.escape(code) + r"</td>", header):
+        raise ValueError("unexpected FRED table or series ID")
+    # Longer series have a second, compact block after the first 1,000 rows.
+    rows, _, rest = table.partition("</table>")
+    extra = rest.partition('<div id="extra-rows">')[2].partition("</div>")[0]
+    pairs = re.findall(r"<th[^>]*>(\d{4}-\d\d-\d\d)</th>\s*<td[^>]*>\s*([-.\d]+)\s*</td>", rows)
+    pairs.extend(re.findall(r"#(\d{4}-\d\d-\d\d)\|\s*([-.\d]+)(?=\s|$)", extra))
+    history = {}
+    first = start.isoformat()
+    for day, raw in pairs:
+        if day >= first and raw != ".":
+            value = float(raw)
+            if math.isfinite(value):
+                history[datetime.fromisoformat(day).date().isoformat()] = value
+    if not history:
+        raise ValueError("no valid FRED table observations in range")
+    return history
+
+
+def retry_fred(code, start, cutoff):
+    try:
+        table = read_fred_table(code, start)
+    except (ValueError, OSError, subprocess.SubprocessError) as exc:
+        print(f"FRED table {code}: {exc}", file=sys.stderr)
+        table = {}
+    if max(table, default="") >= cutoff:
+        return table
+    try:
+        return later_history(table, read_fred([code], start).get(code, {}))
+    except (OSError, ValueError, EOFError, BadZipFile) as exc:
+        print(f"FRED CSV {code}: {exc}", file=sys.stderr)
+        return table
 
 
 def read_quote(code, adjusted, now):
@@ -298,9 +346,9 @@ def fetch_fred(keys, previous, now, pool):
         if old:
             cutoff = max(cutoff, old[-1][0])
         if max(histories.get(code, {}), default="") < cutoff:
-            retries[code] = pool.submit(read_fred, [code], start, attempts=2)
+            retries[code] = pool.submit(retry_fred, code, start, cutoff)
     for code, future in retries.items():
-        tried = safe_get(future, f"FRED {code}").get(code, {})
+        tried = safe_get(future, f"FRED {code}")
         histories[code] = later_history(histories.get(code, {}), tried)
     return histories
 

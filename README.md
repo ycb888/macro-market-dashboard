@@ -12,7 +12,7 @@
 
 ## 数据与部署
 
-- 指标来自 [FRED](https://fred.stlouisfed.org/)、[ALFRED](https://alfred.stlouisfed.org/)、[美国财政部](https://home.treasury.gov/resource-center/data-chart-center/interest-rates)、[Yahoo Finance](https://finance.yahoo.com/) 和 [State Street](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)。FRED 批量采集失败或返回较早的日期时，会单独补抓，再检查同口径的备用来源。页面会标明来源。
+- 指标来自 [FRED](https://fred.stlouisfed.org/)、[ALFRED](https://alfred.stlouisfed.org/)、[美国财政部](https://home.treasury.gov/resource-center/data-chart-center/interest-rates)、[Yahoo Finance](https://finance.yahoo.com/) 和 [State Street](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)。FRED 批量采集失败或返回较早的日期时，会核对相同序列的 FRED 公开数据表和单项下载，再检查同口径的备用来源。页面会标明来源。
 - GitHub Pages 使用 `main` 根目录。[GitHub Actions](https://github.com/ycb888/macro-market-dashboard/actions/workflows/refresh-data.yml) 在后台采集并发布数据，关闭浏览器后仍会运行。无需聊天任务或网页端令牌。
 - 新闻快照在采集后直接发布，中文译文随后补充。上线数据写入 `market-news-data` 分支。新闻超过 90 分钟未刷新时，页面显示延迟标记。
 - 中文翻译使用 [Argos Translate](https://github.com/argosopentech/argos-translate) 的英中模型，由 GitHub Actions 运行。模型镜像和 CC BY 4.0 署名说明保存在 [model-assets 分支](https://github.com/ycb888/macro-market-dashboard/tree/model-assets)，下载时校验 SHA-256。

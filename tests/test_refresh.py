@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from economic_calendar import refresh_calendar
-from fetch_dashboard import due, fetch_fred, read_fred, record, transform, update_series
+from fetch_dashboard import due, fetch_fred, read_fred, read_fred_table, record, transform, update_series
 from fetch_market_news import build_snapshot, select_items, updated_item
 from market_news_rules import classify, reported_move
 from news_quality import acceptable_translation
@@ -46,16 +46,44 @@ class MarketDataTests(unittest.TestCase):
         self.assertTrue(due(fallback, NOW, 12))
         self.assertTrue(due(accepted, NOW, 0))
 
-    def test_timed_out_batch_is_retried_one_series_at_a_time(self):
+    @patch("fetch_dashboard.read_fred_table", side_effect=TimeoutError("simulated table timeout"))
+    def test_timed_out_batch_is_retried_one_series_at_a_time(self, table):
         def fetch(keys, start, *, attempts=1):
             if len(keys) > 1:
                 raise TimeoutError("simulated batch timeout")
-            self.assertEqual(attempts, 2)
             return {keys[0]: {"2026-12-07": 100.0}}
 
         with patch("fetch_dashboard.read_fred", side_effect=fetch), ThreadPoolExecutor() as pool:
             recovered = fetch_fred(["sp500", "vix"], {}, NOW, pool)
+        self.assertEqual(table.call_count, 2)
         self.assertEqual(recovered, {"SP500": {"2026-12-07": 100.0}, "VIXCLS": {"2026-12-07": 100.0}})
+
+    @patch("fetch_dashboard.subprocess.run")
+    def test_fred_table_validates_the_series_and_reads_both_row_formats(self, run):
+        run.return_value.stdout = b"""
+            <th scope="row">Series ID</th><td>T10Y2Y</td>
+            <table id="data-table-observations">
+              <th>2024-01-02</th><td>9.8</td>
+              <th scope="row" class="pe-5">2026-12-03</th><td class="pe-5"> -0.14</td>
+              <th>2026-12-04</th><td> . </td>
+            </table>
+            <div id="extra-rows">
+              #2026-12-05| .
+              #2026-12-07| 0.18
+            </div><div>#2026-12-08| 999</div>"""
+        start = NOW.date() - timedelta(days=10)
+        self.assertEqual(read_fred_table("T10Y2Y", start), {"2026-12-03": -.14, "2026-12-07": .18})
+        with self.assertRaises(ValueError):
+            read_fred_table("DGS2", start)
+
+    @patch("fetch_dashboard.read_fred", side_effect=TimeoutError("simulated CSV timeout"))
+    @patch("fetch_dashboard.read_fred_table", return_value={"2026-12-07": 3.49})
+    def test_current_table_avoids_another_graph_request(self, table, csv):
+        with ThreadPoolExecutor() as pool:
+            result = fetch_fred(["hy_oas"], {}, NOW, pool)
+        self.assertEqual(result, {"BAMLH0A0HYM2": {"2026-12-07": 3.49}})
+        self.assertEqual(csv.call_count, 1)
+        self.assertEqual(table.call_count, 1)
 
     def test_older_observation_cannot_replace_last_good_record(self):
         old = record("sp500", "S&P 500", "index", "daily", "FRED", "https://example.org",
