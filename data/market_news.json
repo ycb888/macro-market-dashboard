@@ -101,7 +101,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国参议院通过了关于先进AI芯片和设备的新的出口管制立法，旨在限制中国在Nvidia公司首席执行官Jensen Huang的争议后获得该技术。",
+      "translation_version": 3
     },
     {
       "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
