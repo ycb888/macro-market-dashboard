@@ -81,7 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "共和党参议员在星期天加紧批评商务部长霍华德·吕特尼克(Howard Lutnick)对芯片出口管制的处理，质疑他对先进的Nvidia公司芯片如何在中国落幕的解释.",
+      "translation_version": 3
     },
     {
       "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
