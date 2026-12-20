@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "两艘油轮星期天在伊拉克领水遭到无人驾驶飞机袭击，这是最近针对欧佩克第二大生产商附近的商船的事件。",
+      "translation_version": 3
     },
     {
       "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
