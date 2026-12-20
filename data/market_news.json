@@ -81,7 +81,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
