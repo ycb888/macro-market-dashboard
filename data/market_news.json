@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-20T16:50:54Z",
-  "collected_at": "2026-12-20T16:50:54Z",
+  "checked_at": "2026-12-20T17:50:12Z",
+  "collected_at": "2026-12-20T17:50:12Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
-      "latest_published_at": "2026-12-20T16:41:45Z"
+      "last_success_at": "2026-12-20T17:50:12Z",
+      "latest_published_at": "2026-12-20T17:01:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
-      "latest_published_at": "2026-12-20T16:33:22Z"
+      "last_success_at": "2026-12-20T17:50:12Z",
+      "latest_published_at": "2026-12-20T17:10:29Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
-      "latest_published_at": "2026-12-20T15:59:49Z"
+      "last_success_at": "2026-12-20T17:50:12Z",
+      "latest_published_at": "2026-12-20T17:12:28Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T16:50:54Z",
+      "last_success_at": "2026-12-20T17:50:12Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -85,7 +85,7 @@
       "priority": "normal"
     },
     {
-      "title": "Chips Export Controls Pass Senate, Head to House for Votes",
+      "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
       "published_at": "2026-12-20T13:31:00Z",
       "feed": "bloomberg-politics",
