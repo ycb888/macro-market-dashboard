@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-20T18:50:45Z",
-  "collected_at": "2026-12-20T18:50:45Z",
+  "checked_at": "2026-12-20T18:51:48Z",
+  "collected_at": "2026-12-20T18:51:48Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-20T17:01:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-20T17:36:57Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-20T17:57:08Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T18:50:45Z",
+      "last_success_at": "2026-12-20T18:51:48Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,9 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "共和党参议员在星期天加紧批评商务部长霍华德·吕特尼克(Howard Lutnick)对芯片出口管制的处理，质疑他对先进的Nvidia公司芯片如何在中国落幕的解释.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
