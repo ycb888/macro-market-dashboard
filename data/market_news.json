@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-20T22:20:56Z",
-  "collected_at": "2026-12-20T22:20:56Z",
+  "checked_at": "2026-12-20T22:44:06Z",
+  "collected_at": "2026-12-20T22:44:06Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-20T22:04:44Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
-      "latest_published_at": "2026-12-20T17:36:57Z"
+      "last_success_at": "2026-12-20T22:44:06Z",
+      "latest_published_at": "2026-12-20T22:19:03Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-20T22:19:15Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T22:20:56Z",
+      "last_success_at": "2026-12-20T22:44:06Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,8 +81,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
