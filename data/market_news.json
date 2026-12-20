@@ -81,7 +81,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Chips Export Controls Pass US Senate, Head to House for Votes",
@@ -100,7 +101,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国参议院就先进的AI芯片和设备通过了新的出口管制立法，旨在限制中国在Nvidia首席公司执行官Jensen Huang被争议后获得该技术。",
+      "translation_version": 3
     },
     {
       "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
