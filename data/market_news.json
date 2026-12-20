@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-20T21:50:31Z",
-  "collected_at": "2026-12-20T21:50:31Z",
+  "checked_at": "2026-12-20T22:20:56Z",
+  "collected_at": "2026-12-20T22:20:56Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
-      "latest_published_at": "2026-12-20T20:36:26Z"
+      "last_success_at": "2026-12-20T22:20:56Z",
+      "latest_published_at": "2026-12-20T22:04:44Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-20T17:36:57Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
-      "latest_published_at": "2026-12-20T17:57:08Z"
+      "last_success_at": "2026-12-20T22:20:56Z",
+      "latest_published_at": "2026-12-20T22:19:15Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T21:50:31Z",
+      "last_success_at": "2026-12-20T22:20:56Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-20T22:04:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Asian stocks faced renewed headwinds as US legislation aimed at curbing China’s access to AI technology threatened to stall a tech rally heading into a holiday-shortened week.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
@@ -81,9 +100,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "两艘油轮星期天在伊拉克领水遭到无人驾驶飞机袭击，这是最近针对欧佩克第二大生产商附近的商船的事件。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
@@ -5127,31 +5146,6 @@
         "market": "报道所涉个股"
       },
       "priority": "normal"
-    },
-    {
-      "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-14T22:19:53Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks fell as investors remained worried about the prospect of further interest-rate increases by the Federal Reserve after latest data showed persistent inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "美国股票下跌，因为投资者仍然担心，在最新数据显示通货膨胀持续之后，美联储将进一步增加利率。",
-      "translation_version": 2,
-      "reported_move": {
-        "direction": "down",
-        "market": "美股"
-      },
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
