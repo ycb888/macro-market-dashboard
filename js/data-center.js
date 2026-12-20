@@ -111,17 +111,41 @@
   picker.addEventListener("change", historyTable);
   switches("filter", healthTable);
   switches("horizon", backtest);
-  load("market_dashboard.json", 13 * 3600000, validDashboard).then(({ data, bundled }) => {
-    series = prepare(data);
-    signals = riskSeries(series);
-    id("stamp").textContent = (bundled ? "随站快照 " : "最近采集 ") + dateTime.format(new Date(data.collected_at)) + " " + zoneName;
-    groups(picker, series);
-    backtest();
-    historyTable();
-    healthTable();
-    if (["#health", "#signals", "#history"].includes(location.hash)) id(location.hash.slice(1)).scrollIntoView();
-  }).catch((error) => {
-    console.error(error);
-    id("stamp").textContent = "数据读取失败，请稍后重试。";
+  let collected = 0, checked = 0;
+  const update = window.marketData.autoRefresh(async () => {
+    const stamp = id("stamp");
+    try {
+      const { data, bundled } = await load("market_dashboard.json", 13 * 3600000, validDashboard);
+      const time = Date.parse(data.collected_at);
+      const check = Date.parse(data.checked_at || data.collected_at);
+      const first = !collected;
+      if (time < collected || (time === collected && check < checked)) {
+        stamp.textContent = "保留上次快照 " + dateTime.format(new Date(collected)) + " " + zoneName;
+      } else {
+        if (time > collected || check > checked) {
+          const selected = picker.value;
+          const table = id("history-rows").closest(".table-wrap");
+          const scroll = table.scrollTop;
+          series = prepare(data);
+          signals = riskSeries(series);
+          groups(picker, series);
+          if (series[selected]) picker.value = selected;
+          backtest();
+          historyTable();
+          if (picker.value === selected) table.scrollTop = scroll;
+          collected = time;
+          checked = check;
+        }
+        stamp.textContent = (bundled ? "随站快照 " : "最近采集 ") + dateTime.format(new Date(time)) + " " + zoneName;
+      }
+      healthTable();
+      if (first && ["#health", "#signals", "#history"].includes(location.hash)) id(location.hash.slice(1)).scrollIntoView();
+    } catch (error) {
+      console.error(error);
+      stamp.textContent = collected ? "保留上次快照 " + dateTime.format(new Date(collected)) + " " + zoneName
+        : "数据读取失败，稍后将自动重试。";
+      if (collected) healthTable();
+    }
   });
+  update();
 })();

@@ -27,7 +27,7 @@
   let snapshot = null;
   let retainedFrom = "";
   let visibleLimit = pageSize;
-  let loading = false;
+  let metricSnapshot = null;
 
   function safeArticle(item) {
     if (!item || typeof item.url !== "string" || typeof item.title !== "string" || !item.impact
@@ -177,9 +177,6 @@
   }
 
   async function loadNews() {
-    if (loading) return;
-    loading = true;
-    refresh.disabled = true;
     try {
       const { data: candidate, bundled } = await marketData.load(
         "market_news.json", marketData.NEWS_MAX_AGE, marketData.validNews
@@ -197,9 +194,6 @@
         feedStatus.textContent = "暂时无法读取快照";
         streamStatus.textContent = "当前无法加载新闻。可重试，或打开消息源查看最新发布。";
       }
-    } finally {
-      refresh.disabled = false;
-      loading = false;
     }
     if (snapshot) {
       renderOfficial();
@@ -282,15 +276,17 @@
   }
 
   async function loadMetrics() {
-    let series = {};
     try {
       const { data } = await window.marketData.load(
         "market_dashboard.json", 13 * hour, window.marketData.validDashboard
       );
-      series = data.series;
+      if (!metricSnapshot || Date.parse(data.collected_at) >= Date.parse(metricSnapshot.collected_at)) {
+        metricSnapshot = data;
+      }
     } catch {
-      // The article list remains available when the market snapshot cannot be read.
+      // Keep the last good figures while a later poll retries the request.
     }
+    const series = metricSnapshot?.series || {};
     byId("metrics").replaceChildren(...metrics.map((metric) => {
       if (metric.key === "wti_future" && !series.wti_future && series.wti) {
         return metricCard({ ...metric, label: "WTI 现货 · 美元/桶" }, series.wti);
@@ -358,16 +354,14 @@
     visibleLimit += pageSize;
     renderEvents();
   });
-  refresh.addEventListener("click", () => {
-    loadNews();
-    loadMetrics();
-  });
-  loadNews();
-  loadMetrics();
-  window.setInterval(() => {
-    if (!document.hidden) {
-      loadNews();
-      loadMetrics();
+  const update = marketData.autoRefresh(async () => {
+    refresh.disabled = true;
+    try {
+      await Promise.all([loadNews(), loadMetrics()]);
+    } finally {
+      refresh.disabled = false;
     }
-  }, 5 * 60_000);
+  });
+  refresh.addEventListener("click", update);
+  update();
 })();

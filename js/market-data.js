@@ -29,6 +29,34 @@
 
   const NEWS_MAX_AGE = 90 * 60_000;
 
+  // Read published snapshots only. The repository workflow owns collection and writes.
+  function autoRefresh(refresh) {
+    const interval = 5 * 60_000;
+    let timer, running = false, next = 0;
+    function schedule() {
+      clearTimeout(timer);
+      if (!document.hidden && !running) {
+        timer = setTimeout(run, Math.max(0, next - Date.now()));
+      }
+    }
+    async function run() {
+      if (running) return;
+      running = true;
+      clearTimeout(timer);
+      try {
+        await refresh();
+      } finally {
+        running = false;
+        next = Date.now() + interval;
+        schedule();
+      }
+    }
+    document.addEventListener("visibilitychange", schedule);
+    window.addEventListener("pageshow", schedule);
+    window.addEventListener("online", schedule);
+    return run;
+  }
+
   function branchUrl(file) {
     const match = location.hostname.match(/^([\w-]+)\.github\.io$/);
     const repository = location.pathname.split("/")[1];
@@ -95,5 +123,5 @@
     return "";
   }
 
-  window.marketData = { dateTime, zone, zoneName, load, validNews, validDashboard, indicatorHealth, reportedMove, NEWS_MAX_AGE };
+  window.marketData = { dateTime, zone, zoneName, load, autoRefresh, validNews, validDashboard, indicatorHealth, reportedMove, NEWS_MAX_AGE };
 })();

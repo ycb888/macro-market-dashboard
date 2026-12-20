@@ -385,10 +385,11 @@
     const health = id("headline-status");
     try {
       const { data } = await load("market_news.json", NEWS_MAX_AGE, validNews);
-      if (Date.parse(data.collected_at) < newsTime) return;
-      newsTime = Date.parse(data.collected_at);
+      const collected = Date.parse(data.collected_at);
+      newsTime = Math.max(newsTime, collected);
       health.hidden = Date.now() - newsTime <= NEWS_MAX_AGE;
       health.textContent = "新闻已超过 90 分钟未更新 · 最近采集 " + dateTime.format(new Date(newsTime));
+      if (collected < newsTime) return;
       const items = data.items.filter((item) => item.url?.startsWith("https://") && Date.parse(item.published_at) <= Date.now());
       const media = (item) => ["bbc", "bloomberg"].includes(item.group);
       const recent = items.filter((x) => media(x) && Date.now() - Date.parse(x.published_at) < 7 * dayMs);
@@ -430,15 +431,16 @@
   resize.observe(id("stocks"));
   resize.observe(id("liquidity-chart").parentElement);
 
-  async function refresh() {
-    if (id("reload").disabled) return;
+  const refresh = window.marketData.autoRefresh(async () => {
     id("reload").disabled = true;
-    await Promise.all([indicators(), headlines()]);
-    id("reload").disabled = false;
-  }
+    try {
+      await Promise.all([indicators(), headlines()]);
+    } finally {
+      id("reload").disabled = false;
+    }
+  });
   id("reload").addEventListener("click", refresh);
   refresh().then(() => {
     if (["#macro", "#policy", "#risk", "#headlines"].includes(location.hash)) id(location.hash.slice(1)).scrollIntoView();
   });
-  setInterval(() => { if (!document.hidden) refresh(); }, 5 * 60000);
 })();
