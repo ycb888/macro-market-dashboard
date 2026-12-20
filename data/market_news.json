@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-20T17:50:12Z",
-  "collected_at": "2026-12-20T17:50:12Z",
+  "checked_at": "2026-12-20T18:50:45Z",
+  "collected_at": "2026-12-20T18:50:45Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-20T17:01:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
-      "latest_published_at": "2026-12-20T17:10:29Z"
+      "last_success_at": "2026-12-20T18:50:45Z",
+      "latest_published_at": "2026-12-20T17:36:57Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
-      "latest_published_at": "2026-12-20T17:12:28Z"
+      "last_success_at": "2026-12-20T18:50:45Z",
+      "latest_published_at": "2026-12-20T17:57:08Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T17:50:12Z",
+      "last_success_at": "2026-12-20T18:50:45Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
+      "published_at": "2026-12-20T17:07:31Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended up in China.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
@@ -5134,27 +5153,6 @@
       "priority": "normal"
     },
     {
-      "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
-      "published_at": "2026-12-14T19:00:55Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Trump Media & Technology Group Corp. shareholders approved on Monday a deal to combine the firm with a nuclear fusion company, according to a person with knowledge of the vote who requested anonymity to reveal the result before it was publicly announced.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "Trump Media& Technology Group Corp的股东星期一批准了一份协议，将该公司与一家核聚变公司合并，据一位知道投票情况的人称，他要求在公开宣布之前匿名披露结果.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
       "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
       "published_at": "2026-12-10T13:30:00Z",
@@ -5836,47 +5834,6 @@
         "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-      "published_at": "2026-09-16T18:00:00Z",
-      "feed": "fed-monetary",
-      "source": "Federal Reserve",
-      "group": "fed",
-      "category": "macro",
-      "facts": "Federal Reserve issues FOMC statement",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "美联储发布FOMC声明",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-      "published_at": "2026-09-16T18:00:00Z",
-      "feed": "fed-monetary",
-      "source": "Federal Reserve",
-      "group": "fed",
-      "category": "macro",
-      "facts": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
       },
       "translation_version": 3,
       "priority": "high"
