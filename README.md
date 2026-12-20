@@ -13,9 +13,15 @@
 ## 数据与部署
 
 - 指标来自 [FRED](https://fred.stlouisfed.org/)、[ALFRED](https://alfred.stlouisfed.org/)、[美国财政部](https://home.treasury.gov/resource-center/data-chart-center/interest-rates)、[Yahoo Finance](https://finance.yahoo.com/) 和 [State Street](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy)。FRED 批量采集失败或返回较早的日期时，会单独补抓，再检查同口径的备用来源。页面会标明来源。
-- GitHub Pages 使用 `main` 根目录。GitHub Actions 每半小时尝试采集新闻，指标根据各自上次成功采集的时间更新。失败的指标保留最后的有效值，可在下一次任务中补采。手动运行选择 `metrics` 会立即尝试全部指标。
-- 独立监控每小时检查新闻快照。需要时触发补跑，超过 90 分钟时提醒。GitHub 持续无法接通指标源时，监控可用 [备用采集脚本](scripts/recover_market_data.sh) 在另一个执行环境补采并发布。
+- GitHub Pages 使用 `main` 根目录。[GitHub Actions](https://github.com/ycb888/macro-market-dashboard/actions/workflows/refresh-data.yml) 在后台采集并发布数据，关闭浏览器后仍会运行。无需聊天任务或网页端令牌。
 - 新闻快照在采集后直接发布，中文译文随后补充。上线数据写入 `market-news-data` 分支。新闻超过 90 分钟未刷新时，页面显示延迟标记。
 - 中文翻译使用 [Argos Translate](https://github.com/argosopentech/argos-translate) 的英中模型，由 GitHub Actions 运行。模型镜像和 CC BY 4.0 署名说明保存在 [model-assets 分支](https://github.com/ycb888/macro-market-dashboard/tree/model-assets)，下载时校验 SHA-256。
+
+## 自动刷新
+
+- 每小时第 17、47 分钟计划正常采集，第 02、32 分钟检查是否需要补跑。GitHub 可能延迟或跳过定时任务。每次运行都根据数据分支里的实际成功时间判断，所有发布任务串行执行。定时任务集中到达时，距上次新闻采集不足 15 分钟会跳过常规采集。
+- 检查时，新闻距上次成功采集超过 35 分钟会补跑一次。新闻补跑失败或延迟超过 90 分钟时，Actions 记录异常、芝加哥时间和看板链接。相同采集时间和相同状态只报一次。GitHub 通知取决于个人订阅设置。
+- 每项指标独立计时。FRED 或 ALFRED 指标沿用旧值超过 60 分钟，或距上次成功采集超过 13 小时，工作流会在另一台 GitHub 托管的 macOS 机器上运行 [备用采集脚本](scripts/recover_market_data.sh)。它会重新读取数据分支，仅重试仍超时的指标。数据源持续不可用时保留原值和上次成功时间。
+- 需要手动运行时，在 Actions 选择 `Refresh market data` → `Run workflow`，使用 `main` 分支。`auto` 采集新闻和到期指标，`news` 只采集新闻，`metrics` 强制采集全部指标。
 
 在项目目录运行 `python3 -m http.server 8000` 可本地查看随站快照。运行 `python3 -m unittest discover -s tests` 检查采集逻辑。

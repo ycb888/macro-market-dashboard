@@ -262,6 +262,19 @@ def due(prior, now, min_hours):
     return not stamp or now - datetime.fromisoformat(stamp) >= timedelta(hours=min_hours)
 
 
+def overdue_fred(series, now):
+    """Select the series that need a second runner, using the last successful fetch."""
+    keys = []
+    for key, item in series.items():
+        if key not in FRED or not item.get("source", "").upper().startswith(("FRED", "ALFRED")):
+            continue
+        stamp = item.get("last_success_at")
+        limit = timedelta(minutes=60) if item.get("fetch_status") == "retained" else timedelta(hours=13)
+        if not stamp or now - datetime.fromisoformat(stamp) > limit:
+            keys.append(key)
+    return keys
+
+
 def later_history(primary, alternative):
     return alternative if max(alternative, default="") > max(primary, default="") else primary
 
@@ -393,17 +406,27 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=OUTPUT)
     parser.add_argument("--min-hours", type=float, default=0)
+    parser.add_argument("--overdue-only", action="store_true",
+                        help="Only retry overdue FRED/ALFRED series in the latest snapshot")
     args = parser.parse_args()
     previous = json.loads(args.output.read_text(encoding="utf-8")) if args.output.is_file() else {}
     known = previous.get("series", {})
     now = datetime.now(UTC)
-    keys = []
-    for key in (*FRED, *QUOTES, "breadth", "forward_pe"):
-        prior = known.get(key, {})
-        interval = min(args.min_hours, 2) if key in QUOTES or key == "breadth" else args.min_hours
-        if due(prior, now, interval) or (key == "cpi" and "CPIAUCNS" not in prior.get("url", "")):
-            keys.append(key)
-    calendar = refresh_calendar(previous.get("calendar", {}), now, download)
+    calendar = previous.get("calendar", {})
+    if args.overdue_only:
+        keys = overdue_fred(known, now)
+        if not keys:
+            print("No overdue FRED or ALFRED series remain.")
+            return 0
+        print("Retrying on a separate runner:", ", ".join(keys))
+    else:
+        keys = []
+        for key in (*FRED, *QUOTES, "breadth", "forward_pe"):
+            prior = known.get(key, {})
+            interval = min(args.min_hours, 2) if key in QUOTES or key == "breadth" else args.min_hours
+            if due(prior, now, interval) or (key == "cpi" and "CPIAUCNS" not in prior.get("url", "")):
+                keys.append(key)
+        calendar = refresh_calendar(calendar, now, download)
     if not keys and calendar == previous.get("calendar"):
         return 0
 
