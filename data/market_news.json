@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-20T14:31:03Z",
-  "collected_at": "2026-12-20T14:31:03Z",
+  "checked_at": "2026-12-20T15:50:08Z",
+  "collected_at": "2026-12-20T15:50:08Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
-      "latest_published_at": "2026-12-20T14:10:22Z"
+      "last_success_at": "2026-12-20T15:50:08Z",
+      "latest_published_at": "2026-12-20T15:30:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
-      "latest_published_at": "2026-12-20T14:02:15Z"
+      "last_success_at": "2026-12-20T15:50:08Z",
+      "latest_published_at": "2026-12-20T15:30:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
-      "latest_published_at": "2026-12-20T13:11:23Z"
+      "last_success_at": "2026-12-20T15:50:08Z",
+      "latest_published_at": "2026-12-20T15:29:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T14:31:03Z",
+      "last_success_at": "2026-12-20T15:50:08Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
@@ -81,18 +81,18 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "Chips Export Controls Pass US Senate, Head to House for Votes",
+      "title": "Chips Export Controls Pass Senate, Head to House for Votes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
       "published_at": "2026-12-20T13:31:00Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China’s access to the technology following the controversy surrounding Nvidia Chief Corp. Executive Officer Jensen Huang.",
+      "facts": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China’s access to the technology following the controversy surrounding Nvidia Corp. Chief Executive Officer Jensen Huang.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -101,9 +101,7 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "facts_zh": "美国参议院就先进的AI芯片和设备通过了新的出口管制立法，旨在限制中国在Nvidia首席公司执行官Jensen Huang被争议后获得该技术。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
