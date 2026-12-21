@@ -81,7 +81,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金作为贸易商评估了本周美国主要通货膨胀数据之前美元坚挺的影响。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 21",
@@ -100,7 +102,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着伊朗加强对中东航运的袭击和德黑兰支持的胡塞叛军以沙特阿拉伯港口为目标，石油上涨.",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
@@ -119,7 +123,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在周五华尔街集会后，亚洲股票上升，上周人工智能项目的最新积极进展在很大程度上激起人们的情绪。 投资者们动摇了旨在遏制中国获得AI技术的美国新立法。",
+      "translation_version": 3
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
