@@ -1,87 +1,124 @@
 {
-  "checked_at": "2026-12-20T23:14:07Z",
-  "collected_at": "2026-12-20T23:14:07Z",
+  "checked_at": "2026-12-21T01:33:52Z",
+  "collected_at": "2026-12-21T01:33:52Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
-      "latest_published_at": "2026-12-20T22:04:44Z"
+      "last_success_at": "2026-12-21T01:33:52Z",
+      "latest_published_at": "2026-12-21T00:58:35Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-20T05:00:38Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
-      "latest_published_at": "2026-12-20T23:00:12Z"
+      "last_success_at": "2026-12-21T01:33:52Z",
+      "latest_published_at": "2026-12-21T01:05:21Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-20T09:37:08Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-20T22:19:15Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-20T23:14:07Z",
+      "last_success_at": "2026-12-21T01:33:52Z",
       "latest_published_at": "2026-12-18T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+      "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+      "published_at": "2026-12-20T23:44:11Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 21",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+      "published_at": "2026-12-20T23:05:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-20T22:04:44Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Asian stocks faced renewed headwinds as US legislation aimed at curbing China’s access to AI technology threatened to stall a tech rally heading into a holiday-shortened week.",
+      "category": "markets",
+      "facts": "Asian stocks rose, following Friday’s rally on Wall Street, as largely positive updates on artificial intelligence projects last week boosted sentiment. Investors shrugged off new US legislation aimed at curbing China’s access to AI technology.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -5101,51 +5138,6 @@
       },
       "facts_zh": "尽管油轮不断受到攻击，但经过霍尔木兹海峡的原油流动仍有恢复力的迹象，石油下降到四个月的低点。",
       "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
-      "published_at": "2026-12-14T22:54:08Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Australia’s central bank offloaded about 36 metric tons of gold in recent months, a little under half of its holdings, marking its first sale in almost 30 years.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "facts_zh": "澳大利亚中央银行最近几个月卸下约36公吨黄金，略低于其控股的一半，标志着近30年来首次发售.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
-      "published_at": "2026-12-14T22:53:11Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Shares of Inghams Group Ltd. dropped as much as 16% after the Australian poultry producer estimated a financial hit of up to A$20 million ($13 million) from cyberattacks on major customer Woolworths Group Ltd.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉个股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉个股"
-      },
       "priority": "normal"
     },
     {
