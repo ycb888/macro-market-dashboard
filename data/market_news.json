@@ -81,7 +81,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
@@ -124,7 +125,9 @@
         "direction": "down",
         "market": "英国股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live:英国股票 向更宽的拉利小姐倾斜",
+      "translation_version": 3
     },
     {
       "title": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying",
@@ -185,7 +188,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "铜将其反弹从一年的低点延伸开来，因为美元贬值帮助了需求，在智利的英美Plc矿的停产增加了全球供应问题。",
+      "translation_version": 3
     },
     {
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
@@ -246,7 +251,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "伊朗及其盟国对中东航运和港口基础设施的袭击不断升级，而贸易商则权衡了抗御性强的原油流动，因此上星期石油的收益。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
