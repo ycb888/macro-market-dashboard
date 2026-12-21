@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "即将上任的乌克兰中央银行代理行长保证保障其独立性，因为最近的一次震动引发了对政治干预的关切。",
+      "translation_version": 3
     },
     {
       "title": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
@@ -100,7 +102,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "英国和欧盟同意第二次推迟对电动车辆的布列克塞特后关税，为该地区的低压汽车制造商提供救济.",
+      "translation_version": 3
     },
     {
       "title": "Senate Confirms Treasury Domestic Finance Head, Other Nominees",
@@ -119,7 +123,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "参议院确认弗朗西斯·布朗(Francis Browne)是美国财政部负责国内金融的次官，同时提名了该部其他高级职位的人选，在国务卿斯克特·贝森特(Scott Bessent)的领导下，这一职位的更替率很高。",
+      "translation_version": 3
     },
     {
       "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
@@ -138,7 +144,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "EU natural gas storage levels are the lowest since 2012",
@@ -157,7 +164,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Rises for Fourth Day as Tech Fuels Year-End Rally Hopes",
@@ -180,7 +188,9 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "S&P 500指数在节假日缩短的一周开始时在薄薄交易中漂移了更高的星期一，因为巨头技术公司的收益使主要指数连续第四次收益走上正轨。",
+      "translation_version": 3
     },
     {
       "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
@@ -199,7 +209,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "比特币在星期一下跌，因为由技术储备带动的风险资产回升，对恢复对密码货币的需求作用不大。",
+      "translation_version": 3
     },
     {
       "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
@@ -218,7 +230,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "热衷于吸引通宵现金的银行支付利率比英格兰银行的利率要高，这是自大流行以来第一次.",
+      "translation_version": 3
     },
     {
       "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
@@ -237,7 +251,9 @@
         "watch": "2 年期收益率、实际利率、纳斯达克",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "月价格压力的降温掩盖了持续的经济压力。",
+      "translation_version": 3
     },
     {
       "title": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities",
@@ -256,7 +272,9 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "胡塞人袭击了沙特阿拉伯红海沿岸的贾赞港，增加了周末对基础设施的袭击，包括一个发电厂和一个液化天然气设施。",
+      "translation_version": 3
     },
     {
       "title": "Ukraine Central Bank Backs Oliinyk as Next Acting Governor",
@@ -275,7 +293,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌克兰央行在现任行长因与总统沃洛德米尔·泽连斯基关系紧张而出人意料地辞职后，挑选德米特罗·奥利尼克出任代理行长.",
+      "translation_version": 3
     },
     {
       "title": "GQG Partners Sells $725 Million Adani Flagship Shares",
@@ -294,7 +314,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
@@ -400,7 +421,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "陆军发言人加斯帕德·巴拉图扎准将指责叛军对布隆迪进行威胁.",
+      "translation_version": 3
     },
     {
       "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
@@ -461,7 +484,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着能源价格上涨，黄金贬值，使债券的收成高于本周晚些时候到期的美国主要通货膨胀数据。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 21",
@@ -480,7 +505,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "上星期石油收益充斥着贸易商在圣诞节前的一次稀疏贸易会议上对中东有弹性的原油流动进行新的攻击。",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Set for Best Four-Day Run Since April 2025: Markets Wrap",
@@ -499,7 +526,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "随着科技巨头的崛起，美国股票上升了第四天, 降低了对债券安全的需求。",
+      "translation_version": 3
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
