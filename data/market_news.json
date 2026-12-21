@@ -81,7 +81,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "FTSE 100 Live: UK Stocks Set to Dip and Miss Out on Broader Rally",
@@ -100,7 +101,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live:英国股票集成到Dip和Miss Out on Broad Rally",
+      "translation_version": 3
     },
     {
       "title": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying",
@@ -119,7 +122,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "马来西亚棕榈油种植者正受到挤压，因为一些独立的磨坊和经销商的收购价格大幅下跌，新鲜水果收购量减少，库存量创纪录，储存能力紧张。",
+      "translation_version": 3
     },
     {
       "title": "No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption",
@@ -138,7 +143,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "保加利亚作为欧元区成员国的第一年即将结束，令人惊讶的是，几乎没有人(如果有的话)看到这一年的到来:保加利亚的股票指数是2026年世界表现最好的国家。",
+      "translation_version": 3
     },
     {
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
@@ -157,7 +164,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "能源部长Tim Hodgson告诉英国广播公司说，完成拟议的太平洋连接管道将使加拿大成为一个可靠的伙伴。",
+      "translation_version": 3
     },
     {
       "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
@@ -176,7 +185,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金在每周亏损之后保持稳定，因为在美国本周到期的通货膨胀数据之前，美元拉力会有所缓和。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 21",
@@ -195,7 +206,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "由于伊朗加紧了对航运的袭击，德黑兰支持的胡塞叛军以沙特阿拉伯的一个港口为目标，石油上升了第四天。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
@@ -218,7 +231,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲股票在周五华尔街的集会后上升，上周人工智能项目的积极消息帮助激起了人们的情绪。 投资者们在很大程度上压制了旨在遏制中国获得AI技术的美国新立法。",
+      "translation_version": 3
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
