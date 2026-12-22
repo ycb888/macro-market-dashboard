@@ -1,69 +1,145 @@
 {
-  "checked_at": "2026-12-22T14:58:48Z",
-  "collected_at": "2026-12-22T14:58:48Z",
+  "checked_at": "2026-12-22T20:50:55Z",
+  "collected_at": "2026-12-22T20:50:55Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
-      "latest_published_at": "2026-12-22T14:55:07Z"
+      "last_success_at": "2026-12-22T20:50:55Z",
+      "latest_published_at": "2026-12-22T20:32:29Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
-      "latest_published_at": "2026-12-22T14:19:16Z"
+      "last_success_at": "2026-12-22T20:50:55Z",
+      "latest_published_at": "2026-12-22T19:25:15Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
-      "latest_published_at": "2026-12-22T14:50:31Z"
+      "last_success_at": "2026-12-22T20:50:55Z",
+      "latest_published_at": "2026-12-22T20:23:34Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
-      "latest_published_at": "2026-12-22T14:38:28Z"
+      "last_success_at": "2026-12-22T20:50:55Z",
+      "latest_published_at": "2026-12-22T15:02:11Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
-      "latest_published_at": "2026-12-22T14:38:28Z"
+      "last_success_at": "2026-12-22T20:50:55Z",
+      "latest_published_at": "2026-12-22T20:04:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
+      "last_success_at": "2026-12-22T20:50:55Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
+      "last_success_at": "2026-12-22T20:50:55Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
+      "last_success_at": "2026-12-22T20:50:55Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
+      "last_success_at": "2026-12-22T20:50:55Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-22T14:58:48Z",
+      "last_success_at": "2026-12-22T20:50:55Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies",
+      "published_at": "2026-12-22T20:17:44Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Just as he planned on celebrating the holidays, President Donald Trump finds himself cornered — forced to choose between signing sweeping new AI-chip export restrictions meant to hit hard at China, risking blowback that could cripple US industry, or veto legislation that Congress passed…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+      "published_at": "2026-12-22T17:11:51Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "French Far-Left Candidate Says He’d Ask Central Banker to Quit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/french-far-left-candidate-says-he-d-ask-central-banker-to-quit",
+      "published_at": "2026-12-22T15:56:44Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "French far-left presidential candidate Jean-Luc Mélenchon, who has accused the central bank governor of treason, will ask him to quit should he win next year’s election.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+      "published_at": "2026-12-22T15:18:27Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/nigeria-to-proceed-with-2-5-billion-floating-lng-project",
@@ -184,28 +260,46 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
       "published_at": "2026-12-22T09:39:35Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity futures fell on Wall Street, on track to snap their best four-day rally since April 2025 as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing.",
+      "facts": "The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
+        "market": "纳斯达克",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "high"
+    },
+    {
+      "title": "Riksbank Board Sees Lower Risk of Inflation Spike, Minutes Show",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/riksbank-board-sees-lower-risk-of-inflation-spike-minutes-show",
+      "published_at": "2026-12-22T09:24:36Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Minutes from the Riksbank’s latest policy report showed the risk of inflation rising too high has reduced as disruptions to global energy supplies have faded and domestic cost pressures have eased.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
     },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -359,7 +453,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Copper dipped below $12,000 a ton, as traders weighed a rout in stocks linked to artificial intelligence against mounting concerns over supplies from Chile to Congo.",
+      "facts": "Copper dipped below $12,000 a ton as traders weighed a rout in artificial intelligence-linked stocks against mounting concerns over supplies from Chile to Congo.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -368,9 +462,7 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal",
-      "facts_zh": "铜在每吨12,000美元以下，因为贸易商权衡了与人工智能有关的库存量，而不是对从智利到刚果的供应的日益担忧。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -389,18 +481,18 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
       "published_at": "2026-12-21T23:45:50Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold extended losses as a recent rise in energy prices stoked inflation concerns, lifting US Treasury yields and expectations for further Federal Reserve rate hikes.",
+      "category": "markets",
+      "facts": "Gold slid as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest-rates.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -409,8 +501,11 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "down",
+        "market": "黄金"
+      },
+      "priority": "normal"
     },
     {
       "title": "ASML Warns New US Export Curbs May Worsen Chip Shortages",
@@ -441,7 +536,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil surged amid thin liquidity as ship attacks in the Middle East continued before a meeting between Israel’s new leader and US President Donald Trump.",
+      "facts": "Oil rose more than 3% as attacks on tankers near the Strait of Hormuz ramped up amid thin trading ahead of the Christmas holiday.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -450,9 +545,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "在以色列新领导人和美国总统唐纳德·特朗普会面前，中东的船舶袭击仍在继续，石油在流动性不足的情况下猛增。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
@@ -495,29 +588,27 @@
       "translation_version": 3
     },
     {
-      "title": "US Stocks Decline as AI Chip Crackdown Halts Rally: Markets Wrap",
+      "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-21T22:06:56Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks fell as the prospect of tighter curbs on chip exports to China spurred a selloff in the industry that has powered the bull market.",
+      "category": "geopolitics",
+      "facts": "US stocks fell as the prospect of tighter rules on chip exports to China spurred a selloff in the industry that has powered the bull market.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
       },
       "reported_move": {
         "direction": "down",
-        "market": "美股"
+        "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "美国的股票下跌，因为对中国的芯片出口将受到更严格的限制，从而刺激了为公牛市场提供动力的行业的销售。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
@@ -1587,7 +1678,7 @@
       "source": "U.S. Bureau of Economic Analysis",
       "group": "bea",
       "category": "macro",
-      "facts": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was…",
+      "facts": "The U.S. current-account deficit resulting from international economic transactions widened by $101.4 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was…",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -1596,7 +1687,6 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -5003,155 +5093,6 @@
         "basis": "政策传导"
       },
       "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
-      "published_at": "2026-12-15T19:31:05Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "mixed",
-        "market": "美债 / 美股",
-        "summary": "避险买盘可能推升国债价格、压低收益率。若信用利差同步扩大，股市仍面临风险。",
-        "watch": "2 年期美债收益率、VIX、高收益债 OAS",
-        "basis": "情景研判"
-      },
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "up",
-        "market": "美债价格"
-      },
-      "priority": "high"
-    },
-    {
-      "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
-      "published_at": "2026-12-15T19:14:33Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Monthly inflation in Argentina slowed in November despite the peso depreciating against the dollar, matching the lowest level since President Javier Milei took office.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
-      "published_at": "2026-12-15T18:44:45Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Argentina’s state energy company, YPF SA, is considering resuming imports of crude oil to make up for a drop in the country’s heavy oil production, which recently reached the lowest level in at least 20 years.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "阿根廷国家能源公司YPF SA正在考虑恢复原油进口，以弥补该国重油产量的下降，该国重油生产最近至少20年来达到最低水平。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Colombia Raises 2027 Minimum Wage 10.1%, Pressuring Central Bank",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank",
-      "published_at": "2026-12-15T18:27:29Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Colombia will raise its minimum wage by 10.1% next year, potentially adding to pressure on the central bank to keep interest rates higher for longer.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "哥伦比亚将在明年将最低工资提高10.1%，这可能会给中央银行带来压力，使其利率长期保持较高水平。",
-      "priority": "normal"
-    },
-    {
-      "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
-      "published_at": "2026-12-15T18:15:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Bank of New York President John Williams said the US central bank will need to raise interest rates further to rein in inflation that’s too high.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "利率敏感股 / 美债",
-        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
-        "watch": "2 年期收益率、实际利率、纳斯达克",
-        "basis": "政策预期"
-      },
-      "facts_zh": "纽约联邦储备银行行长约翰·威廉姆斯(John Williams)说，美国央行需要进一步提高利率，以控制过高的通货膨胀。",
-      "priority": "high"
-    },
-    {
-      "title": "IMF Says Egypt Should Focus on Taming Inflation as Program Ends",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/imf-says-egypt-should-focus-on-taming-inflation-as-program-ends",
-      "published_at": "2026-12-15T17:38:36Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The International Monetary Fund urged Egypt to keep monetary policy as tight as needed to rein in inflation that’s quickened for the first time in months, as the North African country’s $8 billion loan program comes to an end.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-natural-gas-wavers-on-cold-outlook-expected-storage-overhang",
-      "published_at": "2026-12-15T16:45:08Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US natural gas futures ended lower after midday forecasts shifted to show warmer weather across the East. Milder winter weather indicates lower demand for the furnace fuel as consumers dial back their heating needs.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "down",
-        "market": "天然气期货"
-      },
       "priority": "normal"
     },
     {
