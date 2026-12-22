@@ -1,69 +1,221 @@
 {
-  "checked_at": "2026-12-21T17:54:17Z",
-  "collected_at": "2026-12-21T17:54:17Z",
+  "checked_at": "2026-12-22T00:32:11Z",
+  "collected_at": "2026-12-22T00:32:11Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
-      "latest_published_at": "2026-12-21T17:38:50Z"
+      "last_success_at": "2026-12-22T00:32:11Z",
+      "latest_published_at": "2026-12-21T23:45:50Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
-      "latest_published_at": "2026-12-21T17:48:53Z"
+      "last_success_at": "2026-12-22T00:32:11Z",
+      "latest_published_at": "2026-12-21T21:12:40Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
-      "latest_published_at": "2026-12-21T15:31:09Z"
+      "last_success_at": "2026-12-22T00:32:11Z",
+      "latest_published_at": "2026-12-22T00:16:14Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
-      "latest_published_at": "2026-12-21T15:54:41Z"
+      "last_success_at": "2026-12-22T00:32:11Z",
+      "latest_published_at": "2026-12-22T00:01:13Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
-      "latest_published_at": "2026-12-21T17:47:35Z"
+      "last_success_at": "2026-12-22T00:32:11Z",
+      "latest_published_at": "2026-12-21T23:06:49Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
+      "last_success_at": "2026-12-22T00:32:11Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
+      "last_success_at": "2026-12-22T00:32:11Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
+      "last_success_at": "2026-12-22T00:32:11Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
+      "last_success_at": "2026-12-22T00:32:11Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-21T17:54:17Z",
+      "last_success_at": "2026-12-22T00:32:11Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+      "published_at": "2026-12-21T23:45:50Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold held a loss as a recent rise in energy prices revived inflation concerns, sending US Treasury yields and the opportunity cost of holding the metal higher.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "published_at": "2026-12-21T23:02:32Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied, with attacks on ships in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+      "published_at": "2026-12-21T23:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+      "published_at": "2026-12-21T23:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Even as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+      "published_at": "2026-12-21T22:52:24Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Stocks Muted in Early Trade After US Rally: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-21T22:06:56Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks were little changed in early Tuesday trading after US shares extended their recovery, with the S&P 500 Index completing its biggest four-day rally since April 2025.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "亚太股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
+      "published_at": "2026-12-21T21:34:48Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Congress passed tougher restrictions on China’s ability to access artificial intelligence chips and advanced chipmaking equipment, sending to President Donald Trump a measure that marks a major escalation of US export controls in a move that risks reprisal by Beijing.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
+      "published_at": "2026-12-21T20:50:07Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "New Zealand’s battered currency, which hit a 17-year low last week, is complicating the Reserve Bank’s fight against inflation, Governor Anna Breman said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-interim-chief-vows-continuity-amid-shakeup",
@@ -81,9 +233,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "即将上任的乌克兰中央银行代理行长保证保障其独立性，因为最近的一次震动引发了对政治干预的关切。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
@@ -102,9 +254,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high",
       "facts_zh": "英国和欧盟同意第二次推迟对电动车辆的布列克塞特后关税，为该地区的低压汽车制造商提供救济.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Senate Confirms Treasury Domestic Finance Head, Other Nominees",
@@ -123,19 +275,19 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
       "facts_zh": "参议院确认弗朗西斯·布朗(Francis Browne)是美国财政部负责国内金融的次官，同时提名了该部其他高级职位的人选，在国务卿斯克特·贝森特(Scott Bessent)的领导下，这一职位的更替率很高。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+      "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
       "published_at": "2026-12-21T15:30:52Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Anthropic PBC shares fell sharply Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
+      "facts": "Anthropic PBC shares fell on Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -144,8 +296,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "EU natural gas storage levels are the lowest since 2012",
@@ -164,18 +315,18 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
-      "title": "S&P 500 Rises for Fourth Day as Tech Fuels Year-End Rally Hopes",
+      "title": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
       "published_at": "2026-12-21T13:48:08Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The S&P 500 Index drifted higher Monday in thin trading at the start of a holiday-shortened week as gains in megacap technology companies put the major index on track for a fourth consecutive session of gains.",
+      "facts": "The S&P 500 Index finished higher Monday, delivering its best four-day rally since April 2025, thanks to gains in megacap technology companies in thin trading at the start of a holiday-shortened week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -184,13 +335,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "high",
-      "facts_zh": "S&P 500指数在节假日缩短的一周开始时在薄薄交易中漂移了更高的星期一，因为巨头技术公司的收益使主要指数连续第四次收益走上正轨。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
@@ -200,7 +345,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Bitcoin fell on Monday as a rebound in risk assets led by technology stocks did little to revive demand for the cryptocurrency.",
+      "facts": "Bitcoin fell on Monday as a rebound in risk assets led by US technology stocks did little to revive demand for the cryptocurrency.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -209,9 +354,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "比特币在星期一下跌，因为由技术储备带动的风险资产回升，对恢复对密码货币的需求作用不大。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
@@ -230,9 +373,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "热衷于吸引通宵现金的银行支付利率比英格兰银行的利率要高，这是自大流行以来第一次.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
@@ -251,9 +394,9 @@
         "watch": "2 年期收益率、实际利率、纳斯达克",
         "basis": "政策预期"
       },
-      "priority": "high",
       "facts_zh": "月价格压力的降温掩盖了持续的经济压力。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities",
@@ -293,9 +436,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "乌克兰央行在现任行长因与总统沃洛德米尔·泽连斯基关系紧张而出人意料地辞职后，挑选德米特罗·奥利尼克出任代理行长.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "GQG Partners Sells $725 Million Adani Flagship Shares",
@@ -421,9 +564,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "陆军发言人加斯帕德·巴拉图扎准将指责叛军对布隆迪进行威胁.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
@@ -454,7 +597,7 @@
       "source": "BBC News",
       "group": "bbc",
       "category": "markets",
-      "facts": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "facts": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -463,8 +606,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "能源部长Tim Hodgson告诉英国广播公司说，完成拟议的太平洋连接管道将使加拿大成为一个可靠的伙伴。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -484,9 +625,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal",
       "facts_zh": "随着能源价格上涨，黄金贬值，使债券的收成高于本周晚些时候到期的美国主要通货膨胀数据。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 21",
@@ -510,14 +651,14 @@
       "translation_version": 3
     },
     {
-      "title": "S&P 500 Set for Best Four-Day Run Since April 2025: Markets Wrap",
+      "title": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-20T22:04:44Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks rose for a fourth straight day as the rally in technology giants powered ahead, reducing demand for the safety of bonds.",
+      "facts": "Wall Street traders kept lifting stocks, with tech giants driving the US equity benchmark to its biggest four-day rally since April 2025.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -526,9 +667,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high",
-      "facts_zh": "随着科技巨头的崛起，美国股票上升了第四天, 降低了对债券安全的需求。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
@@ -4997,174 +5136,6 @@
         "basis": "需核对预期"
       },
       "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Wall Street’s New Problem Is Too Much Stock",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock",
-      "published_at": "2026-12-15T11:01:53Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A deluge of new shares is hitting the market.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "新股暴涨冲击市场.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
-      "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
-      "published_at": "2026-12-15T11:00:10Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "As top-tier drilling spots dwindle in Permian Basin, producers are venturing farther below the surface",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "由于佩尔米安盆地的顶层钻井点逐渐减少，生产商在地表以下更远处探险",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
-      "published_at": "2026-12-15T10:54:02Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Russia has resumed deliveries of its crude to Syria for the first time since the Mediterranean nation was persuaded by the US to “drastically” reduce imports.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "自美国劝说地中海国家“戏剧性”减少进口以来，俄罗斯首次恢复向叙利亚运送原油。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
-      "published_at": "2026-12-15T08:22:58Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "India’s trade agreement with the US is still awaiting a final text and domestic approvals, but local drugmakers, oil refiners, textile exporters, jewelry manufacturers and glassmakers are already emerging as likely winners from the greater market access and trade certainty.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "印度与美国的贸易协定仍在等待最终文本和国内批准，但当地毒品制造者、炼油厂、纺织出口商、珠宝制造商和玻璃制造者已经从更大的市场准入和贸易确定性中成为可能的赢家。",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/the-uk-ticks-all-the-boxes-to-hedge-ai-exposure-taking-stock",
-      "published_at": "2026-12-15T07:25:25Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "London’s equity market has emerged from this year of energy-driven inflation pressures and growing anxiety over AI spending as the ultimate hedge against tech-sector turmoil.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "伦敦的股权市场已经从今年的由能源驱动的通货膨胀压力和对AI支出的日益焦虑中崛起出来，而AI支出则是对技术部门动荡的最终对冲.",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "South Africa Rate-Hike Bets Cut After Mixed Inflation Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-inflation-expectations-fall-supporting-rate-hold",
-      "published_at": "2026-12-15T07:08:04Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Traders pared bets on interest-rate hikes by the South African Reserve Bank next month, after inflation accelerated in line with forecasts while expectations were mixed.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "南非储备银行下个月在通货膨胀加速与预测相符而预期喜忧参半后, 交易商对利率上涨投下赌注。",
-      "translation_version": 2,
-      "priority": "high"
-    },
-    {
-      "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-15/ftse-100-live-updates-oracle-uk-jobs-data-ai-stocks-oil-prices-g20-pound-bonds-what-s-moving-uk-markets-right-now-markets-today-mxocbk22",
-      "published_at": "2026-12-15T06:48:29Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "英国股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "FTSE 100 Live:英国和欧洲的股票给Oracle-Driven小姐",
-      "translation_version": 2,
-      "priority": "normal"
-    },
-    {
-      "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
-      "published_at": "2026-12-15T06:44:43Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "South Korean stocks and won tumbled Tuesday as foreign investors cut positions in chipmakers and banks amid mounting concerns over further global monetary tightening.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "韩国股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "韩国的股权, 并赢得周二的暴跌, 外国投资者在日益担心全球货币进一步收紧的情况下, 削减了在芯片制造商和银行的地位。",
-      "translation_version": 2,
       "priority": "high"
     },
     {
