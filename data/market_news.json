@@ -81,7 +81,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 22",
@@ -100,7 +101,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油坚挺，中东船只遭到袭击，以色列新领导人与总统唐纳德·特朗普会晤成为焦点.",
+      "translation_version": 3
     },
     {
       "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
@@ -119,7 +122,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
@@ -138,7 +142,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -157,7 +162,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "最近几周，立法者们越来越关注美国在芯片技术的争夺中保持对中国的优势。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Muted in Early Trade After US Rally: Markets Wrap",
@@ -176,7 +183,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
@@ -195,7 +203,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "国会对中国获取人工智能芯片和先进芯片制造设备的能力采取了更严厉的限制措施，向唐纳德·特朗普总统发出了一项标志着美国出口管制大幅升级的措施，此举有可能遭到北京的报复。",
+      "translation_version": 3
     },
     {
       "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
@@ -214,7 +224,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
@@ -296,7 +307,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "EU natural gas storage levels are the lowest since 2012",
@@ -335,7 +347,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
@@ -354,7 +367,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "比特币在星期一下跌，因为美国技术库存带动的风险资产回升，对恢复对密码货币的需求作用不大。",
+      "translation_version": 3
     },
     {
       "title": "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
@@ -606,7 +621,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "能源部长Tim Hodgson告诉英国广播公司，拟议完成的太平洋连接管道将表明加拿大是一个可靠的经济伙伴。",
+      "translation_version": 3
     },
     {
       "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
@@ -667,7 +684,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
