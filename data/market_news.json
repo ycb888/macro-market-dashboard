@@ -81,7 +81,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国和欧盟委员会对该法案提出批评，北京商务部警告说，如果美国先施压，它将采取反措施。",
+      "translation_version": 3
     },
     {
       "title": "Investors Bet on European Diversified Mining Stocks After Slump",
@@ -100,7 +102,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
@@ -119,7 +122,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国猛烈抨击国会通过的扩张性新芯片遏制措施，并威胁要报复，指责华盛顿胁迫他国并侵犯他国主权.",
+      "translation_version": 3
     },
     {
       "title": "ECB’s Kazaks Says Some Rate Increase May Be Still Be Needed",
@@ -138,7 +143,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "据理事会成员Martins Kazaks说，随着围绕通货膨胀前景的危险持续存在，欧洲中央银行可能不得不进一步提高利率。",
+      "translation_version": 3
     },
     {
       "title": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
@@ -157,7 +164,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "BOJ’s Indicator of Inflation Trend Hits Highest in Three Years",
@@ -176,7 +184,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Hungary’s Sizzling Shares Head Into 2027 With Gains Seen Slowing",
@@ -195,7 +204,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "匈牙利的股市正在走向2027年，经纪人和资产管理人预测会有进一步收益，尽管在不断上升的估值和对公司利润的担忧中速度较慢。",
+      "translation_version": 3
     },
     {
       "title": "Copper Wavers Near $12,000 a Ton as Traders Weigh Supply Risks",
@@ -214,7 +225,8 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
@@ -233,7 +245,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 22",
@@ -252,7 +265,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
@@ -315,7 +329,9 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着投资者从半导体转向其他部门，亚洲芯片股票下降，这与华尔街的转变相呼应，因为大型技术公司是华尔街的主要受益者。 美元升值了。",
+      "translation_version": 3
     },
     {
       "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
