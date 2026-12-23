@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Mizuho Financial Group Inc.的经纪机构正寻求为日本的个别投资者带来更多的美国股价报价，其基础是Anthropic PBC和SpaceX公司作为本地分会最初公开报价的首席经理所取得的成功。",
+      "translation_version": 3
     },
     {
       "title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
@@ -100,7 +102,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
@@ -119,7 +122,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "遇害者包括Zaporizhzhia的一名母亲和她的两个女儿，这是对基辅断电数以千计的持续袭击。",
+      "translation_version": 3
     },
     {
       "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
@@ -138,7 +143,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Personal Income and Outlays, November 2026",
@@ -157,7 +163,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
@@ -176,7 +183,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Steady as Key Inflation Print Cools, Nvidia Recovers",
@@ -195,7 +203,8 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
@@ -214,7 +223,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
@@ -233,7 +243,8 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "ECB Will Probably Have to Raise Rates Further, Simkus Says",
@@ -252,7 +263,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行的收紧货币不太可能在上周借款费用增加之后结束，据理事会成员Gediminas Simkus说。",
+      "translation_version": 3
     },
     {
       "title": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
@@ -271,7 +284,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "欧洲股票的收益扩大到第五届会议，石油价格回升后，周期性部门进入了业绩最好的部门。",
+      "translation_version": 3
     },
     {
       "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
@@ -477,7 +492,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "新加坡密切关注的核心通胀率再次上升，加剧了家庭对生活成本压力可能持续到新年的担忧。",
+      "translation_version": 3
     },
     {
       "title": "Vietnam Bank Lending Beats 15% Annual Goal as Central Bank Vows Stable Dong",
@@ -537,7 +554,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "2027年末，台湾央行的利率再次增长，市场现在已完全定价，这与上星期政策决定之前的转变不同，当时人们的预期主要集中于一次性涨息。",
+      "translation_version": 3
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -577,7 +596,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美联储继续徒步走取利率的理由也鲜有改变。",
+      "translation_version": 3
     },
     {
       "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
@@ -616,7 +637,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着美国总统唐纳德·特朗普(DonaldTrump)表示他没有恢复对伊朗打击的近期计划，石油下降，缓解了对进一步供应中断的担忧.",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Edge Higher Following Inflation Report: Markets Wrap",
@@ -635,7 +658,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "股票在星期三上涨，因为关于美国消费者支出的数据表明，经济依然强劲，尽管这为美联储继续走高速度徒步走提供了理由。",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -2319,7 +2344,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
