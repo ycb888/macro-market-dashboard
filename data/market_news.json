@@ -1,71 +1,191 @@
 {
-  "checked_at": "2026-12-22T20:50:55Z",
-  "collected_at": "2026-12-22T20:50:55Z",
+  "checked_at": "2026-12-23T01:09:37Z",
+  "collected_at": "2026-12-23T01:09:37Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
-      "latest_published_at": "2026-12-22T20:32:29Z"
+      "last_success_at": "2026-12-23T01:09:37Z",
+      "latest_published_at": "2026-12-23T01:01:16Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
-      "latest_published_at": "2026-12-22T19:25:15Z"
+      "last_success_at": "2026-12-23T01:09:37Z",
+      "latest_published_at": "2026-12-23T00:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
-      "latest_published_at": "2026-12-22T20:23:34Z"
+      "last_success_at": "2026-12-23T01:09:37Z",
+      "latest_published_at": "2026-12-23T00:00:29Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
-      "latest_published_at": "2026-12-22T15:02:11Z"
+      "last_success_at": "2026-12-23T01:09:37Z",
+      "latest_published_at": "2026-12-23T00:01:37Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
-      "latest_published_at": "2026-12-22T20:04:03Z"
+      "last_success_at": "2026-12-23T01:09:37Z",
+      "latest_published_at": "2026-12-23T01:08:35Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
+      "last_success_at": "2026-12-23T01:09:37Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
+      "last_success_at": "2026-12-23T01:09:37Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
+      "last_success_at": "2026-12-23T01:09:37Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
+      "last_success_at": "2026-12-23T01:09:37Z",
       "latest_published_at": "2026-12-18T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-22T20:50:55Z",
+      "last_success_at": "2026-12-23T01:09:37Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+      "published_at": "2026-12-23T00:01:37Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "macro",
+      "facts": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "published_at": "2026-12-22T23:55:51Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+      "published_at": "2026-12-22T23:20:13Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+      "published_at": "2026-12-22T23:02:40Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-22T22:05:38Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Asian stocks opened higher and US equity futures rose after President Donald Trump signaled skepticism toward a congressional bill tightening US chip export controls.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "亚太股市"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+      "published_at": "2026-12-22T21:32:03Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "facts_zh": "乌克兰说，它成功地发射了一种新的国内生产的弹道导弹。",
+      "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "Trump Cornered Over Chip Curbs That Risk Global Blowback",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies",
       "published_at": "2026-12-22T20:17:44Z",
       "feed": "bloomberg-politics",
@@ -81,9 +201,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "正如他计划庆祝节日一样，唐纳德·特朗普总统发现自己陷入困境——被迫在签署旨在沉重打击中国的新AI-chip出口限制协议，冒着可能使美国工业瘫痪的打击回击风险，或者否决国会通过的立法之间作出选择. .",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Houthis and Yemen government trade blame after strike kills 17",
@@ -102,9 +222,9 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "Houthis说沙特飞机轰炸了一个平民营地，但政府说有一枚Houthi弹道导弹击中了该地区.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "French Far-Left Candidate Says He’d Ask Central Banker to Quit",
@@ -125,27 +245,6 @@
       },
       "priority": "normal",
       "facts_zh": "法国极左翼总统候选人让-吕克·梅伦森(Jean-Luc Mélenchon)指责央行行长叛国，如果明年大选获胜，他将要求他辞职.",
-      "translation_version": 3
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-      "published_at": "2026-12-22T15:18:27Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "乌克兰说，它成功地发射了一种新的国内生产的弹道导弹。",
       "translation_version": 3
     },
     {
@@ -252,6 +351,25 @@
       "translation_version": 3
     },
     {
+      "title": "US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/new-us-chip-curbs-undercut-trade-truce-daring-china-to-hit-back",
+      "published_at": "2026-12-22T11:30:31Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "US lawmakers have moved to dismantle a key pillar of Donald Trump’s trade truce with China by passing the toughest measures yet to deny Beijing access to advanced chip technology. The question now is how hard Xi Jinping will hit back.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
       "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
       "published_at": "2026-12-22T10:44:35Z",
@@ -272,14 +390,14 @@
       "priority": "normal"
     },
     {
-      "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
+      "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
       "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
       "published_at": "2026-12-22T09:39:35Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.",
+      "facts": "The Nasdaq 100 Index dropped Tuesday to snap a four-day rally, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -288,9 +406,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high",
-      "facts_zh": "随着国会采取行动限制中国获取人工智能芯片的能力,Nvidia公司和其他大型半导体公司大幅下滑,Nasdaq 100指数在星期二下降，这有可能遭到北京的报复。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Riksbank Board Sees Lower Risk of Inflation Spike, Minutes Show",
@@ -309,9 +425,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "Riksbank最新政策报告的记录显示，随着全球能源供应中断现象的消退和国内成本压力的缓解，通货膨胀上升太高的风险已经降低。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
@@ -515,12 +631,12 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "ASML Warns New US Export Curbs May Worsen Chip Shortages",
@@ -611,7 +727,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "US stocks fell as the prospect of tighter rules on chip exports to China spurred a selloff in the industry that has powered the bull market.",
+      "facts": "Stocks fell on concern that tighter US rules on chip exports to China could risk a blowback that slows down the artificial-intelligence boom.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -624,9 +740,7 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "美国股票下跌，因为对中国的芯片出口实行更严格规则的前景刺激了为牛市提供动力的行业的销售。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
@@ -1705,8 +1819,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
@@ -4940,177 +5054,6 @@
         "basis": "市场广度"
       },
       "facts_zh": "全球投资者退出台湾科技重股市场，让其央行在星期四政策会议之前陷入了令人不快的两难境地:提高利率以支撑货币或冒台湾元更深的滑坡风险。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
-      "published_at": "2026-12-16T00:50:24Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Japan Tobacco Inc. shares fell as much as 4.9% after the Financial Times reported that Imperial Brands Plc had rejected an initial takeover bid from the Japanese cigarette maker and Altria Group Inc.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉个股",
-        "summary": "关注报道中的走势能否延续。",
-        "watch": "对应指数、板块广度与收盘表现",
-        "basis": "后续方向待确认"
-      },
-      "facts_zh": "日本烟草股份有限公司在\"金融时报\"报道帝国品牌普尔克已经拒绝了由日本制烟商和阿尔特里亚集团公司提出的初步收购出价后，股票下跌了高达4.9%.",
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉个股"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "South Korean Won Falls 1% as Investors Sell Tech, Bank Stocks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/south-korean-won-falls-1-as-investors-sell-tech-bank-stocks",
-      "published_at": "2026-12-16T00:45:12Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The South Korean won weakens as much as 1.1% as the nation’s stock index drops for a second day on US interest rate hike concerns and foreign selling.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Gold Retreats as Dollar Extends Rally and US Rate Concerns Mount",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-      "published_at": "2026-12-15T23:44:58Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gold fell as the US dollar rallied and resilient American consumer spending reinforced expectations of further interest-rate hikes from the Federal Reserve.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "facts_zh": "随着美国消费支出的凝聚和弹性，美联储对利率进一步攀升的预期进一步增加，黄金下降。",
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "down",
-        "market": "黄金"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
-      "published_at": "2026-12-15T23:30:11Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "For the first time in about two years, the bond market’s favorite recession indicator is close to flashing a warning sign — except this time, it’s not really scaring anybody.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "债券期限结构",
-        "summary": "收益率曲线倒挂可能反映短期政策偏紧或长期增长预期走弱。两者对股票估值的影响不同。",
-        "watch": "长短期收益率、信用利差、就业数据",
-        "basis": "期限结构"
-      },
-      "facts_zh": "在大约两年的时间里，债券市场最喜爱的衰退指标首次接近于闪出一个警告信号——除了这次，它并没有真正吓到任何人。",
-      "priority": "normal"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 16",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-      "published_at": "2026-12-15T23:01:19Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil crept higher after a technical gauge signaled recent declines were overdone, while mounting hostilities in the Middle East threatened so far resilient flows out of the region.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "在技术测量显示最近出现下降之后，石油流失率更高，而中东日益加剧的敌对行动威胁着迄今具有复原力的流出该区域。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Stocks Snap Two Days of Declines on AI Optimism: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-15T22:06:31Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Tech stocks propelled US equities higher on Wednesday, with a spate of updates boosting faith in the artificial intelligence trade after two consecutive gloomy sessions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "科技股票在星期三提升了美国股票, 一系列更新提升了对人工智能交易的信心，在连续两次阴暗的会议之后。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
-      "published_at": "2026-12-15T21:32:22Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Foreign holdings of US Treasuries rebounded in October to the highest level since June, led by gains in the stockpiles of France and Japan.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美债 / 美元",
-        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
-        "watch": "2 年及 10 年期美债收益率、期限利差",
-        "basis": "利率传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Chile Central Bank Hikes Rates Amid ‘Stagflationary’ Outlook",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022",
-      "published_at": "2026-12-15T21:00:31Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Chile’s central bank forecast the economy will contract this year and lowered its growth estimate for 2027, just one day after unexpectedly raising interest rates for the first time since 2022.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
       "translation_version": 3,
       "priority": "normal"
     },
