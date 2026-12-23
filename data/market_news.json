@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌拉圭央行将基准利率提升四分之一，达到6.25%，理由是在连续四个月超过目标消费物价收益后，需要维持通货膨胀预期。",
+      "translation_version": 3
     },
     {
       "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
@@ -100,7 +102,8 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
@@ -119,7 +122,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "澳大利亚养老基金投资高层表示，全球网络攻击的猛增将迫使公司在增加数字防御支出时，接受收入打击。",
+      "translation_version": 3
     },
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -159,7 +164,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation",
@@ -178,7 +184,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Mizuho Seeks to Bring More US Stock Deals to Japan Households",
@@ -238,7 +245,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "BBC的保罗·亚当斯(英语:Paul Adams)位于基辅，俄罗斯的一枚导弹损坏了住宅建筑和附近的幼儿园.",
+      "translation_version": 3
     },
     {
       "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
@@ -321,7 +330,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Mexico Inflation Soars to Two-Year High in Test for Banxico",
@@ -340,7 +350,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
@@ -420,7 +431,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "欧洲股票攀升了第五天，在石油价格回落之后，周期性部门进入了业绩最好的部门。",
+      "translation_version": 3
     },
     {
       "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
@@ -585,7 +598,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "塞尔维亚学生运动提名前央行行长德扬·索斯基奇(Dejan Soskic)在赢得山崩选举近两个月后出任总理.",
+      "translation_version": 3
     },
     {
       "title": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
@@ -666,7 +681,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着美国芯片出口限制的重新不确定性降低，整个金融市场的风险胃口下降，而混合经济数据几乎没有改变美联储进一步提高利率的预期。",
+      "translation_version": 3
     },
     {
       "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
@@ -789,7 +806,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国经济数据显示增长强劲, 也支持美联储继续提高利率。",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
