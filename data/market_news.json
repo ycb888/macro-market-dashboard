@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "当大多数东西越来越贵时，电视就变得更有价值了。为什么呢?",
+      "translation_version": 3
     },
     {
       "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
@@ -100,7 +102,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "由于对油价上涨和美联储进一步提高利率的关切加深，黄金呈下降趋势。",
+      "translation_version": 3
     },
     {
       "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
@@ -119,7 +123,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 23",
@@ -138,7 +143,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油在星期二超过3%后稳定下来，因为对中东航运的袭击增加，有可能减少供应。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
@@ -161,7 +168,9 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在唐纳德·特朗普总统对国会法案收紧美国芯片出口控制表示怀疑后，亚洲的股票开放了更高的水平，美国股权期货上升。",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -367,7 +376,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国立法者已经采取行动，通过尚未阻止北京获得先进芯片技术的最严厉措施，拆除唐纳德·特朗普与中国贸易休战的关键支柱。现在的问题是习近平会如何艰难地反击。",
+      "translation_version": 3
     },
     {
       "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
@@ -406,7 +417,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Riksbank Board Sees Lower Risk of Inflation Spike, Minutes Show",
@@ -740,7 +752,9 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "股市担心美国对中国出口芯片的更严格规则可能会有回击的风险，从而减缓人工智能的繁荣。",
+      "translation_version": 3
     },
     {
       "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
