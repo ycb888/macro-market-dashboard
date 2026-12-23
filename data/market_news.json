@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "英国和欧洲的库存已准备好超过业绩",
+      "translation_version": 3
     },
     {
       "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -100,7 +102,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
@@ -119,7 +122,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "韩国银行是否迁出首尔的争议升级为央行独立之争，使货币决策者与李载明总统的政府对立.",
+      "translation_version": 3
     },
     {
       "title": "Thai Central Bank Holds Rate, Signals Readiness to Adjust Policy",
@@ -138,7 +143,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "泰国中央银行表示准备在必要时调整货币政策，随着经济势头的增强和通货膨胀的预期减缓，降低利率的风险明显增加。",
+      "translation_version": 3
     },
     {
       "title": "FTSE 100 Live Updates: UK Stocks to Extend Rise and Dodge Tech Weakness",
@@ -157,7 +164,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Seychelles Central Bank Holds Key Interest Rate at 1.75% for 1Q",
@@ -176,7 +184,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "塞舌尔中央银行在2027年第一季度将基准利率维持在1.75%的创纪录低点上，州长莎拉·劳埃德告诉首都维多利亚的记者.",
+      "translation_version": 3
     },
     {
       "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
@@ -195,7 +205,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "让瑞士股市在2026年成为赢家的防御性倾斜也令其历史成本昂贵，令人怀疑是否成为动荡的AI贸易的避风港足以维持收益.",
+      "translation_version": 3
     },
     {
       "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
@@ -214,7 +226,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "阿富汗说，巴基斯坦星期三对其东部边境地区进行了空袭，造成12名平民死亡并多人受伤，这是数周来第二次进行空袭。",
+      "translation_version": 3
     },
     {
       "title": "Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says",
@@ -233,7 +247,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
@@ -252,7 +267,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "这应该是英国工业的一瞬间。相反，英国正在应对生存危机。",
+      "translation_version": 3
     },
     {
       "title": "Singapore Core Inflation Quickens as Cost Pressures Stay Firm",
@@ -271,7 +288,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "新加坡密切关注的核心通胀率再次使家庭更加担心生活费用压力会持续到新的一年。",
+      "translation_version": 3
     },
     {
       "title": "Vietnam Bank Lending Beats 15% Annual Goal as Central Bank Vows Stable Dong",
@@ -290,7 +309,8 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
@@ -309,7 +329,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "工业金属减少，因为美国对芯片出口的限制再次引起关切，抑制了整个金融市场的风险取向。",
+      "translation_version": 3
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -390,7 +412,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油下降，因为总统唐纳德·特朗普表示他没有恢复对伊朗的打击的近期计划，降低了重新升级的几率.",
+      "translation_version": 3
     },
     {
       "title": "Stocks Fall on Concern Over Chip Curbs, Oil Drops: Markets Wrap",
@@ -413,7 +437,9 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲的基准股票指数随着美国股指期货的下跌而下降，因为担心美国芯片出口受到更严格的限制，这超过了唐纳德·特朗普总统对这项法案表示怀疑的报告。 石油下降。",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -1243,7 +1269,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国国会已经通过立法，如果唐纳德·特朗普总统签署成为法律，将进一步限制中国获得先进的AI芯片和芯片制造设备。这一举动可能会加剧与北京的紧张关系，就像双方寻求延长脆弱的贸易休战一样。",
+      "translation_version": 3
     },
     {
       "title": "Saudi Port Attacked as Houthis Step Up Strikes on Facilities",
