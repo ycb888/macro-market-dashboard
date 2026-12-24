@@ -81,7 +81,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
@@ -100,7 +101,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -119,7 +121,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "由于贸易商评估了对中东航运的威胁，以及美国声称通过霍尔木兹海峡的原油运输仍然强劲，石油在星期三出现超过3%的衰退之后稳定下来。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
@@ -142,7 +146,8 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
@@ -223,7 +228,9 @@
         "watch": "政策声明、经济预测、2 年期美债",
         "basis": "政策预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "多年来，酗酒的政党和留下的垃圾山的紧张局势不断加剧。",
+      "translation_version": 3
     },
     {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -429,7 +436,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Mexico Inflation Soars to Two-Year High in Test for Banxico",
@@ -842,7 +850,8 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
@@ -902,7 +911,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
