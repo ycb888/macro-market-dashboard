@@ -81,7 +81,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "乌克兰人希望春天以来的第一次全国停战会在另一年战争结束时带来一些缓解.",
+      "translation_version": 3
     },
     {
       "title": "FTSE 100 Live: UK Stocks to Extend Festive Rally With Record In Sight",
@@ -100,7 +102,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "FTSE 100 Live:英国股票在视觉中以记录方式扩展Festive Rally",
+      "translation_version": 3
     },
     {
       "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
@@ -119,7 +123,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行行长上田和男(Kazuo Ueda)在强调全球人工智能繁荣对日本经济和通货膨胀的影响之后，将它确定为决定进一步提速的时间和速度的关键因素。",
+      "translation_version": 3
     },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
@@ -162,7 +168,8 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -181,7 +188,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油下跌了第二天，因为美国不再对伊朗发动新的攻击，并且说，通过霍尔木兹海峡的原油运输仍然强劲，即使有一辆小货车袭击航运。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap",
@@ -204,7 +213,8 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
