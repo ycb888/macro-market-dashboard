@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-24T15:42:23Z",
-  "collected_at": "2026-12-24T15:42:23Z",
+  "checked_at": "2026-12-24T20:52:10Z",
+  "collected_at": "2026-12-24T20:52:10Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
-      "latest_published_at": "2026-12-24T15:30:01Z"
+      "last_success_at": "2026-12-24T20:52:10Z",
+      "latest_published_at": "2026-12-24T20:00:49Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
+      "last_success_at": "2026-12-24T20:52:10Z",
       "latest_published_at": "2026-12-24T11:39:33Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
-      "latest_published_at": "2026-12-24T12:57:26Z"
+      "last_success_at": "2026-12-24T20:52:10Z",
+      "latest_published_at": "2026-12-24T19:52:43Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
-      "latest_published_at": "2026-12-24T15:28:06Z"
+      "last_success_at": "2026-12-24T20:52:10Z",
+      "latest_published_at": "2026-12-24T19:16:27Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
-      "latest_published_at": "2026-12-24T15:31:12Z"
+      "last_success_at": "2026-12-24T20:52:10Z",
+      "latest_published_at": "2026-12-24T19:30:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
+      "last_success_at": "2026-12-24T20:52:10Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
+      "last_success_at": "2026-12-24T20:52:10Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
+      "last_success_at": "2026-12-24T20:52:10Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
+      "last_success_at": "2026-12-24T20:52:10Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-24T15:42:23Z",
+      "last_success_at": "2026-12-24T20:52:10Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+      "published_at": "2026-12-24T17:55:15Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "President Donald Trump said he would soon sign a bill restricting China’s ability to access artificial intelligence chips despite his misgivings, NBC News reported, risking a fresh showdown with Beijing after the two countries agreed to extend their trade truce.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
@@ -81,9 +100,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "拥有达维多夫香烟和布卢瓦佩斯的帝国品牌公司将是英国最新一家离开FTSE 100的大型公司.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -102,9 +121,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "这些恒星，类似彩色，闪烁的装饰物，被钱德拉天文台通过气体和尘埃云探测到闪耀.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
@@ -165,8 +184,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
@@ -185,9 +204,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "当局表示，俄罗斯和乌克兰之间似乎正在维持两天的圣诞节停火。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
@@ -206,9 +225,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "洲际交易所公司债券期货合同中的一系列异常大的交易使市场参与者感到困惑。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
@@ -248,9 +267,28 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "美国首次制裁了一家私人拥有的古巴公司，在岛上新生的企业家阶层成员中散布恐惧，他们被拖入华盛顿的最大压力运动中。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+      "published_at": "2026-12-24T10:31:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
     },
     {
       "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
@@ -269,9 +307,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high",
       "facts_zh": "根据对Frankfurter Allgemeine Zeitung的采访，即将离任的欧洲中央银行执行董事Isabel Schnabel谴责该机构女性代表人数的进一步下降。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -337,29 +375,27 @@
       "priority": "high"
     },
     {
-      "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
       "published_at": "2026-12-24T03:02:48Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "markets",
-      "facts": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+      "category": "geopolitics",
+      "facts": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
       },
       "reported_move": {
-        "direction": "down",
+        "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "在美中同意延长贸易休战，缓解供应中断的威胁后，稀有的与地球相关的库存减少.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
@@ -382,14 +418,14 @@
       "translation_version": 3
     },
     {
-      "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
+      "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
       "published_at": "2026-12-24T00:06:52Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold climbed as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
+      "facts": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -402,8 +438,7 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -413,7 +448,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil slipped slightly, extending Wednesday’s retreat, with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+      "facts": "Oil wavered with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -422,19 +457,17 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "石油略微滑落，延长了星期三的撤退时间，伊朗不断袭击商船对穿越霍尔穆兹海峡的原油流动没有起到什么作用。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "S&P 500 Rises as Year-End Tech Recovery Rolls On: Markets Wrap",
+      "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-23T22:23:07Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a rebound in artificial intelligence stocks builds further in the run-up to Christmas.",
+      "facts": "The S&P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -443,12 +476,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "high",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
@@ -3936,132 +3964,6 @@
       "facts_zh": "Nvidia Corp.如果美国政府发现它没有适当审查客户，将面临重大处罚的风险，商务部长霍华德·卢特尼克(Howard Lutnick)说，他补充说，首席执行官Jensen Huang与被怀疑非法挪用芯片的一家公司的前任执行官有染.",
       "translation_version": 3,
       "priority": "normal"
-    },
-    {
-      "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut",
-      "published_at": "2026-12-17T19:00:51Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Mexico’s central bank kept borrowing costs steady, following through on guidance that last month’s surprise cut would lead to an extended pause.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "墨西哥央行继续维持借贷成本稳定，遵循上个月的意外削减将导致长期停顿的指引。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
-      "published_at": "2026-12-17T18:36:14Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "美国商务部长霍华德·吕特尼克(Howard Lutnick)为他的部门辩护，声称在参议院作证期间未能阻止Nvidia AI芯片走私到中国.",
-      "translation_version": 3
-    },
-    {
-      "title": "The BOE’s Next Move Hangs on Whether Inflation Hits Home",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
-      "published_at": "2026-12-17T17:04:23Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Bank of England held interest rates on Thursday despite a majority of the nine-strong Monetary Policy Committee saying a hike is likely to be needed. Four members voted for an immediate increase and two others used a variation of the word “possible” about moving at the next meeting.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "英格兰银行在星期四保持了利率，尽管九强货币政策委员会的大多数成员都表示可能需要提高利率。 四名成员投票赞成立即提高利率，另外两名成员在下次会议上使用了“可能”一词的变体。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "World Imported Record Crude Last Month as Gulf Oil Gushed",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed",
-      "published_at": "2026-12-17T16:22:12Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Global imports of crude by sea surged to a record last month as flows from the Middle East continued a resurgence and other major exporting regions maintained heightened shipments, according to two of the industry’s leading oil-and-shipping analytics firms.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "上月，全球原油进口猛增到创纪录的地步，因为来自中东的原油流继续复苏，而其他主要出口地区继续增加货运，据该行业的两家主要的石油和海运分析公司称。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/danish-central-bank-matches-ecb-rate-hike-to-defend-krone-peg",
-      "published_at": "2026-12-17T16:01:03Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Denmark’s central bank raised borrowing costs by a quarter point, matching the European Central Bank to defend the krone’s peg to the euro.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "丹麦央行将借款成本提高了四分之一分，与欧洲央行相匹配，以捍卫克朗与欧元的挂钩.",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-officials-weigh-further-tightening-on-sticky-inflation",
-      "published_at": "2026-12-17T15:46:37Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "European Central Bank officials are leaving the door open to further monetary tightening after new projections pointed to lingering inflation effects from the Iran war, according to people familiar with the situation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "据熟悉情况的人说，在新的预测表明伊朗战争对通货膨胀的长期影响之后，欧洲中央银行官员正为进一步收紧货币敞开大门。",
-      "translation_version": 3,
-      "priority": "high"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
