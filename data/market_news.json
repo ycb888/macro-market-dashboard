@@ -81,7 +81,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "总统唐纳德·特朗普表示，他很快会签署一项法案，限制中国不顾疑虑获取人工智能芯片的能力,NBC新闻报道，在两国同意延长贸易休战期后，他冒着与北京重新公开的风险.",
+      "translation_version": 3
     },
     {
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -288,7 +290,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "新兴市场的股票和货币随着美国和中国同意将其贸易休战延长了六个月，缓解了对全球商业的担忧并解除了投资者对风险更大的资产的胃口。",
+      "translation_version": 3
     },
     {
       "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
@@ -395,7 +399,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在唐纳德·特朗普总统表示将签署对先进芯片出口施加新限制的立法后，稀有的与地产相关的股票逆转了陡峭的损失，再次引发了对中国潜在报复的担忧.",
+      "translation_version": 3
     },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
@@ -438,7 +444,9 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "低油价缓解了对通货膨胀的关切，即使贸易商预计美联储利率将进一步上涨，黄金也随之攀升.",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -457,7 +465,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油挥之不去，伊朗不断对商船进行攻击，对原油流经霍尔木兹海峡没有起到什么作用。",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
@@ -476,7 +486,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
