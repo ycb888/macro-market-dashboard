@@ -81,7 +81,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "拥有达维多夫香烟和布卢瓦佩斯的帝国品牌公司将是英国最新一家离开FTSE 100的大型公司.",
+      "translation_version": 3
     },
     {
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
@@ -100,7 +102,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "这些恒星，类似彩色，闪烁的装饰物，被钱德拉天文台通过气体和尘埃云探测到闪耀.",
+      "translation_version": 3
     },
     {
       "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
@@ -119,7 +123,9 @@
         "watch": "高收益债与投资级债利差、违约率",
         "basis": "信用传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国企业债券市场风险最大的一个角落正在爆发衰退信号，这可能会给经济带来假警报，比如波士顿咨询集团等公司的分析家们。",
+      "translation_version": 3
     },
     {
       "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
@@ -138,7 +144,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股本指数期货随着主要科技股票的推进而上升。 纽约S&P500指数的合同在早上7点28分上升了0.2%。",
+      "translation_version": 3
     },
     {
       "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
@@ -157,7 +165,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
@@ -176,7 +185,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "当局表示，俄罗斯和乌克兰之间似乎正在维持两天的圣诞节停火。",
+      "translation_version": 3
     },
     {
       "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
@@ -195,7 +206,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "洲际交易所公司债券期货合同中的一系列异常大的交易使市场参与者感到困惑。",
+      "translation_version": 3
     },
     {
       "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
@@ -214,7 +227,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "比特币在油价回升和技术份额回升时有所进步，从而解除了风险欲望，扩大了因担心密码货币长期安全而引发的出售量的适度回升。",
+      "translation_version": 3
     },
     {
       "title": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
@@ -233,7 +248,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国首次制裁了一家私人拥有的古巴公司，在岛上新生的企业家阶层成员中散布恐惧，他们被拖入华盛顿的最大压力运动中。",
+      "translation_version": 3
     },
     {
       "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
@@ -252,7 +269,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "根据对Frankfurter Allgemeine Zeitung的采访，即将离任的欧洲中央银行执行董事Isabel Schnabel谴责该机构女性代表人数的进一步下降。",
+      "translation_version": 3
     },
     {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
@@ -338,7 +357,9 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在美中同意延长贸易休战，缓解供应中断的威胁后，稀有的与地球相关的库存减少.",
+      "translation_version": 3
     },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
@@ -401,7 +422,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油略微滑落，延长了星期三的撤退时间，伊朗不断袭击商船对穿越霍尔穆兹海峡的原油流动没有起到什么作用。",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Rises as Year-End Tech Recovery Rolls On: Markets Wrap",
@@ -424,7 +447,8 @@
         "direction": "up",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
