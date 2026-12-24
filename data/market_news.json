@@ -1,69 +1,259 @@
 {
-  "checked_at": "2026-12-24T07:53:01Z",
-  "collected_at": "2026-12-24T07:53:01Z",
+  "checked_at": "2026-12-24T15:42:23Z",
+  "collected_at": "2026-12-24T15:42:23Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
-      "latest_published_at": "2026-12-24T07:39:18Z"
+      "last_success_at": "2026-12-24T15:42:23Z",
+      "latest_published_at": "2026-12-24T15:30:01Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
-      "latest_published_at": "2026-12-24T05:00:17Z"
+      "last_success_at": "2026-12-24T15:42:23Z",
+      "latest_published_at": "2026-12-24T11:39:33Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
-      "latest_published_at": "2026-12-24T07:10:34Z"
+      "last_success_at": "2026-12-24T15:42:23Z",
+      "latest_published_at": "2026-12-24T12:57:26Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
-      "latest_published_at": "2026-12-24T07:51:44Z"
+      "last_success_at": "2026-12-24T15:42:23Z",
+      "latest_published_at": "2026-12-24T15:28:06Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
-      "latest_published_at": "2026-12-24T07:48:00Z"
+      "last_success_at": "2026-12-24T15:42:23Z",
+      "latest_published_at": "2026-12-24T15:31:12Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
+      "last_success_at": "2026-12-24T15:42:23Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
+      "last_success_at": "2026-12-24T15:42:23Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
+      "last_success_at": "2026-12-24T15:42:23Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
+      "last_success_at": "2026-12-24T15:42:23Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-24T07:53:01Z",
+      "last_success_at": "2026-12-24T15:42:23Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "published_at": "2026-12-24T15:28:06Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关公司及同行",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "published_at": "2026-12-24T14:22:48Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "markets",
+      "facts": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
+      "published_at": "2026-12-24T13:00:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The recession signal that’s flaring in one of the riskiest corners of the US corporate-bond market is likely sending a false alarm on the economy, say analysts at firms including Boston Consulting Group.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "信用市场",
+        "summary": "再融资成本上升时，浮息借款人的偿付压力可能先反映在低评级债券上。",
+        "watch": "高收益债与投资级债利差、违约率",
+        "basis": "信用传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
+      "published_at": "2026-12-24T12:44:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "US equity-index futures rise as major tech stocks advance. Contracts on the S&P 500 Index are up 0.2% at 7:28 a.m in New York.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+      "published_at": "2026-12-24T12:35:23Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+      "published_at": "2026-12-24T12:22:55Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
+      "published_at": "2026-12-24T11:39:33Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A series of unusually large transactions in Intercontinental Exchange Inc. bond futures contracts has baffled market participants.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关市场",
+        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
+        "watch": "主要指数、成交量、信用利差",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
+      "published_at": "2026-12-24T11:13:44Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency’s long-term security.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
+      "published_at": "2026-12-24T11:00:00Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The US sanctioned a privately owned Cuban company for the first time, sowing fears among members of the island’s nascent entrepreneurial class that they’re being dragged into Washington’s maximum-pressure campaign.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/ecb-having-lone-female-rate-setter-is-disgraceful--schnabel-says",
+      "published_at": "2026-12-24T09:43:29Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Outgoing European Central Bank Executive Board member Isabel Schnabel decried the further decline in female representation at the institution, according to an interview with Frankfurter Allgemeine Zeitung.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
     {
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
@@ -123,9 +313,32 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
       "facts_zh": "日本银行行长上田和男(Kazuo Ueda)在强调全球人工智能繁荣对日本经济和通货膨胀的影响之后，将它确定为决定进一步提速的时间和速度的关键因素。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
+    },
+    {
+      "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+      "published_at": "2026-12-24T03:02:48Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      },
+      "priority": "normal"
     },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
@@ -179,7 +392,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil dropped for a second day, as the US refrained from fresh attacks against Iran and said crude shipments through the Strait of Hormuz remained robust even with a pickup in strikes against shipping.",
+      "facts": "Oil slipped slightly, extending Wednesday’s retreat, with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -188,33 +401,30 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "石油下跌了第二天，因为美国不再对伊朗发动新的攻击，并且说，通过霍尔木兹海峡的原油运输仍然强劲，即使有一辆小货车袭击航运。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap",
+      "title": "S&P 500 Rises as Year-End Tech Recovery Rolls On: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-23T22:23:07Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs. Oil fell.",
+      "facts": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a rebound in artificial intelligence stocks builds further in the run-up to Christmas.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
       "reported_move": {
         "direction": "up",
-        "market": "亚太股市"
+        "market": "美股"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
@@ -3828,470 +4038,6 @@
       "facts_zh": "据熟悉情况的人说，在新的预测表明伊朗战争对通货膨胀的长期影响之后，欧洲中央银行官员正为进一步收紧货币敞开大门。",
       "translation_version": 3,
       "priority": "high"
-    },
-    {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-      "published_at": "2026-12-17T15:34:08Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "作出维持的决定令人惊讶，因为许多分析家预测利率会上升，试图遏制价格上涨。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-      "published_at": "2026-12-17T14:55:05Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "乌克兰总统说特朗普在迈阿密G20峰会上的讲话表明他\"站在俄罗斯一边\".",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
-      "published_at": "2026-12-17T14:42:20Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "吉布提说，油轮起火的原因不明，但印度说它被袭击了，两名印度海员也在失踪之列.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-goolsbee-says-fed-rate-path-depends-on-disinflation-pace",
-      "published_at": "2026-12-17T14:06:23Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Bank of Chicago President Austan Goolsbee said future interest-rate moves will depend on whether inflation cools toward the US central bank’s target.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "芝加哥联邦储备银行(Federal Reserve Bank)行长奥斯坦·高斯比(Austan Goolsbee)表示，未来利率的走势将取决于通货膨胀是否向美国央行的目标降温。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
-      "published_at": "2026-12-17T13:43:08Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "英格兰银行设定的利率影响了数百万人的抵押贷款，贷款和储蓄利率.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout",
-      "published_at": "2026-12-17T13:35:17Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Initial claims for US unemployment benefits reportedly fell last week to a historically low level after a wave of cyberattacks prompted several states to pull their systems offline, disrupting applications and payments for some out-of-work Americans.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "就业 / 利率",
-        "summary": "就业放缓可能压低短端收益率。若失业率同时走高，需留意消费与盈利风险。",
-        "watch": "新增就业、工资、失业率及前值修订",
-        "basis": "增长预期"
-      },
-      "facts_zh": "据报道，美国失业救济金的最初索赔在上周降至历史最低水平，因为网络攻击的浪潮促使几个州将其系统下线，中断了一些失业美国人的应用和支付。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-hikes-for-third-time-to-combat-iran-war-boost-to-inflation",
-      "published_at": "2026-12-17T13:17:23Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The European Central Bank raised interest rates for the third time this year, warning inflation is unlikely to return to 2% before 2029 due to fallout from the Iran war.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "欧洲央行今年第三次提高利率，由于伊朗战争的后遗症，警告通货膨胀不太可能在2029年之前恢复到2%.",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Congo Tells Ivanhoe, Zijin Copper Mine to Cancel Open Pit Tender",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/congo-tells-ivanhoe-zijin-copper-mine-to-cancel-open-pit-tender",
-      "published_at": "2026-12-17T13:16:04Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The Democratic Republic of Congo has intervened to block one of the world’s largest copper operations from hiring mining subcontractors for an expansion project, potentially delaying a ramp-up in output at the mine.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "工业金属",
-        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
-        "watch": "铜期货、制造业 PMI、库存",
-        "basis": "需求验证"
-      },
-      "facts_zh": "刚果民主共和国已经进行干预，阻止世界上最大的铜矿业务之一雇用采矿分包商从事扩展项目，这有可能拖延矿场产出的激增。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
-      "published_at": "2026-12-17T13:13:48Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The yen strengthened against the dollar overnight, leaving traders on edge ahead of the Bank of Japan’s expected interest-rate increase as traders eye the risk of intervention.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "日元在一夜之间对美元升值，使贸易商在日本银行预期的利率上升之前处于边缘地位，因为贸易商看到了干预的风险。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
-      "published_at": "2026-12-17T13:05:35Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "An unusual year-end decline in US equity financing costs is offering some relief to leveraged investors caught off guard by turbulence in the artificial intelligence trade.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国股权融资成本年终不寻常的下降，为受人工智能贸易动荡困扰的杠杆投资者提供了一些缓解。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Ukraine Central Bank Faces Growing Exodus As Governor Quits",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
-      "published_at": "2026-12-17T13:00:36Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The exodus from the Ukrainian central bank gathered pace with a second board member likely to quit after the governor was forced out citing political pressure.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "乌克兰中央银行的外逃速度加快，在州长因政治压力被逼出后，第二个董事会成员可能辞职。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027",
-      "published_at": "2026-12-17T12:48:36Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Federal Reserve Bank of Cleveland President Beth Hammack said she expects policymakers will need to raise interest rates a few more times next year to cool persistent inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "利率敏感股 / 美债",
-        "summary": "若加息预期进一步上移，短端收益率可能走高，成长股的估值压力增加。",
-        "watch": "2 年期收益率、实际利率、纳斯达克",
-        "basis": "政策预期"
-      },
-      "facts_zh": "克里夫兰联邦储备银行行长贝丝·哈马克(Beth Hammack)表示，她期望决策者明年需要再提高几次利率，以缓解持续通货膨胀.",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
-      "published_at": "2026-12-17T12:46:48Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks roared higher on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "科技股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "美国的股票在星期四高涨，因为技术股的回升获得了势头，一系列人工智能相关发展有助于恢复投资者的信心。",
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "up",
-        "market": "科技股"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/lutnick-hearing-on-nvidia-ties-and-ai-chip-exports-live-updates",
-      "published_at": "2026-12-17T12:40:03Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Lutnick Testimony Live Updates: Nvidia AI Chip Exports in Focus for Senators",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "Lutnick 证词现场更新:Nvidia AI Chip Export in Focus for Senators",
-      "translation_version": 3
-    },
-    {
-      "title": "Gilts Hold Losses as BOE Signals Delay Rather Than End to Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/uk-gilts-pare-drop-after-boe-surprises-market-with-rates-on-hold-mxrjki01",
-      "published_at": "2026-12-17T12:34:42Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "UK government bonds held declines and the pound reversed an earlier drop after the Bank of England’s surprise decision to keep interest rates unchanged did little to dent expectations for further hikes.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/ecb-rate-decision-and-lagarde-briefing",
-      "published_at": "2026-12-17T12:02:53Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "欧洲央行利率决定，拉加德新闻发布会:现场更新",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
-      "published_at": "2026-12-17T12:00:04Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Bank of England defied market expectations by holding interest rates at 4%, yet suggested it could hike as soon as its next meeting in February.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关股市",
-        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
-        "watch": "实际值与预期、2 年期美债收益率",
-        "basis": "需核对预期"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite",
-      "published_at": "2026-12-17T11:48:22Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Brazil’s central bank halved its economic growth forecast for next year as a sharper-than-expected slowdown strengthens the case for lowering double-digit interest rates, even as persistent inflation leaves little room for cuts.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "巴西央行将明年的经济增长预测减半，因为经济增长速度比预期的要快得多，这加强了降低两位数利率的理由，尽管持续的通货膨胀几乎没有削减的余地。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "The Bond Market’s Long Winter May Be Ending",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending",
-      "published_at": "2026-12-17T10:44:49Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Money managers are wagering that a brutal run for US bonds may be inching toward an end.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "货币管理者们在打赌，美国债券的残酷运作可能正在逼近尾声。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/jpmorgan-strategists-see-140-billion-stock-buying-into-year-end",
-      "published_at": "2026-12-17T09:32:51Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Global stocks look set to receive a last-minute driver for a year-end rally as fund managers overhaul their portfolios in the final days of this quarter.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "全球股票似乎将在本季度最后几天接受年终集会的最后时刻的驱动。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Norway Keeps Interest Rate Steady With Bias Toward Eventual Hike",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/norway-keeps-interest-rate-steady-with-bias-toward-eventual-hike",
-      "published_at": "2026-12-17T09:10:34Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Norway’s central bank kept borrowing costs steady for a second meeting, but signaled it may have to hike them eventually amid rising concern about inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "priority": "normal",
-      "facts_zh": "挪威央行在第二次会议上保持了借款成本稳定，但表示在对通货膨胀日益担心的情况下，它可能最终不得不增加借款成本。",
-      "translation_version": 3
-    },
-    {
-      "title": "Swiss Government Lifts Inflation Forecast After SNB Warning",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/swiss-government-lifts-inflation-forecast-after-snb-warning",
-      "published_at": "2026-12-17T08:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Switzerland’s government raised its inflation forecast for this year and next after the central bank warned of “initial signs of broader inflation dynamics.”",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "瑞士政府在今年和下一年都提出了通货膨胀预测，此前央行曾警告过“通货膨胀动态的最初迹象 ” 。",
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
