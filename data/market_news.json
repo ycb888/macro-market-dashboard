@@ -81,7 +81,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
@@ -100,7 +101,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -119,7 +121,9 @@
         "watch": "执行进展、航线恢复、布伦特油价",
         "basis": "情景研判"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "苏美附近的部队告诉英国广播公司，如果俄罗斯军队似乎准备出击，他们不会犹豫不决地采取行动.",
+      "translation_version": 3
     },
     {
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
@@ -138,7 +142,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "一个家庭告诉英国广播公司的保罗·亚当斯(Paul Adams)，圣诞休战如何给战争疲惫的城市苏美带来一点点的缓刑.",
+      "translation_version": 3
     },
     {
       "title": "Trump Says He Will Sign Chip Export Control Legislation",
@@ -157,7 +163,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "总统唐纳德·特朗普表示，他计划签署一项法案，限制中国获取人工智能芯片的能力，在两国同意延长贸易休战期后，冒险与北京再次出战.",
+      "translation_version": 3
     },
     {
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
