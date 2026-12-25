@@ -81,7 +81,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国央行凸显出债券市场的风险，表示将密切监测主要投资者的非理性交易——在拉力将收益推向创纪录的低位之后，这一迹象日益不安.",
+      "translation_version": 3
     },
     {
       "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
