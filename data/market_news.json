@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国股自上月下旬当局出乎意料的支持姿态后, 已经放弃了所有收益, 表明投资者对随后政策执行力度的失望。",
+      "translation_version": 3
     },
     {
       "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
