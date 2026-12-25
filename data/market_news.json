@@ -1,78 +1,154 @@
 {
-  "checked_at": "2026-12-24T20:52:10Z",
-  "collected_at": "2026-12-24T20:52:10Z",
+  "checked_at": "2026-12-25T01:18:40Z",
+  "collected_at": "2026-12-25T01:18:40Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
-      "latest_published_at": "2026-12-24T20:00:49Z"
+      "last_success_at": "2026-12-25T01:18:40Z",
+      "latest_published_at": "2026-12-24T23:31:33Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
-      "latest_published_at": "2026-12-24T11:39:33Z"
+      "last_success_at": "2026-12-25T01:18:40Z",
+      "latest_published_at": "2026-12-25T00:29:18Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
-      "latest_published_at": "2026-12-24T19:52:43Z"
+      "last_success_at": "2026-12-25T01:18:40Z",
+      "latest_published_at": "2026-12-25T00:23:55Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
-      "latest_published_at": "2026-12-24T19:16:27Z"
+      "last_success_at": "2026-12-25T01:18:40Z",
+      "latest_published_at": "2026-12-24T22:54:03Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
-      "latest_published_at": "2026-12-24T19:30:36Z"
+      "last_success_at": "2026-12-25T01:18:40Z",
+      "latest_published_at": "2026-12-24T23:45:25Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
+      "last_success_at": "2026-12-25T01:18:40Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
+      "last_success_at": "2026-12-25T01:18:40Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
+      "last_success_at": "2026-12-25T01:18:40Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
+      "last_success_at": "2026-12-25T01:18:40Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-24T20:52:10Z",
+      "last_success_at": "2026-12-25T01:18:40Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
+      "title": "BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes",
+      "published_at": "2026-12-24T23:33:42Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Tokyo’s inflation accelerated to the fastest pace this year, keeping the Bank of Japan on track for further interest-rate increases just as the central bank’s busiest year of hikes in nearly four decades comes to a close.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+      "published_at": "2026-12-24T23:31:33Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+      "published_at": "2026-12-24T20:56:02Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bullish",
+        "market": "受冲突影响的地区股市",
+        "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
+        "watch": "执行进展、航线恢复、布伦特油价",
+        "basis": "情景研判"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
+      "published_at": "2026-12-24T19:53:56Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Trump Says He Will Sign Chip Export Control Legislation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
       "published_at": "2026-12-24T17:55:15Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "President Donald Trump said he would soon sign a bill restricting China’s ability to access artificial intelligence chips despite his misgivings, NBC News reported, risking a fresh showdown with Beijing after the two countries agreed to extend their trade truce.",
+      "facts": "President Donald Trump said he plans to sign a bill restricting China’s ability to access artificial intelligence chips, risking a fresh showdown with Beijing after the two countries agreed to extend their trade truce.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -81,9 +157,7 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "facts_zh": "总统唐纳德·特朗普表示，他很快会签署一项法案，限制中国不顾疑虑获取人工智能芯片的能力,NBC新闻报道，在两国同意延长贸易休战期后，他冒着与北京重新公开的风险.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -290,9 +364,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "新兴市场的股票和货币随着美国和中国同意将其贸易休战延长了六个月，缓解了对全球商业的担忧并解除了投资者对风险更大的资产的胃口。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
@@ -395,13 +469,13 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
+      "facts_zh": "在唐纳德·特朗普总统表示将签署对先进芯片出口施加新限制的立法后，稀有的与地产相关的股票逆转了陡峭的损失，再次引发了对中国潜在报复的担忧.",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "facts_zh": "在唐纳德·特朗普总统表示将签署对先进芯片出口施加新限制的立法后，稀有的与地产相关的股票逆转了陡峭的损失，再次引发了对中国潜在报复的担忧.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
@@ -440,13 +514,13 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
+      "facts_zh": "低油价缓解了对通货膨胀的关切，即使贸易商预计美联储利率将进一步上涨，黄金也随之攀升.",
+      "translation_version": 3,
       "reported_move": {
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high",
-      "facts_zh": "低油价缓解了对通货膨胀的关切，即使贸易商预计美联储利率将进一步上涨，黄金也随之攀升.",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
@@ -465,9 +539,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "石油挥之不去，伊朗不断对商船进行攻击，对原油流经霍尔木兹海峡没有起到什么作用。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
@@ -486,8 +560,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
@@ -3738,243 +3812,6 @@
       "facts_zh": "BOJ现场新闻:日本自1989年以来的提升率，大多数hikes",
       "translation_version": 3,
       "priority": "high"
-    },
-    {
-      "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
-      "published_at": "2026-12-18T00:30:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "泰国的库存在超过东南亚同行二十年之后，有可能出现更多的收益，因为美国更加严格的芯片出口管制和旅游业的缓慢复苏给收入前景蒙上了阴影。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
-      "published_at": "2026-12-18T00:00:59Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Shorter-dated Philippine government bonds are primed to catch up with a rally in longer maturities in 2027 as cooling inflation sets the stage for interest-rate cuts, analysts say.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Gold Slides as Investors Eye Dollar Rally, Monetary Tightening",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
-      "published_at": "2026-12-18T00:00:50Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gold declined as the dollar headed for an eighth consecutive weekly gain, with a global wave of monetary tightening weighing on precious metals.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "facts_zh": "随着美元连续八周增收，全球货币紧缩浪潮对贵金属的影响，黄金下降。",
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "down",
-        "market": "黄金"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Outlook Weighs",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
-      "published_at": "2026-12-17T23:47:15Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "东京市中心最昂贵街区的公寓价格正在下跌，打破了2024年开始的繁荣，因为日本银行增加利率的可能性在房地产市场中占据重要地位。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
-      "published_at": "2026-12-17T23:33:05Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in the day.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "日本消费通胀在一年中加速到最快的速度，原因是电费暴涨，这进一步支持了日本银行在当天晚些时候提高基准利率的说法。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-      "published_at": "2026-12-17T23:22:33Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国商务秘书说参议员们引用了\"假新闻\"，而一位共和党人告诉他:\"你在伤害你的国家\".",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
-      "published_at": "2026-12-17T23:04:06Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Investors are confident they know what Bank of Japan Governor Kazuo Ueda will do. It’s what he says that will determine whether they rethink their positions across assets.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "投资者们相信，他们知道日本银行行长上田和男会做什么。他的话将决定他们是否重新思考自己对资产的立场。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 18",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
-      "published_at": "2026-12-17T23:01:58Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil fluctuated, but still notched its biggest weekly gain in two months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "石油波动不定，但仍在两个月内将其最大的每周收益记在账上，因为贸易商在流动性微薄的情况下，权衡了具有复原力的海湾资金流动与中东袭击。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-17T22:19:55Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US stocks soared for a third consecutive session as traders cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week and brushed off Micron Technology Inc.’s underwhelming outlook.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "美国的股票连续第三次飙升，因为贸易商欢呼着他们整个星期收到的关于人工智能项目的大致正面的更新，并刷新了Micron Technology Inc.的暗淡前景。",
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "up",
-        "market": "美股"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
-      "published_at": "2026-12-17T22:10:54Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The Australian dollar surged the most since July, supported by stronger-than-forecast jobs data and a risk-on tone across markets.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Lutnick Warns Nvidia Faces Big Fines If Chip Vetting Falls Short",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
-      "published_at": "2026-12-17T21:16:46Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Nvidia Corp. runs the risk of significant penalties if the US government finds it failed to properly vet customers, Commerce Secretary Howard Lutnick said, adding that Chief Executive Officer Jensen Huang’s affair with the former executive of a company suspected of illegally diverting chips to…",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "Nvidia Corp.如果美国政府发现它没有适当审查客户，将面临重大处罚的风险，商务部长霍华德·卢特尼克(Howard Lutnick)说，他补充说，首席执行官Jensen Huang与被怀疑非法挪用芯片的一家公司的前任执行官有染.",
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
