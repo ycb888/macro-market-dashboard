@@ -81,7 +81,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "基辅市长维塔利·克利施科(Vitaly Klitschko)报道该市发生爆炸，敦促居民避难.",
+      "translation_version": 3
     },
     {
       "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
