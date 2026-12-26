@@ -81,7 +81,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国空军十几艘航空加油油轮星期五和星期六飞往佛罗里达，迈阿密先驱报报道，引用了开源飞行跟踪数据.",
+      "translation_version": 3
     },
     {
       "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
@@ -100,7 +102,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -119,7 +122,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
@@ -138,7 +142,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
