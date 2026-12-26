@@ -81,7 +81,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "这是自加迪·艾森科特在本月早些时候担任总理以来，以色列对真主党发动的最重大攻击。",
+      "translation_version": 3
     },
     {
       "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
