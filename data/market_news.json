@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-26T18:52:38Z",
-  "collected_at": "2026-12-26T18:52:38Z",
+  "checked_at": "2026-12-26T22:46:48Z",
+  "collected_at": "2026-12-26T22:46:48Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-26T17:51:31Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-26T15:07:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
-      "latest_published_at": "2026-12-26T17:37:51Z"
+      "last_success_at": "2026-12-26T22:46:48Z",
+      "latest_published_at": "2026-12-26T18:48:18Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-26T18:08:04Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
-      "latest_published_at": "2026-12-26T18:27:47Z"
+      "last_success_at": "2026-12-26T22:46:48Z",
+      "latest_published_at": "2026-12-26T21:38:10Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-26T18:52:38Z",
+      "last_success_at": "2026-12-26T22:46:48Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "published_at": "2026-12-26T21:38:10Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
@@ -81,9 +100,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "美国空军十几艘航空加油油轮星期五和星期六飞往佛罗里达，迈阿密先驱报报道，引用了开源飞行跟踪数据.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
@@ -102,8 +121,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -122,8 +141,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
@@ -142,8 +161,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
@@ -2686,47 +2705,6 @@
         "basis": "待确认"
       },
       "facts_zh": "美国参议院通过了关于先进AI芯片和设备的新的出口管制立法，旨在限制中国在Nvidia公司首席执行官Jensen Huang的争议后获得该技术。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
-      "published_at": "2026-12-19T21:00:00Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "facts_zh": "美联储对基本通胀的偏好可能上个月有所缓和，但可能不足以让决策者考虑偏离利率上升的道路。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
-      "published_at": "2026-12-19T19:07:20Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "工业金属",
-        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
-        "watch": "铜期货、制造业 PMI、库存",
-        "basis": "需求验证"
-      },
       "translation_version": 3,
       "priority": "normal"
     },
