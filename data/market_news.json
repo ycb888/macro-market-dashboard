@@ -1,69 +1,88 @@
 {
-  "checked_at": "2026-12-25T20:53:00Z",
-  "collected_at": "2026-12-25T20:53:00Z",
+  "checked_at": "2026-12-26T01:09:44Z",
+  "collected_at": "2026-12-26T01:09:44Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
-      "latest_published_at": "2026-12-25T11:10:06Z"
+      "last_success_at": "2026-12-26T01:09:44Z",
+      "latest_published_at": "2026-12-26T00:01:00Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
+      "last_success_at": "2026-12-26T01:09:44Z",
       "latest_published_at": "2026-12-25T05:20:41Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
-      "latest_published_at": "2026-12-25T15:31:52Z"
+      "last_success_at": "2026-12-26T01:09:44Z",
+      "latest_published_at": "2026-12-26T00:01:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
-      "latest_published_at": "2026-12-25T08:19:46Z"
+      "last_success_at": "2026-12-26T01:09:44Z",
+      "latest_published_at": "2026-12-25T14:01:20Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
-      "latest_published_at": "2026-12-25T19:26:38Z"
+      "last_success_at": "2026-12-26T01:09:44Z",
+      "latest_published_at": "2026-12-25T23:21:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
+      "last_success_at": "2026-12-26T01:09:44Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
+      "last_success_at": "2026-12-26T01:09:44Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
+      "last_success_at": "2026-12-26T01:09:44Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
+      "last_success_at": "2026-12-26T01:09:44Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-25T20:53:00Z",
+      "last_success_at": "2026-12-26T01:09:44Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "published_at": "2026-12-25T23:21:36Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
       "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
@@ -2728,89 +2747,6 @@
         "basis": "政策传导"
       },
       "facts_zh": "欧洲央行和日本银行(Bank of Japan)在美联储采取类似行动一周后提高了利率，因为世界顶级经济体的货币官员都以遏制通货膨胀为目标。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-renews-wish-to-fire-fed-s-lisa-cook-with-report-due-soon",
-      "published_at": "2026-12-18T23:25:07Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "President Donald Trump reasserted his wish to fire Federal Reserve Governor Lisa Cook as an internal White House process moves toward a decision.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-      "published_at": "2026-12-18T23:14:46Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "美国证券交易委员会周五敲定了一项措施，废除了一条长达数十年之久的规则，确保投资者能为其交易获得尽可能高的价格。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-us-almost-there-on-tariff-deal-carney-tells-cbc",
-      "published_at": "2026-12-18T23:00:57Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Prime Minister Mark Carney told Canada’s public broadcaster that his government is edging closer to a deal with the US to reduce tariffs.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "总理马克·卡尼告诉加拿大公共广播公司，他的政府正日益接近与美国达成降低关税的协议。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
-      "published_at": "2026-12-18T22:02:06Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "A trade judge ordered the US government to process tariff refunds for tens of thousands of importers covered by a class action opposed by the Justice Department, teeing up potential new litigation over billions of dollars in levies that the Supreme Court found unlawful.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "受影响进出口板块",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "一位贸易法官命令美国政府处理成千上万进口商的关税退税，这些进口商受到司法部反对的集团诉讼的覆盖，他们可能提起超过数十亿美元的新诉讼，最高法院认为这些诉讼是非法的。",
       "translation_version": 3,
       "priority": "high"
     },
