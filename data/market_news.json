@@ -81,7 +81,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
@@ -100,7 +101,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "欧洲天然气缓冲的耗尽本月放缓，库存量——从冬季开始，历史最低水平—— 回落到2021年的水平。",
+      "translation_version": 3
     },
     {
       "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
