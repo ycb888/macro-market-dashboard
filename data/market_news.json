@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-26T22:46:48Z",
-  "collected_at": "2026-12-26T22:46:48Z",
+  "checked_at": "2026-12-27T01:57:21Z",
+  "collected_at": "2026-12-27T01:57:21Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
-      "latest_published_at": "2026-12-26T17:51:31Z"
+      "last_success_at": "2026-12-27T01:57:21Z",
+      "latest_published_at": "2026-12-26T23:56:56Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-26T15:07:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
-      "latest_published_at": "2026-12-26T18:48:18Z"
+      "last_success_at": "2026-12-27T01:57:21Z",
+      "latest_published_at": "2026-12-26T23:00:39Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-26T18:08:04Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
-      "latest_published_at": "2026-12-26T21:38:10Z"
+      "last_success_at": "2026-12-27T01:57:21Z",
+      "latest_published_at": "2026-12-27T00:40:13Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-26T22:46:48Z",
+      "last_success_at": "2026-12-27T01:57:21Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
@@ -67,7 +67,7 @@
     {
       "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "published_at": "2026-12-26T21:38:10Z",
+      "published_at": "2026-12-27T00:38:41Z",
       "feed": "bbc-world",
       "source": "BBC News",
       "group": "bbc",
@@ -81,9 +81,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "这是自加迪·艾森科特在本月早些时候担任总理以来，以色列对真主党发动的最重大攻击。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
