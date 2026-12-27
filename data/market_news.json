@@ -81,7 +81,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -100,7 +101,8 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
