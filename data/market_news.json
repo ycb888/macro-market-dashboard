@@ -1,71 +1,109 @@
 {
-  "checked_at": "2026-12-27T08:48:15Z",
-  "collected_at": "2026-12-27T08:48:15Z",
+  "checked_at": "2026-12-27T16:09:11Z",
+  "collected_at": "2026-12-27T16:09:11Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
-      "latest_published_at": "2026-12-27T05:00:32Z"
+      "last_success_at": "2026-12-27T16:09:11Z",
+      "latest_published_at": "2026-12-27T14:52:45Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
-      "latest_published_at": "2026-12-27T03:00:00Z"
+      "last_success_at": "2026-12-27T16:09:11Z",
+      "latest_published_at": "2026-12-27T13:18:09Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
-      "latest_published_at": "2026-12-27T07:09:09Z"
+      "last_success_at": "2026-12-27T16:09:11Z",
+      "latest_published_at": "2026-12-27T15:26:04Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
-      "latest_published_at": "2026-12-27T07:22:19Z"
+      "last_success_at": "2026-12-27T16:09:11Z",
+      "latest_published_at": "2026-12-27T14:00:47Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
-      "latest_published_at": "2026-12-27T08:33:11Z"
+      "last_success_at": "2026-12-27T16:09:11Z",
+      "latest_published_at": "2026-12-27T16:00:48Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
+      "last_success_at": "2026-12-27T16:09:11Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
+      "last_success_at": "2026-12-27T16:09:11Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
+      "last_success_at": "2026-12-27T16:09:11Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
+      "last_success_at": "2026-12-27T16:09:11Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-27T08:48:15Z",
+      "last_success_at": "2026-12-27T16:09:11Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
+      "title": "GOP Senator Schmitt Makes Case for Sanctions on Cuba, Not War",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war",
+      "published_at": "2026-12-27T15:26:04Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "US economic pressure on Cuba is working, lessening the case for military action by President Donald Trump, a Republican senator said Sunday.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+      "published_at": "2026-12-27T12:01:12Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源股 / 航空与运输股",
+        "summary": "地区冲突升温。对股市的影响取决于事态是否波及能源设施、产量或航运。",
+        "watch": "布伦特油价、船运通行与产量公告",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
       "published_at": "2026-12-27T07:09:09Z",
       "feed": "bloomberg-politics",
@@ -81,8 +119,8 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Hezbollah's top military commander killed in Israeli air strike",
@@ -122,9 +160,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "中国证券业集团的一份报告建议国家支持的稳定基金和中央银行的流动性机制更紧密地协调，以便在异常波动期间稳定股票市场，证券时报说，星期天.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
@@ -2707,47 +2745,6 @@
         "basis": "待确认"
       },
       "facts_zh": "共和党参议员在星期天加紧批评商务部长霍华德·吕特尼克(Howard Lutnick)对芯片出口管制的处理，质疑他对先进的Nvidia公司芯片如何在中国落幕的解释.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
-      "published_at": "2026-12-20T14:00:01Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "In mid-September, as the S&P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
-      "published_at": "2026-12-20T13:31:00Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China’s access to the technology following the controversy surrounding Nvidia Corp. Chief Executive Officer Jensen Huang.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国参议院通过了关于先进AI芯片和设备的新的出口管制立法，旨在限制中国在Nvidia公司首席执行官Jensen Huang的争议后获得该技术。",
       "translation_version": 3,
       "priority": "normal"
     },
