@@ -1,65 +1,65 @@
 {
-  "checked_at": "2026-12-27T16:09:11Z",
-  "collected_at": "2026-12-27T16:09:11Z",
+  "checked_at": "2026-12-27T20:39:28Z",
+  "collected_at": "2026-12-27T20:39:28Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
-      "latest_published_at": "2026-12-27T14:52:45Z"
+      "last_success_at": "2026-12-27T20:39:28Z",
+      "latest_published_at": "2026-12-27T16:44:22Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
+      "last_success_at": "2026-12-27T20:39:28Z",
       "latest_published_at": "2026-12-27T13:18:09Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
-      "latest_published_at": "2026-12-27T15:26:04Z"
+      "last_success_at": "2026-12-27T20:39:28Z",
+      "latest_published_at": "2026-12-27T17:11:06Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
-      "latest_published_at": "2026-12-27T14:00:47Z"
+      "last_success_at": "2026-12-27T20:39:28Z",
+      "latest_published_at": "2026-12-27T19:16:26Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
-      "latest_published_at": "2026-12-27T16:00:48Z"
+      "last_success_at": "2026-12-27T20:39:28Z",
+      "latest_published_at": "2026-12-27T20:01:39Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
+      "last_success_at": "2026-12-27T20:39:28Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
+      "last_success_at": "2026-12-27T20:39:28Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
+      "last_success_at": "2026-12-27T20:39:28Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
+      "last_success_at": "2026-12-27T20:39:28Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-27T16:09:11Z",
+      "last_success_at": "2026-12-27T20:39:28Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
@@ -81,8 +81,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -101,8 +101,8 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
@@ -2687,68 +2687,6 @@
       },
       "priority": "high",
       "translation_version": 3
-    },
-    {
-      "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
-      "published_at": "2026-12-20T20:36:26Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC’s second-largest producer.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "两艘油轮星期天在伊拉克领水遭到无人驾驶飞机袭击，这是最近针对欧佩克第二大生产商附近的商船的事件。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-      "published_at": "2026-12-20T20:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
-      "published_at": "2026-12-20T17:07:31Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended up in China.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "英伟达 (NVDA)",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "共和党参议员在星期天加紧批评商务部长霍华德·吕特尼克(Howard Lutnick)对芯片出口管制的处理，质疑他对先进的Nvidia公司芯片如何在中国落幕的解释.",
-      "translation_version": 3,
-      "priority": "normal"
     },
     {
       "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
