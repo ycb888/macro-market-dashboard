@@ -81,7 +81,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着中国获得人工智能芯片的能力面临新的限制，作物期货暴跌，引发了人们对美国出口的担忧，美国对古巴的打击也有可能遭到其他贸易伙伴的报复。",
+      "translation_version": 3
     },
     {
       "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
@@ -100,7 +102,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Cuba Cuts Diplomatic Ties With US After Airstrike on Havana",
@@ -119,7 +122,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Fall as Trump Says He Won’t Veto Curbs on Chip Exports",
@@ -142,7 +146,9 @@
         "direction": "down",
         "market": "美股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在唐纳德·特朗普总统说不会阻止中国获取人工智能芯片的新立法之后，美国储备在星期一因担心地缘政治紧张局势升级而滑落。美国对古巴一家海军造船厂的袭击加剧了人们的担忧。",
+      "translation_version": 3
     },
     {
       "title": "Dollar Jumps on Cuba Airstrike, Sinking Riskier EM Assets",
@@ -165,7 +171,9 @@
         "direction": "up",
         "market": "美元"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美元在唐纳德·特朗普总统对古巴的军事地点发动空袭后猛增，激起了对避风港的需求，使风险更大的新兴市场资产下沉.",
+      "translation_version": 3
     },
     {
       "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
@@ -184,7 +192,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
@@ -245,7 +254,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "菲律宾中央银行计划终止一项措施，帮助防止临时债券市场损失侵蚀贷款人的监管资本，据熟悉此事的人说。",
+      "translation_version": 3
     },
     {
       "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
@@ -285,7 +296,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "粮食期货令人们担心美国限制中国获得先进芯片的立法会威胁到世界两个最大经济体之间的农业贸易。",
+      "translation_version": 3
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -392,7 +405,9 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国总统特朗普说，美国对古巴发动了一次“精确打击 ” 之后，随着美元升值和股票滑落，黄金贬值。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 28",
@@ -411,7 +426,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油作为较强的美元而沉浸在薄薄的贸易中，缓解了地缘政治风险，其中包括美国对古巴一个军事地点的空袭以及中东的油轮持续袭击。",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
@@ -434,7 +451,9 @@
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "强烈的地缘政治敌意刺激了市场，美国对古巴发动了空袭，世界两个最大经济体之间的贸易紧张关系不断升级，在抬高美元的同时，它们提供了股票、新兴资产和低迷。",
+      "translation_version": 3
     },
     {
       "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Ties",
@@ -453,7 +472,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国总统唐纳德·特朗普表示，他将允许中国获取人工智能芯片能力的新限制成为法律，威胁进一步限制包括Nvidia公司和ASML控股NV在内的公司在亚洲国家维持立足点的努力，并使贸易敌对升级.",
+      "translation_version": 3
     },
     {
       "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
