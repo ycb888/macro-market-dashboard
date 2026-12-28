@@ -1,78 +1,211 @@
 {
-  "checked_at": "2026-12-28T00:17:20Z",
-  "collected_at": "2026-12-28T00:17:20Z",
+  "checked_at": "2026-12-28T07:25:41Z",
+  "collected_at": "2026-12-28T07:25:41Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
-      "latest_published_at": "2026-12-28T00:06:55Z"
+      "last_success_at": "2026-12-28T07:25:41Z",
+      "latest_published_at": "2026-12-28T07:02:37Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
-      "latest_published_at": "2026-12-27T13:18:09Z"
+      "last_success_at": "2026-12-28T07:25:41Z",
+      "latest_published_at": "2026-12-28T06:45:11Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
-      "latest_published_at": "2026-12-27T21:40:54Z"
+      "last_success_at": "2026-12-28T07:25:41Z",
+      "latest_published_at": "2026-12-28T06:09:23Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
-      "latest_published_at": "2026-12-27T22:57:46Z"
+      "last_success_at": "2026-12-28T07:25:41Z",
+      "latest_published_at": "2026-12-28T07:07:03Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
-      "latest_published_at": "2026-12-27T22:37:54Z"
+      "last_success_at": "2026-12-28T07:25:41Z",
+      "latest_published_at": "2026-12-28T07:07:03Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
+      "last_success_at": "2026-12-28T07:25:41Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
+      "last_success_at": "2026-12-28T07:25:41Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
+      "last_success_at": "2026-12-28T07:25:41Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
+      "last_success_at": "2026-12-28T07:25:41Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-28T00:17:20Z",
+      "last_success_at": "2026-12-28T07:25:41Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
+      "published_at": "2026-12-28T06:53:29Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Bitcoin failed to hold above $50,000, falling alongside equities on Monday as prospects of tighter US restrictions on chip exports to China weighed on risk appetite.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/bank-japan-kazuo-ueda-regional-banks-cybersecurity-data-ai",
+      "published_at": "2026-12-28T06:45:11Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Bank of Japan Governor Kazuo Ueda asked regional bank heads across the country to ramp up their responses to rising cybersecurity risks, according to people familiar with the matter.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "published_at": "2026-12-28T05:36:29Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "published_at": "2026-12-28T03:37:58Z",
+      "feed": "bbc-business",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "corporate",
+      "facts": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "英伟达 (NVDA)",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+      "published_at": "2026-12-28T02:16:08Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Bank of Japan’s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地债券 / 汇率",
+        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
+        "watch": "央行声明、当地短债和汇率",
+        "basis": "政策传导"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "published_at": "2026-12-28T01:30:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike",
+      "published_at": "2026-12-28T00:30:38Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Sudan recalled its ambassador to Ethiopia for consultations following an assault on its eastern border, which the North African nation claimed originated from Ethiopian territories.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
       "published_at": "2026-12-28T00:06:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+      "facts": "Gold fell at the start of a holiday-shortened week, tracking a retreat in equities prompted by concerns over a potential new round of trade hostilities between the US and China.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -81,9 +214,11 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal",
-      "facts_zh": "由于投资者追踪到中东再度爆发的冲突，在节日缩短的一周开始时，黄金就更低了。",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "down",
+        "market": "黄金"
+      },
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 28",
@@ -93,7 +228,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+      "facts": "Oil steadied, erasing an early drop, as tanker attacks continued in the Persian Gulf region and tensions rose across the wider Middle East.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -102,44 +237,40 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "石油在美伊战争进入第11个月后下降，总统唐纳德·特朗普表示，他关注冲突对伊斯兰共和国的经济影响，尽管油轮袭击仍在继续.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
+      "title": "Dollar Gains as US Announces Cuba Strike: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
       "published_at": "2026-12-27T22:04:48Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US equity-index futures opened lower after President Donald Trump said he would allow legislation restricting US chip exports to become law.",
+      "facts": "The dollar gained and American equity futures extended declines after President Donald Trump said the US had launched a strike against Cuba.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
+        "market": "美元",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
       "reported_move": {
-        "direction": "down",
-        "market": "美股股指期货"
+        "direction": "up",
+        "market": "美元"
       },
-      "priority": "normal",
-      "facts_zh": "美国股权指数期货在唐纳德·特朗普总统表示将允许限制美国芯片出口的立法成为法律后开放更低.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
       "published_at": "2026-12-27T21:40:54Z",
       "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "President Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, saying it’s “hostile and insulting” to China.",
+      "facts": "President Donald Trump signaled he’ll allow new restrictions on China’s ability to access artificial intelligence chips to become law, raising the prospect of a new round of trade hostilities between the world’s largest economies.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -148,8 +279,7 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
@@ -168,9 +298,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
       "facts_zh": "美国国库市场在一年的最后几天的注意力将转向美联储最新政策会议的会议记录，因为交易在节日缩短的一周会逐渐减少。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "GOP Senator Schmitt Makes Case for Sanctions on Cuba, Not War",
@@ -2601,136 +2731,6 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "FTSE 100 Live: UK Stocks Dip to Miss Out on Broader Rally",
-      "url": "https://www.bloomberg.com/news/live-blog/2026-12-21/ftse-100-live-updates-pound-bonds-burnham-ai-stocks-oil-prices-what-s-moving-uk-markets-right-now-markets-today",
-      "published_at": "2026-12-21T06:54:18Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "FTSE 100 Live: UK Stocks Dip to Miss Out on Broader Rally",
-      "facts_basis": "headline",
-      "impact": {
-        "direction": "watch",
-        "market": "英国股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "英国股市"
-      },
-      "priority": "normal",
-      "facts_zh": "FTSE 100 Live:英国股票 向更宽的拉利小姐倾斜",
-      "translation_version": 3
-    },
-    {
-      "title": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-palm-oil-glut-squeezes-growers-as-mills-cut-buying",
-      "published_at": "2026-12-21T06:00:20Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Malaysian palm oil growers are being squeezed as some independent mills and dealers slash purchase prices and cut back on fresh fruit buying, with record inventories straining storage capacity.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "priority": "normal",
-      "facts_zh": "马来西亚棕榈油种植者正受到挤压，因为一些独立的磨坊和经销商的收购价格大幅下跌，新鲜水果收购量减少，库存量创纪录，储存能力紧张。",
-      "translation_version": 3
-    },
-    {
-      "title": "No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/no-1-stock-market-in-2026-gets-surprise-lift-from-euro-adoption",
-      "published_at": "2026-12-21T06:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Bulgaria’s first year as a member of the eurozone is ending with a surprise that few, if any, saw coming: the country’s stock index is the world’s best performer in 2026.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "priority": "normal",
-      "facts_zh": "保加利亚作为欧元区成员国的第一年即将结束，令人惊讶的是，几乎没有人(如果有的话)看到这一年的到来:保加利亚的股票指数是2026年世界表现最好的国家。",
-      "translation_version": 3
-    },
-    {
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
-      "published_at": "2026-12-21T05:29:11Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "陆军发言人加斯帕德·巴拉图扎准将指责叛军对布隆迪进行威胁.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
-      "published_at": "2026-12-21T02:35:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Copper extended its rebound from a one-year low, as a weaker dollar aided demand and the shutdown at an Anglo American Plc mine in Chile added to global supply concerns.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "工业金属",
-        "summary": "若铜价与制造业订单同步走强，需求改善的证据更充分。供给中断也可能单独推高价格。",
-        "watch": "铜期货、制造业 PMI、库存",
-        "basis": "需求验证"
-      },
-      "priority": "normal",
-      "facts_zh": "铜将其反弹从一年的低点延伸开来，因为美元贬值帮助了需求，在智利的英美Plc矿的停产增加了全球供应问题。",
-      "translation_version": 3
-    },
-    {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-      "published_at": "2026-12-21T00:28:22Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "能源部长Tim Hodgson告诉英国广播公司，拟议完成的太平洋连接管道将表明加拿大是一个可靠的经济伙伴。",
       "translation_version": 3,
       "priority": "normal"
     },
