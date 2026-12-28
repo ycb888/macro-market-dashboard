@@ -81,7 +81,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "比特币未能持有超过50,000美元，星期一和股票一起下跌，因为美国对中国的芯片出口实行更严格的限制的前景会影响风险的取向.",
+      "translation_version": 3
     },
     {
       "title": "BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses",
@@ -100,7 +102,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行行长上田和男(Kazuo Ueda)要求全国地区银行行长加大应对网络安全风险上升的力度，据熟悉此事的人称.",
+      "translation_version": 3
     },
     {
       "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
@@ -119,7 +123,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "一些亚洲精炼厂商正在寻求更好的保护，与中东生产商进行为期2027年的定期供应交易，因为美伊战争使市场动荡不安，因为谈判在去年前的最后几天仍在继续。",
+      "translation_version": 3
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -138,7 +144,9 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "该公司正在接受对涉嫌的芯片走私 和前任执行官与Jensen Huang的外遇的监视",
+      "translation_version": 3
     },
     {
       "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
@@ -157,7 +165,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "日本银行最新政策会议的简短记录表明，一些董事会成员认为疲软的日元是价格上涨的风险因素，表明这是中央银行提高利率的原因之一。",
+      "translation_version": 3
     },
     {
       "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
@@ -176,7 +186,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "全球股票中最长的赢家之一 需要迟到的救援才能活下来，因为印度股票在推动消除年度亏损方面步履维艰。",
+      "translation_version": 3
     },
     {
       "title": "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike",
@@ -195,7 +207,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "苏丹召回了苏丹驻埃塞俄比亚大使，在东部边界遭到袭击后进行协商，而北非国家声称，东部边界来自埃塞俄比亚领土。",
+      "translation_version": 3
     },
     {
       "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
@@ -218,7 +232,9 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金在节日短短的一周开始时下跌, 追踪股权的退缩，因为担心美国与中国之间可能发生新一轮贸易敌对行动。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 28",
@@ -237,7 +253,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着油轮在波斯湾地区继续袭击，整个中东的紧张局势加剧，石油稳定了下来，消除了早期的下降。",
+      "translation_version": 3
     },
     {
       "title": "Dollar Gains as US Announces Cuba Strike: Markets Wrap",
@@ -260,7 +278,9 @@
         "direction": "up",
         "market": "美元"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在唐纳德·特朗普总统说美国对古巴发动了一次打击之后，美元升值了，美国股权期货延长了下降.",
+      "translation_version": 3
     },
     {
       "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
@@ -279,7 +299,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "唐纳德·特朗普总统表示，他将允许对中国获取人工智能芯片能力的新限制成为法律，从而提升了世界最大经济体之间新一轮贸易敌对的前景.",
+      "translation_version": 3
     },
     {
       "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
