@@ -81,7 +81,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "由于投资者追踪到中东再度爆发的冲突，在节日缩短的一周开始时，黄金就更低了。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 28",
@@ -100,7 +102,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油在美伊战争进入第11个月后下降，总统唐纳德·特朗普表示，他关注冲突对伊斯兰共和国的经济影响，尽管油轮袭击仍在继续.",
+      "translation_version": 3
     },
     {
       "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
@@ -123,7 +127,9 @@
         "direction": "down",
         "market": "美股股指期货"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国股权指数期货在唐纳德·特朗普总统表示将允许限制美国芯片出口的立法成为法律后开放更低.",
+      "translation_version": 3
     },
     {
       "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
@@ -142,7 +148,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
@@ -161,7 +168,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国国库市场在一年的最后几天的注意力将转向美联储最新政策会议的会议记录，因为交易在节日缩短的一周会逐渐减少。",
+      "translation_version": 3
     },
     {
       "title": "GOP Senator Schmitt Makes Case for Sanctions on Cuba, Not War",
