@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "交易商们正在对技术储备进行调用，预计在2027年初，当年的惨淡结束之后，将举行集会。",
+      "translation_version": 3
     },
     {
       "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
@@ -100,7 +102,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
@@ -119,7 +122,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "俄罗斯正在权衡限制向石油生产国支付汽车燃料的计划，因为财政部试图将更多的石油收入用于耗尽的雨季储备。",
+      "translation_version": 3
     },
     {
       "title": "Nigeria Plans $50 Billion Budget, Tax Cuts to Spur Growth",
@@ -138,7 +143,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
@@ -157,7 +163,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
@@ -176,7 +183,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国的股票在星期二继续下降，因为投资者正努力应对美国对古巴的军事打击的影响，以及中国可能因美国限制购买高能AI芯片的法律而遭到报复的风险。",
+      "translation_version": 3
     },
     {
       "title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
@@ -195,7 +204,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
@@ -214,7 +224,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着美国对古巴的打击和芯片出口管制的放松，由技术股主导的新兴市场股票从星期一的损失中回升。",
+      "translation_version": 3
     },
     {
       "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
@@ -233,7 +245,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
@@ -297,7 +310,9 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着投资者对唐纳德·特朗普总统袭击古巴的风险越来越焦虑，美国国债下跌，导致全球债券下降，引发了一场长期冲突，引发了通货膨胀和政府支出。",
+      "translation_version": 3
     },
     {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
@@ -337,7 +352,8 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
@@ -381,7 +397,9 @@
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "股市对美国在网络安全风险中控制人工智能模型开发者的更积极做法表示担忧。 债券收益率上升了。",
+      "translation_version": 3
     },
     {
       "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
