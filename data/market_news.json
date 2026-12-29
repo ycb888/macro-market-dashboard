@@ -1,69 +1,126 @@
 {
-  "checked_at": "2026-12-29T17:32:46Z",
-  "collected_at": "2026-12-29T17:32:46Z",
+  "checked_at": "2026-12-29T22:51:01Z",
+  "collected_at": "2026-12-29T22:51:01Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
-      "latest_published_at": "2026-12-29T17:11:52Z"
+      "last_success_at": "2026-12-29T22:51:01Z",
+      "latest_published_at": "2026-12-29T22:20:55Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-29T16:22:52Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
-      "latest_published_at": "2026-12-29T17:12:46Z"
+      "last_success_at": "2026-12-29T22:51:01Z",
+      "latest_published_at": "2026-12-29T21:40:32Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-29T16:18:28Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
-      "latest_published_at": "2026-12-29T17:09:57Z"
+      "last_success_at": "2026-12-29T22:51:01Z",
+      "latest_published_at": "2026-12-29T22:06:58Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-29T17:32:46Z",
+      "last_success_at": "2026-12-29T22:51:01Z",
       "latest_published_at": "2026-12-29T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-29T22:20:55Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks were poised to fall as concerns over potential US curbs on artificial intelligence model developers to address cybersecurity risks stoked fresh doubts about the durability of one of the hottest trades of the year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "亚太股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+      "published_at": "2026-12-29T17:58:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+      "published_at": "2026-12-29T17:42:24Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
@@ -81,9 +138,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "交易商们正在对技术储备进行调用，预计在2027年初，当年的惨淡结束之后，将举行集会。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
@@ -102,8 +159,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
@@ -122,9 +179,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "俄罗斯正在权衡限制向石油生产国支付汽车燃料的计划，因为财政部试图将更多的石油收入用于耗尽的雨季储备。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Nigeria Plans $50 Billion Budget, Tax Cuts to Spur Growth",
@@ -163,18 +220,18 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
-      "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
+      "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
       "published_at": "2026-12-29T13:41:04Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks continued to drift lower on Tuesday as investors grappled with the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
+      "facts": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -183,9 +240,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "美国的股票在星期二继续下降，因为投资者正努力应对美国对古巴的军事打击的影响，以及中国可能因美国限制购买高能AI芯片的法律而遭到报复的风险。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
@@ -204,8 +259,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
@@ -224,9 +279,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "随着美国对古巴的打击和芯片出口管制的放松，由技术股主导的新兴市场股票从星期一的损失中回升。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
@@ -245,8 +300,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
@@ -297,7 +352,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US Treasuries dropped, leading a decline in global bonds as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.",
+      "facts": "US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -310,9 +365,7 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal",
-      "facts_zh": "随着投资者对唐纳德·特朗普总统袭击古巴的风险越来越焦虑，美国国债下跌，导致全球债券下降，引发了一场长期冲突，引发了通货膨胀和政府支出。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
@@ -336,14 +389,14 @@
       "translation_version": 3
     },
     {
-      "title": "Gold Edges Lower as Treasury Yields Climb Over Cuba Attack",
+      "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
       "published_at": "2026-12-29T00:07:45Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold edged lower as Treasury yields rose on concerns that American airstrikes against Cuba will impact the US fiscal outlook and stoke inflation.",
+      "category": "markets",
+      "facts": "Gold fell as Treasury yields rose on concerns that American airstrikes against Cuba will impact the US fiscal outlook and stoke inflation.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -352,8 +405,11 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "down",
+        "market": "黄金"
+      },
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
@@ -363,7 +419,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil edged up as attacks against shipping in the Middle East highlighted the continuing risk to supplies, with US-Iran diplomacy at an impasse following 10 months of war.",
+      "facts": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -372,12 +428,10 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "石油紧随中东航运受到的攻击，这凸显了供应继续面临的风险，美国-伊朗外交在10个月战争后陷入僵局。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
+      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-28T22:17:00Z",
       "feed": "bloomberg-markets",
@@ -393,13 +447,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "down",
-        "market": "美股"
-      },
-      "priority": "high",
       "facts_zh": "股市对美国在网络安全风险中控制人工智能模型开发者的更积极做法表示担忧。 债券收益率上升了。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
@@ -2367,68 +2417,6 @@
         "basis": "供需传导"
       },
       "facts_zh": "随着美国总统唐纳德·特朗普(DonaldTrump)表示他没有恢复对伊朗打击的近期计划，石油下降，缓解了对进一步供应中断的担忧.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-22T22:05:38Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Stocks rose on Wednesday in a tech-led rally as US economic data showed growth remains strong, with investors also cheering an agreement between the US and China to extend their trade truce to July 2027.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-      "published_at": "2026-12-22T21:32:03Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "乌克兰说，它成功地发射了一种新的国内生产的弹道导弹。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Trump Cornered Over Chip Curbs That Risk Global Blowback",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies",
-      "published_at": "2026-12-22T20:17:44Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Just as he planned on celebrating the holidays, President Donald Trump finds himself cornered — forced to choose between signing sweeping new AI-chip export restrictions meant to hit hard at China, risking blowback that could cripple US industry, or veto legislation that Congress passed…",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "正如他计划庆祝节日一样，唐纳德·特朗普总统发现自己陷入困境——被迫在签署旨在沉重打击中国的新AI-chip出口限制协议，冒着可能使美国工业瘫痪的打击回击风险，或者否决国会通过的立法之间作出选择. .",
       "translation_version": 3,
       "priority": "normal"
     },
