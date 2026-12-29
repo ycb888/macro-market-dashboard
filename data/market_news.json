@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "亚洲的股票已经准备好减少，因为美国可能会限制人工智能模型开发商应对网络安全风险，这令人对今年最热门的行业之一的持久性产生新的怀疑。",
+      "translation_version": 3
     },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
@@ -100,7 +102,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "一名纽约联邦法官暂时封锁了Kalshi公司、Coinbase全球公司和Kraken拥有的Bitnomial的单股“永久”期货交易。",
+      "translation_version": 3
     },
     {
       "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
@@ -119,7 +123,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
@@ -240,7 +245,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国股票在星期二结束了低价交易, 投资者担心美国对古巴的军事打击以及中国可能因美国限制购买高能AI芯片的法律而遭到报复。",
+      "translation_version": 3
     },
     {
       "title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
@@ -365,7 +372,9 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着投资者对唐纳德·特朗普总统袭击古巴可能导致长期冲突、助长通货膨胀和政府支出的风险日益焦虑，美国国债和其他主要债券市场下跌。",
+      "translation_version": 3
     },
     {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
@@ -409,7 +418,8 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
@@ -428,7 +438,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在霍尔木兹海峡，尽管通过水道的能源流量仍然强劲，但由于对船只的攻击仍在继续，每桶石油被滴入90美元以下。",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
