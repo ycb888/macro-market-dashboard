@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "欧洲股票将收益扩大到第八届会议，由全球人工智能综合体的垫款所解除。",
+      "translation_version": 3
     },
     {
       "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
@@ -100,7 +102,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "伊拉克在几个星期的时间里从叙利亚出口了第二批原油，利用陆路绕过波斯湾，定期袭击船只威胁到从该地区运输的有意义的恢复。",
+      "translation_version": 3
     },
     {
       "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
@@ -119,7 +123,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
@@ -142,7 +147,8 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
@@ -161,7 +167,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着圣诞节结束后在伦敦恢复贸易，铝与其他工业金属一起陷入低谷，美国对古巴的军事打击使投资者更加谨慎。",
+      "translation_version": 3
     },
     {
       "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
@@ -205,7 +213,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油紧随中东航运受到的攻击，这凸显了供应继续面临的风险，美国-伊朗外交在10个月战争后陷入僵局。",
+      "translation_version": 3
     },
     {
       "title": "Treasuries Decline, Stocks Steady as Tech Leads: Markets Wrap",
@@ -228,7 +238,8 @@
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
