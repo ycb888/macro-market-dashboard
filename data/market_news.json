@@ -85,7 +85,9 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "黄金随美元贬值而上升，贸易商预计美国对古巴的军事打击将产生有限的近期影响。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
@@ -104,7 +106,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在中东航运持续受袭的背景下，美国-伊朗外交获得的石油仍然陷入僵局。",
+      "translation_version": 3
     },
     {
       "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
@@ -127,7 +131,8 @@
         "direction": "up",
         "market": "亚太股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
@@ -146,7 +151,9 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "巴西的公债预计将在总统卢拉·达席尔瓦第四次任期结束时达到国内生产总值的92%，即使巴西政府达到了财政目标，这凸显出巴西新任财政部长所面临的挑战。",
+      "translation_version": 3
     },
     {
       "title": "How China Can Hit Back at US Over New AI Chip Curbs",
@@ -165,7 +172,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国国会通过立法，进一步限制中国获取先进的AI芯片和芯片制造设备，总统唐纳德·特朗普表示将允许它成为法律.",
+      "translation_version": 3
     },
     {
       "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
@@ -205,7 +214,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Cuba Cuts Diplomatic Ties With US After Airstrike on Havana",
@@ -244,7 +254,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在唐纳德·特朗普总统说不会阻止中国获取人工智能芯片的新立法之后，美国股票在星期一因地缘政治紧张局势升级而拖下水来。美国对古巴一家海军造船厂的袭击加剧了投资者的关切。",
+      "translation_version": 3
     },
     {
       "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
@@ -267,7 +279,9 @@
         "direction": "up",
         "market": "美元"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美元对主要货币升值，维持了当天早些时候的收益，因为美国对古巴的空袭刺激了对避风港的需求并沉没了更有风险的新兴市场资产。",
+      "translation_version": 3
     },
     {
       "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
@@ -520,7 +534,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油作为更强劲的美元而沉入薄薄的贸易中，缓解了地缘政治风险，其中包括美国对古巴一个军事地点的空袭和中东正在发生的油轮袭击。",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
@@ -543,7 +559,9 @@
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "激烈的地缘政治敌对行动刺激了市场，美国对古巴发动了空袭，世界两个最大经济体之间的贸易紧张局势不断升级，在抬起一美元的同时，股票、新兴资产和隐蔽性降低。",
+      "translation_version": 3
     },
     {
       "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Ties",
@@ -562,7 +580,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国总统唐纳德·特朗普表示，他将允许中国获取人工智能芯片的新限制成为法律，这一步骤有可能进一步限制Nvidia公司,ASML控股NV等公司在贸易不断升级的同时保持在亚洲国家立足地的努力.",
+      "translation_version": 3
     },
     {
       "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
