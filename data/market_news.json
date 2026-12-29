@@ -1,69 +1,172 @@
 {
-  "checked_at": "2026-12-28T18:12:08Z",
-  "collected_at": "2026-12-28T18:12:08Z",
+  "checked_at": "2026-12-29T01:52:08Z",
+  "collected_at": "2026-12-29T01:52:08Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
-      "latest_published_at": "2026-12-28T17:44:00Z"
+      "last_success_at": "2026-12-29T01:52:08Z",
+      "latest_published_at": "2026-12-29T00:07:45Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-28T13:32:37Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
-      "latest_published_at": "2026-12-28T17:38:07Z"
+      "last_success_at": "2026-12-29T01:52:08Z",
+      "latest_published_at": "2026-12-28T23:32:25Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-28T09:25:52Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
-      "latest_published_at": "2026-12-28T16:36:02Z"
+      "last_success_at": "2026-12-29T01:52:08Z",
+      "latest_published_at": "2026-12-29T00:08:40Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-28T18:12:08Z",
+      "last_success_at": "2026-12-29T01:52:08Z",
       "latest_published_at": "2026-12-21T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+      "published_at": "2026-12-29T00:07:45Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Gold rose as the dollar slipped, with traders expecting limited near-term repercussions from US military strikes on Cuba.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "贵金属",
+        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
+        "watch": "10 年期实际收益率、美元与黄金期货",
+        "basis": "实际利率"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "黄金"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 29",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+      "published_at": "2026-12-28T23:08:52Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil gained as US-Iran diplomacy remained deadlocked against a backdrop of sustained attacks on shipping in the Middle East.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-28T22:17:00Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Asian stocks rose for the first time in three sessions as technology companies rallied and initial concerns over the fallout from US airstrikes on Cuba eased. The dollar fell along with Treasuries as haven demand ebbed.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "亚太股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "up",
+        "market": "亚太股市"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+      "published_at": "2026-12-28T20:21:17Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "How China Can Hit Back at US Over New AI Chip Curbs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
+      "published_at": "2026-12-28T18:44:05Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "The US Congress has passed legislation that will further restrict China’s access to advanced AI chips and chipmaking equipment, and President Donald Trump has said he’ll allow it to become law.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "半导体及供应链",
+        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
+        "watch": "税率、覆盖范围、生效时间及豁免条款",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
@@ -93,7 +196,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US natural gas futures plunged by 15%, the biggest decline since early February as forecasts shifted to show substantially warmer weather in the coming weeks.",
+      "facts": "US natural gas futures plunged by as much as 15%, the biggest one-day decline since early February as forecasts shifted to show substantially warmer weather in the coming weeks.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -102,8 +205,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Cuba Cuts Diplomatic Ties With US After Airstrike on Havana",
@@ -122,18 +224,18 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "US Stocks Fall as Trump Says He Won’t Veto Curbs on Chip Exports",
+      "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
       "published_at": "2026-12-28T09:37:00Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks slipped on Monday on worries about escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to the concerns.",
+      "facts": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -142,38 +244,30 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "reported_move": {
-        "direction": "down",
-        "market": "美股"
-      },
-      "priority": "normal",
-      "facts_zh": "在唐纳德·特朗普总统说不会阻止中国获取人工智能芯片的新立法之后，美国储备在星期一因担心地缘政治紧张局势升级而滑落。美国对古巴一家海军造船厂的袭击加剧了人们的担忧。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
-      "title": "Dollar Jumps on Cuba Airstrike, Sinking Riskier EM Assets",
+      "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
       "published_at": "2026-12-28T08:29:24Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The US dollar jumped after President Donald Trump launched an airstrike on military sites in Cuba, fueling demand for havens and sinking riskier emerging-market assets.",
+      "category": "markets",
+      "facts": "The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
+        "market": "美元",
+        "summary": "关注报道中的走势能否延续。",
+        "watch": "对应指数、板块广度与收盘表现",
+        "basis": "后续方向待确认"
       },
       "reported_move": {
         "direction": "up",
         "market": "美元"
       },
-      "priority": "normal",
-      "facts_zh": "美元在唐纳德·特朗普总统对古巴的军事地点发动空袭后猛增，激起了对避风港的需求，使风险更大的新兴市场资产下沉.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
@@ -192,8 +286,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
@@ -254,9 +348,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal",
       "facts_zh": "菲律宾中央银行计划终止一项措施，帮助防止临时债券市场损失侵蚀贷款人的监管资本，据熟悉此事的人说。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
@@ -296,9 +390,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
       "facts_zh": "粮食期货令人们担心美国限制中国获得先进芯片的立法会威胁到世界两个最大经济体之间的农业贸易。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -401,13 +495,13 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
+      "facts_zh": "美国总统特朗普说，美国对古巴发动了一次“精确打击 ” 之后，随着美元升值和股票滑落，黄金贬值。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal",
-      "facts_zh": "美国总统特朗普说，美国对古巴发动了一次“精确打击 ” 之后，随着美元升值和股票滑落，黄金贬值。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 28",
@@ -417,7 +511,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that include a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
+      "facts": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -426,9 +520,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "石油作为较强的美元而沉浸在薄薄的贸易中，缓解了地缘政治风险，其中包括美国对古巴一个军事地点的空袭以及中东的油轮持续袭击。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
@@ -438,7 +530,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "Flaring geopolitical hostility jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
+      "facts": "Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -451,9 +543,7 @@
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high",
-      "facts_zh": "强烈的地缘政治敌意刺激了市场，美国对古巴发动了空袭，世界两个最大经济体之间的贸易紧张关系不断升级，在抬高美元的同时，它们提供了股票、新兴资产和低迷。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Ties",
@@ -463,7 +553,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
-      "facts": "US President Donald Trump said he’ll allow new restrictions on China’s ability to access artificial intelligence chips to become law, threatening to further limit efforts by firms including Nvidia Corp. and ASML Holding NV to maintain a foothold in the Asian nation and escalate trade hostilities…",
+      "facts": "US President Donald Trump said he’ll allow new restrictions on China’s access to artificial intelligence chips to become law, a step that threatens to further limit efforts by Nvidia Corp., ASML Holding NV and other companies to maintain a foothold in the Asian nation while escalating trade…",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -472,9 +562,7 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "facts_zh": "美国总统唐纳德·特朗普表示，他将允许中国获取人工智能芯片能力的新限制成为法律，威胁进一步限制包括Nvidia公司和ASML控股NV在内的公司在亚洲国家维持立足点的努力，并使贸易敌对升级.",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
@@ -2468,177 +2556,6 @@
       },
       "translation_version": 3,
       "priority": "normal"
-    },
-    {
-      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-      "published_at": "2026-12-21T23:45:50Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Gold slid as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest-rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "translation_version": 3,
-      "reported_move": {
-        "direction": "down",
-        "market": "黄金"
-      },
-      "priority": "normal"
-    },
-    {
-      "title": "ASML Warns New US Export Curbs May Worsen Chip Shortages",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
-      "published_at": "2026-12-21T23:09:45Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "ASML Holding NV warned that new US restrictions on exports of chipmaking equipment to China could worsen semiconductor shortages around the world as the European Union vowed to press Washington for exemptions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "ASML Holding NV警告说，美国对向中国出口芯片制造设备的新限制可能会加剧世界各地的半导体短缺，因为欧盟发誓要向华盛顿施压要求豁免.",
-      "translation_version": 3
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 22",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-      "published_at": "2026-12-21T23:02:32Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil rose more than 3% as attacks on tankers near the Strait of Hormuz ramped up amid thin trading ahead of the Christmas holiday.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
-      "published_at": "2026-12-21T23:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
-      "published_at": "2026-12-21T23:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Even as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-21T22:06:56Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Stocks fell on concern that tighter US rules on chip exports to China could risk a blowback that slows down the artificial-intelligence boom.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "reported_move": {
-        "direction": "down",
-        "market": "报道所涉股市"
-      },
-      "priority": "normal",
-      "facts_zh": "股市担心美国对中国出口芯片的更严格规则可能会有回击的风险，从而减缓人工智能的繁荣。",
-      "translation_version": 3
-    },
-    {
-      "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
-      "published_at": "2026-12-21T21:34:48Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "Congress passed tougher restrictions on China’s ability to access artificial intelligence chips and advanced chipmaking equipment, sending to President Donald Trump a measure that marks a major escalation of US export controls in a move that risks reprisal by Beijing.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "国会对中国获取人工智能芯片和先进芯片制造设备的能力采取了更严厉的限制措施，向唐纳德·特朗普总统发出了一项标志着美国出口管制大幅升级的措施，此举有可能遭到北京的报复。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
-      "published_at": "2026-12-21T20:50:07Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "New Zealand’s battered currency, which hit a 17-year low last week, is complicating the Reserve Bank’s fight against inflation, Governor Anna Breman said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "priority": "normal",
-      "translation_version": 3
     },
     {
       "title": "EU natural gas storage levels are the lowest since 2012",
