@@ -81,7 +81,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -100,7 +101,8 @@
         "watch": "政策措辞、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Ukrainians hope for respite ahead of new year ceasefire",
@@ -119,7 +121,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "俄罗斯和乌克兰在两天的停火生效前进行了致命袭击，以纪念新的一年。",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
