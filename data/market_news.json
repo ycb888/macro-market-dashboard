@@ -81,7 +81,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "伏洛季米尔·泽连斯基总统星期三说，俄罗斯在规定开始短短的新年停火之前数小时，就向乌克兰发射了一枚空射的金扎尔弹道导弹，作为大规模空袭的一部分。",
+      "translation_version": 3
     },
     {
       "title": "Indonesia Brokerage CEO Detained in Widening Crackdown on Stock Manipulation",
@@ -100,7 +102,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "印度尼西亚警方拘留了PT Supra Sekuritas Indonesia经纪公司的首席执行官，作为控股案的18名嫌疑人之一，加大了对金融渎职行为的镇压力度，以防止该国被定为不可投资。",
+      "translation_version": 3
     },
     {
       "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
@@ -119,7 +123,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着国有炼油厂重新进入货币市场，其他进口商也加大了美元收购力度，印度卢比的亏损将持续25年时间最长。",
+      "translation_version": 3
     },
     {
       "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
@@ -138,7 +144,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "土耳其的市场监管机构对上市公司提出了额外的披露要求，以解决全球指数提供者MSCI Inc.对所有权透明度的关切。",
+      "translation_version": 3
     },
     {
       "title": "Spanish Inflation Slows to Nine-Month Low in Final 2026 Take",
@@ -157,7 +165,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
@@ -180,7 +189,9 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Cupid Ltd.是印度安全套和其他性健康产品的制造者，由于衍生品的推出，交易商有了新的赌注方式来对付世界上表现最好的保健储备之一，因此损失了近四分之一的市场价值。",
+      "translation_version": 3
     },
     {
       "title": "Japan’s Takaichi Touts Stock Gain Benefits for Wider Economy",
@@ -203,7 +214,9 @@
         "direction": "up",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "日本首相高一山(Sanae Takaichi)强调了股价上涨和公司收入强劲所带来的更广泛的经济利益，表示在东京证券交易所年终闭幕式上，增加的税收可以引导回社会.",
+      "translation_version": 3
     },
     {
       "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
@@ -222,7 +235,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "印度最大的两家国营炼油厂(Indian Oil Corp.)和Bharat石油公司(Bharat Petroleum Corp. )，据熟悉此事的人说，现在正在从公开市场采购它们需要的所有原油。",
+      "translation_version": 3
     },
     {
       "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
@@ -241,7 +256,8 @@
         "watch": "公司公告、行业指数及相对表现",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
@@ -264,7 +280,9 @@
         "direction": "up",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "黄金上升，弥补了上届会议的一些损失，因为投资者在星期三晚些时候到期的美联储会议会议记录之前就占据了位置。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 30",
@@ -283,7 +301,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油大量减少，因为贸易商看到中东发生的一连串船只袭击，有一份报告显示，美国的库存大幅增加。",
+      "translation_version": 3
     },
     {
       "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
@@ -302,7 +322,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
