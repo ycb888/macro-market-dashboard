@@ -1,78 +1,135 @@
 {
-  "checked_at": "2026-12-29T22:51:01Z",
-  "collected_at": "2026-12-29T22:51:01Z",
+  "checked_at": "2026-12-30T03:30:59Z",
+  "collected_at": "2026-12-30T03:30:59Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
-      "latest_published_at": "2026-12-29T22:20:55Z"
+      "last_success_at": "2026-12-30T03:30:59Z",
+      "latest_published_at": "2026-12-30T03:03:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
+      "last_success_at": "2026-12-30T03:30:59Z",
       "latest_published_at": "2026-12-29T16:22:52Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
-      "latest_published_at": "2026-12-29T21:40:32Z"
+      "last_success_at": "2026-12-30T03:30:59Z",
+      "latest_published_at": "2026-12-30T03:00:25Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
-      "latest_published_at": "2026-12-29T16:18:28Z"
+      "last_success_at": "2026-12-30T03:30:59Z",
+      "latest_published_at": "2026-12-30T03:24:29Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
-      "latest_published_at": "2026-12-29T22:06:58Z"
+      "last_success_at": "2026-12-30T03:30:59Z",
+      "latest_published_at": "2026-12-30T03:24:29Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
+      "last_success_at": "2026-12-30T03:30:59Z",
       "latest_published_at": "2026-12-09T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
+      "last_success_at": "2026-12-30T03:30:59Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
+      "last_success_at": "2026-12-30T03:30:59Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
+      "last_success_at": "2026-12-30T03:30:59Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-29T22:51:01Z",
+      "last_success_at": "2026-12-30T03:30:59Z",
       "latest_published_at": "2026-12-29T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap",
+      "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+      "published_at": "2026-12-30T03:03:43Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "corporate",
+      "facts": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "三星电子",
+        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
+        "watch": "公司公告、行业指数及相对表现",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "published_at": "2026-12-29T23:32:32Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 30",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+      "published_at": "2026-12-29T23:13:09Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-29T22:20:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Asian stocks were poised to fall as concerns over potential US curbs on artificial intelligence model developers to address cybersecurity risks stoked fresh doubts about the durability of one of the hottest trades of the year.",
+      "facts": "Asian equities were mixed on the final trading day of the year for many regional markets as the enthusiasm for the artificial intelligence trade that marked early 2026 gave way to uncertainty over potential curbs on the technology.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -81,9 +138,7 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
-      "facts_zh": "亚洲的股票已经准备好减少，因为美国可能会限制人工智能模型开发商应对网络安全风险，这令人对今年最热门的行业之一的持久性产生新的怀疑。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
@@ -102,9 +157,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "一名纽约联邦法官暂时封锁了Kalshi公司、Coinbase全球公司和Kraken拥有的Bitnomial的单股“永久”期货交易。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
@@ -123,8 +178,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
@@ -245,9 +300,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high",
       "facts_zh": "美国股票在星期二结束了低价交易, 投资者担心美国对古巴的军事打击以及中国可能因美国限制购买高能AI芯片的法律而遭到报复。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
@@ -368,13 +423,13 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
+      "facts_zh": "随着投资者对唐纳德·特朗普总统袭击古巴可能导致长期冲突、助长通货膨胀和政府支出的风险日益焦虑，美国国债和其他主要债券市场下跌。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "美债价格"
       },
-      "priority": "normal",
-      "facts_zh": "随着投资者对唐纳德·特朗普总统袭击古巴可能导致长期冲突、助长通货膨胀和政府支出的风险日益焦虑，美国国债和其他主要债券市场下跌。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
@@ -414,12 +469,12 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 29",
@@ -438,9 +493,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "在霍尔木兹海峡，尽管通过水道的能源流量仍然强劲，但由于对船只的攻击仍在继续，每桶石油被滴入90美元以下。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
@@ -2326,109 +2381,6 @@
         "basis": "待确认"
       },
       "facts_zh": "随着美国芯片出口限制的重新不确定性降低，整个金融市场的风险胃口下降，而混合经济数据几乎没有改变美联储进一步提高利率的预期。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
-      "published_at": "2026-12-23T02:04:54Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "priority": "high",
-      "facts_zh": "2027年末，台湾央行的利率再次增长，市场现在已完全定价，这与上星期政策决定之前的转变不同，当时人们的预期主要集中于一次性涨息。",
-      "translation_version": 3
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
-      "published_at": "2026-12-23T00:01:37Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "当大多数东西越来越贵时，电视就变得更有价值了。为什么呢?",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-      "published_at": "2026-12-22T23:55:51Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold fluctuated as investors assessed the Federal Reserve’s interest-rate outlook following a fresh reading on US inflation.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "贵金属",
-        "summary": "实际利率下行通常降低持有黄金的机会成本，美元走强则可能抵消支撑。",
-        "watch": "10 年期实际收益率、美元与黄金期货",
-        "basis": "实际利率"
-      },
-      "priority": "high",
-      "translation_version": 3
-    },
-    {
-      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
-      "published_at": "2026-12-22T23:20:13Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 23",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
-      "published_at": "2026-12-22T23:02:40Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil fell as US President Donald Trump signaled he had no near-term plan to resume strikes on Iran, easing fears of further supply disruptions.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "随着美国总统唐纳德·特朗普(DonaldTrump)表示他没有恢复对伊朗打击的近期计划，石油下降，缓解了对进一步供应中断的担忧.",
       "translation_version": 3,
       "priority": "normal"
     },
