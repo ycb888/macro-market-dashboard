@@ -81,7 +81,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "这些袭击是在莫斯科和基辅之间将进行大规模囚犯交换时发生的。",
+      "translation_version": 3
     },
     {
       "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
@@ -100,7 +102,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中东石油的秘密货物转移正在整个区域进一步寻找家园，因为尽管伊朗本月对油轮发动了一些最猛烈的袭击，但保持油桶流动的关键行动却在扩大。",
+      "translation_version": 3
     },
     {
       "title": "Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt",
@@ -119,7 +123,8 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
@@ -138,7 +143,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "尼日利亚央行预计政府债券收益率会下降，奈拉在2027年会增强，因为通胀放缓和外汇储备增加为货币政策进一步放松创造了空间.",
+      "translation_version": 3
     },
     {
       "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
@@ -157,7 +164,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "洲际交易所(Intercontinual Exchange Inc.)正在启动一个与世界最重要的经济数据发布相关的新期货市场，加入竞争以吸引想直接赌注美国通货膨胀和就业报告的机构投资者。",
+      "translation_version": 3
     },
     {
       "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
@@ -176,7 +185,8 @@
         "watch": "布伦特油价、船运通行与产量公告",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
@@ -195,7 +205,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "ECB’s Kocher Says Cutting Deficits Is Key Answer to Bond Jitters",
@@ -214,7 +225,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲有解决债券市场焦虑的工具，但缓和关切的关键在于政府，根据欧洲中央银行理事会成员马丁·科彻(Martin Kocher)的说法，政府需要加紧努力减少预算赤字。",
+      "translation_version": 3
     },
     {
       "title": "Ukraine News: Russia Launches Massive Air Strike Ahead of New Year Truce",
@@ -233,7 +246,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "俄罗斯发射了一枚空中发射的金扎尔弹道导弹，作为在规定开始短暂的新年停火前数小时对乌克兰进行大规模打击的一部分。",
+      "translation_version": 3
     },
     {
       "title": "Indonesia Brokerage CEO Detained in Widening Crackdown on Stock Manipulation",
@@ -426,7 +441,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "黄金在损失两天后挥霍，追踪在美联储会议纪要之前跨市场的低调移动，这些会议记录可以引导对利率政策的期望。",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 30",
@@ -470,7 +487,9 @@
         "direction": "down",
         "market": "科技股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "股本在星期三延长了损失，因为技术股份下降，投资者等待美联储最近一次政策会议公布有关美国利率前景的线索。",
+      "translation_version": 3
     },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
