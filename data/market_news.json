@@ -81,7 +81,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
@@ -100,7 +101,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "ExonMobil Holdings Corp.)被设定为老练的石油贸易商Matt Tucker为天然气和电力贸易的全球负责人，据直接了解这些动作的人称，该公司正努力增加收入和解决高消耗问题。",
+      "translation_version": 3
     },
     {
       "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
@@ -123,7 +126,9 @@
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "星期四股票的减少使S&P 500降到了一个在届会结束时到期的大型选项位置，有可能使本已微薄的年终交易更加不稳定。",
+      "translation_version": 3
     },
     {
       "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
@@ -224,7 +229,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -579,7 +585,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
@@ -640,7 +647,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油正在关闭2026年，另一个热点是，在交易的最后一天，美国可能恢复对伊朗的攻击，这导致市场陷入更大的地缘政治动荡，即使预测者预测新年供应过量。",
+      "translation_version": 3
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -683,7 +692,8 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
