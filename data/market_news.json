@@ -81,7 +81,8 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
@@ -228,7 +229,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -289,7 +291,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "新兴市场股票指数显示，在2026年接近尾声时，年收益为第四次直线增长，尽管油价暴涨预示着新的风险。",
+      "translation_version": 3
     },
     {
       "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
@@ -688,7 +692,8 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
