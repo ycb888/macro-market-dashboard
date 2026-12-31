@@ -1,69 +1,261 @@
 {
-  "checked_at": "2026-12-31T07:44:11Z",
-  "collected_at": "2026-12-31T07:44:11Z",
+  "checked_at": "2026-12-31T14:39:42Z",
+  "collected_at": "2026-12-31T14:39:42Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
-      "latest_published_at": "2026-12-31T07:23:51Z"
+      "last_success_at": "2026-12-31T14:39:42Z",
+      "latest_published_at": "2026-12-31T14:16:43Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
-      "latest_published_at": "2026-12-31T05:00:00Z"
+      "last_success_at": "2026-12-31T14:39:42Z",
+      "latest_published_at": "2026-12-31T11:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
-      "latest_published_at": "2026-12-31T04:32:03Z"
+      "last_success_at": "2026-12-31T14:39:42Z",
+      "latest_published_at": "2026-12-31T14:08:00Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
-      "latest_published_at": "2026-12-31T07:20:23Z"
+      "last_success_at": "2026-12-31T14:39:42Z",
+      "latest_published_at": "2026-12-31T12:06:55Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
-      "latest_published_at": "2026-12-31T07:20:23Z"
+      "last_success_at": "2026-12-31T14:39:42Z",
+      "latest_published_at": "2026-12-31T13:29:33Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
+      "last_success_at": "2026-12-31T14:39:42Z",
       "latest_published_at": "2026-12-30T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
+      "last_success_at": "2026-12-31T14:39:42Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
+      "last_success_at": "2026-12-31T14:39:42Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
+      "last_success_at": "2026-12-31T14:39:42Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-31T07:44:11Z",
+      "last_success_at": "2026-12-31T14:39:42Z",
       "latest_published_at": "2026-12-30T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs",
+      "published_at": "2026-12-31T14:08:00Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "geopolitics",
+      "facts": "Chile will raise concerns with US authorities over Donald Trump’s new tariffs on refined copper as President José Antonio Kast’s government seeks to safeguard access to one of its key export markets.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bearish",
+        "market": "受影响进出口板块",
+        "summary": "新增贸易壁垒可能压缩受影响企业的利润或可销售市场。",
+        "watch": "适用清单、豁免条款与企业收入敞口",
+        "basis": "情景研判"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
+      "published_at": "2026-12-31T13:33:06Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Applications for US unemployment benefits remained near historic lows last week as disruptions to state unemployment insurance systems from cyberattacks continued to cloud the numbers.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "就业 / 利率",
+        "summary": "就业放缓可能压低短端收益率。若失业率同时走高，需留意消费与盈利风险。",
+        "watch": "新增就业、工资、失业率及前值修订",
+        "basis": "增长预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+      "published_at": "2026-12-31T12:44:18Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Stock futures fell on Thursday morning as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. Advancing Treasury yields added to pressure on…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/petronet-renews-force-majeure-as-qatar-lng-supplies-uncertain",
+      "published_at": "2026-12-31T12:12:12Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Petronet LNG Ltd. has issued a fresh force majeure notice to QatarEnergy after it did not receive any communication on the resumption of liquefied natural gas supplies from the Middle Eastern producer.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "published_at": "2026-12-31T11:25:36Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "facts_zh": "在双方发动致命袭击后，停火将持续到1月1日晚。",
+      "translation_version": 3,
+      "priority": "normal"
+    },
+    {
+      "title": "How the US Economy, Job Market and Inflation Look Heading Into 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
+      "published_at": "2026-12-31T11:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The US economy appears to be heading into 2027 on solid footing, though volatility in financial markets has underscored the risks it faces in the new year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+      "published_at": "2026-12-31T10:42:28Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Emerging-market stocks headed for a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years",
+      "published_at": "2026-12-31T10:27:29Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The 10-year yield is set to finish the year above 5% for the first time since 2001.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美债 / 美元",
+        "summary": "短端对政策预期更敏感，长端还受供给和期限溢价影响。对照不同期限判断资金流向。",
+        "watch": "2 年及 10 年期美债收益率、期限利差",
+        "basis": "利率传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Zambia Inflation Quickens on Weaker Kwacha, Return of Fuel VAT",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/zambia-inflation-quickens-on-weaker-kwacha-return-of-fuel-vat",
+      "published_at": "2026-12-31T09:19:20Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Zambia’s annual inflation rate rose for a third consecutive month in December, as a weaker kwacha and the re-instatement of value-added tax on petroleum products fanned price growth.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+      "published_at": "2026-12-31T08:37:14Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "French stocks dropped and UK shares edged higher in thin trading as the European benchmark wrapped up its fourth straight year of gains near record levels.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "欧洲股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "normal"
+    },
     {
       "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
@@ -82,27 +274,6 @@
         "basis": "市场广度"
       },
       "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-      "published_at": "2026-12-31T06:49:42Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "在双方发动致命袭击后，停火将持续到1月1日晚。",
       "translation_version": 3
     },
     {
@@ -134,7 +305,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Indian stocks are set to end a decade-long streak of annual gains, as a late-year recovery proves insufficient to negate the fallout from foreign capital flight, trade tensions and elevated oil prices.",
+      "facts": "Indian stocks snapped a decade-long winning streak as a late-year recovery proved insufficient to offset the fallout from foreign capital flight, trade tensions and elevated oil prices.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -143,8 +314,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "印度的股票将结束长达十年的年收益，因为晚年的复苏不足以抵消外国资本外逃、贸易紧张和油价上涨所带来的后果。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -175,7 +344,7 @@
       "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
       "published_at": "2026-12-31T04:52:25Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-politics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "geopolitics",
@@ -220,7 +389,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, capping a turbulent 18 months for the metal that has seen massive quantities drawn to the US at the expense of supplies elsewhere.",
+      "facts": "The Trump administration announced a 15% tariff on imports of refined copper from Jan. 1, ending more than a year of uncertainty that has upended global metal flows, and raising the prospect of a renewed scramble for copper outside of the US.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -229,8 +398,6 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "facts_zh": "特朗普政府将会对1月1日的精炼铜进口征收15%的关税，为大量提炼到美国的金属加盖了18个月的动荡期，而后者却牺牲了其他地方的供应。",
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -304,7 +471,7 @@
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.",
+      "facts": "Gold is headed for its biggest annual loss since 2013, capping a tumultuous year in which war in the Middle East, a global shift toward tighter monetary policy and the unraveling of artificial intelligence bets fueled an extraordinary reversal for precious metals.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -313,8 +480,6 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "黄金正走向2013年以来最大的年度亏损，使美国-伊朗战争、人工智能赌注的破灭以及全球向紧缩货币政策的转变为贵金属的异常逆转火上浇油。",
-      "translation_version": 3,
       "priority": "high"
     },
     {
@@ -339,14 +504,14 @@
       "priority": "normal"
     },
     {
-      "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
+      "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
       "published_at": "2026-12-30T23:01:59Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply.",
+      "facts": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -355,7 +520,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -379,14 +543,14 @@
       "priority": "normal"
     },
     {
-      "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+      "title": "Oil Surge Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-30T22:16:28Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and other metals climbed after the US announced new import tariffs.",
+      "facts": "US stocks and Treasuries fell as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -395,13 +559,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "reported_move": {
-        "direction": "up",
-        "market": "原油"
-      },
-      "priority": "high",
-      "facts_zh": "原油猛增，美国股票指数期货滑落，因为据报道，唐纳德·特朗普总统正在权衡对伊朗的重新军事打击，增加了地缘政治风险。美国宣布新的进口关税后，铜和其他金属攀升。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
@@ -2152,236 +2310,6 @@
       "facts_zh": "拥有达维多夫香烟和布卢瓦佩斯的帝国品牌公司将是英国最新一家离开FTSE 100的大型公司.",
       "translation_version": 3,
       "priority": "normal"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-      "published_at": "2026-12-24T14:22:48Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "markets",
-      "facts": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "这些恒星，类似彩色，闪烁的装饰物，被钱德拉天文台通过气体和尘埃云探测到闪耀.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-      "published_at": "2026-12-24T13:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The recession signal that’s flaring in one of the riskiest corners of the US corporate-bond market is likely sending a false alarm on the economy, say analysts at firms including Boston Consulting Group.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "信用市场",
-        "summary": "再融资成本上升时，浮息借款人的偿付压力可能先反映在低评级债券上。",
-        "watch": "高收益债与投资级债利差、违约率",
-        "basis": "信用传导"
-      },
-      "priority": "normal",
-      "facts_zh": "美国企业债券市场风险最大的一个角落正在爆发衰退信号，这可能会给经济带来假警报，比如波士顿咨询集团等公司的分析家们。",
-      "translation_version": 3
-    },
-    {
-      "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
-      "published_at": "2026-12-24T12:44:06Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "US equity-index futures rise as major tech stocks advance. Contracts on the S&P 500 Index are up 0.2% at 7:28 a.m in New York.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "priority": "normal",
-      "facts_zh": "美国股本指数期货随着主要科技股票的推进而上升。 纽约S&P500指数的合同在早上7点28分上升了0.2%。",
-      "translation_version": 3
-    },
-    {
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
-      "published_at": "2026-12-24T12:35:23Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
-      "published_at": "2026-12-24T12:22:55Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "当局表示，俄罗斯和乌克兰之间似乎正在维持两天的圣诞节停火。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
-      "published_at": "2026-12-24T11:39:33Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "A series of unusually large transactions in Intercontinental Exchange Inc. bond futures contracts has baffled market participants.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关市场",
-        "summary": "这条报道涉及市场走势或资金流向，方向还需结合对应资产的实际表现。",
-        "watch": "主要指数、成交量、信用利差",
-        "basis": "待确认"
-      },
-      "facts_zh": "洲际交易所公司债券期货合同中的一系列异常大的交易使市场参与者感到困惑。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-      "published_at": "2026-12-24T11:13:44Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency’s long-term security.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "priority": "normal",
-      "facts_zh": "比特币在油价回升和技术份额回升时有所进步，从而解除了风险欲望，扩大了因担心密码货币长期安全而引发的出售量的适度回升。",
-      "translation_version": 3
-    },
-    {
-      "title": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
-      "published_at": "2026-12-24T11:00:00Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "The US sanctioned a privately owned Cuban company for the first time, sowing fears among members of the island’s nascent entrepreneurial class that they’re being dragged into Washington’s maximum-pressure campaign.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "美国首次制裁了一家私人拥有的古巴公司，在岛上新生的企业家阶层成员中散布恐惧，他们被拖入华盛顿的最大压力运动中。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-      "published_at": "2026-12-24T10:31:09Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global commerce and lifting investor appetite for riskier assets.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "报道所涉股市",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "facts_zh": "新兴市场的股票和货币随着美国和中国同意将其贸易休战延长了六个月，缓解了对全球商业的担忧并解除了投资者对风险更大的资产的胃口。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "ECB Having Lone Female Rate Setter Is Disgraceful, Schnabel Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/ecb-having-lone-female-rate-setter-is-disgraceful--schnabel-says",
-      "published_at": "2026-12-24T09:43:29Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Outgoing European Central Bank Executive Board member Isabel Schnabel decried the further decline in female representation at the institution, according to an interview with Frankfurter Allgemeine Zeitung.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地债券 / 汇率",
-        "summary": "政策变化通过利差影响汇率和企业融资成本，方向取决于决定相对市场预期的差异。",
-        "watch": "央行声明、当地短债和汇率",
-        "basis": "政策传导"
-      },
-      "facts_zh": "根据对Frankfurter Allgemeine Zeitung的采访，即将离任的欧洲中央银行执行董事Isabel Schnabel谴责该机构女性代表人数的进一步下降。",
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-      "published_at": "2026-12-24T07:48:00Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "乌克兰人希望春天以来的第一次全国停战会在另一年战争结束时带来一些缓解.",
-      "translation_version": 3
     },
     {
       "title": "Personal Income and Outlays, November 2026",
