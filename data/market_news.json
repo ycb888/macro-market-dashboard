@@ -1,78 +1,78 @@
 {
-  "checked_at": "2026-12-31T21:04:24Z",
-  "collected_at": "2026-12-31T21:04:24Z",
+  "checked_at": "2026-12-31T21:50:12Z",
+  "collected_at": "2026-12-31T21:50:12Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
-      "latest_published_at": "2026-12-31T20:43:19Z"
+      "last_success_at": "2026-12-31T21:50:12Z",
+      "latest_published_at": "2026-12-31T21:42:53Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-31T17:48:48Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
-      "latest_published_at": "2026-12-31T20:12:26Z"
+      "last_success_at": "2026-12-31T21:50:12Z",
+      "latest_published_at": "2026-12-31T21:20:39Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-31T15:16:36Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
-      "latest_published_at": "2026-12-31T20:15:31Z"
+      "last_success_at": "2026-12-31T21:50:12Z",
+      "latest_published_at": "2026-12-31T21:12:28Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-30T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-31T21:04:24Z",
+      "last_success_at": "2026-12-31T21:50:12Z",
       "latest_published_at": "2026-12-30T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
       "published_at": "2026-12-31T20:15:31Z",
       "feed": "bbc-world",
       "source": "BBC News",
       "group": "bbc",
       "category": "geopolitics",
-      "facts": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people.",
+      "facts": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -81,8 +81,7 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
@@ -101,9 +100,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "ExonMobil Holdings Corp.)被设定为老练的石油贸易商Matt Tucker为天然气和电力贸易的全球负责人，据直接了解这些动作的人称，该公司正努力增加收入和解决高消耗问题。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
@@ -122,13 +121,13 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
+      "facts_zh": "星期四股票的减少使S&P 500降到了一个在届会结束时到期的大型选项位置，有可能使本已微薄的年终交易更加不稳定。",
+      "translation_version": 3,
       "reported_move": {
         "direction": "down",
         "market": "美股"
       },
-      "priority": "high",
-      "facts_zh": "星期四股票的减少使S&P 500降到了一个在届会结束时到期的大型选项位置，有可能使本已微薄的年终交易更加不稳定。",
-      "translation_version": 3
+      "priority": "high"
     },
     {
       "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
@@ -213,24 +212,23 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks See Worst Final Trading Day Since 1996 on Inflation Fears",
+      "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
       "published_at": "2026-12-31T12:44:18Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "US stocks were on track for their worst closing day of the year in three decades as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. A spike in…",
+      "category": "markets",
+      "facts": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in Treasury yields added to pressures.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
+        "market": "报道所涉股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -275,14 +273,14 @@
       "priority": "normal"
     },
     {
-      "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+      "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
       "published_at": "2026-12-31T10:42:28Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Emerging-market stocks headed for a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
+      "facts": "An index of emerging-market stocks posted a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -291,9 +289,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "facts_zh": "随着2026年的结束，新兴市场股票年均净收益达到第四次，尽管油价暴涨预示着新的风险。",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
@@ -585,8 +581,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
@@ -647,9 +643,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "石油正在关闭2026年，另一个热点是，在交易的最后一天，美国可能恢复对伊朗的攻击，这导致市场陷入更大的地缘政治动荡，即使预测者预测新年供应过量。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -672,14 +668,14 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Tumble as Oil Prices Climb on War Fears: Markets Wrap",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-30T22:16:28Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks and Treasuries slid as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+      "facts": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -692,8 +688,7 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
