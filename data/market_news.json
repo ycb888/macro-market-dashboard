@@ -81,7 +81,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
@@ -100,7 +101,8 @@
         "watch": "高收益债与投资级债利差、违约率",
         "basis": "信用传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
@@ -119,7 +121,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "市长说，在48小时休战的第一天，一名少年在乌克兰城市哈尔科夫被俄罗斯无人驾驶飞机所杀.",
+      "translation_version": 3
     },
     {
       "title": "Chile Vows to Raise Concerns Over Trump’s Copper Tariffs",
@@ -180,7 +184,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -618,7 +623,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
