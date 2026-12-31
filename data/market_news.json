@@ -1,71 +1,128 @@
 {
-  "checked_at": "2026-12-31T14:39:42Z",
-  "collected_at": "2026-12-31T14:39:42Z",
+  "checked_at": "2026-12-31T16:01:57Z",
+  "collected_at": "2026-12-31T16:01:57Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
-      "latest_published_at": "2026-12-31T14:16:43Z"
+      "last_success_at": "2026-12-31T16:01:57Z",
+      "latest_published_at": "2026-12-31T15:54:05Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
-      "latest_published_at": "2026-12-31T11:00:00Z"
+      "last_success_at": "2026-12-31T16:01:57Z",
+      "latest_published_at": "2026-12-31T13:33:06Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
-      "latest_published_at": "2026-12-31T14:08:00Z"
+      "last_success_at": "2026-12-31T16:01:57Z",
+      "latest_published_at": "2026-12-31T15:20:54Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
-      "latest_published_at": "2026-12-31T12:06:55Z"
+      "last_success_at": "2026-12-31T16:01:57Z",
+      "latest_published_at": "2026-12-31T15:16:36Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
-      "latest_published_at": "2026-12-31T13:29:33Z"
+      "last_success_at": "2026-12-31T16:01:57Z",
+      "latest_published_at": "2026-12-31T15:16:36Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
+      "last_success_at": "2026-12-31T16:01:57Z",
       "latest_published_at": "2026-12-30T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
+      "last_success_at": "2026-12-31T16:01:57Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
+      "last_success_at": "2026-12-31T16:01:57Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
+      "last_success_at": "2026-12-31T16:01:57Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-31T14:39:42Z",
+      "last_success_at": "2026-12-31T16:01:57Z",
       "latest_published_at": "2026-12-30T14:00:00Z"
     }
   },
   "items": [
     {
-      "title": "Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs",
+      "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+      "published_at": "2026-12-31T15:28:03Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
+      "published_at": "2026-12-31T15:00:01Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "MS&AD Insurance Group Holdings Inc. plans to increase its investment in Japanese private credit to ¥300 billion ($1.8 billion) by around fiscal 2030, a roughly 30-fold increase from its current level, as it seeks longer-dated, higher-yielding assets to support a revamp of its life insurance…",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "信用市场",
+        "summary": "再融资成本上升时，浮息借款人的偿付压力可能先反映在低评级债券上。",
+        "watch": "高收益债与投资级债利差、违约率",
+        "basis": "信用传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "published_at": "2026-12-31T14:55:56Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Chile Vows to Raise Concerns Over Trump’s Copper Tariffs",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/chile-vows-to-raise-concerns-with-us-over-trump-s-copper-tariffs",
       "published_at": "2026-12-31T14:08:00Z",
       "feed": "bloomberg-politics",
@@ -81,15 +138,15 @@
         "watch": "适用清单、豁免条款与企业收入敞口",
         "basis": "情景研判"
       },
-      "priority": "high",
       "facts_zh": "智利将向美国当局提出对唐纳德·特朗普对炼铜新关税的关切，因为何塞·安东尼奥·卡斯特总统的政府试图保障进入其关键出口市场之一。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week",
       "published_at": "2026-12-31T13:33:06Z",
-      "feed": "bloomberg-markets",
+      "feed": "bloomberg-economics",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
@@ -102,19 +159,19 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "normal",
       "facts_zh": "美国失业福利申请在上星期仍然接近历史最低点，因为网络攻击对国家失业保险系统的干扰继续使失业人数蒙上阴影。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
-      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
       "published_at": "2026-12-31T12:44:18Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "Stock futures fell on Thursday morning as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. Advancing Treasury yields added to pressure on…",
+      "facts": "US stocks extended losses on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. Advancing Treasury yields added to pressure on…",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -123,8 +180,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -143,28 +199,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "Petronet LNG有限公司在收到中东生产商关于恢复液化天然气供应的任何函件后，向卡塔尔能源公司发出了新的不可抗力通知。",
-      "translation_version": 3
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-      "published_at": "2026-12-31T11:25:36Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "在双方发动致命袭击后，停火将持续到1月1日晚。",
       "translation_version": 3,
       "priority": "normal"
     },
@@ -185,9 +220,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
       "facts_zh": "美国经济似乎正在稳固地发展到2027年，尽管金融市场的波动突出了它在新年面临的风险。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
@@ -248,8 +283,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
@@ -268,9 +303,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal",
       "facts_zh": "法国股票下跌，而随着欧洲基准将收益连续第四年达到创纪录的水平，联合王国在薄薄交易中所占的份额上升。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
@@ -416,9 +451,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "high",
       "facts_zh": "特朗普政府宣布对1月1日的精炼铜进口征收15%的关税，结束了一年多的不确定因素导致全球金属流量上升，并提升了美国以外地区铜的续购前景.",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
@@ -542,9 +577,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "石油在2026年关闭，因为美国可能恢复对伊朗的攻击的报告在贸易的最后一天解除了价格，使市场在新的一年里坚挺起来，这有可能带来动荡和供过于求。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -567,14 +602,14 @@
       "priority": "normal"
     },
     {
-      "title": "Oil Surge Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+      "title": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-30T22:16:28Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks and Treasuries fell as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+      "facts": "US stocks and Treasuries slid further as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -583,8 +618,7 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
@@ -2312,27 +2346,6 @@
         "basis": "待确认"
       },
       "facts_zh": "总统唐纳德·特朗普表示，他计划签署一项法案，限制中国获取人工智能芯片的能力，在两国同意延长贸易休战期后，冒险与北京再次出战.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-      "published_at": "2026-12-24T15:28:06Z",
-      "feed": "bbc-business",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "corporate",
-      "facts": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "拥有达维多夫香烟和布卢瓦佩斯的帝国品牌公司将是英国最新一家离开FTSE 100的大型公司.",
       "translation_version": 3,
       "priority": "normal"
     },
