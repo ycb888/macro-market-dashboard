@@ -81,7 +81,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "New year ceasefire between Russia and Ukraine appears to be holding",
@@ -100,7 +101,9 @@
         "watch": "官方后续、布伦特油价、VIX",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "在双方发动致命袭击后，停火将持续到1月1日晚。",
+      "translation_version": 3
     },
     {
       "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
@@ -119,7 +122,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中东战争和人工智能相关支出导致2026年欧洲基准指数增长12%。",
+      "translation_version": 3
     },
     {
       "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
@@ -163,7 +168,8 @@
         "direction": "down",
         "market": "报道所涉个股"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
@@ -393,7 +399,9 @@
         "direction": "up",
         "market": "原油"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "原油猛增，美国股票指数期货滑落，因为据报道，唐纳德·特朗普总统正在权衡对伊朗的重新军事打击，增加了地缘政治风险。美国宣布新的进口关税后，铜和其他金属攀升。",
+      "translation_version": 3
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
