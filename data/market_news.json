@@ -81,7 +81,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着油价结束五年来每年最大的增长，贸易商们正在为2027年进行吹嘘，这威胁着供过于求和同样程度的动荡。",
+      "translation_version": 3
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -100,7 +102,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
@@ -119,7 +122,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "亚洲股票在美联储最近一次会议几分钟后的最后一天准备减少节假日交易，这表明人们广泛支持进一步提高利率。",
+      "translation_version": 3
     },
     {
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
@@ -138,7 +143,9 @@
         "watch": "执行进展、航线恢复、布伦特油价",
         "basis": "情景研判"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "新年停战计划将在1月1日晚前保持，是双方进行致命打击之后进行的。",
+      "translation_version": 3
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
@@ -157,7 +164,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
@@ -176,7 +184,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Fed Minutes Show All Officials Supported December Rate Hike",
@@ -380,7 +389,8 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "ECB’s Kocher Says Cutting Deficits Is Key Answer to Bond Jitters",
@@ -619,7 +629,8 @@
         "direction": "down",
         "market": "黄金"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 30",
@@ -663,7 +674,9 @@
         "direction": "down",
         "market": "报道所涉股市"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "股票在星期三滑落，因为美联储的货币政策会议中，技术股弱化了，几分钟后就显示出了对未来利率提高的广泛支持。",
+      "translation_version": 3
     },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
