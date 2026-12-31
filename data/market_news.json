@@ -1,69 +1,183 @@
 {
-  "checked_at": "2026-12-30T19:08:06Z",
-  "collected_at": "2026-12-30T19:08:06Z",
+  "checked_at": "2026-12-31T00:03:20Z",
+  "collected_at": "2026-12-31T00:03:20Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
-      "latest_published_at": "2026-12-30T18:32:47Z"
+      "last_success_at": "2026-12-31T00:03:20Z",
+      "latest_published_at": "2026-12-30T23:01:59Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
-      "latest_published_at": "2026-12-30T19:00:01Z"
+      "last_success_at": "2026-12-31T00:03:20Z",
+      "latest_published_at": "2026-12-30T23:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
-      "latest_published_at": "2026-12-30T19:02:35Z"
+      "last_success_at": "2026-12-31T00:03:20Z",
+      "latest_published_at": "2026-12-30T23:23:33Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
+      "last_success_at": "2026-12-31T00:03:20Z",
       "latest_published_at": "2026-12-30T16:27:31Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
-      "latest_published_at": "2026-12-30T18:49:24Z"
+      "last_success_at": "2026-12-31T00:03:20Z",
+      "latest_published_at": "2026-12-30T23:17:53Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
+      "last_success_at": "2026-12-31T00:03:20Z",
       "latest_published_at": "2026-12-30T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
+      "last_success_at": "2026-12-31T00:03:20Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
+      "last_success_at": "2026-12-31T00:03:20Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
+      "last_success_at": "2026-12-31T00:03:20Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-30T19:08:06Z",
+      "last_success_at": "2026-12-31T00:03:20Z",
       "latest_published_at": "2026-12-30T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "published_at": "2026-12-30T23:01:59Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes",
+      "published_at": "2026-12-30T23:00:00Z",
+      "feed": "bloomberg-economics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "South Korea’s inflation accelerated in December, underscoring the challenge of bringing price pressures under control after three interest-rate hikes this year.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-30T22:16:28Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "Asian stocks were poised to decline in holiday-thinned trading on the final day of the year after minutes of the Federal Reserve’s latest meeting signaled broad support for further interest-rate hikes.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "亚太股市",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "priority": "high"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "published_at": "2026-12-30T21:03:27Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "bullish",
+        "market": "受冲突影响的地区股市",
+        "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
+        "watch": "执行进展、航线恢复、布伦特油价",
+        "basis": "情景研判"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/france-s-constitutional-council-upholds-budget-bill-provisions",
+      "published_at": "2026-12-30T19:24:08Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "The French Constitutional Council ruled on Wednesday that almost all of the main provisions contained in two budget bills adopted by Parliament earlier in December complied with the constitution, in the final step before the legislation is enacted.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat",
+      "published_at": "2026-12-30T19:22:22Z",
+      "feed": "bloomberg-politics",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "Mexican President Claudia Sheinbaum is pushing to ship oil to Cuba as part of her humanitarian policy, signaling that she’s prepared to stand by Havana despite the risk of additional US tariffs or sanctions.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
     {
       "title": "Fed Minutes Show All Officials Supported December Rate Hike",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
@@ -81,8 +195,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -101,8 +215,8 @@
         "watch": "政策措辞、利率期货、2 年期美债",
         "basis": "需核对预期"
       },
-      "priority": "high",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Ukrainians hope for respite ahead of new year ceasefire",
@@ -250,24 +364,23 @@
       "priority": "high"
     },
     {
-      "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
+      "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
       "published_at": "2026-12-30T12:48:36Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks fell on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week.",
+      "facts": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "报道所涉股市",
+        "market": "美股",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
-      "priority": "normal"
+      "priority": "high"
     },
     {
       "title": "ECB’s Kocher Says Cutting Deficits Is Key Answer to Bond Jitters",
@@ -486,14 +599,14 @@
       "translation_version": 3
     },
     {
-      "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+      "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
       "published_at": "2026-12-29T23:32:32Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
-      "category": "macro",
-      "facts": "Gold wavered after two days of losses, tracking subdued moves across markets ahead of US Federal Reserve meeting minutes that could steer expectations for interest-rate policy.",
+      "category": "markets",
+      "facts": "Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -502,8 +615,10 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "facts_zh": "黄金在损失两天后挥霍，追踪在美联储会议纪要之前跨市场的低调移动，这些会议记录可以引导对利率政策的期望。",
-      "translation_version": 3,
+      "reported_move": {
+        "direction": "down",
+        "market": "黄金"
+      },
       "priority": "high"
     },
     {
@@ -528,29 +643,27 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Tumble on Weakness in Technology Shares: Markets Wrap",
+      "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-29T22:20:55Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Stocks extended losses on Wednesday, as technology shares fell and investors awaited the release of minutes from the Federal Reserve’s most recent policy meeting for clues on the outlook for US interest rates.",
+      "facts": "Stocks slid on Wednesday, as technology shares weakened and minutes from the Federal Reserve’s monetary policy meeting showed broad support for future interest rate increases.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "科技股",
+        "market": "报道所涉股市",
         "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "facts_zh": "股本在星期三延长了损失，因为技术股份下降，投资者等待美联储最近一次政策会议公布有关美国利率前景的线索。",
-      "translation_version": 3,
       "reported_move": {
         "direction": "down",
-        "market": "科技股"
+        "market": "报道所涉股市"
       },
-      "priority": "normal"
+      "priority": "high"
     },
     {
       "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
@@ -2112,130 +2225,6 @@
         "market": "黄金"
       },
       "priority": "high"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-      "published_at": "2026-12-23T23:10:41Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "Oil wavered with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
-      },
-      "facts_zh": "石油挥之不去，伊朗不断对商船进行攻击，对原油流经霍尔木兹海峡没有起到什么作用。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-23T22:23:07Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "markets",
-      "facts": "The S&P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股",
-        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
-        "watch": "等权相对强弱、VIX、信用利差",
-        "basis": "市场广度"
-      },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/uruguay-hikes-key-rate-to-6-25-amid-above-target-inflation",
-      "published_at": "2026-12-23T20:44:57Z",
-      "feed": "bloomberg-economics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Uruguay’s central bank hiked its benchmark interest rate by a quarter point to 6.25%, citing the need to keep inflation expectations anchored after four consecutive months of above target consumer price gains.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "当地利率 / 汇率",
-        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
-        "watch": "核心环比、市场预期、当地短期利率",
-        "basis": "通胀预期"
-      },
-      "facts_zh": "乌拉圭央行将基准利率提升四分之一，达到6.25%，理由是在连续四个月超过目标消费物价收益后，需要维持通货膨胀预期。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-      "published_at": "2026-12-23T20:19:34Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "macro",
-      "facts": "Mitsubishi UFJ Financial Group Inc. predicts the two-year US Treasury yield will fall to 3.75% by the end of next year as the Federal Reserve is forced to cut interest rates.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "translation_version": 3,
-      "priority": "high"
-    },
-    {
-      "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
-      "published_at": "2026-12-23T20:00:00Z",
-      "feed": "bloomberg-markets",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "corporate",
-      "facts": "Top Australian pension fund investment bosses say the surge in global cyberattacks will force companies to take an earnings hit as they ramp up spending on digital defenses.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关公司及同行",
-        "summary": "消息首先影响公司的盈利或合规预期，指数层面的影响取决于权重和行业传导。",
-        "watch": "公司公告、行业指数及相对表现",
-        "basis": "待确认"
-      },
-      "facts_zh": "澳大利亚养老基金投资高层表示，全球网络攻击的猛增将迫使公司在增加数字防御支出时，接受收入打击。",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
-      "published_at": "2026-12-23T19:55:03Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "macro",
-      "facts": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "美股 / 美债",
-        "summary": "关注政策路径相对市场定价的变化。短端收益率与美元同向上行时，金融条件可能收紧。",
-        "watch": "政策声明、经济预测、2 年期美债",
-        "basis": "政策预期"
-      },
-      "priority": "high",
-      "facts_zh": "多年来，酗酒的政党和留下的垃圾山的紧张局势不断加剧。",
-      "translation_version": 3
     },
     {
       "title": "Personal Income and Outlays, November 2026",
