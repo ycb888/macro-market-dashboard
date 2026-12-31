@@ -81,7 +81,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "印度的股票将结束长达十年的年收益，因为晚年的复苏不足以抵消外国资本外逃、贸易紧张和油价上涨所带来的后果。",
+      "translation_version": 3
     },
     {
       "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
@@ -100,7 +102,8 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
@@ -119,7 +122,9 @@
         "watch": "央行声明、当地短债和汇率",
         "basis": "政策传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "印度中央银行说，印度人越来越多地借贷以满足消费需求，这引起了人们对其偿还贷款能力的担忧。",
+      "translation_version": 3
     },
     {
       "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
@@ -138,7 +143,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "特朗普政府将会对1月1日的精炼铜进口征收15%的关税，为大量提炼到美国的金属加盖了18个月的动荡期，而后者却牺牲了其他地方的供应。",
+      "translation_version": 3
     },
     {
       "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
@@ -157,7 +164,9 @@
         "watch": "税率、覆盖范围、生效时间及豁免条款",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "美国宣布对1月1日进口的精炼金属征收15%的关税后，铜矿激增。",
+      "translation_version": 3
     },
     {
       "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
@@ -176,7 +185,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国液化天然气进口在美伊战争引发价格上涨，抑制了世界最大买家之一的需求后，已准备跌至八年来的最低水平。",
+      "translation_version": 3
     },
     {
       "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
@@ -195,7 +206,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "铜在2022年以来的首次年度下降，即使买家纷纷争夺物资，但贸易障碍和对人工智能充满热情的野性摇摆使全球市场陷入了动荡的一年。",
+      "translation_version": 3
     },
     {
       "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
@@ -214,7 +227,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "黄金正走向2013年以来最大的年度亏损，使美国-伊朗战争、人工智能赌注的破灭以及全球向紧缩货币政策的转变为贵金属的异常逆转火上浇油。",
+      "translation_version": 3
     },
     {
       "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
@@ -233,7 +248,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "中国的股权在一年中即将告终，因为由AI驱动的收益所激发的早期乐观情绪让位于经济疲软、地缘政治关切和其他亚洲市场激烈竞争的压力。",
+      "translation_version": 3
     },
     {
       "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
@@ -252,7 +269,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -271,7 +289,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Oil Gains on Iran Report, Copper Surges on Tariff: Markets Wrap",
@@ -294,7 +313,9 @@
         "direction": "up",
         "market": "原油"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "原油跳跃于报道中，即唐纳德·特朗普总统正在权衡重新对伊朗的军事打击，加剧了地缘政治的紧张。 在美国宣布新的进口关税之后，铜和其他金属攀升。",
+      "translation_version": 3
     },
     {
       "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
