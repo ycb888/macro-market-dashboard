@@ -81,7 +81,9 @@
         "watch": "适用清单、豁免条款与企业收入敞口",
         "basis": "情景研判"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "智利将向美国当局提出对唐纳德·特朗普对炼铜新关税的关切，因为何塞·安东尼奥·卡斯特总统的政府试图保障进入其关键出口市场之一。",
+      "translation_version": 3
     },
     {
       "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
@@ -100,7 +102,9 @@
         "watch": "新增就业、工资、失业率及前值修订",
         "basis": "增长预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国失业福利申请在上星期仍然接近历史最低点，因为网络攻击对国家失业保险系统的干扰继续使失业人数蒙上阴影。",
+      "translation_version": 3
     },
     {
       "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
@@ -119,7 +123,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -138,7 +143,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "Petronet LNG有限公司在收到中东生产商关于恢复液化天然气供应的任何函件后，向卡塔尔能源公司发出了新的不可抗力通知。",
+      "translation_version": 3
     },
     {
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
@@ -178,7 +185,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "美国经济似乎正在稳固地发展到2027年，尽管金融市场的波动突出了它在新年面临的风险。",
+      "translation_version": 3
     },
     {
       "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
@@ -197,7 +206,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "随着2026年的结束，新兴市场股票年均净收益达到第四次，尽管油价暴涨预示着新的风险。",
+      "translation_version": 3
     },
     {
       "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
@@ -216,7 +227,9 @@
         "watch": "2 年及 10 年期美债收益率、期限利差",
         "basis": "利率传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "自2001年以来,10年的产量将首次超过5%。",
+      "translation_version": 3
     },
     {
       "title": "Zambia Inflation Quickens on Weaker Kwacha, Return of Fuel VAT",
@@ -235,7 +248,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
@@ -254,7 +268,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "法国股票下跌，而随着欧洲基准将收益连续第四年达到创纪录的水平，联合王国在薄薄交易中所占的份额上升。",
+      "translation_version": 3
     },
     {
       "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
@@ -314,7 +330,9 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "印度的股票因晚年复苏而打破了长达十年的赢家纪录，事实证明不足以抵消外国资本外逃、贸易紧张和油价上涨所带来的影响。",
+      "translation_version": 3
     },
     {
       "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
@@ -398,7 +416,9 @@
         "watch": "铜期货、制造业 PMI、库存",
         "basis": "需求验证"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "特朗普政府宣布对1月1日的精炼铜进口征收15%的关税，结束了一年多的不确定因素导致全球金属流量上升，并提升了美国以外地区铜的续购前景.",
+      "translation_version": 3
     },
     {
       "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
@@ -480,7 +500,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "黄金正走向自2013年以来最大的年度损失，使中东战争、全球向紧缩货币政策的转变和人工智能赌注的破灭为贵金属的异常逆转火上浇油。",
+      "translation_version": 3
     },
     {
       "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
@@ -520,7 +542,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "石油在2026年关闭，因为美国可能恢复对伊朗的攻击的报告在贸易的最后一天解除了价格，使市场在新的一年里坚挺起来，这有可能带来动荡和供过于求。",
+      "translation_version": 3
     },
     {
       "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
@@ -559,7 +583,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
