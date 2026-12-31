@@ -1,69 +1,130 @@
 {
-  "checked_at": "2026-12-31T16:01:57Z",
-  "collected_at": "2026-12-31T16:01:57Z",
+  "checked_at": "2026-12-31T21:04:24Z",
+  "collected_at": "2026-12-31T21:04:24Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
-      "latest_published_at": "2026-12-31T15:54:05Z"
+      "last_success_at": "2026-12-31T21:04:24Z",
+      "latest_published_at": "2026-12-31T20:43:19Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
-      "latest_published_at": "2026-12-31T13:33:06Z"
+      "last_success_at": "2026-12-31T21:04:24Z",
+      "latest_published_at": "2026-12-31T17:48:48Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
-      "latest_published_at": "2026-12-31T15:20:54Z"
+      "last_success_at": "2026-12-31T21:04:24Z",
+      "latest_published_at": "2026-12-31T20:12:26Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
+      "last_success_at": "2026-12-31T21:04:24Z",
       "latest_published_at": "2026-12-31T15:16:36Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
-      "latest_published_at": "2026-12-31T15:16:36Z"
+      "last_success_at": "2026-12-31T21:04:24Z",
+      "latest_published_at": "2026-12-31T20:15:31Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
+      "last_success_at": "2026-12-31T21:04:24Z",
       "latest_published_at": "2026-12-30T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
+      "last_success_at": "2026-12-31T21:04:24Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
+      "last_success_at": "2026-12-31T21:04:24Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
+      "last_success_at": "2026-12-31T21:04:24Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2026-12-31T16:01:57Z",
+      "last_success_at": "2026-12-31T21:04:24Z",
       "latest_published_at": "2026-12-30T14:00:00Z"
     }
   },
   "items": [
+    {
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+      "published_at": "2026-12-31T20:15:31Z",
+      "feed": "bbc-world",
+      "source": "BBC News",
+      "group": "bbc",
+      "category": "geopolitics",
+      "facts": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关地区及板块",
+        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
+        "watch": "官方后续、布伦特油价、VIX",
+        "basis": "待确认"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
+      "published_at": "2026-12-31T17:43:14Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "ExxonMobil Holdings Corp. is set to name seasoned oil trader Matt Tucker as global head of natural gas and power trading, according to people with direct knowledge of the moves, an area where the company is seeking to boost revenue and tackle high attrition.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "能源 / 运输",
+        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
+        "watch": "对应能源期货、库存、运输成本",
+        "basis": "供需传导"
+      },
+      "priority": "normal"
+    },
+    {
+      "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+      "published_at": "2026-12-31T15:57:01Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "markets",
+      "facts": "The drop in stocks Thursday took the S&P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "美股",
+        "summary": "若指数走弱且波动率和信用利差同步上行，风险可能已扩散。等权表现有助区分权重股拖累。",
+        "watch": "等权相对强弱、VIX、信用利差",
+        "basis": "市场广度"
+      },
+      "reported_move": {
+        "direction": "down",
+        "market": "美股"
+      },
+      "priority": "high"
+    },
     {
       "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
@@ -102,27 +163,6 @@
         "basis": "信用传导"
       },
       "priority": "normal",
-      "translation_version": 3
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-      "published_at": "2026-12-31T14:55:56Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "priority": "normal",
-      "facts_zh": "市长说，在48小时休战的第一天，一名少年在乌克兰城市哈尔科夫被俄罗斯无人驾驶飞机所杀.",
       "translation_version": 3
     },
     {
@@ -168,24 +208,23 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
+      "title": "Stocks See Worst Final Trading Day Since 1996 on Inflation Fears",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
       "published_at": "2026-12-31T12:44:18Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "macro",
-      "facts": "US stocks extended losses on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. Advancing Treasury yields added to pressure on…",
+      "facts": "US stocks were on track for their worst closing day of the year in three decades as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. A spike in…",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
-        "market": "能源 / 运输",
-        "summary": "供应收紧可能抬升上游收入和下游成本。若价格变化源于需求转弱，影响可能反转。",
-        "watch": "对应能源期货、库存、运输成本",
-        "basis": "供需传导"
+        "market": "当地利率 / 汇率",
+        "summary": "通胀超预期可能推高当地政策利率预期。先区分能源波动与核心价格压力。",
+        "watch": "核心环比、市场预期、当地短期利率",
+        "basis": "通胀预期"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "priority": "normal"
     },
     {
       "title": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
@@ -524,6 +563,25 @@
       "priority": "normal"
     },
     {
+      "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "published_at": "2026-12-31T00:23:28Z",
+      "feed": "bloomberg-markets",
+      "source": "Bloomberg",
+      "group": "bloomberg",
+      "category": "macro",
+      "facts": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades.",
+      "facts_basis": "publisher",
+      "impact": {
+        "direction": "watch",
+        "market": "相关股市",
+        "summary": "宏观数据或政策可能改变增长与利率预期，方向取决于结果相对预期的变化。",
+        "watch": "实际值与预期、2 年期美债收益率",
+        "basis": "需核对预期"
+      },
+      "priority": "normal"
+    },
+    {
       "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
       "published_at": "2026-12-31T00:22:11Z",
@@ -540,9 +598,9 @@
         "watch": "10 年期实际收益率、美元与黄金期货",
         "basis": "实际利率"
       },
-      "priority": "high",
       "facts_zh": "黄金正走向自2013年以来最大的年度损失，使中东战争、全球向紧缩货币政策的转变和人工智能赌注的破灭为贵金属的异常逆转火上浇油。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
@@ -566,14 +624,14 @@
       "priority": "normal"
     },
     {
-      "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
+      "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
       "published_at": "2026-12-30T23:01:59Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply.",
+      "facts": "Oil is closing out 2026 with another jolt as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market bracing for more geopolitical tumult even as forecasters predict oversupply in the new year.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -582,8 +640,6 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "facts_zh": "石油在2026年关闭，因为美国可能恢复对伊朗的攻击的报告在贸易的最后一天解除了价格，使市场在新的一年里坚挺起来，这有可能带来动荡和供过于求。",
-      "translation_version": 3,
       "priority": "normal"
     },
     {
@@ -607,14 +663,14 @@
       "priority": "normal"
     },
     {
-      "title": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap",
+      "title": "Stocks Tumble as Oil Prices Climb on War Fears: Markets Wrap",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
       "published_at": "2026-12-30T22:16:28Z",
       "feed": "bloomberg-markets",
       "source": "Bloomberg",
       "group": "bloomberg",
       "category": "markets",
-      "facts": "US stocks and Treasuries slid further as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+      "facts": "US stocks and Treasuries slid as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
       "facts_basis": "publisher",
       "impact": {
         "direction": "watch",
@@ -623,8 +679,11 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "reported_move": {
+        "direction": "down",
+        "market": "报道所涉股市"
+      },
+      "priority": "normal"
     },
     {
       "title": "France’s Constitutional Council Upholds Budget Bill Provisions",
@@ -2289,69 +2348,6 @@
         "watch": "等权相对强弱、VIX、信用利差",
         "basis": "市场广度"
       },
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-      "published_at": "2026-12-24T20:56:02Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "bullish",
-        "market": "受冲突影响的地区股市",
-        "summary": "停火安排若得到执行，地区风险溢价和运输成本有望下降。",
-        "watch": "执行进展、航线恢复、布伦特油价",
-        "basis": "情景研判"
-      },
-      "facts_zh": "苏美附近的部队告诉英国广播公司，如果俄罗斯军队似乎准备出击，他们不会犹豫不决地采取行动.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
-      "published_at": "2026-12-24T19:53:56Z",
-      "feed": "bbc-world",
-      "source": "BBC News",
-      "group": "bbc",
-      "category": "geopolitics",
-      "facts": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "相关地区及板块",
-        "summary": "关注事件是否扩大，并传导至能源供给、贸易成本或风险溢价。",
-        "watch": "官方后续、布伦特油价、VIX",
-        "basis": "待确认"
-      },
-      "facts_zh": "一个家庭告诉英国广播公司的保罗·亚当斯(Paul Adams)，圣诞休战如何给战争疲惫的城市苏美带来一点点的缓刑.",
-      "translation_version": 3,
-      "priority": "normal"
-    },
-    {
-      "title": "Trump Says He Will Sign Chip Export Control Legislation",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
-      "published_at": "2026-12-24T17:55:15Z",
-      "feed": "bloomberg-politics",
-      "source": "Bloomberg",
-      "group": "bloomberg",
-      "category": "geopolitics",
-      "facts": "President Donald Trump said he plans to sign a bill restricting China’s ability to access artificial intelligence chips, risking a fresh showdown with Beijing after the two countries agreed to extend their trade truce.",
-      "facts_basis": "publisher",
-      "impact": {
-        "direction": "watch",
-        "market": "半导体及供应链",
-        "summary": "等待正式条款。若新增关税或限制落地，受影响进出口企业的利润和订单可能承压。",
-        "watch": "税率、覆盖范围、生效时间及豁免条款",
-        "basis": "待确认"
-      },
-      "facts_zh": "总统唐纳德·特朗普表示，他计划签署一项法案，限制中国获取人工智能芯片的能力，在两国同意延长贸易休战期后，冒险与北京再次出战.",
       "translation_version": 3,
       "priority": "normal"
     },
