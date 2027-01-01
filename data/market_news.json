@@ -81,7 +81,9 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "欧洲央行行长克里斯蒂娜·拉加德(Christine Lagarde)看来很可能将未完成的通货膨胀事务留给她的继任者。",
+      "translation_version": 3
     },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -121,7 +123,8 @@
         "watch": "实际值与预期、2 年期美债收益率",
         "basis": "需核对预期"
       },
-      "priority": "high"
+      "priority": "high",
+      "translation_version": 3
     },
     {
       "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
