@@ -81,7 +81,8 @@
         "watch": "核心环比、市场预期、当地短期利率",
         "basis": "通胀预期"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
