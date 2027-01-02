@@ -81,7 +81,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
@@ -100,7 +101,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "穿越霍尔穆兹海峡的航运似乎冻结了，几个主要港口停止了石油和天然气的装载，这是美国和以色列袭击伊朗的新浪潮，使波斯湾内和周围的海洋风险再度上升。",
+      "translation_version": 3
     },
     {
       "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
@@ -119,7 +122,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
@@ -138,7 +142,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "伊朗说，它禁止油轮在波斯湾内和周围装载油轮，并将以违反指令的港口为目标，在新的空袭使该区域重新陷入危机之后，使该区域的航运风险升级。",
+      "translation_version": 3
     },
     {
       "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
