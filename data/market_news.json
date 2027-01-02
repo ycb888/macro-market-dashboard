@@ -81,7 +81,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "translation_version": 3
     },
     {
       "title": "Surge in heating oil prices after strikes on Iran",
@@ -100,7 +101,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal"
+      "priority": "normal",
+      "facts_zh": "一些供应商已经引用了300升约330英镑的报价，在除夕节平均价格为275英镑.",
+      "translation_version": 3
     },
     {
       "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
@@ -139,7 +142,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high"
+      "priority": "high",
+      "facts_zh": "途经霍尔木兹海峡的航运似乎冻结了，几个关键港口停止了石油和天然气的装载，因为美国和以色列对伊朗发动的新一轮袭击给来自中东的能源流动带来了新的危险。",
+      "translation_version": 3
     },
     {
       "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
