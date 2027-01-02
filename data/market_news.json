@@ -1,65 +1,65 @@
 {
-  "checked_at": "2027-01-02T10:50:42Z",
-  "collected_at": "2027-01-02T10:50:42Z",
+  "checked_at": "2027-01-02T12:32:59Z",
+  "collected_at": "2027-01-02T12:32:59Z",
   "feeds": {
     "bloomberg-markets": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
-      "latest_published_at": "2027-01-02T10:35:15Z"
+      "last_success_at": "2027-01-02T12:32:59Z",
+      "latest_published_at": "2027-01-02T11:38:37Z"
     },
     "bloomberg-economics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
+      "last_success_at": "2027-01-02T12:32:59Z",
       "latest_published_at": "2027-01-02T10:00:00Z"
     },
     "bloomberg-politics": {
       "group": "bloomberg",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
-      "latest_published_at": "2027-01-02T00:38:57Z"
+      "last_success_at": "2027-01-02T12:32:59Z",
+      "latest_published_at": "2027-01-02T10:48:30Z"
     },
     "bbc-business": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
-      "latest_published_at": "2027-01-02T10:49:41Z"
+      "last_success_at": "2027-01-02T12:32:59Z",
+      "latest_published_at": "2027-01-02T10:51:56Z"
     },
     "bbc-world": {
       "group": "bbc",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
-      "latest_published_at": "2027-01-02T09:33:32Z"
+      "last_success_at": "2027-01-02T12:32:59Z",
+      "latest_published_at": "2027-01-02T12:31:31Z"
     },
     "fed-monetary": {
       "group": "fed",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
+      "last_success_at": "2027-01-02T12:32:59Z",
       "latest_published_at": "2026-12-30T19:00:00Z"
     },
     "bls-cpi": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
+      "last_success_at": "2027-01-02T12:32:59Z",
       "latest_published_at": "2026-12-10T13:00:44Z"
     },
     "bls-jobs": {
       "group": "bls",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
+      "last_success_at": "2027-01-02T12:32:59Z",
       "latest_published_at": "2026-12-04T12:57:35Z"
     },
     "bea-releases": {
       "group": "bea",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
+      "last_success_at": "2027-01-02T12:32:59Z",
       "latest_published_at": "2026-12-23T13:30:00Z"
     },
     "eia-energy": {
       "group": "eia",
       "status": "ok",
-      "last_success_at": "2027-01-02T10:50:42Z",
+      "last_success_at": "2027-01-02T12:32:59Z",
       "latest_published_at": "2026-12-30T14:00:00Z"
     }
   },
@@ -81,8 +81,8 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
@@ -101,9 +101,9 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "high",
       "facts_zh": "穿越霍尔穆兹海峡的航运似乎冻结了，几个主要港口停止了石油和天然气的装载，这是美国和以色列袭击伊朗的新浪潮，使波斯湾内和周围的海洋风险再度上升。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "high"
     },
     {
       "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
@@ -122,8 +122,8 @@
         "watch": "主要指数、成交量、信用利差",
         "basis": "待确认"
       },
-      "priority": "normal",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
@@ -142,9 +142,9 @@
         "watch": "对应能源期货、库存、运输成本",
         "basis": "供需传导"
       },
-      "priority": "normal",
       "facts_zh": "伊朗说，它禁止油轮在波斯湾内和周围装载油轮，并将以违反指令的港口为目标，在新的空袭使该区域重新陷入危机之后，使该区域的航运风险升级。",
-      "translation_version": 3
+      "translation_version": 3,
+      "priority": "normal"
     },
     {
       "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
